@@ -51,6 +51,8 @@ def build(lang, g, allsec, search):
         if os.path.exists(os.path.join(g["SRC"], lang, "pages", slug + ".md")):
             g["simple_page"](lang, slug, search)
     congresos(lang, g, search)
+    blog(lang, g, search)
+    buscar_page(lang, g)
     home(lang, g, allsec)
     if lang == "es":
         t = g["T"]["es"]
@@ -129,6 +131,7 @@ def home(lang, g, allsec):
     s = open(HOME_SRC, encoding="utf-8").read()
     l = L[lang]
     s = hero_historico(s, lang)
+    s = hero_carrusel(s, lang, g)
     s = bloque_examenes(s, lang)
     rows = catalogo()
     SITE = g["SITE"]
@@ -206,6 +209,17 @@ def home(lang, g, allsec):
             es_ = lang == "es"
             cards += (f'<a class="card" href="{"congresos/" if es_ else "congresses/"}" style="text-decoration:none;color:inherit"><span class="tag">{"Agenda · se actualiza cada semana" if es_ else "Calendar · updated weekly"}</span>'
                       f'<h3 style="margin-top:12px">{"Congresos de reumatología" if es_ else "Rheumatology congresses"}</h3><ul style="padding-left:18px;margin:8px 0 0;font-size:14px">{prox}</ul></a>')
+        bdir = os.path.join(g["SRC"], lang, "blog")
+        if os.path.isdir(bdir):
+            bp = []
+            for fn in sorted(os.listdir(bdir), reverse=True):
+                if fn.endswith(".md") and fn[:10] <= g["TODAY"]:
+                    bp.append((fn[:10], fn[11:-3], g["read_md"](os.path.join(bdir, fn))[0]["title"]))
+            if bp:
+                es_ = lang == "es"
+                lis = "".join(f'<li style="margin:4px 0"><b>{esc(g["fdate"](d, lang))}</b> · {esc(ti)}</li>' for d, sl, ti in bp[:3])
+                cards += (f'<a class="card" href="blog/" style="text-decoration:none;color:inherit"><span class="tag">{"Blog · tres entradas a la semana" if es_ else "Blog · three posts a week"}</span>'
+                          f'<h3 style="margin-top:12px">{"Últimas entradas del blog" if es_ else "Latest blog posts"}</h3><ul style="padding-left:18px;margin:8px 0 0;font-size:14px">{lis}</ul></a>')
         block = (f'<section class="section" id="explorar"><div class="wrap"><div class="section-head"><div><div class="eyebrow">{l["explore_e"]}</div><h2>{l["explore_h"]}</h2></div>'
                  f'<p>{l["explore_p"]} <a href="{topics}">{l["alltopics"]}</a></p></div><div class="grid three">{cards}</div></div></section>\n')
         s = s.replace('<section class="section alt" id="historia">', block + '<section class="section alt" id="historia">', 1)
@@ -255,7 +269,10 @@ def home(lang, g, allsec):
         s = re.sub(r'(<(\w+)\b[^>]*?data-es="[^"]*" data-en="([^"]*)"[^>]*>)([^<]*)(</\2>)', lambda m_: m_.group(1) + m_.group(3) + m_.group(5), s)
         s = s.replace('<button id="lang" class="lang" lang="en" aria-label="Read in English">EN</button>', '<button id="lang" class="lang" lang="es" aria-label="Leer en español">ES</button>')
         # rutas de assets y fichas desde /en/
-    s = s.replace("</body>", "</body>", 1)
+    s = s.replace("</head>", "<style>/* compacta */.top .wrap{min-height:64px}.card{padding:18px}.disease{padding:14px 16px;min-height:0;gap:6px}.warning{padding:16px;margin-top:16px}.hero{padding:40px 0 22px}.section{padding:34px 0}.section-head{margin-bottom:16px;gap:20px}.stats{margin-top:26px}.panel{padding:22px}.footer{padding:32px 0 20px}.footbottom{margin-top:20px;padding-top:16px}"
+                  "@media (max-width:760px){.top .wrap{min-height:58px}.nav{top:58px}.card{padding:14px}.hero{padding:20px 0 14px}.section{padding:24px 0}.stats{margin-top:18px;gap:10px}.section-head{margin-bottom:12px}.panel{padding:16px}}"
+                  ".hero-grid>*{min-width:0}@media (max-width:380px){.brand{font-size:17px}.hero h1{font-size:40px}}</style>\n</head>", 1)
+    s = s.replace("</body>", f'<script src="{"../" if lang == "en" else ""}assets/buscar.js?v={g["V"]}" defer></script>\n</body>', 1)
     g["write"]("en/" if lang == "en" else "", s)
     g.get("search_home", None)
 
@@ -350,3 +367,155 @@ def congresos(lang, g, search):
     html_ = g["page"](lang, path, title, desc, body, ldtype="CollectionPage", extra_ld=extra)
     g["write"](path, html_)
     search.append({"t": title, "d": desc, "u": path[len(lp):], "k": "congresos eventos EULAR ACR" if es else "congresses events EULAR ACR", "n": " ".join(e["nombre"] for e in ev)[:400]})
+
+
+BLOG_L = {"es": dict(title="Blog de Rheumatopedia", desc="Novedades, dudas frecuentes, historia y vida diaria con una enfermedad reumática, explicadas por un médico con fuentes. Tres entradas nuevas cada semana."),
+          "en": dict(title="Rheumatopedia blog", desc="News, common questions, history and daily life with a rheumatic condition, explained by a doctor with sources. Three new posts every week.")}
+
+
+def blog(lang, g, search):
+    from datetime import datetime, timezone
+    from email.utils import format_datetime
+    SRC, OUT, SITE = g["SRC"], g["OUT"], g["SITE"]
+    bdir = os.path.join(SRC, lang, "blog")
+    if not os.path.isdir(bdir):
+        return
+    t, l, lp = g["T"][lang], BLOG_L[lang], ("en/" if lang == "en" else "")
+    esc_, fdate, page, write, prefix, card_img = g["esc"], g["fdate"], g["page"], g["write"], g["prefix"], g["card_img"]
+    posts = []
+    for fn in sorted(os.listdir(bdir), reverse=True):
+        if fn.endswith(".md") and fn[:10] <= g["TODAY"]:
+            meta, body = g["read_md"](os.path.join(bdir, fn))
+            meta["slug"], meta["date"] = fn[11:-3], fn[:10]
+            if lang == "en":
+                body = g["to_en"](body)
+            meta["body"] = body
+            posts.append(meta)
+    if not posts:
+        return
+    for p in posts:
+        path = f"{lp}blog/{p['slug']}/"
+        r = prefix(path)
+        h = g["glos_link"](g["md"](p["body"], lang), lang, r + lp).replace("@@R@@", r)
+        hero = g["figure"](p["img"], p.get("img_alt", p["title"]), p.get("img_pie", ""), lang, "fig hero").replace("@@R@@", r) if p.get("img") else ""
+        crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="../../">{t["home"]}</a> › <a href="../">Blog</a></nav>'
+        others = "".join(f'<li><a href="../{o["slug"]}/">{esc_(o["title"])}</a></li>' for o in [o for o in posts if o is not p][:8])
+        out = (f'<header class="phead wrap">{crumbs}<span class="eyebrow">Blog · <time datetime="{p["date"]}">{fdate(p["date"], lang)}</time></span><h1>{esc_(p["title"])}</h1><p class="lead">{esc_(p["desc"])}</p><p class="byline"><a href="../../{g["PROJECT"][lang][0][0]}/">{t["by"]}</a></p></header>'
+               f'<div class="wrap article"><article class="prose"><p class="disclaim">{t["disclaimer"]}</p>{hero}{h}<p class="meta">{t["err"]} <a href="mailto:{g["MAIL"]}">{g["MAIL"]}</a></p></article>'
+               f'<aside class="aside"><div class="box"><h4>{t["posts"]}</h4><ul>{others}</ul><p style="margin:10px 0 0"><a href="../">{t["allposts"]} →</a></p></div></aside></div>')
+        write(path, page(lang, path, p["title"], p["desc"], out, ldtype="BlogPosting", og_type="article", og_img=p.get("img"),
+                         extra_ld={"headline": p["title"], "datePublished": p["date"], "author": {"@type": "Person", "name": "Alejandro Rosàs"}}))
+        search.append({"t": p["title"], "d": p["desc"], "u": path[len(lp):], "k": "Blog " + p.get("tags", ""), "n": g["strip_tags"](h)[:1500]})
+    path = f"{lp}blog/"
+    r = prefix(path)
+    cards = "".join(f'<a class="card post" href="./{p["slug"]}/">{card_img(p.get("img"), r)}<span class="tag"><time datetime="{p["date"]}">{fdate(p["date"], lang)}</time></span><h3>{esc_(p["title"])}</h3><p>{esc_(p["desc"])}</p><span class="more">{t["read"]}</span></a>' for p in posts)
+    write(path, page(lang, path, l["title"], l["desc"], f'<header class="phead wrap"><span class="eyebrow">Blog</span><h1>{l["title"]}</h1><p class="lead">{l["desc"]}</p><p><a href="./feed.xml">RSS</a></p></header><section class="wrap section" style="padding-top:0"><div class="grid">{cards}</div></section>', ldtype="Blog"))
+    search.append({"t": l["title"], "d": l["desc"], "u": path[len(lp):], "k": "Blog", "n": " ".join(p["title"] for p in posts)})
+    items = "".join(f"<item><title>{esc_(p['title'])}</title><link>{SITE}{lp}blog/{p['slug']}/</link><guid>{SITE}{lp}blog/{p['slug']}/</guid><pubDate>{format_datetime(datetime.strptime(p['date'], '%Y-%m-%d').replace(hour=8, tzinfo=timezone.utc))}</pubDate><description>{esc_(p['desc'])}</description></item>" for p in posts)
+    write(f"{lp}blog/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Rheumatopedia</title><link>{SITE}{lp}</link><description>{esc_(l["desc"])}</description><language>{lang}</language>{items}</channel></rss>\n')
+
+
+def buscar_page(lang, g):
+    es = lang == "es"
+    path = "buscar/" if es else "en/search/"
+    title = "Buscar en Rheumatopedia" if es else "Search Rheumatopedia"
+    desc = ("Busca en todas las fichas, entradas del blog y páginas de Rheumatopedia: enfermedades, síntomas, pruebas, fármacos y siglas como AR, LES o MTX."
+            if es else "Search every article, blog post and page on Rheumatopedia: conditions, symptoms, tests, medicines and abbreviations such as RA, SLE or MTX.")
+    body = (f'<header class="phead wrap"><span class="eyebrow">{"Buscador" if es else "Search"}</span><h1>{esc(title)}</h1><p class="lead">{esc(desc)}</p></header>'
+            f'<section class="wrap section srch-page" style="padding-top:0"><div id="srch-page"><noscript>{"El buscador necesita JavaScript. Puedes usar el índice de " if es else "Search needs JavaScript. You can use the index of "}<a href="../{"temas" if es else "topics"}/">{"todos los temas" if es else "all topics"}</a>.</noscript></div></section>')
+    g["write"](path, g["page"](lang, path, title, desc, body))
+
+
+# Portada: la foto principal cambia cada 10 segundos (clave de imagen, ficha ES, etiqueta, marca, título y texto ES/EN, encuadre)
+SLIDES = [
+    ("artritis-artritis-reumatoide", "enfermedades/artritis-reumatoide/", ("ENFERMEDADES", "CONDITIONS"), ("ARTRITIS", "ARTHRITIS"),
+     ("Artritis reumatoide", "Rheumatoid arthritis"),
+     ("Inflama la membrana que recubre las articulaciones, sobre todo de manos y pies. Tratada pronto y hasta la remisión, hoy la mayoría de las personas evita las deformidades.",
+      "It inflames the lining of the joints, especially in the hands and feet. Treated early and to remission, most people today avoid deformity."), "center"),
+    ("p-alfred-baring-garrod-y-l", "personajes/alfred-baring-garrod-y-la-gota/", ("HISTORIA DE LA REUMATOLOGÍA", "HISTORY OF RHEUMATOLOGY"), ("1848", "1848"),
+     ("Alfred Baring Garrod (1819-1907)", "Alfred Baring Garrod (1819-1907)"),
+     ("Médico londinense que demostró el exceso de ácido úrico en la sangre de las personas con gota y acuñó el término «artritis reumatoide».",
+      "London physician who showed excess uric acid in the blood of people with gout and coined the term «rheumatoid arthritis»."), "center 18%"),
+    ("cristales-deposito-de-pirofosfato", "enfermedades/deposito-de-pirofosfato-calcico/", ("PRUEBAS", "TESTS"), ("MICROSCOPIO", "MICROSCOPE"),
+     ("Cristales en el líquido articular", "Crystals in joint fluid"),
+     ("Con luz polarizada, los cristales de pirofosfato cálcico se distinguen de los de urato de la gota. Una punción de la rodilla puede dar el diagnóstico en minutos.",
+      "Under polarised light, calcium pyrophosphate crystals look different from the urate crystals of gout. A knee aspiration can give the diagnosis in minutes."), "center"),
+    ("p-moriz-kaposi-y-el-lupus", "personajes/moriz-kaposi-y-el-lupus/", ("HISTORIA DE LA REUMATOLOGÍA", "HISTORY OF RHEUMATOLOGY"), ("1872", "1872"),
+     ("Moriz Kaposi (1837-1902)", "Moriz Kaposi (1837-1902)"),
+     ("Dermatólogo vienés que describió que el lupus no se limita a la piel: puede afectar a articulaciones, riñones y otros órganos.",
+      "Viennese dermatologist who described that lupus is not limited to the skin: it can affect joints, kidneys and other organs."), "center 15%"),
+    ("hueso-osteoporosis-posmenopaus", "enfermedades/osteoporosis-posmenopausica/", ("HUESO", "BONE"), ("OSTEOPOROSIS", "OSTEOPOROSIS"),
+     ("Hueso sano y hueso con osteoporosis", "Healthy bone and osteoporotic bone"),
+     ("La osteoporosis adelgaza las trabéculas del hueso sin dar síntomas hasta la primera fractura. Se mide con una densitometría y se trata con eficacia.",
+      "Osteoporosis thins the struts of bone without symptoms until the first fracture. It is measured with a DXA scan and can be treated effectively."), "center"),
+    ("p-george-frederic-still", "personajes/george-frederic-still/", ("HISTORIA DE LA REUMATOLOGÍA", "HISTORY OF RHEUMATOLOGY"), ("1897", "1897"),
+     ("George Frederic Still (1868-1941)", "George Frederic Still (1868-1941)"),
+     ("Pediatra inglés que describió la artritis crónica de la infancia. Su nombre sigue en la enfermedad de Still.",
+      "English paediatrician who described chronic arthritis in childhood. His name lives on in Still's disease."), "center 20%"),
+    ("d-ana-patrones-y-ena", "diagnostico/ana-patrones-y-ena/", ("PRUEBAS", "TESTS"), ("LABORATORIO", "LABORATORY"),
+     ("Anticuerpos antinucleares", "Antinuclear antibodies"),
+     ("Cada patrón de inmunofluorescencia orienta hacia unas enfermedades u otras. Un ANA positivo, por sí solo, no significa lupus.",
+      "Each immunofluorescence pattern points towards different conditions. A positive ANA on its own does not mean lupus."), "center"),
+    ("v", "diagnostico/radiografia-y-resonancia/", ("HISTORIA DE LA REUMATOLOGÍA", "HISTORY OF RHEUMATOLOGY"), ("1896", "1896"),
+     ("La mano de Albert von Kölliker", "Albert von Kölliker's hand"),
+     ("Wilhelm Röntgen hizo esta radiografía semanas después de descubrir los rayos X. La imagen sigue siendo clave para ver erosiones y artrosis.",
+      "Wilhelm Röntgen took this X-ray weeks after discovering X-rays. Imaging is still key to seeing erosions and osteoarthritis."), "center 30%"),
+    ("interfaces-fenomeno-de-raynaud", "enfermedades/fenomeno-de-raynaud/", ("SÍNTOMAS", "SYMPTOMS"), ("RAYNAUD", "RAYNAUD"),
+     ("Fenómeno de Raynaud", "Raynaud's phenomenon"),
+     ("Los dedos se vuelven blancos con el frío y luego azules o rojos. Casi siempre es benigno, pero a veces es la primera señal de una esclerosis sistémica.",
+      "Fingers turn white in the cold, then blue or red. It is usually harmless, but sometimes it is the first sign of systemic sclerosis."), "center"),
+]
+
+
+def hero_carrusel(s, lang, g):
+    es = lang == "es"
+    pre = "" if es else "../"
+    i0 = 0 if es else 1
+    slides = [{"src": pre + "assets/hero-philip-hench-1960.jpg", "alt": "", "href": None, "keep": 1}]
+    for key, path, lab, tag, tit, txt, pos in SLIDES:
+        if not g["has_img"](key):
+            continue
+        href = path if es else g["PAIR"].get(path, path)
+        if not es and href == path:
+            href = "../" + path
+        alt = g["ALT"].get(key, {}).get(lang, tit[i0])
+        cred = g["credit"](key, lang, plain=True)
+        slides.append({"src": pre + "assets/img/" + key + ".jpg", "alt": alt, "href": href, "lab": lab[i0], "tag": tag[i0], "tit": tit[i0], "txt": txt[i0] + " " + cred.replace("Imagen: ", "Foto: ").replace("Image: ", "Photo: ") + ".", "pos": pos})
+    if len(slides) < 2:
+        return s
+    # la foto de Hench pasa a una caja de proporción fija para que todas las fotos ocupen lo mismo
+    s = s.replace('<img src="' + pre + 'assets/hero-philip-hench-1960.jpg" width="500" height="326" style="display:block;width:100%;height:auto;border-radius:14px;margin:12px 0 14px"',
+                  '<div class="hs-box"><img class="hs-img" src="' + pre + 'assets/hero-philip-hench-1960.jpg" width="500" height="326"', 1)
+    s = s.replace('cámara de cine">', 'cámara de cine"></div>', 1).replace('cine camera">', 'cine camera"></div>', 1)
+    dots = "".join(f'<button type="button" class="hs-dot{" on" if i == 0 else ""}" aria-label="{"Foto" if es else "Photo"} {i + 1}"></button>' for i in range(len(slides)))
+    s = s.replace('</a></div></div><div class="stats">', f'</a><div class="hs-dots" role="group" aria-label="{"Fotos de la portada" if es else "Home photos"}">{dots}<button type="button" class="hs-pause" aria-label="{"Pausar" if es else "Pause"}">❚❚</button></div></div></div><div class="stats">', 1)
+    css = ("<style>.hero-art .art-caption{min-height:150px}.hs-box{position:relative;aspect-ratio:500/326;max-width:100%;border-radius:14px;overflow:hidden;margin:12px 0 14px;background:#0f2523}"
+           ".hs-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .9s ease,transform 10s linear;transform:scale(1)}"
+           ".hs-img.hs-zoom{transform:scale(1.06)}.hs-img.hs-out{opacity:0}"
+           ".hero-art .art-caption,.hero-art .art-top span{transition:opacity .6s ease}.hs-fade{opacity:0!important}"
+           ".hs-dots{display:flex;gap:6px;align-items:center;justify-content:center;margin-top:12px;flex-wrap:wrap}"
+           ".hs-dot{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(22,75,72,.25);cursor:pointer}.hs-dot.on{background:#164b48;width:22px;border-radius:5px}"
+           ".hs-pause{border:0;background:none;font-size:11px;color:#164b48;cursor:pointer;margin-left:6px;opacity:.7}.hs-dot:focus-visible,.hs-pause:focus-visible{outline:2px solid #c49b5a;outline-offset:2px}"
+           "@media (prefers-reduced-motion:reduce){.hs-img{transition:none;transform:none!important}}</style>")
+    js = ("<script>(function(){var S=" + json.dumps(slides, ensure_ascii=False) + ";var art=document.querySelector('.hero-art');if(!art)return;"
+          "var box=art.querySelector('.hs-box'),img=art.querySelector('.hs-img'),cap=art.querySelector('.art-caption'),top=art.querySelectorAll('.art-top span'),dots=art.querySelectorAll('.hs-dot'),pb=art.querySelector('.hs-pause');"
+          "var st=cap.querySelector('strong'),sp=cap.querySelector('span'),first={href:cap.getAttribute('href'),lab:top[0].textContent,tag:top[1].textContent,tit:st.textContent,txt:sp.textContent,alt:img.alt,pos:'center'};"
+          "S[0]=Object.assign(S[0],first);S.slice(1).forEach(function(x){var i=new Image();i.decoding='async';x._p=i;});"
+          "var i=0,timer=null,paused=false,red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;"
+          "function show(n){n=(n+S.length)%S.length;var x=S[n];if(x._p&&!x._p.src)x._p.src=x.src;"
+          "var nx=S[(n+1)%S.length];if(nx._p&&!nx._p.src)nx._p.src=nx.src;"
+          "var nw=document.createElement('img');nw.className='hs-img hs-out';nw.src=x.src;nw.alt=x.alt;nw.style.objectPosition=x.pos||'center';box.appendChild(nw);"
+          "cap.classList.add('hs-fade');top[0].classList.add('hs-fade');top[1].classList.add('hs-fade');"
+          "var go=function(){requestAnimationFrame(function(){nw.classList.remove('hs-out');if(!red)nw.classList.add('hs-zoom');img.classList.add('hs-out');"
+          "setTimeout(function(){if(img.parentNode)img.parentNode.removeChild(img);img=nw;},950);"
+          "cap.setAttribute('href',x.href);st.textContent=x.tit;sp.textContent=x.txt;top[0].textContent=x.lab;top[1].textContent=x.tag;"
+          "cap.classList.remove('hs-fade');top[0].classList.remove('hs-fade');top[1].classList.remove('hs-fade');});};"
+          "if(nw.complete)go();else{nw.onload=go;nw.onerror=go;}"
+          "dots.forEach(function(d,k){d.classList.toggle('on',k===n);});i=n;}"
+          "function start(){clearInterval(timer);if(!paused)timer=setInterval(function(){if(!document.hidden)show(i+1);},10000);}"
+          "dots.forEach(function(d,k){d.addEventListener('click',function(){show(k);start();});});"
+          "pb.addEventListener('click',function(){paused=!paused;pb.textContent=paused?'\u25B6':'\u275A\u275A';pb.setAttribute('aria-label',paused?" + json.dumps("Reanudar" if es else "Play") + ":" + json.dumps("Pausar" if es else "Pause") + ");start();});"
+          "art.addEventListener('mouseenter',function(){clearInterval(timer);});art.addEventListener('mouseleave',start);"
+          "if(!red)img.classList.add('hs-zoom');start();})();</script>")
+    s = s.replace("</body>", css + js + "\n</body>", 1)
+    return s

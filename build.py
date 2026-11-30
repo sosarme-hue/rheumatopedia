@@ -12,7 +12,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
 SITE = "https://rheumatopedia.com/"
-TODAY = "2026-11-30"
+import datetime as _dt
+TODAY = os.environ.get("GX_HOY") or _dt.date.today().isoformat()
+FECHA_FICHAS = "2026-11-30"  # fecha de revisión de las fichas que no tienen «updated»
 MAIL = "partenopides@gmail.com"
 V = "1"
 NAME = "Rheumatopedia"
@@ -46,7 +48,7 @@ SECTIONS = {
         ("faq", "FAQ", "Frequently asked questions", "Short, clear answers: a positive ANA, osteoarthritis or arthritis, fibromyalgia, stopping steroids, weather and joints, missed methotrexate, alcohol, joint pain and A&E, and inheritance.", "q"),
     ],
 }
-EXTRA = {"es": [("examenes", "Exámenes"), ("congresos", "Congresos")], "en": [("exams", "Exams"), ("congresses", "Congresses")]}
+EXTRA = {"es": [("examenes", "Exámenes"), ("congresos", "Congresos"), ("blog", "Blog")], "en": [("exams", "Exams"), ("congresses", "Congresses"), ("blog", "Blog")]}
 PROJECT = {
     "es": [("quien-esta-detras", "Quién está detrás"), ("enfoque-editorial", "Enfoque editorial"), ("fuentes", "Fuentes"), ("aviso-legal", "Aviso legal"), ("privacidad", "Privacidad"), ("cookies", "Cookies")],
     "en": [("about", "About"), ("editorial-approach", "Editorial approach"), ("sources", "Sources"), ("legal-notice", "Legal notice"), ("privacy", "Privacy"), ("cookies", "Cookies")],
@@ -54,15 +56,15 @@ PROJECT = {
 MEGA = {
     "es": [("Salud", ["enfermedades", "sintomas", "diagnostico", "escalas-y-valores"]),
            ("Tratar", ["tratamientos", "farmacos", "guias-de-actuacion", "novedades"]),
-           ("Vivir y aprender", ["vivir-con-una-enfermedad-reumatica", "preguntas-frecuentes", "personajes", "examenes", "congresos"])],
+           ("Vivir y aprender", ["vivir-con-una-enfermedad-reumatica", "preguntas-frecuentes", "personajes", "blog", "examenes", "congresos"])],
     "en": [("Health", ["conditions", "symptoms", "diagnosis", "scores-and-values"]),
            ("Treat", ["treatments", "medicines", "treatment-guides", "advances"]),
-           ("Live and learn", ["living-well", "faq", "people", "exams", "congresses"])],
+           ("Live and learn", ["living-well", "faq", "people", "blog", "exams", "congresses"])],
 }
 TOPNAV = {"es": ["enfermedades", "sintomas", "diagnostico", "tratamientos", "guias-de-actuacion", "vivir-con-una-enfermedad-reumatica"],
           "en": ["conditions", "symptoms", "diagnosis", "treatments", "treatment-guides", "living-well"]}
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
-        "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/"}
+        "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/", "blog/": "blog/", "buscar/": "search/"}
 for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
     PAIR[a + "/"] = b + "/"
 
@@ -245,6 +247,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
   <p style="margin:22px 0 0">{t['author']} <a style="display:inline" href="{base}{PROJECT[lang][0][0]}/">{PROJECT[lang][0][1]}</a></p><p style="margin:6px 0 0">{t['tagline']}</p><p style="margin:6px 0 0">{t['lic']}</p>
 </div></footer>
 <script src="{r}assets/app.js?v={V}" defer></script>
+<script src="{r}assets/buscar.js?v={V}" defer></script>
 </body>
 </html>
 """
@@ -622,7 +625,7 @@ def article_page(lang, sec, item, siblings, search, allitems):
     if len(others) > len(pick):
         sib += f'<li class="all"><a href="{base}{sec[0]}/"><b>{"Ver las" if lang == "es" else "See all"} {len(siblings)} →</b></a></li>'
     crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{base}">{t["home"]}</a> › <a href="{base}{sec[0]}/">{esc(sec[1])}</a></nav>'
-    upd = item.get("updated", TODAY)
+    upd = item.get("updated", FECHA_FICHAS)
     byline = f'<p class="byline"><a href="{base}{PROJECT[lang][0][0]}/">{t["by"]}</a> · {t["upd"]}: <time datetime="{upd}">{fdate(upd, lang)}</time></p>'
     body = f"""<header class="phead wrap">{crumbs}<span class="eyebrow">{esc(sec[1])}</span><h1>{esc(item['title'])}</h1><p class="lead">{esc(item['desc'])}</p>{byline}</header>
 <div class="wrap article{' has-ficha' if ficha else ''}"><article class="prose">{disc}{hero}{toc(body_html, lang)}{body_html}<p class="meta">{t['err']} <a href="mailto:{MAIL}">{MAIL}</a></p></article>
@@ -637,7 +640,8 @@ def article_page(lang, sec, item, siblings, search, allitems):
         extra["lastReviewed"] = item["revisado"]  # solo si consta una revisión real en el campo «revisado»
     write(path, page(lang, path, item["title"], item["desc"], body, ldtype=ldtype, extra_ld=extra, og_type="article", alt=item.get("alt"),
                      og_img=item.get("img") if has_img(item.get("img")) else None))
-    search.append({"t": item["title"], "d": item["desc"], "u": path[len(lp):], "k": sec[1], "n": strip_tags(body_html.replace("@@R@@", ""))[:600]})
+    _hs = " · ".join(strip_tags(x) for x in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", body_html))[:400]
+    search.append({"t": item["title"], "d": item["desc"], "u": path[len(lp):], "k": sec[1] + (" · " + item["grupo"] if item.get("grupo") and item["grupo"] != sec[1] else ""), "h": _hs, "n": strip_tags(body_html.replace("@@R@@", ""))[:2500]})
 
 
 # Mientras llega la foto propia de una guía, su tarjeta usa una foto local del mismo órgano.
@@ -762,7 +766,7 @@ def main():
         if lang == "es":
             SEARCH_ES = list(search)
         if lang == "en" and not any(allsec.values()):
-            search = search + SEARCH_ES  # la edición inglesa busca también en los artículos en español
+            search = search + [dict(x, l=1) for x in SEARCH_ES]  # la edición inglesa busca también en los artículos en español
         with open(os.path.join(OUT, "assets", f"search-{lang}.json"), "w", encoding="utf-8") as f:
             json.dump(search, f, ensure_ascii=False)
     # Exámenes tipo test: 5 preguntas gratuitas (lote 1, nivel est) con el motor común de las pedias
