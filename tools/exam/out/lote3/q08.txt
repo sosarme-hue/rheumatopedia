@@ -1,0 +1,279 @@
+@tratamiento|pro|guias-de-actuacion/guia-de-artritis-reumatoide/|ORAL Surveillance
+Q: Tras el estudio ORAL Surveillance, ¿en qué paciente con artritis reumatoide los inhibidores de JAK solo deben usarse si no hay alternativas adecuadas?
+= Un hombre de 68 años exfumador de larga duración
+- Una mujer de 35 años sin factores de riesgo
+- Un hombre de 40 años con anti-CCP positivo
+- Una mujer de 50 años que prefiere la vía oral
+X: Desde 2023, la EMA limita los JAKi en personas de 65 años o más, fumadoras o exfumadoras de larga duración o con otros factores de riesgo cardiovascular o de cáncer.
+q: After the ORAL Surveillance study, in which patient with rheumatoid arthritis should JAK inhibitors be used only if there are no suitable alternatives?
+= A 68-year-old man who is a long-term former smoker
+- A 35-year-old woman with no risk factors
+- A 40-year-old man with positive anti-CCP
+- A 50-year-old woman who prefers oral treatment
+x: Since 2023 the EMA has restricted JAK inhibitors in people aged 65 or over, current or long-term former smokers, or those with other cardiovascular or cancer risk factors.
+
+@diagnostico|est|guias-de-actuacion/guia-de-lupus-eritematoso-sistemico/|ANA positivo
+Q: Una mujer sana sin síntomas tiene un ANA positivo a título bajo en una analítica rutinaria. ¿Qué significa?
+= No es lupus y no precisa tratamiento
+- Tiene lupus y debe empezar hidroxicloroquina
+- Necesita una biopsia renal urgente
+- Debe repetir el ANA cada mes
+X: Hasta un 10-15 % de la población sana tiene ANA a títulos bajos; un ANA positivo sin síntomas no es lupus ni necesita repetición sistemática.
+q: A healthy woman with no symptoms has a low-titre positive ANA on a routine blood test. What does it mean?
+= It is not lupus and needs no treatment
+- She has lupus and should start hydroxychloroquine
+- She needs an urgent kidney biopsy
+- She should repeat the ANA every month
+x: Up to 10-15% of healthy people have low-titre ANA; a positive ANA without symptoms is not lupus and does not need routine repeating.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-artritis-psoriasica/|anti-IL-17
+Q: En una persona con artritis psoriásica y enfermedad de Crohn activa, ¿qué familia de biológicos conviene evitar?
+= Los anti-IL-17
+- Los anticuerpos monoclonales anti-TNF
+- Los anti-IL-23
+- Los anti-IL-12/23
+X: Los anti-IL-17 pueden empeorar la enfermedad inflamatoria intestinal; se prefieren anti-TNF monoclonales, anti-IL-23, anti-IL-12/23 o JAKi.
+q: In a person with psoriatic arthritis and active Crohn's disease, which family of biologics should be avoided?
+= Anti-IL-17 agents
+- Monoclonal anti-TNF antibodies
+- Anti-IL-23 agents
+- Anti-IL-12/23 agents
+x: Anti-IL-17 agents can worsen inflammatory bowel disease; monoclonal anti-TNFs, anti-IL-23, anti-IL-12/23 agents or JAK inhibitors are preferred.
+
+@tratamiento|est|guias-de-actuacion/guia-de-espondiloartritis-axial/|sulfasalazina
+Q: En la espondiloartritis axial, ¿para qué puede servir la sulfasalazina?
+= Para la artritis periférica asociada
+- Para el dolor de espalda inflamatorio
+- Para frenar la inflamación de las sacroilíacas
+- Para prevenir los sindesmofitos de la columna
+X: La sulfasalazina (o el metotrexato) solo se usa si hay artritis periférica; no sirve para el dolor ni la inflamación axial.
+q: In axial spondyloarthritis, what can sulfasalazine be used for?
+= Associated peripheral arthritis
+- Inflammatory back pain
+- Reducing sacroiliac joint inflammation
+- Preventing spinal syndesmophytes
+x: Sulfasalazine (or methotrexate) is used only when there is peripheral arthritis; it does not help axial pain or inflammation.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-gota/|5 mg/dL
+Q: ¿Qué objetivo de urato en sangre se busca en una persona con gota tofácea?
+= Menos de 5 mg/dL
+- Menos de 8 mg/dL
+- Menos de 2 mg/dL de forma indefinida
+- Entre 7 y 9 mg/dL
+X: El objetivo es urato < 6 mg/dL en todos y < 5 mg/dL en la gota grave (tofos, artropatía, ataques frecuentes); EULAR desaconseja mantener < 3 mg/dL a largo plazo.
+q: What serum urate target is sought in a person with tophaceous gout?
+= Below 5 mg/dL
+- Below 8 mg/dL
+- Below 2 mg/dL indefinitely
+- Between 7 and 9 mg/dL
+x: The target is urate < 6 mg/dL for everyone and < 5 mg/dL in severe gout (tophi, arthropathy, frequent attacks); EULAR advises against keeping it < 3 mg/dL long term.
+
+@tratamiento|est|guias-de-actuacion/guia-de-osteoporosis/|alendronato
+Q: ¿Cómo debe tomarse el alendronato semanal para la osteoporosis?
+= En ayunas, con agua y sin tumbarse 30 minutos
+- Con el desayuno y un café con leche
+- Por la noche, justo antes de acostarse
+- Con un zumo de naranja después de comer
+X: El alendronato (70 mg semanal) se toma en ayunas, con agua, sin tumbarse en 30 minutos; tomarlo con el desayuno o con café es un error frecuente.
+q: How should weekly alendronate for osteoporosis be taken?
+= On an empty stomach, with water, staying upright for 30 minutes
+- With breakfast and a white coffee
+- At night, just before going to bed
+- With orange juice after lunch
+x: Alendronate (70 mg weekly) is taken fasting, with water, without lying down for 30 minutes; taking it with breakfast or coffee is a common mistake.
+
+@diagnostico|est|guias-de-actuacion/guia-de-polimialgia-reumatica-y-arteritis-de-celulas-gigantes/|salteada
+Q: ¿Por qué una biopsia de arteria temporal negativa no descarta la arteritis de células gigantes?
+= Porque la afectación de la arteria puede ser salteada
+- Porque la biopsia solo es útil en menores de 50 años
+- Porque la arteria temporal nunca se afecta
+- Porque la biopsia solo detecta infecciones
+X: La inflamación puede ser salteada; la muestra debe medir 1 cm o más y, aun así, un resultado negativo no descarta la enfermedad.
+q: Why does a negative temporal artery biopsy not rule out giant cell arteritis?
+= Because involvement of the artery may be patchy (skip lesions)
+- Because biopsy is only useful in people under 50
+- Because the temporal artery is never affected
+- Because biopsy only detects infections
+x: Inflammation may be patchy; the sample should be at least 1 cm long and, even so, a negative result does not exclude the disease.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-vasculitis-asociadas-a-anca/|MAINRITSAN
+Q: Tras inducir la remisión en una granulomatosis con poliangeítis, ¿qué mantenimiento recomienda EULAR 2022?
+= Rituximab durante 24-48 meses
+- Corticoide a dosis alta de forma indefinida
+- Ningún tratamiento tras la remisión
+- Ciclofosfamida oral durante 10 años
+X: El rituximab es de elección en el mantenimiento (ensayo MAINRITSAN: menos recaídas que con azatioprina) durante 24-48 meses, más si el riesgo de recaída es alto.
+q: After inducing remission in granulomatosis with polyangiitis, what maintenance does EULAR 2022 recommend?
+= Rituximab for 24-48 months
+- High-dose glucocorticoid indefinitely
+- No treatment after remission
+- Oral cyclophosphamide for 10 years
+x: Rituximab is the maintenance agent of choice (MAINRITSAN trial: fewer relapses than azathioprine) for 24-48 months, longer if relapse risk is high.
+
+@autoinmunidad|est|guias-de-actuacion/guia-de-esclerosis-sistemica/|capilaroscopia
+Q: ¿Qué prueba ayuda a distinguir un Raynaud primario de uno secundario a esclerosis sistémica?
+= La capilaroscopia
+- La densitometría
+- La electromiografía
+- La gammagrafía ósea
+X: La capilaroscopia con patrón de esclerodermia (megacapilares, hemorragias, pérdida de capilares) orienta a un Raynaud secundario.
+q: Which test helps distinguish primary Raynaud's from Raynaud's secondary to systemic sclerosis?
+= Nailfold capillaroscopy
+- Bone densitometry
+- Electromyography
+- Bone scintigraphy
+x: Capillaroscopy with a scleroderma pattern (giant capillaries, haemorrhages, capillary loss) points to secondary Raynaud's.
+
+@artrosis-dolor|est|guias-de-actuacion/guia-de-artrosis-de-cadera-rodilla-y-mano/|ejercicio terapéutico
+Q: ¿Cuál es la base del tratamiento de la artrosis de rodilla según todas las guías?
+= Educación, ejercicio terapéutico y control del peso
+- Infiltraciones de ácido hialurónico cada mes
+- Reposo prolongado de la articulación
+- Suplementos de glucosamina
+X: El tratamiento núcleo, para todos y desde el principio, es la información, el ejercicio terapéutico y la pérdida de peso si hay sobrepeso; se mantiene siempre.
+q: What is the foundation of knee osteoarthritis treatment according to all guidelines?
+= Education, therapeutic exercise and weight management
+- Monthly hyaluronic acid injections
+- Prolonged rest of the joint
+- Glucosamine supplements
+x: Core treatment, for everyone from the start, is information, therapeutic exercise and weight loss if overweight; it is always maintained.
+
+@artrosis-dolor|est|guias-de-actuacion/guia-de-fibromialgia/|diagnóstico positivo
+Q: ¿Cómo recomiendan las guías hacer el diagnóstico de fibromialgia?
+= Por sus características clínicas, con una analítica básica
+- Solo tras descartar todo con pruebas durante años
+- Con una resonancia magnética de todo el cuerpo
+- Con un análisis de sangre específico que la confirma
+X: Es un diagnóstico positivo, no de exclusión: no hay análisis ni imagen que la confirme, y el diagnóstico precoz evita pruebas innecesarias.
+q: How do guidelines recommend diagnosing fibromyalgia?
+= By its clinical features, with basic blood tests
+- Only after ruling everything out with tests over several years
+- With whole-body MRI
+- With a specific blood test that confirms it
+x: It is a positive diagnosis, not one of exclusion: no blood test or imaging confirms it, and early diagnosis avoids unnecessary tests.
+
+@diagnostico|pro|guias-de-actuacion/guia-de-fibromialgia/|WPI
+Q: En los criterios del ACR revisados en 2016, ¿qué combinación cumple el criterio de índice de dolor (WPI) y gravedad de síntomas (SSS)?
+= WPI ≥ 7 y SSS ≥ 5
+- WPI ≥ 2 y SSS ≥ 2
+- 11 de 18 puntos sensibles dolorosos
+- WPI ≥ 19 y SSS ≥ 12
+X: El criterio es WPI ≥ 7 y SSS ≥ 5, o WPI 4-6 y SSS ≥ 9, con dolor en al menos 4 de 5 regiones durante 3 meses o más; los 18 puntos sensibles ya no se usan.
+q: In the ACR criteria revised in 2016, which combination meets the widespread pain index (WPI) and symptom severity scale (SSS) criterion?
+= WPI ≥ 7 and SSS ≥ 5
+- WPI ≥ 2 and SSS ≥ 2
+- 11 of 18 tender points
+- WPI ≥ 19 and SSS ≥ 12
+x: The criterion is WPI ≥ 7 and SSS ≥ 5, or WPI 4-6 and SSS ≥ 9, with pain in at least 4 of 5 regions for 3 months or more; the 18 tender points are no longer used.
+
+@tratamiento|est|guias-de-actuacion/guia-de-embarazo-y-lactancia-en-enfermedades-reumaticas/|certolizumab
+Q: ¿Qué anti-TNF destaca porque apenas atraviesa la placenta?
+= Certolizumab
+- Infliximab
+- Adalimumab
+- Golimumab
+X: El certolizumab apenas atraviesa la placenta; con él no hace falta cambiar el calendario vacunal del bebé.
+q: Which anti-TNF stands out because it barely crosses the placenta?
+= Certolizumab
+- Infliximab
+- Adalimumab
+- Golimumab
+x: Certolizumab barely crosses the placenta; with it, the baby's vaccination schedule does not need to change.
+
+@diagnostico|est|escalas-y-valores/das28-cdai-y-sdai/|CDAI
+Q: ¿Qué índice de actividad de la artritis reumatoide puede calcularse en consulta sin esperar al análisis?
+= CDAI
+- SDAI
+- DAS28-VSG
+- DAS28-PCR
+X: El CDAI es una suma simple de articulaciones dolorosas, tumefactas y las dos valoraciones globales, sin reactantes de fase aguda.
+q: Which rheumatoid arthritis activity index can be calculated in clinic without waiting for blood results?
+= CDAI
+- SDAI
+- DAS28-ESR
+- DAS28-CRP
+x: The CDAI is a simple sum of tender and swollen joints plus the two global assessments, with no acute phase reactants.
+
+@diagnostico|pro|escalas-y-valores/asdas-y-basdai/|valor fijo
+Q: Al calcular el ASDAS-PCR, ¿qué se hace si la PCR es menor de 2 mg/l?
+= Se usa el valor fijo de 2 mg/l
+- Se usa el valor 0
+- Se sustituye por el HLA-B27
+- No puede calcularse el ASDAS
+X: Con PCR < 2 mg/l o por debajo del límite de detección se usa el valor fijo de 2 mg/l para no alterar artificialmente el resultado.
+q: When calculating ASDAS-CRP, what is done if CRP is below 2 mg/l?
+= The fixed value of 2 mg/l is used
+- The value 0 is used
+- It is replaced by HLA-B27
+- ASDAS cannot be calculated
+x: With CRP < 2 mg/l or below the detection limit, the fixed value of 2 mg/l is used so as not to distort the result artificially.
+
+@diagnostico|pro|escalas-y-valores/dapsa-y-mda-en-artritis-psoriasica/|VLDA
+Q: En la artritis psoriásica, ¿qué significa cumplir los 7 criterios de actividad mínima?
+= Actividad muy baja (VLDA), equivalente a la remisión
+- Actividad moderada que obliga a cambiar de fármaco
+- Que la enfermedad está curada
+- Que hay que suspender el biológico
+X: Cumplir los 7 criterios define la actividad muy baja de la enfermedad (VLDA), que se considera equivalente a la remisión.
+q: In psoriatic arthritis, what does meeting all 7 minimal disease activity criteria mean?
+= Very low disease activity (VLDA), equivalent to remission
+- Moderate activity requiring a change of drug
+- That the disease is cured
+- That the biologic must be stopped
+x: Meeting all 7 criteria defines very low disease activity (VLDA), which is considered equivalent to remission.
+
+@autoinmunidad|est|escalas-y-valores/sledai-bilag-y-slicc-en-lupus/|anti-ADN
+Q: Una mujer con lupus se encuentra bien, pero su anti-ADN sigue alto. ¿Qué es lo adecuado?
+= Vigilar más de cerca sin tratar solo por el análisis
+- Empezar ciclofosfamida de inmediato
+- Considerarlo un brote grave
+- Suspender la hidroxicloroquina
+X: La serología puede seguir alterada en remisión: se vigila, pero por sí sola no obliga a tratar.
+q: A woman with lupus feels well, but her anti-DNA remains high. What is appropriate?
+= Monitor more closely without treating on the blood test alone
+- Start cyclophosphamide immediately
+- Consider it a severe flare
+- Stop hydroxychloroquine
+x: Serology may remain abnormal in remission: it is monitored, but on its own it does not require treatment.
+
+@diagnostico|est|escalas-y-valores/haq-y-medidas-de-funcion/|Timed Up and Go
+Q: En la prueba «levántate y anda» cronometrada (Timed Up and Go), ¿qué resultado sugiere riesgo de caídas?
+= Más de 12-14 segundos
+- Menos de 5 segundos
+- Más de 2 minutos solamente
+- Cualquier tiempo, si se usa bastón
+X: Un tiempo de más de 12-14 segundos sugiere riesgo de caídas; es una prueba sencilla y útil en personas mayores.
+q: In the Timed Up and Go test, which result suggests a risk of falls?
+= More than 12-14 seconds
+- Less than 5 seconds
+- Only more than 2 minutes
+- Any time, if a stick is used
+x: A time of more than 12-14 seconds suggests a risk of falls; it is a simple test that is useful in older people.
+
+@hueso-cristales|est|escalas-y-valores/frax-y-t-score/|osteopenia
+Q: En una mujer posmenopáusica, ¿qué T-score define la osteoporosis según la OMS?
+= −2,5 o menos
+- Entre −1,0 y −2,5
+- −1,0 o más
+- +2,5 o más
+X: T-score ≤ −2,5 es osteoporosis; entre −1,0 y −2,5, baja masa ósea («osteopenia»); −1,0 o más, normal.
+q: In a postmenopausal woman, what T-score defines osteoporosis according to the WHO?
+= −2.5 or lower
+- Between −1.0 and −2.5
+- −1.0 or higher
+- +2.5 or higher
+x: A T-score ≤ −2.5 is osteoporosis; between −1.0 and −2.5, low bone mass ("osteopenia"); −1.0 or higher, normal.
+
+@diagnostico|est|escalas-y-valores/criterios-de-clasificacion-que-son-y-que-no-son/|explicación mejor
+Q: Un adulto con una artritis vírica de pocas semanas suma puntos de los criterios de artritis reumatoide. ¿Qué es correcto?
+= Los criterios no se aplican si hay una explicación mejor
+- Ya puede clasificarse como artritis reumatoide
+- Debe empezar un biológico cuanto antes
+- Los criterios valen igual en cualquier situación
+X: Los criterios de clasificación se aplican solo cuando no hay una explicación mejor; una artritis por un virus puede sumar puntos durante unas semanas.
+q: An adult with viral arthritis of a few weeks' duration scores points on the rheumatoid arthritis criteria. What is correct?
+= The criteria do not apply if there is a better explanation
+- It can now be classified as rheumatoid arthritis
+- A biologic should be started as soon as possible
+- The criteria apply equally in any situation
+x: Classification criteria apply only when there is no better explanation; viral arthritis can score points for a few weeks.

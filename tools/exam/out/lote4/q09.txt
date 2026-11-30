@@ -1,0 +1,279 @@
+@diagnostico|est|escalas-y-valores/valores-de-referencia-en-reumatologia/|tocilizumab
+Q: ¿Por qué hay que tener cuidado al interpretar una PCR normal en alguien tratado con tocilizumab?
+= Porque el fármaco normaliza la PCR aunque haya una infección
+- Porque el fármaco eleva la PCR de forma constante
+- Porque el fármaco impide medir la PCR en el laboratorio
+- Porque el fármaco convierte la PCR en mg/dL
+X: Los inhibidores de IL-6 (tocilizumab, sarilumab) bloquean la producción de PCR, por lo que pueden ocultar una infección.
+q: Why must a normal CRP be interpreted with caution in someone treated with tocilizumab?
+= Because the drug normalises CRP even when infection is present
+- Because the drug raises CRP constantly
+- Because the drug stops the laboratory measuring CRP
+- Because the drug converts CRP into mg/dL
+x: IL-6 inhibitors (tocilizumab, sarilumab) block CRP production, so they can mask an infection.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/moverse-con-un-plan-ejercicio-en-enfermedades-reumaticas/|isometricos
+Q: Una persona con artritis reumatoide tiene un brote en la rodilla. ¿Qué se aconseja respecto al ejercicio?
+= Adaptarlo: ejercicios isométricos o piscina y el resto activo
+- Reposo absoluto en cama hasta que desaparezca el brote
+- Mantener la misma carrera diaria para no perder forma
+- Dejar el ejercicio definitivamente porque acelera el daño
+X: La actividad física es segura también con la enfermedad activa si se adapta: se reduce la carga sobre la articulación inflamada y se mantiene activo el resto del cuerpo.
+q: A person with rheumatoid arthritis has a knee flare. What is advised about exercise?
+= Adapt it: isometric or pool exercises, keeping the rest active
+- Strict bed rest until the flare settles
+- Keep the same daily run so as not to lose fitness
+- Give up exercise for good because it speeds up damage
+x: Physical activity is safe even with active disease if adapted: load on the inflamed joint is reduced and the rest of the body stays active.
+
+@tratamiento|est|vivir-con-una-enfermedad-reumatica/embarazo-fertilidad-y-lactancia/|hidroxicloroquina
+Q: Una mujer con lupus que desea quedarse embarazada pregunta si debe dejar la hidroxicloroquina. ¿Qué se le recomienda?
+= Mantenerla, porque suspenderla favorece los brotes
+- Suspenderla tres meses antes de la concepción
+- Sustituirla por metotrexato durante el embarazo
+- Suspenderla solo durante el primer trimestre
+X: La hidroxicloroquina es compatible con el embarazo y la lactancia; en el lupus se recomienda no suspenderla.
+q: A woman with lupus who wants to become pregnant asks whether to stop hydroxychloroquine. What is she advised?
+= Continue it, as stopping it makes flares more likely
+- Stop it three months before conception
+- Replace it with methotrexate during pregnancy
+- Stop it only during the first trimester
+x: Hydroxychloroquine is compatible with pregnancy and breastfeeding; in lupus it should not be stopped.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/vacunas-e-infecciones-con-tratamiento-inmunosupresor/|inactivadas
+Q: Una paciente con lupus activo en tratamiento con micofenolato pregunta si puede vacunarse de la gripe. ¿Qué se le responde?
+= Sí: es inactivada, segura y no provoca brotes
+- No: debe esperar a que el lupus esté inactivo
+- No: con micofenolato ninguna vacuna está permitida
+- Sí, pero solo con la vacuna antigripal intranasal
+X: Las vacunas inactivadas son seguras con cualquier tratamiento y no provocan brotes; la EULAR aconseja vacunar pronto aunque la enfermedad esté activa. La intranasal es una vacuna viva.
+q: A patient with active lupus on mycophenolate asks whether she can have the flu vaccine. What is she told?
+= Yes: it is inactivated, safe and does not trigger flares
+- No: she must wait until the lupus is inactive
+- No: no vaccine is allowed with mycophenolate
+- Yes, but only the intranasal flu vaccine
+x: Inactivated vaccines are safe with any treatment and do not cause flares; EULAR advises vaccinating promptly even with active disease. The intranasal vaccine is a live vaccine.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/trabajo-descanso-y-autonomia/|33 %
+Q: En España, ¿a partir de qué grado de discapacidad reconocido se accede a medidas como cupos de reserva de empleo y beneficios fiscales?
+= Igual o superior al 33 %
+- Igual o superior al 10 %
+- Igual o superior al 20 %
+- Igual o superior al 75 %
+X: Con un grado ≥ 33 %, valorado según el baremo del Real Decreto 888/2022, se accede a adaptaciones, cupos de reserva, beneficios fiscales y, en algunos casos, jubilación anticipada.
+q: In Spain, from what recognised degree of disability can people access measures such as reserved job quotas and tax benefits?
+= 33% or more
+- 10% or more
+- 20% or more
+- 75% or more
+x: With a degree ≥ 33%, assessed under Royal Decree 888/2022, people can access adjustments, reserved quotas, tax benefits and, in some cases, early retirement.
+
+@tratamiento|pro|vivir-con-una-enfermedad-reumatica/corazon-tabaco-y-metabolismo/|COLCOT
+Q: ¿Qué fármaco usado en reumatología ha demostrado reducir eventos en la enfermedad coronaria establecida en los ensayos COLCOT y LoDoCo2?
+= Colchicina
+- Prednisona
+- Tofacitinib
+- Ibuprofeno
+X: La colchicina redujo eventos en enfermedad coronaria establecida (COLCOT 2019, LoDoCo2 2020); hay que vigilar interacciones y función renal.
+q: Which drug used in rheumatology reduced events in established coronary disease in the COLCOT and LoDoCo2 trials?
+= Colchicine
+- Prednisone
+- Tofacitinib
+- Ibuprofen
+x: Colchicine reduced events in established coronary disease (COLCOT 2019, LoDoCo2 2020); interactions and renal function must be monitored.
+
+@infancia-organos|est|vivir-con-una-enfermedad-reumatica/infancia-adolescencia-y-transicion/|seis semanas
+Q: ¿Qué define la artritis idiopática juvenil?
+= Artritis de más de seis semanas que empieza antes de los 16 años sin otra causa
+- Artritis de más de seis meses que empieza antes de los 10 años
+- Dolor articular sin hinchazón en menores de 18 años
+- Cualquier artritis con factor reumatoide positivo en la infancia
+X: La AIJ es una artritis de más de seis semanas de duración que comienza antes de los 16 años sin otra causa identificable; es la enfermedad reumática infantil más frecuente.
+q: What defines juvenile idiopathic arthritis?
+= Arthritis lasting over six weeks starting before age 16 with no other cause
+- Arthritis lasting over six months starting before age 10
+- Joint pain without swelling in under-18s
+- Any arthritis with positive rheumatoid factor in childhood
+x: JIA is arthritis lasting more than six weeks that begins before the age of 16 with no other identifiable cause; it is the most common childhood rheumatic disease.
+
+@hueso-cristales|est|vivir-con-una-enfermedad-reumatica/alimentacion-peso-y-suplementos/|cerveza
+Q: Un hombre con gota pregunta qué cambio de dieta le conviene más. ¿Cuál es el consejo correcto?
+= Limitar el alcohol, sobre todo la cerveza, y las bebidas azucaradas
+- Eliminar por completo las legumbres y las verduras
+- Tomar suplementos de vitamina C a diario
+- Hacer ayunos prolongados para bajar el urato
+X: Se limita el alcohol (sobre todo la cerveza) y las bebidas con fructosa; las purinas vegetales no aumentan el riesgo, la vitamina C no se recomienda y el ayuno puede desencadenar ataques.
+q: A man with gout asks which dietary change suits him best. What is the correct advice?
+= Limit alcohol, especially beer, and sugary drinks
+- Cut out pulses and vegetables completely
+- Take vitamin C supplements every day
+- Fast for long periods to lower urate
+x: Alcohol (especially beer) and fructose drinks are limited; plant purines do not raise risk, vitamin C is not recommended and fasting can trigger attacks.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/sueno-animo-y-dolor/|umbral del dolor
+Q: ¿Qué efecto tiene dormir mal sobre el dolor?
+= Baja el umbral del dolor, de modo que los estímulos duelen más
+- Sube el umbral del dolor y protege frente a él
+- No tiene relación demostrada con el dolor
+- Solo afecta al dolor en personas sin artritis
+X: Unas pocas noches de sueño fragmentado bastan para que los estímulos duelan más al día siguiente; el dolor y el mal sueño se retroalimentan.
+q: What effect does poor sleep have on pain?
+= It lowers the pain threshold, so stimuli hurt more
+- It raises the pain threshold and protects against it
+- It has no proven link with pain
+- It only affects pain in people without arthritis
+x: Just a few nights of fragmented sleep make stimuli more painful the next day; pain and poor sleep feed each other.
+
+@tratamiento|pro|vivir-con-una-enfermedad-reumatica/como-afrontar-un-brote/|dias de enfermedad
+Q: Una paciente que toma prednisona desde hace meses tiene fiebre y vómitos. ¿Qué indican las «reglas de los días de enfermedad»?
+= Quizá deba subir la dosis unos días para evitar una crisis suprarrenal
+- Suspender la prednisona de golpe hasta que pase la infección
+- Mantener la dosis y añadir un segundo AINE
+- Pasar la prednisona a días alternos
+X: Con corticoides prolongados no se suspenden de golpe; con fiebre, vómitos o infección puede hacer falta aumentar temporalmente la dosis para evitar una crisis suprarrenal.
+q: A patient on prednisone for months has fever and vomiting. What do the "sick day rules" indicate?
+= The dose may need raising for a few days to avoid an adrenal crisis
+- Stop prednisone abruptly until the infection settles
+- Keep the dose and add a second NSAID
+- Switch prednisone to alternate days
+x: Long-term steroids must not be stopped abruptly; with fever, vomiting or infection a temporary dose increase may be needed to prevent an adrenal crisis.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/viajar-con-una-enfermedad-reumatica/|certificado de exencion
+Q: Un paciente en tratamiento con un anti-TNF quiere viajar a un país que exige la vacuna de la fiebre amarilla. ¿Qué se recomienda?
+= No vacunarse y pedir un certificado de exención
+- Ponerse la vacuna el día antes del viaje
+- Suspender el anti-TNF una semana y vacunarse
+- Vacunarse con media dosis de la vacuna viva
+X: La fiebre amarilla es una vacuna viva que se evita con inmunosupresión; el centro de vacunación puede emitir un certificado de exención, pero no protege, por lo que en zonas de transmisión real se valora cambiar el itinerario.
+q: A patient on an anti-TNF wants to travel to a country requiring yellow fever vaccination. What is recommended?
+= Not having it and obtaining an exemption certificate
+- Have the vaccine the day before travelling
+- Stop the anti-TNF for one week and get vaccinated
+- Have half a dose of the live vaccine
+x: Yellow fever is a live vaccine avoided with immunosuppression; the vaccination centre can issue an exemption certificate, but it does not protect, so in areas of real transmission a change of itinerary is considered.
+
+@vivir|est|novedades/terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes/|no son candidatas
+Q: Una mujer con lupus leve bien controlado con hidroxicloroquina pregunta por la terapia CAR-T. ¿Qué se le explica?
+= No es candidata, por su lupus leve y controlado
+- Es la mejor candidata porque su lupus es leve
+- Debe recibirla cuanto antes para evitar brotes futuros
+- Puede recibirla en lugar de la hidroxicloroquina
+X: La CAR-T se reserva a enfermedad grave, activa y refractaria a varias líneas; las personas con lupus leve o moderado bien controlado no son candidatas.
+q: A woman with mild lupus well controlled on hydroxychloroquine asks about CAR-T therapy. What is she told?
+= She is not a candidate, as her lupus is mild and controlled
+- She is the ideal candidate because her lupus is mild
+- She should receive it soon to prevent future flares
+- She can have it instead of hydroxychloroquine
+x: CAR-T is reserved for severe, active disease refractory to several lines; people with well-controlled mild or moderate lupus are not candidates.
+
+@vivir|est|novedades/anifrolumab-y-nuevas-dianas-en-lupus/|firma de interferon
+Q: ¿Qué se conoce como «firma de interferón» en el lupus?
+= Muchos genes activados por el interferón tipo I
+- La presencia de anticuerpos anti-interferón en la orina
+- Una lesión cutánea típica en alas de mariposa
+- Un patrón moteado de los ANA en la inmunofluorescencia
+X: En la mayoría de las personas con lupus (60-80 % de los adultos) la sangre muestra muchos genes activados por el interferón tipo I, producido en exceso por las células dendríticas plasmocitoides.
+q: What is known as the "interferon signature" in lupus?
+= Many genes activated by type I interferon
+- The presence of anti-interferon antibodies in urine
+- A typical butterfly-shaped skin rash
+- A speckled ANA pattern on immunofluorescence
+x: In most people with lupus (60-80% of adults) the blood shows many genes activated by type I interferon, overproduced by plasmacytoid dendritic cells.
+
+@autoinmunidad|est|novedades/obinutuzumab-y-voclosporina-en-nefritis-lupica/|silenciosa
+Q: ¿Por qué se vigila con análisis de orina a las personas con lupus aunque se encuentren bien?
+= Porque la nefritis lúpica suele ser silenciosa y no da síntomas al principio
+- Porque la nefritis lúpica siempre causa un dolor lumbar intenso
+- Porque el lupus solo afecta al riñón en niños
+- Porque la hidroxicloroquina daña el riñón en todos los casos
+X: La nefritis lúpica no duele y al principio no da síntomas; se detecta con orina y función renal y se confirma con biopsia.
+q: Why are people with lupus monitored with urine tests even when they feel well?
+= Because lupus nephritis is usually silent and causes no early symptoms
+- Because lupus nephritis always causes severe loin pain
+- Because lupus only affects the kidney in children
+- Because hydroxychloroquine damages the kidney in every case
+x: Lupus nephritis is painless and initially symptomless; it is detected through urine and renal function tests and confirmed by biopsy.
+
+@tratamiento|pro|novedades/sindrome-vexas-una-enfermedad-descubierta-en-2020/|trasplante
+Q: ¿Qué tratamiento del síndrome VEXAS es el único potencialmente curativo?
+= El trasplante alogénico de médula
+- El metotrexato a dosis altas
+- La prednisona a dosis bajas mantenida
+- La colchicina diaria
+X: El trasplante alogénico es la única opción que elimina el clon mutado, pero su mortalidad es relevante y se reserva a pacientes seleccionados; los FAME convencionales son poco eficaces.
+q: Which treatment for VEXAS syndrome is the only potentially curative one?
+= Allogeneic bone marrow transplantation
+- High-dose methotrexate
+- Long-term low-dose prednisone
+- Daily colchicine
+x: Allogeneic transplantation is the only option that eliminates the mutated clone, but its mortality is significant and it is reserved for selected patients; conventional DMARDs are of little use.
+
+@tratamiento|pro|novedades/prevencion-de-la-artritis-reumatoide-en-personas-en-riesgo/|APIPPRA
+Q: ¿Qué mostró el ensayo APIPPRA con abatacept durante 12 meses en personas ACPA positivas con artralgia?
+= Retrasó la artritis, aunque el efecto se atenuó al suspenderlo
+- La evitó de forma definitiva en todos los participantes
+- No mostró ninguna diferencia frente a placebo
+- Aumentó el riesgo de artritis frente a placebo
+X: Sin artritis a 12 meses: 92,8 % frente a 69,2 %; a 24 meses la diferencia era menor (25 % frente a 37 %), porque parte del beneficio se perdió al dejarlo.
+q: What did the APIPPRA trial of 12 months of abatacept show in ACPA-positive people with arthralgia?
+= It delayed arthritis, although the effect faded after stopping
+- It prevented it permanently in every participant
+- It showed no difference from placebo
+- It increased the risk of arthritis versus placebo
+x: Arthritis-free at 12 months: 92.8% versus 69.2%; at 24 months the difference was smaller (25% versus 37%), because part of the benefit was lost after stopping.
+
+@hueso-cristales|est|novedades/inteligencia-artificial-e-imagen-en-reumatologia/|dos de cada tres
+Q: ¿Por qué el cribado oportunista de fracturas vertebrales con IA puede tener mucho impacto?
+= Porque se estima que dos de cada tres fracturas vertebrales no se diagnostican
+- Porque la IA sustituye a la densitometría en todos los casos
+- Porque las fracturas vertebrales solo se ven con resonancia
+- Porque la IA puede tratar la osteoporosis automáticamente
+X: Dos de cada tres fracturas vertebrales pasan desapercibidas aunque aparecen en radiografías o TC hechas por otros motivos; el algoritmo puede señalarlas para activar valoración y tratamiento.
+q: Why can AI-based opportunistic screening for vertebral fractures have a major impact?
+= Because an estimated two in three vertebral fractures go undiagnosed
+- Because AI replaces bone densitometry in every case
+- Because vertebral fractures are only visible on MRI
+- Because AI can treat osteoporosis automatically
+x: Two in three vertebral fractures go unnoticed even though they appear on X-rays or CT done for other reasons; the algorithm can flag them to trigger assessment and treatment.
+
+@tratamiento|est|novedades/inhibidores-de-jak-lo-que-enseno-el-estudio-oral-surveillance/|no lo suspendas
+Q: Un paciente que toma un inhibidor de JAK está preocupado tras leer sobre ORAL Surveillance. ¿Qué se le aconseja?
+= No suspenderlo por su cuenta y revisar su perfil de riesgo en la consulta
+- Dejarlo de inmediato porque causa cáncer en todos los casos
+- Duplicar la dosis para controlar mejor la artritis
+- Cambiarlo él mismo por un AINE
+X: Un brote de artritis también tiene riesgos; el exceso de riesgo depende del perfil de cada persona y se revisa con el reumatólogo.
+q: A patient on a JAK inhibitor is worried after reading about ORAL Surveillance. What is he advised?
+= Not to stop it himself and to review his risk profile in clinic
+- To stop it at once because it causes cancer in everyone
+- To double the dose to control the arthritis better
+- To swap it himself for an NSAID
+x: An arthritis flare also carries risks; the excess risk depends on each person's profile and is reviewed with the rheumatologist.
+
+@artrosis-dolor|est|novedades/nuevos-tratamientos-para-la-artrosis/|toda la articulacion
+Q: ¿Qué concepto actual explica por qué es tan difícil encontrar un fármaco para la artrosis?
+= Que afecta a toda la articulación, no solo al cartílago
+- Que es solo un desgaste mecánico del cartílago por la edad
+- Que se debe a una única mutación genética
+- Que es una infección crónica de bajo grado
+X: Hoy se sabe que la artrosis afecta a toda la articulación, con inflamación sinovial de bajo grado; por eso ningún fármaco dirigido a una sola pieza ha funcionado del todo.
+q: Which current concept explains why finding a drug for osteoarthritis is so difficult?
+= That it affects the whole joint, not just cartilage
+- That it is just mechanical wear of cartilage with age
+- That it is due to a single genetic mutation
+- That it is a low-grade chronic infection
+x: Osteoarthritis is now known to affect the whole joint, with low-grade synovial inflammation; that is why no drug aimed at a single component has fully worked.
+
+@tratamiento|pro|novedades/anifrolumab-y-nuevas-dianas-en-lupus/|dapirolizumab
+Q: ¿Sobre qué diana actúa el dapirolizumab pegol, con un ensayo de fase 3 positivo en lupus?
+= El CD40L, señal con la que los linfocitos T activan a los B
+- La cinasa TYK2 de la vía del interferón
+- El BDCA2 de las células dendríticas plasmocitoides
+- El receptor de BAFF de los linfocitos B
+X: El dapirolizumab pegol bloquea el CD40L (PHOENYCS GO: BICLA 50 % frente a 35 %); deucravacitinib actúa sobre TYK2, litifilimab sobre BDCA2 e ianalumab sobre el receptor de BAFF.
+q: Which target does dapirolizumab pegol act on, with a positive phase 3 trial in lupus?
+= CD40L, the signal T cells use to activate B cells
+- TYK2 kinase in the interferon pathway
+- BDCA2 on plasmacytoid dendritic cells
+- The BAFF receptor on B cells
+x: Dapirolizumab pegol blocks CD40L (PHOENYCS GO: BICLA 50% versus 35%); deucravacitinib acts on TYK2, litifilimab on BDCA2 and ianalumab on the BAFF receptor.

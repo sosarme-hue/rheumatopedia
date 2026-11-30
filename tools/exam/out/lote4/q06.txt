@@ -1,0 +1,279 @@
+@diagnostico|pro|diagnostico/antifosfolipidos/|Barbhaiya
+Q: Según los criterios de clasificación ACR/EULAR 2023 del síndrome antifosfolípido, ¿qué puntuación hace falta?
+= Al menos 3 puntos clínicos y 3 de laboratorio
+- Al menos 6 puntos en total, de cualquier dominio
+- Al menos 1 punto clínico y 5 de laboratorio
+- Al menos 10 puntos sumando ambos dominios
+X: Tras el criterio de entrada (un antifosfolípido positivo en los 3 años siguientes a una manifestación clínica), se exigen al menos 3 puntos clínicos y 3 de laboratorio.
+q: According to the 2023 ACR/EULAR classification criteria for antiphospholipid syndrome, what score is required?
+= At least 3 clinical and 3 laboratory points
+- At least 6 points in total, from any domain
+- At least 1 clinical and 5 laboratory points
+- At least 10 points adding both domains
+x: After the entry criterion (a positive antiphospholipid test within 3 years of a clinical event), at least 3 clinical and 3 laboratory points are required.
+
+@diagnostico|est|diagnostico/ck-y-autoanticuerpos-de-miositis/|ejercicio intenso
+Q: Un joven deportista tiene una CK algo alta en un análisis rutinario, sin debilidad. ¿Qué es lo más adecuado?
+= Repetirla tras una semana sin ejercicio intenso
+- Pedir una biopsia muscular de inmediato
+- Empezar glucocorticoides a dosis altas
+- Solicitar un panel de anticuerpos de miositis
+X: El ejercicio intenso, sobre todo excéntrico, eleva la CK; una CK aislada y algo alta sin debilidad no es una miositis y se repite tras reposo relativo.
+q: A young athlete has a slightly raised CK on a routine blood test, with no weakness. What is the most appropriate step?
+= Repeat it after a week without intense exercise
+- Request an immediate muscle biopsy
+- Start high-dose glucocorticoids
+- Request a myositis antibody panel
+x: Intense, especially eccentric, exercise raises CK; an isolated, slightly high CK without weakness is not myositis and is repeated after relative rest.
+
+@diagnostico|pro|diagnostico/hla-b27/|rama clinica
+Q: En los criterios de clasificación ASAS 2009 de espondiloartritis axial, ¿qué exige la rama clínica?
+= HLA-B27 positivo y al menos 2 rasgos de espondiloartritis
+- Sacroilitis en RM y al menos 1 rasgo de espondiloartritis
+- HLA-B27 positivo y una PCR elevada en dos ocasiones
+- Al menos 4 rasgos de espondiloartritis sin pruebas
+X: La rama clínica pide HLA-B27 positivo más al menos 2 rasgos; la rama de imagen, sacroilitis más al menos 1 rasgo. Ambas, en personas con dolor lumbar de 3 meses o más iniciado antes de los 45 años.
+q: In the 2009 ASAS classification criteria for axial spondyloarthritis, what does the clinical arm require?
+= Positive HLA-B27 and at least 2 spondyloarthritis features
+- Sacroiliitis on MRI and at least 1 spondyloarthritis feature
+- Positive HLA-B27 and a raised CRP on two occasions
+- At least 4 spondyloarthritis features without tests
+x: The clinical arm requires positive HLA-B27 plus at least 2 features; the imaging arm, sacroiliitis plus at least 1 feature. Both apply to people with back pain for 3 months or more starting before the age of 45.
+
+@tratamiento|pro|diagnostico/urato-y-liquido-sinovial/|58:01
+Q: Según las guías ACR 2020, ¿qué prueba conviene considerar antes del alopurinol en personas de ascendencia del sudeste asiático?
+= HLA-B*58:01, por el riesgo de reacciones cutáneas graves
+- HLA-B27, por el riesgo de espondiloartritis
+- Anticuerpos antinucleares, por el riesgo de lupus
+- Actividad de TPMT, por el riesgo de mielotoxicidad
+X: El HLA-B*58:01 se asocia a reacciones cutáneas graves con alopurinol; ACR 2020 sugiere considerarlo en ascendencia china han, coreana, tailandesa y afroamericana.
+q: According to the ACR 2020 guideline, which test should be considered before allopurinol in people of South-East Asian descent?
+= HLA-B*58:01, because of the risk of severe skin reactions
+- HLA-B27, because of the risk of spondyloarthritis
+- Antinuclear antibodies, because of the risk of lupus
+- TPMT activity, because of the risk of myelotoxicity
+x: HLA-B*58:01 is associated with severe skin reactions to allopurinol; ACR 2020 suggests considering it in Han Chinese, Korean, Thai and African American descent.
+
+@diagnostico|est|diagnostico/hemograma-rinon-higado-y-orina/|anemia de la inflamacion
+Q: Una paciente con artritis reumatoide activa tiene anemia normocítica con ferritina alta. ¿Cuál es la explicación más probable?
+= Anemia de la inflamación
+- Déficit grave de vitamina B12
+- Ferropenia pura por dieta pobre
+- Talasemia minor no diagnosticada
+X: La anemia de la inflamación es normocítica, con hierro bajo y ferritina normal o alta, porque la ferritina sube con la inflamación.
+q: A patient with active rheumatoid arthritis has normocytic anaemia with a high ferritin. What is the most likely explanation?
+= Anaemia of inflammation
+- Severe vitamin B12 deficiency
+- Pure iron deficiency from a poor diet
+- Undiagnosed thalassaemia minor
+x: Anaemia of inflammation is normocytic, with low iron and normal or high ferritin, because ferritin rises with inflammation.
+
+@diagnostico|est|diagnostico/ecografia-y-doppler/|no usa radiacion
+Q: Una mujer embarazada con dolor en la muñeca pregunta si puede hacerse una ecografía articular. ¿Qué se le responde?
+= Sí, no usa radiación y no tiene riesgos conocidos
+- No, está contraindicada en todo el embarazo
+- Solo a partir del tercer trimestre
+- Solo si antes se suspende toda la medicación
+X: La ecografía no usa radiación, no duele ni necesita preparación, y es segura en el embarazo y en niños.
+q: A pregnant woman with wrist pain asks whether she can have a joint ultrasound scan. What is she told?
+= Yes, it uses no radiation and has no known risks
+- No, it is contraindicated throughout pregnancy
+- Only from the third trimester onwards
+- Only if all medication is stopped first
+x: Ultrasound uses no radiation, is painless and needs no preparation, and it is safe in pregnancy and in children.
+
+@hueso-cristales|est|diagnostico/radiografia-y-resonancia/|condrocalcinosis
+Q: En la radiografía de rodilla de una mujer de 80 años sin dolor se ve calcificación del menisco. ¿Cómo se llama y qué implica?
+= Condrocalcinosis, frecuente con la edad y a menudo sin síntomas
+- Sindesmofito, típico de la espondiloartritis axial
+- Erosión marginal, signo de artritis reumatoide
+- Osteonecrosis, con riesgo de colapso inminente
+X: La condrocalcinosis es calcio en el cartílago, propia del depósito de pirofosfato cálcico; es frecuente en mayores y a menudo no produce síntomas.
+q: A knee X-ray of an 80-year-old woman without pain shows meniscal calcification. What is it called and what does it imply?
+= Chondrocalcinosis, common with age and often symptomless
+- Syndesmophyte, typical of axial spondyloarthritis
+- Marginal erosion, a sign of rheumatoid arthritis
+- Osteonecrosis, with a risk of imminent collapse
+x: Chondrocalcinosis is calcium in the cartilage, characteristic of calcium pyrophosphate deposition; it is common in older people and often causes no symptoms.
+
+@diagnostico|est|diagnostico/densitometria-dxa/|falsamente alta
+Q: Un varón de 70 años con espondiloartritis axial de larga evolución tiene una densidad de columna lumbar «normal» y una de cadera baja. ¿Cuál es la explicación más probable?
+= Los sindesmofitos y osteofitos elevan falsamente la DMO de columna
+- La columna es siempre más densa que la cadera en varones
+- La espondiloartritis protege la columna de la osteoporosis
+- El aparato ha medido mal la cadera por la rotación
+X: La artrosis, los osteofitos y los sindesmofitos dan una DMO de columna falsamente alta; en estos casos la cadera refleja mejor la realidad.
+q: A 70-year-old man with long-standing axial spondyloarthritis has a "normal" lumbar spine density and a low hip density. What is the most likely explanation?
+= Syndesmophytes and osteophytes falsely raise spinal BMD
+- The spine is always denser than the hip in men
+- Spondyloarthritis protects the spine from osteoporosis
+- The scanner mismeasured the hip because of rotation
+x: Osteoarthritis, osteophytes and syndesmophytes give a falsely high spinal BMD; in these cases the hip better reflects reality.
+
+@hueso-cristales|est|diagnostico/densitometria-dxa/|fractura por fragilidad
+Q: Una mujer de 70 años ha tenido una fractura vertebral por fragilidad y su T-score es −2,1. ¿Cómo se valora?
+= Tiene osteoporosis aunque el T-score no llegue a −2,5
+- Tiene una densidad normal y no precisa medidas
+- Solo tiene osteopenia y no corre riesgo de fractura
+- Hay que repetir la densitometría antes de decidir nada
+X: Una persona con fractura por fragilidad de vértebra o cadera tiene osteoporosis aunque su T-score no llegue a −2,5.
+q: A 70-year-old woman has had a vertebral fragility fracture and her T-score is −2.1. How is this assessed?
+= She has osteoporosis even though the T-score is above −2.5
+- She has normal density and needs no measures
+- She only has osteopenia and is not at risk of fracture
+- The scan must be repeated before deciding anything
+x: A person with a vertebral or hip fragility fracture has osteoporosis even if their T-score does not reach −2.5.
+
+@diagnostico|est|diagnostico/capilaroscopia/|cuticulas
+Q: ¿Qué conviene evitar en las semanas previas a una capilaroscopia?
+= Cortar o empujar las cutículas y hacerse la manicura
+- Lavarse las manos con jabón neutro
+- Tomar el tratamiento habitual para la tensión
+- Usar guantes cuando hace frío
+X: Las pequeñas heridas de la manicura producen falsas hemorragias; por eso no se deben cortar ni empujar las cutículas en las 2-4 semanas previas.
+q: What should be avoided in the weeks before a capillaroscopy?
+= Cutting or pushing back the cuticles and having a manicure
+- Washing hands with mild soap
+- Taking usual blood pressure treatment
+- Wearing gloves in cold weather
+x: Small manicure injuries cause false haemorrhages, so cuticles should not be cut or pushed back in the 2-4 weeks beforehand.
+
+@autoinmunidad|pro|diagnostico/biopsias-y-pruebas-de-organo/|ISN/RPS
+Q: La biopsia renal de una mujer con lupus muestra una nefritis lúpica proliferativa difusa (clase IV ISN/RPS) activa. ¿Qué implica?
+= Requiere tratamiento de inducción, por ejemplo con micofenolato o ciclofosfamida
+- No requiere inmunosupresión específica renal
+- Indica esclerosis avanzada en la que la inmunosupresión aporta poco
+- Basta con hidroxicloroquina y control de la tensión
+X: Las clases III y IV son proliferativas, con riesgo de pérdida renal, y precisan inducción con micofenolato o ciclofosfamida y glucocorticoides, a menudo con otros fármacos añadidos.
+q: A kidney biopsy in a woman with lupus shows active diffuse proliferative lupus nephritis (ISN/RPS class IV). What does this imply?
+= It needs induction treatment, for example with mycophenolate or cyclophosphamide
+- It does not need kidney-specific immunosuppression
+- It indicates advanced sclerosis where immunosuppression adds little
+- Hydroxychloroquine and blood pressure control are enough
+x: Classes III and IV are proliferative, with a risk of kidney loss, and require induction with mycophenolate or cyclophosphamide plus glucocorticoids, often with other drugs added.
+
+@tratamiento|est|diagnostico/seguridad-antes-de-inmunosupresion/|vivas atenuadas
+Q: Una persona va a empezar un tratamiento inmunosupresor intenso y necesita la vacuna triple vírica. ¿Cuándo debe ponérsela?
+= Al menos 4 semanas antes de empezar
+- El mismo día de la primera dosis
+- Dos semanas después de empezar
+- En cualquier momento del tratamiento
+X: Las vacunas vivas atenuadas (triple vírica, varicela, fiebre amarilla) se ponen al menos 4 semanas antes y están contraindicadas durante la inmunosupresión intensa.
+q: A person is about to start intensive immunosuppressive treatment and needs the MMR vaccine. When should it be given?
+= At least 4 weeks before starting
+- On the same day as the first dose
+- Two weeks after starting
+- At any time during treatment
+x: Live attenuated vaccines (MMR, varicella, yellow fever) are given at least 4 weeks beforehand and are contraindicated during intensive immunosuppression.
+
+@tratamiento|est|tratamientos/ejercicio-fisioterapia-y-terapia-ocupacional/|isometricos
+Q: Una mujer con artritis reumatoide está en un brote con las muñecas inflamadas. ¿Qué se aconseja sobre el ejercicio?
+= Adaptarlo con movilidad suave y ejercicios isométricos
+- Reposo absoluto en cama hasta que el brote haya cedido por completo
+- Mantener exactamente la misma carga de pesas que antes
+- Abandonarlo definitivamente porque empeora la inflamación
+X: En un brote se cambia el tipo de ejercicio, no se abandona: movilidad sin carga, ejercicios isométricos y aeróbico con las articulaciones sanas.
+q: A woman with rheumatoid arthritis is having a flare with inflamed wrists. What is advised about exercise?
+= Adapt it with gentle mobility and isometric exercises
+- Complete bed rest until the flare has fully settled
+- Keep exactly the same weight-training load as before
+- Give it up for good because it worsens inflammation
+x: During a flare the type of exercise changes but it is not abandoned: unloaded mobility, isometric exercises and aerobic work with the healthy joints.
+
+@tratamiento|pro|tratamientos/analgesicos-y-aine/|PRECISION
+Q: ¿Qué mostró el ensayo PRECISION en personas con artrosis o artritis reumatoide y riesgo cardiovascular?
+= El celecoxib no fue peor en eventos cardiovasculares
+- El naproxeno duplicó los infartos frente al celecoxib
+- El ibuprofeno fue el AINE con menos riesgo digestivo
+- Todos los AINE fueron seguros en la insuficiencia cardiaca
+X: En PRECISION el celecoxib a dosis moderadas no fue inferior al ibuprofeno ni al naproxeno en eventos cardiovasculares y causó menos complicaciones digestivas.
+q: What did the PRECISION trial show in people with osteoarthritis or rheumatoid arthritis and cardiovascular risk?
+= Celecoxib was no worse for cardiovascular events
+- Naproxen doubled heart attacks compared with celecoxib
+- Ibuprofen was the NSAID with the lowest gut risk
+- All NSAIDs were safe in heart failure
+x: In PRECISION, moderate-dose celecoxib was non-inferior to ibuprofen and naproxen for cardiovascular events and caused fewer gastrointestinal complications.
+
+@autoinmunidad|pro|tratamientos/glucocorticoides/|5 mg/dia
+Q: En el mantenimiento del lupus, ¿qué dosis de prednisona recomienda alcanzar EULAR 2023?
+= 5 mg/día o menos, y retirarla si es posible
+- Entre 15 y 20 mg/día de forma indefinida
+- Pulsos mensuales de metilprednisolona
+- 10 mg/día como dosis mínima obligatoria
+X: EULAR 2023 recomienda reducir a ≤ 5 mg/día y retirar si es posible, apoyándose en la hidroxicloroquina y en fármacos ahorradores de corticoides.
+q: In lupus maintenance, which prednisolone dose does EULAR 2023 recommend reaching?
+= 5 mg/day or less, and stopping it if possible
+- Between 15 and 20 mg/day indefinitely
+- Monthly pulses of methylprednisolone
+- 10 mg/day as a compulsory minimum dose
+x: EULAR 2023 recommends reducing to ≤ 5 mg/day and stopping if possible, relying on hydroxychloroquine and steroid-sparing drugs.
+
+@tratamiento|est|tratamientos/fame-convencionales/|6-12 semanas
+Q: Una mujer empezó metotrexato hace dos semanas y aún no nota mejoría. ¿Qué se le explica?
+= Los FAME convencionales tardan unas 6-12 semanas en notarse
+- Si no mejora en 48 horas, el fármaco ha fracasado
+- El metotrexato solo actúa tras un año de uso
+- El efecto debería haber sido inmediato tras la primera dosis
+X: Los FAME convencionales tardan 6-12 semanas en hacer efecto (la hidroxicloroquina, 3-6 meses); por eso se usa un corticoide puente mientras tanto.
+q: A woman started methotrexate two weeks ago and has not yet noticed improvement. What is she told?
+= Conventional DMARDs take about 6-12 weeks to take effect
+- If there is no improvement in 48 hours, the drug has failed
+- Methotrexate only works after a year of use
+- The effect should have been immediate after the first dose
+x: Conventional DMARDs take 6-12 weeks to work (hydroxychloroquine, 3-6 months); that is why a bridging corticosteroid is used in the meantime.
+
+@tratamiento|est|tratamientos/biologicos-y-biosimilares/|enmascarar la fiebre
+Q: Una mujer tratada con tocilizumab tiene tos y malestar, pero la temperatura y la PCR son normales. ¿Qué hay que tener en cuenta?
+= El tocilizumab puede enmascarar la fiebre y la PCR de una infección
+- Una PCR normal descarta por completo una infección
+- El tocilizumab protege frente a las infecciones respiratorias
+- Debe doblarse la dosis para controlar la tos
+X: Al bloquear la IL-6, el tocilizumab puede ocultar la fiebre y la elevación de la PCR durante una infección, por lo que hay que valorar los síntomas con cuidado.
+q: A woman treated with tocilizumab has a cough and feels unwell, but her temperature and CRP are normal. What must be borne in mind?
+= Tocilizumab can mask the fever and CRP rise of an infection
+- A normal CRP completely rules out infection
+- Tocilizumab protects against respiratory infections
+- The dose should be doubled to control the cough
+x: By blocking IL-6, tocilizumab can hide fever and the CRP rise during an infection, so symptoms must be assessed carefully.
+
+@tratamiento|pro|tratamientos/inhibidores-de-jak/|ORAL Surveillance
+Q: Tras el estudio ORAL Surveillance, ¿qué recomendó la EMA para una persona de 68 años, exfumadora, con artritis reumatoide?
+= Usar un inhibidor de JAK solo si no hay alternativas adecuadas
+- Usar siempre un inhibidor de JAK antes que un biológico
+- Usar el inhibidor de JAK a doble dosis
+- No hay ninguna restricción por edad ni por tabaco
+X: Desde 2023, en personas de 65 años o más, fumadoras o exfumadoras de larga evolución, o con riesgo cardiovascular o de cáncer, los JAKi solo deben usarse si no hay alternativas adecuadas.
+q: After the ORAL Surveillance study, what did the EMA recommend for a 68-year-old former smoker with rheumatoid arthritis?
+= Use a JAK inhibitor only if there are no suitable alternatives
+- Always use a JAK inhibitor before a biologic
+- Use the JAK inhibitor at double dose
+- There is no restriction based on age or smoking
+x: Since 2023, in people aged 65 or over, current or long-term former smokers, or those with cardiovascular or cancer risk, JAK inhibitors should be used only if there are no suitable alternatives.
+
+@autoinmunidad|est|tratamientos/inmunosupresores-y-terapias-de-organo/|nifedipino
+Q: ¿Cuál es la primera opción farmacológica para el fenómeno de Raynaud?
+= Un calcioantagonista como el nifedipino
+- Un betabloqueante como el propranolol
+- Un antiinflamatorio como el ibuprofeno
+- Un corticoide como la prednisona
+X: Los calcioantagonistas (nifedipino) son la primera opción; en casos graves se usan inhibidores de la fosfodiesterasa 5 o iloprost intravenoso.
+q: What is the first-line drug option for Raynaud's phenomenon?
+= A calcium channel blocker such as nifedipine
+- A beta blocker such as propranolol
+- An anti-inflammatory such as ibuprofen
+- A corticosteroid such as prednisolone
+x: Calcium channel blockers (nifedipine) are first line; in severe cases phosphodiesterase-5 inhibitors or intravenous iloprost are used.
+
+@hueso-cristales|est|tratamientos/tratamiento-de-la-gota/|subir despacio
+Q: ¿Cómo se suele iniciar el alopurinol en una persona con gota y función renal normal?
+= Con 100 mg/día y subidas graduales hasta el objetivo
+- Con la dosis máxima desde el primer día
+- Con 900 mg en dosis única semanal
+- Solo durante los días que dura cada crisis
+X: Se empieza bajo y se sube despacio hasta alcanzar el urato objetivo; así se reducen las crisis iniciales y el riesgo de reacciones alérgicas.
+q: How is allopurinol usually started in a person with gout and normal kidney function?
+= At 100 mg/day with gradual increases to target
+- At the maximum dose from day one
+- As a single weekly dose of 900 mg
+- Only on the days each attack lasts
+x: It is started low and increased slowly until the target urate is reached; this reduces early attacks and the risk of allergic reactions.

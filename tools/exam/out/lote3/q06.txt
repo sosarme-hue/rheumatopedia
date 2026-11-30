@@ -1,0 +1,279 @@
+@tratamiento|pro|diagnostico/antifosfolipidos/|TRAPS
+Q: Un varón con síndrome antifosfolípido y triple positividad ha tenido una trombosis venosa. ¿Qué anticoagulación de larga duración se recomienda?
+= Antivitamina K con INR objetivo 2-3
+- Rivaroxabán a dosis estándar
+- Apixabán a dosis reducida
+- Solo ácido acetilsalicílico a dosis baja
+X: En la triple positividad los anticoagulantes orales directos no se recomiendan por el exceso de trombosis arteriales del ensayo TRAPS; se usa antivitamina K con INR 2-3.
+q: A man with antiphospholipid syndrome and triple positivity has had a venous thrombosis. Which long-term anticoagulation is recommended?
+= A vitamin K antagonist with a target INR of 2-3
+- Rivaroxaban at standard dose
+- Apixaban at reduced dose
+- Low-dose aspirin alone
+x: In triple positivity, direct oral anticoagulants are not recommended because of the excess of arterial thromboses in the TRAPS trial; a vitamin K antagonist with INR 2-3 is used.
+
+@tratamiento|est|diagnostico/antifosfolipidos/|malformaciones
+Q: ¿Qué anticoagulante está contraindicado durante el embarazo en una mujer con síndrome antifosfolípido?
+= Warfarina o acenocumarol
+- Heparina de bajo peso molecular
+- Heparina no fraccionada
+- Ácido acetilsalicílico a dosis baja
+X: Los antivitamina K están contraindicados en el embarazo por el riesgo de malformaciones; en el SAF obstétrico se usan aspirina a dosis baja y heparina de bajo peso molecular.
+q: Which anticoagulant is contraindicated during pregnancy in a woman with antiphospholipid syndrome?
+= Warfarin or acenocoumarol
+- Low-molecular-weight heparin
+- Unfractionated heparin
+- Low-dose aspirin
+x: Vitamin K antagonists are contraindicated in pregnancy because of the risk of malformations; obstetric APS is treated with low-dose aspirin and low-molecular-weight heparin.
+
+@diagnostico|est|diagnostico/ck-y-autoanticuerpos-de-miositis/|TIF1
+Q: Un adulto con dermatomiositis y lesiones cutáneas extensas tiene anti-TIF1-γ. ¿Qué estudio adicional está indicado?
+= Cribado de cáncer, repetido en los primeros años
+- Ecocardiograma cada mes durante un año
+- Biopsia renal para descartar nefritis
+- Pruebas genéticas de distrofia muscular
+X: En adultos, el anti-TIF1-γ se asocia a cáncer, sobre todo en los 3 años alrededor del diagnóstico; la guía IMACS de 2023 recomienda un cribado ampliado.
+q: An adult with dermatomyositis and extensive skin lesions has anti-TIF1-γ antibodies. Which additional investigation is indicated?
+= Cancer screening, repeated in the first few years
+- An echocardiogram every month for a year
+- A kidney biopsy to rule out nephritis
+- Genetic testing for muscular dystrophy
+x: In adults, anti-TIF1-γ is associated with cancer, especially in the 3 years around diagnosis; the 2023 IMACS guideline recommends extended screening.
+
+@diagnostico|est|diagnostico/hla-b27/|uveitis anterior aguda
+Q: ¿Qué problema ocular se asocia de forma característica al HLA-B27?
+= Uveítis anterior aguda
+- Glaucoma crónico de ángulo abierto
+- Desprendimiento de retina bilateral
+- Cataratas congénitas en la infancia
+X: Alrededor de la mitad de las uveítis anteriores agudas son HLA-B27 positivas; suelen ser unilaterales, de inicio brusco y alternan de ojo, y pueden acompañar a una espondiloartritis sin diagnosticar.
+q: Which eye problem is characteristically associated with HLA-B27?
+= Acute anterior uveitis
+- Chronic open-angle glaucoma
+- Bilateral retinal detachment
+- Congenital cataracts in childhood
+x: About half of acute anterior uveitis cases are HLA-B27 positive; they are usually unilateral, sudden in onset and alternate between eyes, and may accompany undiagnosed spondyloarthritis.
+
+@diagnostico|est|diagnostico/urato-y-liquido-sinovial/|cristales e infeccion
+Q: En el líquido de una rodilla febril se ven cristales de pirofosfato y cocos grampositivos en el Gram. ¿Cómo se interpreta?
+= Hay depósito de pirofosfato y también una artritis séptica
+- Los cristales explican la fiebre y no hace falta antibiótico
+- Es una contaminación habitual sin importancia
+- Es una gota que no requiere más estudio
+X: Los cristales no excluyen una infección: si el Gram muestra bacterias, se trata como artritis séptica, con antibiótico intravenoso y drenaje.
+q: Fluid from a feverish knee shows pyrophosphate crystals and Gram-positive cocci on Gram stain. How is this interpreted?
+= There is pyrophosphate deposition and also septic arthritis
+- The crystals explain the fever and no antibiotic is needed
+- It is common contamination of no importance
+- It is gout that needs no further investigation
+x: Crystals do not exclude infection: if the Gram stain shows bacteria, it is treated as septic arthritis, with intravenous antibiotics and drainage.
+
+@diagnostico|pro|diagnostico/hemograma-rinon-higado-y-orina/|0,5 g/g
+Q: En una persona con lupus, ¿qué cociente proteína/creatinina en orina, de forma persistente, lleva a valorar una biopsia renal?
+= 0,5 g/g o más
+- 0,05 g/g o más
+- 3 g/g o más
+- 10 g/g o más
+X: En el lupus, una proteinuria persistente de 0,5 g/g o más lleva a valorar biopsia renal; lo normal es menos de 0,15 g/g.
+q: In a person with lupus, which persistent urine protein/creatinine ratio leads to considering a kidney biopsy?
+= 0.5 g/g or more
+- 0.05 g/g or more
+- 3 g/g or more
+- 10 g/g or more
+x: In lupus, persistent proteinuria of 0.5 g/g or more leads to considering a kidney biopsy; normal is under 0.15 g/g.
+
+@diagnostico|pro|diagnostico/ecografia-y-doppler/|ARCTIC
+Q: ¿Qué mostraron los ensayos ARCTIC y TaSER sobre la ecografía en la artritis reumatoide?
+= Añadirla al «tratar por objetivos» no mejoró los resultados
+- Redujo a la mitad la progresión radiográfica
+- Permitió retirar el metotrexato en la mayoría
+- Sustituyó con ventaja a la medición de la PCR
+X: En ARCTIC y TaSER, añadir la ecografía a la estrategia de tratar por objetivos no mejoró los resultados y sí aumentó el uso de fármacos.
+q: What did the ARCTIC and TaSER trials show about ultrasound in rheumatoid arthritis?
+= Adding it to treat-to-target did not improve outcomes
+- It halved radiographic progression
+- It allowed methotrexate to be stopped in most patients
+- It advantageously replaced CRP measurement
+x: In ARCTIC and TaSER, adding ultrasound to the treat-to-target strategy did not improve outcomes and did increase medication use.
+
+@diagnostico|est|diagnostico/radiografia-y-resonancia/|cola de caballo
+Q: Una persona con dolor lumbar nota adormecimiento «en silla de montar» y dificultad para controlar la orina. ¿Qué debe hacer?
+= Acudir a urgencias: puede necesitar una RM urgente
+- Pedir cita con su médico para dentro de un mes
+- Tomar un AINE y esperar una semana
+- Solicitar una densitometría ósea
+X: Estos síntomas pueden indicar un síndrome de cola de caballo, que requiere atención urgente y una RM inmediata.
+q: A person with low back pain notices "saddle" numbness and difficulty controlling their bladder. What should they do?
+= Go to A&E: they may need an urgent MRI scan
+- Book a GP appointment for next month
+- Take an NSAID and wait a week
+- Request a bone density scan
+x: These symptoms may indicate cauda equina syndrome, which needs urgent care and an immediate MRI scan.
+
+@hueso-cristales|pro|diagnostico/densitometria-dxa/|1,15
+Q: En una persona que toma más de 7,5 mg/día de prednisona, ¿cómo se suele ajustar el FRAX clásico?
+= Multiplicar el riesgo principal por 1,15 y el de cadera por 1,2
+- Dividir ambos riesgos a la mitad en cualquier caso
+- Sumar un 10 % fijo a ambos riesgos
+- No se ajusta, porque el FRAX ya incluye la dosis
+X: Con prednisona por encima de 7,5 mg/día el FRAX clásico subestima el riesgo; el ajuste de Kanis multiplica el riesgo de fractura principal por 1,15 y el de cadera por 1,2.
+q: In a person taking more than 7.5 mg/day of prednisolone, how is the classic FRAX score usually adjusted?
+= Multiply major risk by 1.15 and hip risk by 1.2
+- Halve both risks in every case
+- Add a fixed 10% to both risks
+- It is not adjusted, as FRAX already includes the dose
+x: With prednisolone above 7.5 mg/day, classic FRAX underestimates risk; the Kanis adjustment multiplies major fracture risk by 1.15 and hip risk by 1.2.
+
+@diagnostico|est|diagnostico/capilaroscopia/|7 o mas por mm
+Q: ¿Qué densidad capilar en la fila distal del pliegue ungueal se considera normal?
+= 7 o más capilares por milímetro
+- 3 o menos capilares por milímetro
+- Entre 1 y 2 capilares por milímetro
+- Más de 50 capilares por milímetro
+X: Lo normal son 7 o más capilares por mm, finos y en horquilla; una densidad de 3 o menos se considera muy reducida.
+q: What capillary density in the distal row of the nailfold is considered normal?
+= 7 or more capillaries per millimetre
+- 3 or fewer capillaries per millimetre
+- Between 1 and 2 capillaries per millimetre
+- More than 50 capillaries per millimetre
+x: Normal is 7 or more capillaries per mm, thin and hairpin-shaped; a density of 3 or fewer is considered very reduced.
+
+@diagnostico|est|diagnostico/biopsias-y-pruebas-de-organo/|TC de alta resolucion
+Q: ¿Cómo se recomienda cribar la enfermedad pulmonar intersticial en una persona con esclerosis sistémica?
+= Con pruebas de función respiratoria y TC de alta resolución
+- Con una biopsia pulmonar quirúrgica de entrada
+- Solo con una radiografía de tórax anual
+- Solo con ecografía pulmonar en la consulta
+X: Las guías ACR/CHEST y ERS/EULAR recomiendan función pulmonar y TC de alta resolución, y desaconsejan la biopsia quirúrgica como cribado.
+q: How is screening for interstitial lung disease recommended in a person with systemic sclerosis?
+= With lung function tests and high-resolution CT
+- With an upfront surgical lung biopsy
+- With a yearly chest X-ray alone
+- With lung ultrasound in clinic alone
+x: The ACR/CHEST and ERS/EULAR guidelines recommend lung function tests and high-resolution CT, and advise against surgical biopsy for screening.
+
+@tratamiento|pro|diagnostico/seguridad-antes-de-inmunosupresion/|anti-HBc
+Q: Antes de empezar rituximab, una mujer tiene HBsAg negativo y anti-HBc positivo. ¿Qué actitud es la adecuada?
+= Profilaxis antiviral frente a la hepatitis B
+- Ninguna, porque el HBsAg negativo excluye el virus
+- Vacunar frente a la hepatitis B y empezar sin más
+- Contraindicar el rituximab de forma definitiva
+X: Anti-HBc positivo con HBsAg negativo indica infección pasada con posible virus oculto; con rituximab u otras terapias de alto riesgo se da profilaxis antiviral.
+q: Before starting rituximab, a woman is HBsAg negative and anti-HBc positive. What is the appropriate approach?
+= Antiviral prophylaxis against hepatitis B
+- Nothing, because a negative HBsAg excludes the virus
+- Vaccinate against hepatitis B and simply start
+- Permanently contraindicate rituximab
+x: Positive anti-HBc with negative HBsAg indicates past infection with possible occult virus; with rituximab or other high-risk therapies, antiviral prophylaxis is given.
+
+@artrosis-dolor|est|tratamientos/ejercicio-fisioterapia-y-terapia-ocupacional/|fibromialgia
+Q: En la guía EULAR 2016 de fibromialgia, ¿qué intervención recibió la única recomendación «fuerte»?
+= El ejercicio aeróbico y de fuerza gradual
+- Los opioides potentes a dosis bajas
+- La electroterapia con ultrasonidos
+- El reposo programado durante el día
+X: El ejercicio es la única recomendación fuerte de EULAR 2016 para la fibromialgia; conviene empezar muy suave e ir aumentando.
+q: In the EULAR 2016 fibromyalgia guideline, which intervention received the only "strong" recommendation?
+= Gradual aerobic and strengthening exercise
+- Low-dose strong opioids
+- Electrotherapy with ultrasound
+- Scheduled rest during the day
+x: Exercise is the only strong recommendation in EULAR 2016 for fibromyalgia; it should start very gently and be built up gradually.
+
+@tratamiento|est|tratamientos/analgesicos-y-aine/|AINE topico
+Q: Un hombre de 68 años con artrosis de rodilla e hipertensión pide un analgésico. ¿Cuál es la primera línea farmacológica?
+= Un AINE tópico en gel, junto al ejercicio
+- Un opioide mayor de liberación prolongada
+- Un AINE oral a dosis altas de forma continua
+- Paracetamol a dosis máximas de forma indefinida
+X: En la artrosis de rodilla y mano el AINE tópico es de primera línea, con poca absorción y un efecto parecido al oral, siempre junto al ejercicio y el control del peso.
+q: A 68-year-old man with knee osteoarthritis and hypertension asks for a painkiller. What is the first-line drug option?
+= A topical NSAID gel, alongside exercise
+- A long-acting strong opioid
+- A continuous high-dose oral NSAID
+- Maximum-dose paracetamol indefinitely
+x: In knee and hand osteoarthritis, a topical NSAID is first line, with little absorption and an effect similar to the oral form, always alongside exercise and weight control.
+
+@tratamiento|est|tratamientos/glucocorticoides/|por la manana
+Q: Salvo otra indicación, ¿cuándo conviene tomar la dosis diaria de prednisona?
+= Por la mañana, con el desayuno
+- Por la noche, antes de acostarse
+- En ayunas a mediodía
+- Repartida en cuatro tomas cada seis horas
+X: Tomarla por la mañana imita el ritmo natural del cortisol y ayuda a dormir mejor, ya que el insomnio es un efecto adverso frecuente.
+q: Unless told otherwise, when is it best to take the daily dose of prednisolone?
+= In the morning, with breakfast
+- At night, before going to bed
+- On an empty stomach at midday
+- Split into four doses every six hours
+x: Taking it in the morning mimics the natural cortisol rhythm and helps sleep, as insomnia is a common side effect.
+
+@artritis|pro|tratamientos/fame-convencionales/|factores de mal pronostico
+Q: Tras 6 meses de metotrexato, un paciente con artritis reumatoide no alcanza el objetivo y tiene anticuerpos altos y erosiones precoces. ¿Qué se suele hacer?
+= Añadir un FAME biológico o un inhibidor de JAK
+- Mantener la misma pauta otros dos años
+- Suspender todos los FAME y usar solo AINE
+- Cambiar a otro FAME convencional sin más
+X: En el tratar por objetivos, si a los 6 meses no se alcanza la meta y hay factores de mal pronóstico, se añade un biológico o un inhibidor de JAK; sin ellos, puede probarse otro FAME convencional.
+q: After 6 months of methotrexate, a patient with rheumatoid arthritis has not reached the target and has high antibody levels and early erosions. What is usually done?
+= Add a biologic DMARD or a JAK inhibitor
+- Keep the same regimen for another two years
+- Stop all DMARDs and use NSAIDs alone
+- Simply switch to another conventional DMARD
+x: In treat-to-target, if the goal is not reached at 6 months and there are poor prognostic factors, a biologic or JAK inhibitor is added; without them, another conventional DMARD may be tried.
+
+@artritis|pro|tratamientos/biologicos-y-biosimilares/|anti-IL-23
+Q: ¿Qué familia de biológicos es eficaz en la artritis psoriásica pero no en la espondiloartritis axial?
+= Los anti-IL-23 (guselkumab, risankizumab)
+- Los anti-TNF (adalimumab, etanercept)
+- Los anti-IL-17 (secukinumab, ixekizumab)
+- El certolizumab pegol
+X: Los anti-IL-23 y anti-IL-12/23 se usan en la artritis psoriásica y la psoriasis, pero no son eficaces en la espondiloartritis axial, donde se usan anti-TNF, anti-IL-17 o JAKi.
+q: Which family of biologics is effective in psoriatic arthritis but not in axial spondyloarthritis?
+= Anti-IL-23 agents (guselkumab, risankizumab)
+- Anti-TNF agents (adalimumab, etanercept)
+- Anti-IL-17 agents (secukinumab, ixekizumab)
+- Certolizumab pegol
+x: Anti-IL-23 and anti-IL-12/23 agents are used in psoriatic arthritis and psoriasis but are not effective in axial spondyloarthritis, where anti-TNF, anti-IL-17 or JAK inhibitors are used.
+
+@tratamiento|est|tratamientos/inhibidores-de-jak/|contraindicados
+Q: Una mujer que toma upadacitinib quiere quedarse embarazada. ¿Qué es lo correcto?
+= Suspenderlo antes de buscar el embarazo
+- Puede seguir con la misma dosis durante todo el embarazo
+- Basta con reducir la dosis a la mitad
+- Solo debe suspenderlo al final del embarazo
+X: Los inhibidores de JAK están contraindicados en el embarazo y la lactancia; EULAR 2024 aconseja suspenderlos antes de buscar el embarazo.
+q: A woman taking upadacitinib wants to become pregnant. What is correct?
+= Stop it before trying to conceive
+- She can continue the same dose throughout pregnancy
+- Halving the dose is enough
+- She only needs to stop it at the end of pregnancy
+x: JAK inhibitors are contraindicated in pregnancy and breastfeeding; EULAR 2024 advises stopping them before trying to conceive.
+
+@tratamiento|est|tratamientos/inmunosupresores-y-terapias-de-organo/|compatible con el embarazo
+Q: Una mujer con nefritis lúpica en mantenimiento con micofenolato quiere quedarse embarazada. ¿A qué inmunosupresor suele cambiarse?
+= Azatioprina, compatible con el embarazo
+- Ciclofosfamida a dosis bajas
+- Leflunomida con ácido fólico
+- Metotrexato semanal
+X: El micofenolato es teratógeno y se suspende al menos 6 semanas antes de buscar embarazo; la azatioprina es compatible y se usa como alternativa de mantenimiento.
+q: A woman with lupus nephritis on maintenance mycophenolate wants to become pregnant. Which immunosuppressant is she usually switched to?
+= Azathioprine, which is compatible with pregnancy
+- Low-dose cyclophosphamide
+- Leflunomide with folic acid
+- Weekly methotrexate
+x: Mycophenolate is teratogenic and is stopped at least 6 weeks before trying to conceive; azathioprine is compatible and is used as an alternative for maintenance.
+
+@hueso-cristales|est|tratamientos/tratamiento-de-la-gota/|No suspendas el alopurinol
+Q: Un hombre que toma alopurinol desde hace un año tiene una nueva crisis de gota. ¿Qué debe hacer con el alopurinol?
+= Mantenerlo y tratar la crisis por separado
+- Suspenderlo hasta que pase la crisis
+- Doblar la dosis durante la crisis
+- Cambiarlo de inmediato por febuxostat
+X: El alopurinol es un tratamiento de fondo diario: no se suspende durante una crisis, que se trata aparte con colchicina, AINE o corticoide.
+q: A man who has taken allopurinol for a year has a new gout attack. What should he do with the allopurinol?
+= Continue it and treat the attack separately
+- Stop it until the attack settles
+- Double the dose during the attack
+- Switch immediately to febuxostat
+x: Allopurinol is a daily background treatment: it is not stopped during an attack, which is treated separately with colchicine, an NSAID or a corticosteroid.

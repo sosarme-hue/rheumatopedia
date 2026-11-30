@@ -1,0 +1,279 @@
+@tratamiento|pro|personajes/philip-hench-y-edward-kendall-la-cortisona/|puente
+Q: Según las recomendaciones EULAR actuales de artritis reumatoide, ¿qué papel tienen los glucocorticoides al iniciar un FAME?
+= Puente a dosis bajas, con retirada lo antes posible
+- Tratamiento de mantenimiento indefinido a dosis altas
+- Alternativa preferente al metotrexato en monoterapia
+- Solo en infiltraciones, nunca por vía oral
+X: Las guías EULAR reservan el glucocorticoide como puente a dosis bajas mientras actúa el FAME y piden retirarlo tan rápido como sea clínicamente posible, por sus efectos adversos.
+q: According to current EULAR rheumatoid arthritis recommendations, what role do glucocorticoids have when starting a DMARD?
+= A low-dose bridge, withdrawn as soon as possible
+- Indefinite maintenance treatment at high doses
+- A preferred alternative to methotrexate monotherapy
+- Only as joint injections, never by mouth
+x: EULAR guidelines reserve glucocorticoids as a low-dose bridge while the DMARD takes effect and ask for withdrawal as quickly as clinically possible, because of their adverse effects.
+
+@historia|est|personajes/alfred-baring-garrod-y-la-gota/|cólquico
+Q: ¿Qué comprobó Garrod al estudiar el cólquico, la planta de la que procede la colchicina?
+= Que calmaba el ataque sin aumentar la eliminación de úrico
+- Que disolvía los tofos en pocas semanas
+- Que prevenía nuevos ataques de gota al bajar el urato en sangre
+- Que solo era útil en la artritis reumatoide
+X: Garrod vio que el cólquico calmaba la crisis sin cambiar la excreción de ácido úrico: actúa sobre la inflamación, no sobre el urato.
+q: What did Garrod find when he studied colchicum, the plant from which colchicine comes?
+= It eased the attack without increasing uric acid excretion
+- It dissolved tophi within a few weeks
+- It prevented further gout attacks by lowering blood urate
+- It was useful only in rheumatoid arthritis
+x: Garrod saw that colchicum settled the attack without changing uric acid excretion: it acts on the inflammation, not on urate.
+
+@historia|est|personajes/augustin-jacob-landre-beauvais-y-la-artritis-reumatoide/|nueve mujeres
+Q: ¿A quiénes describió Landré-Beauvais en su tesis doctoral de 1800?
+= A nueve mujeres ingresadas en la Salpêtrière de París
+- A veinte niños del hospital de Great Ormond Street
+- A nueve hombres ricos con ataques de gota
+- A diecinueve mujeres con ojo seco y boca seca
+X: Sus pacientes eran mujeres pobres de la Salpêtrière con una poliartritis crónica que no encajaba en la gota clásica.
+q: Whom did Landré-Beauvais describe in his 1800 doctoral thesis?
+= Nine women admitted to the Salpêtrière in Paris
+- Twenty children at Great Ormond Street Hospital
+- Nine wealthy men with attacks of gout
+- Nineteen women with dry eyes and dry mouth
+x: His patients were poor women at the Salpêtrière with a chronic polyarthritis that did not fit classical gout.
+
+@diagnostico|pro|personajes/moriz-kaposi-y-el-lupus/|1:80
+Q: ¿Qué criterio de entrada exigen los criterios de clasificación EULAR/ACR 2019 del lupus eritematoso sistémico?
+= Un ANA de al menos 1:80
+- Un anti-ADN de doble cadena positivo
+- La presencia de células LE en sangre
+- Una biopsia renal con nefritis lúpica
+X: Sin un ANA de al menos 1:80 no se aplican los criterios; después se suman puntos por piel, articulaciones, riñón, sangre y sistema nervioso.
+q: What entry criterion do the 2019 EULAR/ACR classification criteria for systemic lupus erythematosus require?
+= An ANA of at least 1:80
+- A positive anti-double-stranded DNA
+- LE cells in the blood
+- A kidney biopsy showing lupus nephritis
+x: Without an ANA of at least 1:80 the criteria are not applied; points are then added for skin, joint, kidney, blood and nervous system features.
+
+@diagnostico|est|personajes/malcolm-hargraves-y-la-celula-le/|no era exclusiva
+Q: Con los años, ¿qué se comprobó sobre la especificidad de la célula LE?
+= No era exclusiva del lupus: aparecía también en otras enfermedades
+- Era el marcador más específico de la nefritis lúpica
+- Solo aparecía en personas tratadas con cortisona
+- Permitía medir la actividad del lupus con exactitud
+X: La célula LE se encontró también en algunas personas con artritis reumatoide, hepatitis autoinmune o lupus inducido por fármacos, y además era laboriosa y poco sensible.
+q: Over the years, what was found about the specificity of the LE cell?
+= It was not exclusive to lupus and appeared in other diseases too
+- It was the most specific marker of lupus nephritis
+- It appeared only in people treated with cortisone
+- It measured lupus activity accurately
+x: The LE cell was also found in some people with rheumatoid arthritis, autoimmune hepatitis or drug-induced lupus, and it was laborious and insensitive.
+
+@diagnostico|pro|personajes/henrik-sjogren/|focus score
+Q: En los criterios de clasificación ACR/EULAR 2016 de la enfermedad de Sjögren, ¿qué elementos puntúan 3 puntos cada uno?
+= Anti-Ro/SSA positivo y biopsia salival con focus score ≥ 1
+- Test de Schirmer y flujo salival no estimulado
+- Tinción ocular y anti-La/SSB positivo
+- Factor reumatoide y ANA a título alto
+X: Anti-Ro/SSA y la sialoadenitis linfocítica focal (focus score ≥ 1) valen 3 puntos; las pruebas oculares y salivales, 1 punto; se clasifica con 4 o más.
+q: In the 2016 ACR/EULAR classification criteria for Sjögren's disease, which items score 3 points each?
+= Positive anti-Ro/SSA and a salivary biopsy with focus score ≥ 1
+- Schirmer's test and unstimulated salivary flow
+- Ocular staining and positive anti-La/SSB
+- Rheumatoid factor and high-titre ANA
+x: Anti-Ro/SSA and focal lymphocytic sialadenitis (focus score ≥ 1) score 3 points; the eye and salivary tests score 1 point; 4 or more classifies.
+
+@historia|est|personajes/hulusi-behcet/|tres síntomas
+Q: ¿Qué «complejo de tres síntomas» describió Hulusi Behçet en 1937?
+= Aftas bucales, úlceras genitales e inflamación ocular recurrente
+- Ojo seco, boca seca y artritis crónica
+- Fiebre en picos, erupción asalmonada y ganglios grandes en el cuello
+- Trombosis, abortos y problemas neurológicos
+X: Behçet propuso que las aftas, las úlceras genitales y la iritis recurrente eran manifestaciones de una misma enfermedad y no de sífilis ni tuberculosis.
+q: Which "triple symptom complex" did Hulusi Behçet describe in 1937?
+= Mouth ulcers, genital ulcers and recurrent eye inflammation
+- Dry eyes, dry mouth and chronic arthritis
+- Spiking fever, salmon-pink rash and enlarged neck lymph nodes
+- Thrombosis, miscarriages and neurological problems
+x: Behçet proposed that mouth ulcers, genital ulcers and recurrent iritis were features of one disease, not syphilis or tuberculosis.
+
+@vasculitis|est|personajes/tomisaku-kawasaki/|coronarias
+Q: ¿Qué complicación hizo ver que la enfermedad de Kawasaki no era benigna?
+= Trombos y aneurismas en las arterias coronarias
+- Insuficiencia renal por glomerulonefritis
+- Ceguera por neuritis óptica
+- Destrucción de las articulaciones de la cadera
+X: Algunos niños aparentemente recuperados morían de forma súbita y las autopsias mostraron trombos y aneurismas coronarios: era una vasculitis.
+q: Which complication showed that Kawasaki disease was not benign?
+= Thrombi and aneurysms in the coronary arteries
+- Kidney failure due to glomerulonephritis
+- Blindness due to optic neuritis
+- Destruction of the hip joints
+x: Some apparently recovered children died suddenly, and post-mortems showed coronary thrombi and aneurysms: it was a vasculitis.
+
+@diagnostico|est|personajes/graham-hughes-y-el-sindrome-antifosfolipido/|anticoagulante lúpico
+Q: ¿Qué paradoja planteaba el llamado «anticoagulante lúpico»?
+= Alarga la coagulación in vitro, pero los pacientes tienen trombosis
+- Acorta la coagulación en el tubo de ensayo, pero los pacientes sangran mucho
+- Solo aparece en personas sin lupus
+- Se negativiza siempre con anticoagulantes
+X: Pese a su nombre, este anticuerpo favorece las trombosis; es la prueba de antifosfolípidos asociada a mayor riesgo.
+q: What paradox did the so-called "lupus anticoagulant" pose?
+= It prolongs clotting in vitro, yet patients have thrombosis
+- It shortens clotting in the test tube, yet patients bleed heavily
+- It appears only in people without lupus
+- It always becomes negative with anticoagulants
+x: Despite its name, this antibody promotes thrombosis; it is the antiphospholipid test linked to the highest risk.
+
+@infancia-organos|pro|personajes/george-frederic-still/|activación macrofágica
+Q: Una persona con enfermedad de Still tiene fiebre persistente que ha dejado de tener picos, confusión y sangrado. ¿Qué hay que sospechar?
+= Síndrome de activación macrofágica: es una urgencia
+- Un brote leve que se trata con AINE en casa
+- Una fibromialgia asociada al cansancio
+- Una reacción benigna y pasajera a la erupción asalmonada
+X: La fiebre que pierde los picos, el decaimiento, la confusión o el sangrado (a menudo con ferritina extrema) alertan de síndrome de activación macrofágica: urgencias o 112.
+q: A person with Still's disease has persistent fever that no longer spikes, confusion and bleeding. What should be suspected?
+= Macrophage activation syndrome: an emergency
+- A mild flare to be treated with NSAIDs at home
+- Fibromyalgia associated with tiredness
+- A harmless, passing reaction to the salmon-pink rash
+x: Fever that loses its spikes, prostration, confusion or bleeding (often with extreme ferritin) warn of macrophage activation syndrome: emergency department or 112.
+
+@diagnostico|est|preguntas-frecuentes/un-ana-positivo-significa-lupus/|repetir el ANA
+Q: Una mujer de 50 años sin síntomas tiene un ANA positivo 1/80 en un chequeo. ¿Qué es lo habitual?
+= No hacer nada más y consultar solo si aparecen síntomas
+- Repetir el ANA cada tres meses
+- Empezar una dieta para negativizarlo
+- Iniciar hidroxicloroquina de forma preventiva durante un año
+X: Sin síntomas no se trata un análisis y repetir el ANA no aporta: puede seguir positivo toda la vida sin consecuencias.
+q: A 50-year-old woman without symptoms has a positive ANA of 1/80 on a check-up. What is the usual approach?
+= Do nothing further and seek advice only if symptoms appear
+- Repeat the ANA every three months
+- Start a diet to make it negative
+- Start hydroxychloroquine as prevention for a year
+x: Without symptoms a test result is not treated and repeating the ANA adds nothing: it may stay positive for life without consequences.
+
+@artrosis-dolor|est|preguntas-frecuentes/artrosis-y-artritis-son-lo-mismo/|Heberden
+Q: Una mujer de 65 años tiene nódulos duros y óseos en las articulaciones interfalángicas distales. ¿Qué sugieren?
+= Artrosis de manos (nódulos de Heberden)
+- Artritis reumatoide (nódulos reumatoides)
+- Gota tofácea en fase aguda
+- Artritis séptica de los dedos
+X: La hinchazón dura y ósea de las interfalángicas distales (Heberden) y proximales (Bouchard) es típica de la artrosis, a diferencia de la hinchazón blanda de la artritis.
+q: A 65-year-old woman has hard, bony nodules on the distal interphalangeal joints. What do they suggest?
+= Hand osteoarthritis (Heberden's nodes)
+- Rheumatoid arthritis (rheumatoid nodules)
+- Acute tophaceous gout
+- Septic arthritis of the fingers
+x: Hard, bony swelling of the distal (Heberden) and proximal (Bouchard) interphalangeal joints is typical of osteoarthritis, unlike the soft swelling of arthritis.
+
+@diagnostico|pro|preguntas-frecuentes/la-fibromialgia-es-una-enfermedad-real/|WPI
+Q: ¿Qué combinación cumple los criterios ACR 2010/2016 de fibromialgia, junto con dolor en 4 de 5 regiones durante 3 meses?
+= WPI ≥ 7 con gravedad de síntomas ≥ 5
+- 11 de los 18 puntos dolorosos de 1990
+- WPI ≥ 2 con gravedad de síntomas ≥ 2
+- PCR elevada y ANA positivo
+X: Se cumple con WPI ≥ 7 y SSS ≥ 5, o WPI 4-6 y SSS ≥ 9; los antiguos puntos gatillo ya no se usan.
+q: Which combination meets the ACR 2010/2016 fibromyalgia criteria, together with pain in 4 of 5 regions for 3 months?
+= WPI ≥ 7 with symptom severity ≥ 5
+- 11 of the 18 tender points of 1990
+- WPI ≥ 2 with symptom severity ≥ 2
+- A raised CRP and positive ANA
+x: The criteria are met with WPI ≥ 7 and SSS ≥ 5, or WPI 4-6 and SSS ≥ 9; the old tender points are no longer used.
+
+@tratamiento|est|preguntas-frecuentes/se-pueden-dejar-los-corticoides-de-golpe/|5-7 días
+Q: ¿En qué caso suele poder terminarse un corticoide oral sin pauta de bajada?
+= Una pauta corta de pocos días, por ejemplo 5-7 días
+- Tras seis meses seguidos a 10 mg de prednisona al día
+- Tras un año a cualquier dosis
+- Cuando la persona se encuentra bien
+X: Las pautas de menos de 3-4 semanas tienen bajo riesgo de supresión suprarrenal; las más largas por encima de unos 5 mg de prednisona necesitan bajada gradual.
+q: In which case can an oral corticosteroid usually be stopped without a tapering schedule?
+= A short course of a few days, for example 5-7 days
+- After six consecutive months on prednisone 10 mg a day
+- After a year at any dose
+- When the person feels well
+x: Courses shorter than 3-4 weeks carry a low risk of adrenal suppression; longer ones above about 5 mg of prednisone need gradual tapering.
+
+@vivir|pro|preguntas-frecuentes/el-frio-y-la-humedad-empeoran-el-reuma/|Cloudy with a Chance of Pain
+Q: ¿Qué encontró el estudio británico «Cloudy with a Chance of Pain» (2019), con registros diarios en el móvil?
+= Algo más de dolor en días húmedos, ventosos y de baja presión
+- Los días soleados duplicaron los brotes de artritis
+- La lluvia no tuvo ninguna relación con el dolor en ningún caso
+- El frío triplicó el riesgo de artritis reumatoide
+X: La probabilidad de dolor fue en torno a un 20 % mayor que en un día medio: un efecto modesto, menor que el de la actividad, el sueño o el ánimo.
+q: What did the British study "Cloudy with a Chance of Pain" (2019), using daily smartphone records, find?
+= Slightly more pain on humid, windy, low-pressure days
+- Sunny days doubled arthritis flares
+- Rain had no relation to pain whatsoever
+- Cold tripled the risk of rheumatoid arthritis
+x: The likelihood of pain was about 20% higher than on an average day: a modest effect, smaller than that of activity, sleep or mood.
+
+@tratamiento|est|preguntas-frecuentes/que-hago-si-me-olvido-una-dosis-de-metotrexato/|al día siguiente
+Q: Una persona que toma metotrexato semanal los domingos se da cuenta el lunes de que lo olvidó. ¿Qué se suele aconsejar?
+= Tomar la dosis habitual en cuanto se acuerda
+- Tomar doble dosis el domingo siguiente
+- Tomar una dosis diaria hasta el domingo
+- Dejar el metotrexato durante un mes
+X: Si se acuerda el mismo día o al día siguiente, muchas unidades aconsejan tomar la dosis habitual y mantener el ácido fólico separado al menos un día.
+q: A person who takes weekly methotrexate on Sundays realises on Monday that they forgot it. What is usually advised?
+= Take the usual dose as soon as they remember
+- Take a double dose the following Sunday
+- Take a dose every day until Sunday
+- Stop methotrexate for a month
+x: If they remember the same day or the next day, many units advise taking the usual dose and keeping folic acid at least a day apart.
+
+@vivir|est|preguntas-frecuentes/puedo-tomar-alcohol-con-mi-tratamiento/|UBE
+Q: ¿Cuánto alcohol puro contiene una unidad de bebida estándar (UBE) en España?
+= 10 g
+- 8 g
+- 25 g
+- 1 g
+X: Una UBE equivale a una caña de cerveza, una copa pequeña de vino o medio combinado; en el Reino Unido una unit son 8 g.
+q: How much pure alcohol does one standard drink unit (UBE) contain in Spain?
+= 10 g
+- 8 g
+- 25 g
+- 1 g
+x: One Spanish standard unit is a small beer, a small glass of wine or half a mixed drink; in the United Kingdom a unit is 8 g.
+
+@vasculitis|est|preguntas-frecuentes/cuando-ir-a-urgencias-por-dolor-articular/|arteritis de células gigantes
+Q: Una mujer de 72 años con dolor de hombros y caderas presenta cefalea nueva, dolor de mandíbula al masticar y visión borrosa. ¿Qué hacer?
+= Ir a urgencias por posible arteritis de células gigantes
+- Esperar a la próxima revisión anual programada en reumatología
+- Tratarlo como una artrosis cervical
+- Tomar paracetamol y revisar la graduación
+X: En mayores de 50 años, estos síntomas sugieren arteritis de células gigantes, con riesgo de ceguera si se retrasa el tratamiento.
+q: A 72-year-old woman with shoulder and hip pain develops a new headache, jaw pain on chewing and blurred vision. What should she do?
+= Go to the emergency department for possible giant cell arteritis
+- Wait for her next scheduled annual rheumatology review
+- Treat it as cervical osteoarthritis
+- Take paracetamol and have her glasses checked
+x: In people over 50, these symptoms suggest giant cell arteritis, with a risk of blindness if treatment is delayed.
+
+@diagnostico|est|preguntas-frecuentes/las-enfermedades-reumaticas-se-heredan/|HLA-B27
+Q: ¿Por qué no se pide el HLA-B27 a los familiares sanos de una persona con espondiloartritis?
+= Porque es frecuente en la población y solo una minoría de portadores enferma
+- Porque el HLA-B27 no tiene relación con la espondiloartritis
+- Porque solo puede medirse en personas enfermas
+- Porque un resultado positivo obliga a tratar
+X: El HLA-B27 aparece en un 6-8 % de la población de origen europeo, y solo una pequeña minoría de portadores llega a enfermar.
+q: Why is HLA-B27 not tested in healthy relatives of a person with spondyloarthritis?
+= It is common in the population and only a minority of carriers become ill
+- HLA-B27 has no link with spondyloarthritis
+- It can be measured only in people who are ill
+- A positive result would mean treatment is required
+x: HLA-B27 is found in about 6-8% of people of European origin, and only a small minority of carriers develop disease.
+
+@vivir|est|preguntas-frecuentes/esta-web-puede-diagnosticarme/|una foto
+Q: Si una articulación se hincha y deshincha antes de la consulta, ¿qué ayuda a preparar la visita?
+= Hacer una foto de la hinchazón y anotar cuándo aparece
+- Infiltrarla uno mismo antes de la cita
+- Dejar el tratamiento para que se vea mejor
+- Pedir por internet un panel completo de anticuerpos y genes
+X: Anotar síntomas, horario, duración de la rigidez y una foto si la hinchazón va y viene aporta información útil al reumatólogo.
+q: If a joint swells and settles before the appointment, what helps to prepare for the visit?
+= Taking a photo of the swelling and noting when it appears
+- Injecting it yourself before the appointment
+- Stopping treatment so that it shows better
+- Ordering a full antibody and gene panel online
+x: Noting symptoms, timing, how long stiffness lasts, and a photo if swelling comes and goes gives the rheumatologist useful information.

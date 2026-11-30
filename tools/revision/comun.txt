@@ -1,0 +1,20 @@
+Encargo: revisión de referencias y datos recientes de fichas de Rheumatopedia (web divulgativa de reumatología, ES + EN). Trabaja solo, sin preguntar. Fecha de hoy: 30-11-2026.
+
+Alex (médico, responsable de la web) pide: «revísalo y recurre a guías de sociedades científicas de reumatología de Europa y USA». Las fichas las escribieron redactores que no podían abrir PubMed; dejaron anotados datos que no verificaron (abajo).
+
+CÓMO TRABAJAR
+- Fichas: /home/user/work/rheuma/src/es/<sección>/NN-slug.md y su pareja inglesa con el mismo número en src/en/<section>/. Toda corrección se hace en LAS DOS versiones.
+- Fuentes de autoridad, por este orden: recomendaciones EULAR (Ann Rheum Dis, eular.org), guías ACR (rheumatology.org, Arthritis Rheumatol / Arthritis Care Res), SER (ser.es), BSR (Rheumatology, rheumatology.org.uk), NICE; agencias (EMA, FDA, AEMPS/CIMA) para aprobaciones; PubMed/Europe PMC/DOI para las citas. Usa WebSearch (prueba también mode "extended" cuando haga falta) y WebFetch si lo tienes. curl desde la terminal no tiene red salvo Wikipedia.
+- Para cada dato dudoso:
+  a) Si lo confirmas en una fuente de autoridad: deja el dato y completa la cita (autores «Apellido AB, et al.», título exacto, revista, año;volumen:páginas, doi:10.xxx). Si el enlace es una búsqueda de PubMed y encuentras el DOI, sustituye el enlace [PubMed](…?term=…) por doi:[10.xxx](https://doi.org/10.xxx).
+  b) Si es incorrecto: corrígelo según la fuente.
+  c) Si no logras confirmarlo de ninguna forma: suavízalo («se ha propuesto», sin cifra exacta ni fecha) o quítalo, y en Fuentes deja solo citas verificables. Nunca inventes autores, páginas ni DOI.
+- Repasa también en esas fichas cualquier otra afirmación de 2025-2026 (aprobaciones, guías nuevas) con el mismo criterio; si una guía «2026» no existe, cita la vigente.
+- Formato de cita en «## Fuentes» (ES) / «## Sources» (EN): lista numerada, «Apellido AB, et al. Título. *Revista*. Año;Vol:Págs. doi:[10.x](https://doi.org/10.x).» Las webs, con enlace Markdown.
+- No cambies el front matter salvo para corregir un dato en desc. No cambies estructura, títulos de sección ni el recuadro «En resumen».
+- Al acabar ejecuta: cd /home/user/work/rheuma && python3 tools/check.py <cada archivo tocado>  (debe dar «ok» o solo avisos de longitud).
+- Otras personas revisan otros temas a la vez: toca SOLO las fichas de tu lista (si un dato de tu tema aparece en otra ficha, anótalo en el informe en vez de editarla).
+
+INFORME FINAL (en español, breve): por cada dato, «confirmado / corregido / suavizado-quitado» con la fuente usada (URL o DOI). Lista de fichas tocadas.
+
+TU TEMA Y TUS FICHAS:

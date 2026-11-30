@@ -1,0 +1,279 @@
+@vasculitis|est|enfermedades/arteritis-de-takayasu/|mujeres
+Q: ¿Qué perfil de paciente es el más típico de la arteritis de Takayasu?
+= Mujer joven, casi siempre menor de 40 años
+- Varón mayor de 65 años fumador
+- Niño menor de 5 años con fiebre alta
+- Mujer posmenopáusica con cefalea temporal
+X: La arteritis de Takayasu empieza casi siempre antes de los 40 años y 8-9 de cada 10 casos son mujeres. La cefalea temporal en mayores de 50 orienta a arteritis de células gigantes.
+q: Which patient profile is most typical of Takayasu arteritis?
+= A young woman, almost always under 40 years old
+- A man over 65 years old who smokes
+- A child under 5 years old with high fever
+- A postmenopausal woman with temporal headache
+x: Takayasu arteritis almost always starts before the age of 40 and 8-9 in 10 cases are women. Temporal headache in people over 50 points to giant cell arteritis.
+
+@vasculitis|est|enfermedades/granulomatosis-con-poliangeitis/|silla de montar
+Q: Un hombre de 52 años tiene costras y sangrado nasal desde hace meses y su nariz se ha hundido en el dorso. ¿Qué vasculitis sugiere este cuadro?
+= Granulomatosis con poliangeítis
+- Arteritis de células gigantes
+- Vasculitis por IgA
+- Poliarteritis nudosa
+X: La afectación nasal destructiva, con perforación del tabique y nariz «en silla de montar», es típica de la granulomatosis con poliangeítis (antes llamada de Wegener).
+q: A 52-year-old man has had nasal crusting and bleeding for months, and the bridge of his nose has collapsed. Which vasculitis does this suggest?
+= Granulomatosis with polyangiitis
+- Giant cell arteritis
+- IgA vasculitis
+- Polyarteritis nodosa
+x: Destructive nasal involvement, with septal perforation and a saddle-nose deformity, is typical of granulomatosis with polyangiitis (formerly Wegener's).
+
+@diagnostico|pro|enfermedades/poliangeitis-microscopica/|anti-MBG
+Q: En una persona con poliangeítis microscópica y fallo renal rápido, ¿qué otro anticuerpo conviene pedir porque su positividad cambia el tratamiento?
+= Anticuerpos antimembrana basal glomerular (anti-MBG)
+- Anticuerpos antinucleares por inmunofluorescencia
+- Anticuerpos antitransglutaminasa tisular
+- Anticuerpos antitiroperoxidasa
+X: Hasta un tercio de las personas con anti-MBG tiene también ANCA («doble positivo»); en ese caso cobra especial peso el recambio plasmático.
+q: In a person with microscopic polyangiitis and rapid kidney failure, which other antibody should be tested because a positive result changes treatment?
+= Anti-glomerular basement membrane antibodies (anti-GBM)
+- Antinuclear antibodies by immunofluorescence
+- Anti-tissue transglutaminase antibodies
+- Anti-thyroid peroxidase antibodies
+x: Up to a third of people with anti-GBM antibodies also have ANCA ("double positive"); in that case plasma exchange becomes especially important.
+
+@diagnostico|est|enfermedades/granulomatosis-eosinofilica-con-poliangeitis/|descarta la GEPA
+Q: En la sospecha de granulomatosis eosinofílica con poliangeítis, ¿cómo debe interpretarse un ANCA negativo?
+= No descarta la enfermedad, porque solo son positivos en un 30-40 %
+- Descarta la enfermedad con total seguridad
+- Indica que se trata de una forma infantil
+- Obliga a diagnosticar una granulomatosis con poliangeítis
+X: Los ANCA (casi siempre anti-MPO) solo son positivos en un 30-40 % de la GEPA; la mayoría de las personas los tiene negativos.
+q: When eosinophilic granulomatosis with polyangiitis is suspected, how should a negative ANCA be interpreted?
+= It does not exclude the disease, as only 30-40% are positive
+- It excludes the disease with complete certainty
+- It indicates a childhood form of the disease
+- It means granulomatosis with polyangiitis must be diagnosed
+x: ANCA (almost always anti-MPO) are positive in only 30-40% of EGPA; most people are ANCA negative.
+
+@tratamiento|est|enfermedades/poliarteritis-nudosa/|entecavir
+Q: ¿Cuál es la base del tratamiento de la poliarteritis nudosa asociada al virus de la hepatitis B?
+= Antivirales (entecavir o tenofovir) y corticoides breves
+- Inmunosupresión prolongada con azatioprina durante años
+- Rituximab de mantenimiento cada seis meses
+- Colchicina y antiinflamatorios no esteroideos
+X: En la forma ligada a la hepatitis B se tratan el virus y la inflamación a corto plazo; se evitan los inmunosupresores prolongados, que favorecen la replicación viral.
+q: What is the mainstay of treatment for hepatitis B-associated polyarteritis nodosa?
+= Antivirals (entecavir or tenofovir) and brief glucocorticoids
+- Long-term immunosuppression with azathioprine for years
+- Maintenance rituximab every six months
+- Colchicine and non-steroidal anti-inflammatory drugs
+x: In the hepatitis B-related form, the virus and the short-term inflammation are treated; prolonged immunosuppressants are avoided because they promote viral replication.
+
+@tratamiento|pro|enfermedades/vasculitis-por-iga/|SHARE
+Q: Según las recomendaciones SHARE 2019 y la guía KDIGO 2025, ¿qué papel tienen los corticoides precoces en todos los niños con vasculitis por IgA?
+= No se recomiendan: no previenen la nefritis
+- Se recomiendan en todos para prevenir la nefritis
+- Están contraindicados incluso en la orquitis
+- Se recomiendan solo si la IgA sérica está elevada
+X: Los ensayos mostraron que dar corticoides precozmente a todos los niños no previene la nefritis; se reservan para el dolor abdominal intenso, la orquitis y otras formas graves.
+q: According to the 2019 SHARE recommendations and the 2025 KDIGO guideline, what role do early glucocorticoids have in all children with IgA vasculitis?
+= They are not recommended: they do not prevent nephritis
+- They are recommended for all to prevent nephritis
+- They are contraindicated even in orchitis
+- They are recommended only if serum IgA is raised
+x: Trials showed that giving early glucocorticoids to all children does not prevent nephritis; they are reserved for severe abdominal pain, orchitis and other severe forms.
+
+@tratamiento|est|enfermedades/vasculitis-crioglobulinemica/|anti-CD20
+Q: Una persona con crioglobulinemia mixta tiene úlceras en los tobillos y glomerulonefritis. ¿Qué fármaco demostró en ensayos aleatorizados superar al tratamiento convencional?
+= Rituximab
+- Interferón alfa
+- Hidroxicloroquina
+- Tocilizumab
+X: El rituximab (anti-CD20), con glucocorticoides, es el tratamiento de las formas moderadas-graves; antes hay que cribar la hepatitis B y dar profilaxis antiviral si procede.
+q: A person with mixed cryoglobulinaemia has ankle ulcers and glomerulonephritis. Which drug proved superior to conventional treatment in randomised trials?
+= Rituximab
+- Interferon alfa
+- Hydroxychloroquine
+- Tocilizumab
+x: Rituximab (anti-CD20), with glucocorticoids, is the treatment for moderate to severe forms; hepatitis B must be screened beforehand, with antiviral prophylaxis if needed.
+
+@tratamiento|pro|enfermedades/enfermedad-de-behcet/|arteria pulmonar
+Q: Un varón de 25 años con enfermedad de Behçet tiene una trombosis venosa profunda en la pierna. Según EULAR 2025, ¿qué tratamiento es el de primera línea?
+= Corticoides con un inmunosupresor como la azatioprina
+- Anticoagulación oral indefinida sin más estudios
+- Colchicina en monoterapia
+- Apremilast con medias de compresión
+X: La trombosis del Behçet es inflamatoria y se trata con corticoides e inmunosupresores; la anticoagulación solo se valora si el riesgo de sangrado es bajo y se han descartado aneurismas de arteria pulmonar.
+q: A 25-year-old man with Behçet's disease has a deep vein thrombosis in his leg. According to EULAR 2025, which treatment is first line?
+= Glucocorticoids with an immunosuppressant such as azathioprine
+- Indefinite oral anticoagulation without further tests
+- Colchicine monotherapy
+- Apremilast with compression stockings
+x: Thrombosis in Behçet's is inflammatory and is treated with glucocorticoids and immunosuppressants; anticoagulation is only considered if bleeding risk is low and pulmonary artery aneurysms have been excluded.
+
+@diagnostico|est|enfermedades/gota/|normal durante la crisis
+Q: Una persona con una crisis típica de gota tiene el ácido úrico en sangre normal. ¿Qué conviene hacer?
+= Repetir el urato 2-4 semanas después de la crisis
+- Descartar la gota de forma definitiva
+- Empezar alopurinol a dosis máxima ese mismo día
+- Pedir un estudio genético del HLA-B27
+X: Durante la crisis el urato puede ser normal en hasta un tercio de los casos porque la inflamación aumenta su eliminación; se repite semanas después.
+q: A person with a typical gout flare has a normal blood uric acid. What should be done?
+= Repeat the urate 2-4 weeks after the flare
+- Rule out gout definitively
+- Start allopurinol at maximum dose the same day
+- Request HLA-B27 genetic testing
+x: During a flare, urate may be normal in up to a third of cases because inflammation increases its excretion; it is repeated weeks later.
+
+@tratamiento|est|enfermedades/gota/|profilaxis
+Q: Al empezar alopurinol, ¿qué se recomienda para reducir las crisis de los primeros meses?
+= Colchicina a dosis bajas diarias durante 3-6 meses
+- Suspender el alopurinol si aparece una crisis
+- Tomar el alopurinol solo en días alternos
+- Ayunar durante las primeras semanas
+X: Al movilizarse los cristales pueden aparecer crisis al inicio; se da profilaxis con colchicina 0,5-1 mg al día (o AINE o corticoide a dosis bajas). Una crisis no significa que el tratamiento falle.
+q: When starting allopurinol, what is recommended to reduce flares in the first months?
+= Daily low-dose colchicine for 3-6 months
+- Stopping allopurinol if a flare occurs
+- Taking allopurinol only on alternate days
+- Fasting during the first weeks
+x: As crystals are mobilised, flares may occur at first; prophylaxis is given with colchicine 0.5-1 mg daily (or a low-dose NSAID or glucocorticoid). A flare does not mean treatment is failing.
+
+@diagnostico|pro|enfermedades/deposito-de-pirofosfato-calcico/|hiperparatiroidismo
+Q: Un hombre de 48 años tiene artritis por pirofosfato cálcico en varias articulaciones. ¿Qué enfermedad metabólica asociada debe buscarse?
+= Hiperparatiroidismo primario
+- Hipotiroidismo subclínico
+- Diabetes insípida central
+- Insuficiencia suprarrenal primaria
+X: Si la enfermedad empieza antes de los 60 años o es muy extensa, se buscan hiperparatiroidismo, hemocromatosis, hipomagnesemia e hipofosfatasia con calcio, fósforo, magnesio, fosfatasa alcalina y ferritina.
+q: A 48-year-old man has calcium pyrophosphate arthritis in several joints. Which associated metabolic disease should be looked for?
+= Primary hyperparathyroidism
+- Subclinical hypothyroidism
+- Central diabetes insipidus
+- Primary adrenal insufficiency
+x: If the disease starts before 60 or is very extensive, hyperparathyroidism, haemochromatosis, hypomagnesaemia and hypophosphatasia are sought with calcium, phosphate, magnesium, alkaline phosphatase and ferritin.
+
+@hueso-cristales|est|enfermedades/deposito-de-fosfato-calcico-basico/|Milwaukee
+Q: Una mujer de 78 años tiene un gran derrame en el hombro, a veces con sangre, pérdida de fuerza y destrucción articular con rotura masiva del manguito. El líquido tiene pocas células. ¿Qué cuadro sugiere?
+= Hombro de Milwaukee
+- Capsulitis adhesiva
+- Artritis séptica estafilocócica
+- Polimialgia reumática
+X: El hombro de Milwaukee es una artropatía destructiva rara por cristales de BCP, casi siempre en mujeres de más de 70 años, con derrame abundante y poco celular.
+q: A 78-year-old woman has a large shoulder effusion, sometimes bloody, with loss of strength and joint destruction with a massive cuff tear. The fluid has few cells. Which condition does this suggest?
+= Milwaukee shoulder
+- Adhesive capsulitis
+- Staphylococcal septic arthritis
+- Polymyalgia rheumatica
+x: Milwaukee shoulder is a rare destructive arthropathy caused by BCP crystals, almost always in women over 70, with a large, low-cellularity effusion.
+
+@tratamiento|pro|enfermedades/artropatia-por-hemocromatosis/|EASL
+Q: Según la guía EASL de 2022, ¿qué objetivo de ferritina se busca en la fase inicial de sangrías de la hemocromatosis?
+= Por debajo de 50 µg/L, y luego por debajo de 100 µg/L en mantenimiento
+- Por debajo de 1.000 µg/L, y luego por debajo de 500 µg/L
+- Por debajo de 10 µg/L de forma permanente
+- Basta con normalizar la hemoglobina, sin mirar la ferritina
+X: Se extraen unos 400-500 mL cada una o dos semanas hasta ferritina < 50 µg/L y después se mantienen sangrías varias veces al año para mantenerla < 100 µg/L.
+q: According to the 2022 EASL guideline, what ferritin target is sought in the initial venesection phase of haemochromatosis?
+= Below 50 µg/L, then below 100 µg/L during maintenance
+- Below 1,000 µg/L, then below 500 µg/L
+- Below 10 µg/L permanently
+- Normalising haemoglobin is enough, without checking ferritin
+x: About 400-500 mL is removed every one or two weeks until ferritin is < 50 µg/L, then maintenance venesection several times a year keeps it < 100 µg/L.
+
+@tratamiento|est|enfermedades/fiebre-mediterranea-familiar/|amiloidosis AA
+Q: ¿Por qué una persona con fiebre mediterránea familiar debe tomar colchicina todos los días aunque no tenga ataques?
+= Porque previene la amiloidosis AA, sobre todo renal
+- Porque evita las infecciones bacterianas recurrentes
+- Porque cura la enfermedad tras unos meses
+- Porque sustituye a la vacunación del calendario
+X: La inflamación silenciosa entre ataques puede causar amiloidosis AA, la complicación más grave; la colchicina diaria y de por vida la previene y puede estabilizarla.
+q: Why should a person with familial Mediterranean fever take colchicine every day even without attacks?
+= Because it prevents AA amyloidosis, especially in the kidney
+- Because it prevents recurrent bacterial infections
+- Because it cures the disease after a few months
+- Because it replaces routine vaccinations
+x: Silent inflammation between attacks can cause AA amyloidosis, the most serious complication; lifelong daily colchicine prevents it and can stabilise it.
+
+@autoinmunidad|est|enfermedades/sindrome-traps/|edema periorbitario
+Q: Un niño de 7 años tiene brotes de fiebre de unas dos semanas con dolor muscular que se desplaza por una pierna, una placa roja sobre el músculo e hinchazón alrededor de los ojos. Su padre tiene episodios parecidos. ¿Qué síndrome se sospecha?
+= Síndrome TRAPS
+- Fiebre mediterránea familiar
+- Síndrome PFAPA
+- Enfermedad de Kawasaki
+X: Los brotes largos (a menudo más de 7 días), el dolor muscular migratorio con lesión cutánea, el edema periorbitario y la herencia dominante orientan a TRAPS; los ataques de la FMF duran 1-3 días.
+q: A 7-year-old boy has fever flares lasting about two weeks, with muscle pain moving down one leg, a red patch over the muscle and swelling around the eyes. His father has similar episodes. Which syndrome is suspected?
+= TRAPS
+- Familial Mediterranean fever
+- PFAPA syndrome
+- Kawasaki disease
+x: Long flares (often over 7 days), migratory muscle pain with an overlying rash, periorbital oedema and dominant inheritance point to TRAPS; FMF attacks last 1-3 days.
+
+@tratamiento|est|enfermedades/sindromes-caps/|indefinido
+Q: Un joven con CAPS lleva dos años sin síntomas con anakinra y quiere dejarla. ¿Qué es lo esperable si la suspende?
+= Una recaída casi segura: el tratamiento suele ser indefinido
+- La curación definitiva tras dos años de tratamiento
+- Que solo reaparezca la erupción, sin otras consecuencias
+- Que la enfermedad pase a ser una alergia al frío
+X: La suspensión del anti-IL-1 se sigue de recaída casi siempre; el tratamiento suele mantenerse de por vida y cualquier cambio debe decidirlo el equipo.
+q: A young man with CAPS has been symptom-free on anakinra for two years and wants to stop it. What is expected if he stops?
+= An almost certain relapse: treatment is usually indefinite
+- A definitive cure after two years of treatment
+- Only the rash returns, with no other consequences
+- The disease turns into a cold allergy
+x: Stopping anti-IL-1 treatment is almost always followed by relapse; treatment is usually lifelong and any change should be decided by the team.
+
+@tratamiento|pro|enfermedades/deficit-de-mevalonato-cinasa/|progenitores hematopoyéticos
+Q: En la aciduria mevalónica grave o en formas refractarias de déficit de mevalonato cinasa, ¿qué tratamiento puede valorarse en centros expertos por ser potencialmente curativo de la inflamación?
+= Trasplante alogénico de progenitores hematopoyéticos
+- Estatinas a dosis altas de forma indefinida
+- Dieta estricta sin colesterol
+- Colchicina a dosis máximas
+X: El trasplante de progenitores hematopoyéticos se reserva para estas formas por sus riesgos; las estatinas tienen resultados modestos y pueden empeorar la aciduria mevalónica, y la colchicina sirve poco.
+q: In severe mevalonic aciduria or refractory mevalonate kinase deficiency, which treatment may be considered in expert centres as potentially curative of the inflammation?
+= Allogeneic haematopoietic stem cell transplantation
+- High-dose statins indefinitely
+- A strict cholesterol-free diet
+- Maximum-dose colchicine
+x: Haematopoietic stem cell transplantation is reserved for these forms because of its risks; statins have modest results and may worsen mevalonic aciduria, and colchicine helps little.
+
+@tratamiento|est|enfermedades/enfermedad-de-still-del-adulto/|anakinra
+Q: Según las recomendaciones EULAR/PReS 2024, ¿cuál es la estrategia de tratamiento inicial de la enfermedad de Still?
+= Bloquear pronto la IL-1 o la IL-6 y limitar los corticoides
+- Usar solo AINE durante al menos seis meses
+- Mantener corticoides a dosis altas durante años
+- Esperar a que la enfermedad remita sola sin tratamiento
+X: Se recomienda un inhibidor de IL-1 (anakinra, canakinumab) o de IL-6 (tocilizumab) lo antes posible, con corticoides solo como puente y durante el menor tiempo necesario.
+q: According to the 2024 EULAR/PReS recommendations, what is the initial treatment strategy for Still's disease?
+= Block IL-1 or IL-6 early and limit glucocorticoids
+- Use NSAIDs alone for at least six months
+- Keep high-dose glucocorticoids for years
+- Wait for the disease to remit on its own without treatment
+x: An IL-1 inhibitor (anakinra, canakinumab) or IL-6 inhibitor (tocilizumab) is recommended as early as possible, with glucocorticoids only as a bridge and for the shortest time necessary.
+
+@diagnostico|est|enfermedades/sindrome-vexas/|UBA1
+Q: ¿Qué prueba confirma el diagnóstico de síndrome VEXAS en un adulto con un cuadro compatible?
+= Estudio genético de UBA1 en sangre o médula
+- Hallazgo de vacuolas en la médula ósea
+- Anticuerpos antinucleares a título alto
+- Biopsia de cartílago auricular
+X: Una variante patógena de UBA1 con clínica compatible establece el diagnóstico; las vacuolas en precursores medulares lo sugieren, pero no son exclusivas.
+q: Which test confirms the diagnosis of VEXAS syndrome in an adult with a compatible picture?
+= UBA1 genetic testing in blood or marrow
+- Finding vacuoles in the bone marrow
+- High-titre antinuclear antibodies
+- Ear cartilage biopsy
+x: A pathogenic UBA1 variant with compatible clinical features establishes the diagnosis; vacuoles in marrow precursors suggest it but are not exclusive.
+
+@autoinmunidad|est|enfermedades/policondritis-recidivante/|respeta el lóbulo
+Q: Una mujer de 50 años tiene por tercera vez el pabellón de una oreja rojo-violáceo, caliente y muy doloroso, pero el lóbulo está normal. No lleva piercing ni ha tenido heridas. ¿Qué diagnóstico hay que considerar?
+= Policondritis recidivante
+- Otitis externa por Pseudomonas
+- Gota tofácea del pabellón auricular
+- Dermatitis de contacto por níquel
+X: La condritis auricular que respeta el lóbulo (que no tiene cartílago) y recurre es muy sugestiva de policondritis recidivante; la infección suele afectar también al lóbulo y seguir a una herida o un piercing.
+q: A 50-year-old woman has, for the third time, a red-purple, hot and very painful outer ear, but the lobe is normal. She has no piercing or wounds. Which diagnosis should be considered?
+= Relapsing polychondritis
+- Pseudomonas otitis externa
+- Tophaceous gout of the pinna
+- Nickel contact dermatitis
+x: Auricular chondritis that spares the lobe (which has no cartilage) and recurs is very suggestive of relapsing polychondritis; infection usually also involves the lobe and follows a wound or piercing.

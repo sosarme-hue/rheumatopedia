@@ -1,0 +1,279 @@
+@diagnostico|est|enfermedades/arteritis-de-takayasu/|dos brazos
+Q: Una mujer de 24 años tiene cansancio y dolor en el brazo izquierdo al peinarse. ¿Qué exploración sencilla es especialmente útil ante la sospecha de arteritis de Takayasu?
+= Medir la tensión arterial en los dos brazos
+- Explorar los reflejos osteotendinosos
+- Medir la temperatura en ambas axilas
+- Comprobar la fuerza de prensión de la mano
+X: La diferencia de tensión entre brazos y los pulsos débiles o asimétricos son signos clave; por eso se mide la tensión en ambos brazos y se palpan todos los pulsos.
+q: A 24-year-old woman has tiredness and pain in her left arm when combing her hair. Which simple examination is especially useful when Takayasu arteritis is suspected?
+= Measuring blood pressure in both arms
+- Testing the deep tendon reflexes
+- Measuring the temperature in both armpits
+- Checking the hand grip strength
+x: A blood pressure difference between the arms and weak or asymmetrical pulses are key signs, so blood pressure is measured in both arms and all pulses are palpated.
+
+@tratamiento|est|enfermedades/granulomatosis-con-poliangeitis/|cotrimoxazol
+Q: Una persona con GPA empieza rituximab y corticoides a dosis altas. ¿Qué medida preventiva se recomienda frente a Pneumocystis jirovecii?
+= Profilaxis con cotrimoxazol
+- Vacuna oral contra Pneumocystis
+- Profilaxis con aciclovir
+- Lavados nasales con suero salino
+X: Mientras se reciben rituximab, ciclofosfamida o dosis altas de corticoides se recomienda profilaxis de Pneumocystis jirovecii con cotrimoxazol.
+q: A person with GPA starts rituximab and high-dose glucocorticoids. Which preventive measure is recommended against Pneumocystis jirovecii?
+= Prophylaxis with co-trimoxazole
+- An oral vaccine against Pneumocystis
+- Prophylaxis with aciclovir
+- Nasal rinses with saline
+x: While receiving rituximab, cyclophosphamide or high-dose glucocorticoids, Pneumocystis jirovecii prophylaxis with co-trimoxazole is recommended.
+
+@vasculitis|est|enfermedades/poliangeitis-microscopica/|hidralazina
+Q: Una mujer de 70 años desarrolla glomerulonefritis con ANCA anti-MPO positivos. ¿Cuál de estos fármacos puede inducir este tipo de vasculitis y debería revisarse?
+= Hidralazina
+- Paracetamol
+- Omeprazol
+- Levotiroxina
+X: Propiltiouracilo, hidralazina, minociclina y la cocaína adulterada con levamisol pueden inducir ANCA anti-MPO y vasculitis; retirar el fármaco forma parte del tratamiento.
+q: A 70-year-old woman develops glomerulonephritis with positive anti-MPO ANCA. Which of these drugs can induce this type of vasculitis and should be reviewed?
+= Hydralazine
+- Paracetamol
+- Omeprazole
+- Levothyroxine
+x: Propylthiouracil, hydralazine, minocycline and levamisole-adulterated cocaine can induce anti-MPO ANCA and vasculitis; stopping the drug is part of treatment.
+
+@tratamiento|pro|enfermedades/granulomatosis-eosinofilica-con-poliangeitis/|mepolizumab
+Q: Una persona con GEPA recidivante sin afectación grave de órganos no consigue bajar la prednisona. ¿Qué tratamiento está indicado?
+= Mepolizumab 300 mg subcutáneo cada 4 semanas
+- Infliximab 5 mg/kg intravenoso cada 8 semanas
+- Colchicina 1 mg al día por vía oral
+- Montelukast 10 mg al día por vía oral
+X: El anti-IL-5 mepolizumab (ensayo MIRRA) aumenta el tiempo en remisión y ahorra corticoides en la GEPA recidivante o refractaria; benralizumab es una alternativa.
+q: A person with relapsing EGPA without severe organ involvement cannot reduce their prednisolone. Which treatment is indicated?
+= Mepolizumab 300 mg subcutaneously every 4 weeks
+- Infliximab 5 mg/kg intravenously every 8 weeks
+- Colchicine 1 mg daily by mouth
+- Montelukast 10 mg daily by mouth
+x: The anti-IL-5 drug mepolizumab (MIRRA trial) increases time in remission and spares glucocorticoids in relapsing or refractory EGPA; benralizumab is an alternative.
+
+@diagnostico|est|enfermedades/poliarteritis-nudosa/|microaneurismas
+Q: En la sospecha de poliarteritis nudosa sin biopsia disponible, ¿qué hallazgo de la angiografía abdominal es muy sugestivo?
+= Microaneurismas y estenosis en arterias renales y mesentéricas
+- Engrosamiento difuso de la pared de la aorta torácica
+- Trombosis de las venas suprahepáticas
+- Calcificación de los cartílagos de las rodillas
+X: La angio-TC, la angio-RM o la angiografía convencional muestran microaneurismas y estenosis; la biopsia renal se evita si hay microaneurismas por riesgo de sangrado.
+q: When polyarteritis nodosa is suspected and no biopsy is available, which finding on abdominal angiography is highly suggestive?
+= Microaneurysms and stenoses in the renal and mesenteric arteries
+- Diffuse thickening of the thoracic aortic wall
+- Thrombosis of the hepatic veins
+- Calcification of the knee cartilage
+x: CT angiography, MR angiography or conventional angiography show microaneurysms and stenoses; kidney biopsy is avoided if microaneurysms are present because of bleeding risk.
+
+@diagnostico|est|enfermedades/vasculitis-por-iga/|plaquetas normales
+Q: ¿Qué resultado del hemograma es esperable en un niño con vasculitis por IgA y ayuda a diferenciarla de otras púrpuras?
+= Plaquetas normales o altas
+- Plaquetas muy bajas
+- Blastos en sangre periférica
+- Eosinofilia superior a 1.500/µL
+X: En la vasculitis por IgA las plaquetas son normales o altas; las manchas se deben a la inflamación de los vasos. Una púrpura con plaquetas bajas orienta a leucemia o púrpura trombocitopénica inmune.
+q: Which full blood count result is expected in a child with IgA vasculitis and helps distinguish it from other purpuras?
+= Normal or high platelets
+- Very low platelets
+- Blasts in the peripheral blood
+- Eosinophilia above 1,500/µL
+x: In IgA vasculitis the platelets are normal or high; the spots are due to inflamed vessels. Purpura with low platelets points to leukaemia or immune thrombocytopenic purpura.
+
+@diagnostico|est|enfermedades/vasculitis-crioglobulinemica/|C4
+Q: Una mujer de 58 años con púrpura en brotes en las piernas, artralgias y mucho cansancio tiene factor reumatoide muy alto. ¿Qué otro hallazgo analítico es una pista muy característica de crioglobulinemia mixta?
+= Complemento C4 muy bajo, a veces indetectable
+- Ferritina superior a 10.000 ng/mL
+- Anticuerpos anti-PR3 muy elevados con patrón c-ANCA
+- Ácido úrico por encima de 9 mg/dL
+X: El C4 muy bajo con C3 normal o algo bajo y un factor reumatoide positivo son típicos de la crioglobulinemia mixta; la tríada clásica es púrpura, artralgias y astenia.
+q: A 58-year-old woman with recurrent purpura on her legs, joint pain and marked tiredness has a very high rheumatoid factor. Which other laboratory finding is a very characteristic clue to mixed cryoglobulinaemia?
+= Very low complement C4, sometimes undetectable
+- Ferritin above 10,000 ng/mL
+- Very high anti-PR3 antibodies with a c-ANCA pattern
+- Uric acid above 9 mg/dL
+x: Very low C4 with normal or slightly low C3 and a positive rheumatoid factor are typical of mixed cryoglobulinaemia; the classic triad is purpura, joint pain and fatigue.
+
+@diagnostico|est|enfermedades/enfermedad-de-behcet/|HLA-B51
+Q: Una mujer de 30 años con aftas orales recurrentes, úlceras genitales y eritema nudoso tiene un HLA-B51 negativo. ¿Cómo se interpreta?
+= No descarta la enfermedad de Behçet, porque el diagnóstico es clínico
+- Descarta la enfermedad de Behçet de forma definitiva
+- Confirma que se trata de una fiebre mediterránea familiar
+- Obliga a hacer una biopsia de arteria temporal
+X: El HLA-B51 es el factor genético más fuerte, pero no es necesario ni suficiente; muchos pacientes son negativos y el diagnóstico se basa en la clínica.
+q: A 30-year-old woman with recurrent mouth ulcers, genital ulcers and erythema nodosum is HLA-B51 negative. How is this interpreted?
+= It does not exclude Behçet's disease, as the diagnosis is clinical
+- It definitively excludes Behçet's disease
+- It confirms familial Mediterranean fever
+- It requires a temporal artery biopsy
+x: HLA-B51 is the strongest genetic factor but is neither necessary nor sufficient; many patients are negative and the diagnosis is based on clinical features.
+
+@tratamiento|pro|enfermedades/enfermedad-de-behcet/|ciclosporina
+Q: ¿Qué fármaco debe evitarse en el neuro-Behçet parenquimatoso porque puede causar neurotoxicidad y empeorarlo?
+= Ciclosporina
+- Azatioprina
+- Infliximab
+- Adalimumab
+X: En el neuro-Behçet parenquimatoso se usan dosis altas de corticoides con azatioprina o anti-TNF monoclonal; la ciclosporina se evita.
+q: Which drug should be avoided in parenchymal neuro-Behçet's because it can cause neurotoxicity and worsen it?
+= Ciclosporin
+- Azathioprine
+- Infliximab
+- Adalimumab
+x: Parenchymal neuro-Behçet's is treated with high-dose glucocorticoids plus azathioprine or a monoclonal anti-TNF; ciclosporin is avoided.
+
+@tratamiento|est|enfermedades/gota/|hiperuricemia asintomática
+Q: En un análisis rutinario, un hombre de 45 años sin crisis de gota ni cálculos tiene un urato de 7,5 mg/dl. ¿Qué se recomienda?
+= Medidas de estilo de vida, sin fármacos hipouricemiantes
+- Alopurinol de por vida desde ese momento
+- Colchicina diaria para prevenir crisis
+- Una artrocentesis de rodilla para buscar cristales
+X: La hiperuricemia asintomática no se trata con fármacos según ninguna guía; la mayoría de las personas con urato alto nunca tendrá gota.
+q: On a routine blood test, a 45-year-old man with no gout flares or kidney stones has a urate of 7.5 mg/dl. What is recommended?
+= Lifestyle measures, without urate-lowering drugs
+- Lifelong allopurinol from now on
+- Daily colchicine to prevent flares
+- A knee aspiration to look for crystals
+x: According to all guidelines, asymptomatic hyperuricaemia is not treated with drugs; most people with high urate will never develop gout.
+
+@diagnostico|est|enfermedades/deposito-de-pirofosfato-calcico/|no necesita tratamiento
+Q: Un hombre de 78 años sin dolor articular tiene condrocalcinosis de rodilla en una radiografía hecha por otro motivo. ¿Qué se recomienda?
+= Ninguno: la condrocalcinosis sin síntomas no se trata
+- Colchicina diaria de por vida para prevenir ataques
+- Alopurinol para disolver los depósitos de calcio
+- Una dieta sin lácteos ni suplementos de calcio
+X: La condrocalcinosis es un hallazgo de imagen muy frecuente en mayores sin síntomas; por sí sola no equivale a enfermedad ni necesita tratamiento.
+q: A 78-year-old man with no joint pain has knee chondrocalcinosis on an X-ray taken for another reason. What is recommended?
+= None: asymptomatic chondrocalcinosis is not treated
+- Lifelong daily colchicine to prevent attacks
+- Allopurinol to dissolve the calcium deposits
+- A diet free of dairy and calcium supplements
+x: Chondrocalcinosis is a very common imaging finding in older people without symptoms; on its own it does not equal disease and needs no treatment.
+
+@tratamiento|est|enfermedades/deposito-de-fosfato-calcico-basico/|se reabsorben espontáneamente
+Q: ¿Por qué el tratamiento de la tendinitis calcificante del hombro es escalonado y rara vez quirúrgico?
+= Porque la mayoría de las calcificaciones se reabsorben espontáneamente
+- Porque la cirugía está prohibida en el hombro
+- Porque los cristales desaparecen solo con alopurinol
+- Porque la enfermedad evoluciona siempre a hombro de Milwaukee
+X: Muchas calcificaciones se reabsorben solas en meses o pocos años; se empieza por frío, AINE y fisioterapia, y la cirugía se reserva para pocos casos.
+q: Why is treatment of calcific tendinitis of the shoulder stepwise and rarely surgical?
+= Because most calcifications are reabsorbed spontaneously
+- Because surgery is forbidden in the shoulder
+- Because the crystals disappear with allopurinol alone
+- Because the disease always progresses to Milwaukee shoulder
+x: Many calcifications are reabsorbed on their own within months or a few years; treatment starts with cold, NSAIDs and physiotherapy, and surgery is reserved for few cases.
+
+@diagnostico|pro|enfermedades/artropatia-por-hemocromatosis/|en gancho
+Q: ¿Qué signo radiológico de las manos es bastante característico de la artropatía por hemocromatosis?
+= Osteofitos en gancho en el borde radial de las cabezas del 2.º y 3.º metacarpiano
+- Erosiones en sacabocados con bordes colgantes en el primer dedo del pie
+- Imagen en lápiz y copa en las interfalángicas distales
+- Erosiones marginales simétricas en las estiloides cubitales
+X: La radiografía muestra estrechamiento articular, quistes y osteofitos «en gancho» en esas cabezas metacarpianas, a menudo con condrocalcinosis en la muñeca.
+q: Which hand X-ray sign is quite characteristic of haemochromatosis arthropathy?
+= Hook-like osteophytes on the radial side of the 2nd and 3rd metacarpal heads
+- Punched-out erosions with overhanging edges in the big toe
+- Pencil-in-cup appearance at the distal interphalangeal joints
+- Symmetrical marginal erosions at the ulnar styloids
+x: X-rays show joint space narrowing, cysts and "hook" osteophytes on those metacarpal heads, often with chondrocalcinosis at the wrist.
+
+@tratamiento|pro|enfermedades/fiebre-mediterranea-familiar/|CLUSTER
+Q: Un adulto con FMF sigue teniendo ataques mensuales pese a tomar bien la dosis máxima tolerada de colchicina durante 6 meses. ¿Qué recomienda EULAR/PReS 2024?
+= Añadir un anti-IL-1 como canakinumab, manteniendo la colchicina
+- Sustituir la colchicina por prednisona diaria
+- Suspender la colchicina y dar antibióticos en cada ataque
+- Añadir hidroxicloroquina a dosis plenas
+X: En la FMF resistente se comprueba la adherencia y se añade un anti-IL-1; en el ensayo CLUSTER, el 61 % respondió por completo a canakinumab frente al 6 % con placebo. Los corticoides no previenen los ataques.
+q: An adult with FMF still has monthly attacks despite taking the maximum tolerated colchicine dose correctly for 6 months. What do the 2024 EULAR/PReS recommendations advise?
+= Add an anti-IL-1 drug such as canakinumab, continuing colchicine
+- Replace colchicine with daily prednisolone
+- Stop colchicine and give antibiotics at each attack
+- Add full-dose hydroxychloroquine
+x: In resistant FMF, adherence is checked and an anti-IL-1 drug is added; in the CLUSTER trial, 61% had a complete response to canakinumab versus 6% on placebo. Glucocorticoids do not prevent attacks.
+
+@tratamiento|est|enfermedades/sindrome-traps/|canakinumab
+Q: Una persona con TRAPS tiene brotes frecuentes e intensos con PCR y amiloide A sérico elevados entre brotes. ¿Cuál es el tratamiento de elección?
+= Bloqueo continuo de la IL-1 con canakinumab o anakinra
+- Colchicina diaria a dosis máxima
+- Corticoides orales diarios de forma indefinida
+- Antibióticos al inicio de cada brote
+X: Según los puntos a considerar EULAR/ACR 2021, el bloqueo de IL-1 es la primera elección; canakinumab tiene indicación aprobada por la EMA para TRAPS. La colchicina no suele servir.
+q: A person with TRAPS has frequent, severe flares with raised CRP and serum amyloid A between flares. What is the treatment of choice?
+= Continuous IL-1 blockade with canakinumab or anakinra
+- Daily colchicine at the maximum dose
+- Indefinite daily oral glucocorticoids
+- Antibiotics at the start of each flare
+x: According to the 2021 EULAR/ACR points to consider, IL-1 blockade is first choice; canakinumab has an EMA-approved indication for TRAPS. Colchicine is usually ineffective.
+
+@diagnostico|est|enfermedades/sindromes-caps/|audiometría
+Q: ¿Qué prueba debe hacerse al diagnóstico y de forma periódica en una persona con síndrome de Muckle-Wells?
+= Audiometría, para detectar sordera neurosensorial
+- Espirometría, para detectar asma
+- Densitometría ósea anual desde la infancia
+- Capilaroscopia del lecho ungueal
+X: La sordera neurosensorial progresiva en frecuencias altas es típica del Muckle-Wells; detectada pronto, el tratamiento anti-IL-1 puede estabilizarla o mejorarla.
+q: Which test should be done at diagnosis and regularly in a person with Muckle-Wells syndrome?
+= Audiometry, to detect sensorineural hearing loss
+- Spirometry, to detect asthma
+- Yearly bone densitometry from childhood
+- Nailfold capillaroscopy
+x: Progressive high-frequency sensorineural hearing loss is typical of Muckle-Wells; if detected early, anti-IL-1 treatment can stabilise or improve it.
+
+@autoinmunidad|est|enfermedades/deficit-de-mevalonato-cinasa/|vacunas
+Q: Un lactante tiene desde los 6 meses brotes de fiebre de 4-5 días con ganglios dolorosos en el cuello, vómitos y diarrea; el primero apareció tras una vacuna. ¿Qué enfermedad autoinflamatoria es la más probable?
+= Déficit de mevalonato cinasa
+- Fiebre mediterránea familiar
+- Síndrome TRAPS
+- Enfermedad de Still del adulto
+X: El MKD (antiguo síndrome hiper-IgD) empieza en el primer año con brotes de 3-7 días, adenitis cervical, síntomas digestivos, aftas o erupción, a menudo desencadenados por vacunas.
+q: An infant has had fever flares lasting 4-5 days since 6 months of age, with painful neck glands, vomiting and diarrhoea; the first followed a vaccination. Which autoinflammatory disease is most likely?
+= Mevalonate kinase deficiency
+- Familial Mediterranean fever
+- TRAPS
+- Adult-onset Still's disease
+x: MKD (formerly hyper-IgD syndrome) starts in the first year with flares of 3-7 days, cervical lymphadenitis, gut symptoms, mouth ulcers or rash, often triggered by vaccines.
+
+@tratamiento|pro|enfermedades/enfermedad-de-still-del-adulto/|reducción de la PCR
+Q: En la estrategia de tratar por objetivos de EULAR/PReS 2024 para la enfermedad de Still, ¿qué se espera conseguir hacia el día 7 de tratamiento?
+= Desaparición de la fiebre y reducción de la PCR en más del 50 %
+- Remisión mantenida durante al menos 6 meses sin corticoides
+- Normalización completa de la ferritina glicosilada
+- Retirada total del fármaco biológico
+X: Los objetivos escalonados son: día 7, sin fiebre y PCR reducida más del 50 %; semana 4, PCR normal y mejoría articular; mes 3, enfermedad inactiva con corticoides a dosis baja.
+q: In the 2024 EULAR/PReS treat-to-target strategy for Still's disease, what should be achieved by around day 7 of treatment?
+= Resolution of fever and a CRP reduction of more than 50%
+- Sustained remission for at least 6 months without glucocorticoids
+- Complete normalisation of glycosylated ferritin
+- Full withdrawal of the biologic drug
+x: The stepwise targets are: day 7, no fever and CRP reduced by over 50%; week 4, normal CRP and joint improvement; month 3, inactive disease on low-dose glucocorticoids.
+
+@autoinmunidad|est|enfermedades/sindrome-vexas/|anemia macrocítica
+Q: Un hombre de 68 años tiene fiebre recurrente, una oreja roja e hinchada que respeta el lóbulo, placas cutáneas dolorosas, PCR muy alta y anemia con VCM de 108 fL, y recae cada vez que baja la prednisona. ¿Qué síndrome hay que sospechar?
+= Síndrome VEXAS
+- Enfermedad de Still del adulto
+- Fiebre mediterránea familiar
+- Síndrome TRAPS
+X: VEXAS combina inflamación de varios órganos (condritis, dermatosis neutrofílica, pulmón, trombosis) en varones mayores de 50 años con anemia macrocítica y dependencia de corticoides.
+q: A 68-year-old man has recurrent fever, a red swollen ear that spares the lobe, painful skin plaques, very high CRP and anaemia with an MCV of 108 fL, and relapses whenever his prednisolone is reduced. Which syndrome should be suspected?
+= VEXAS syndrome
+- Adult-onset Still's disease
+- Familial Mediterranean fever
+- TRAPS
+x: VEXAS combines multi-organ inflammation (chondritis, neutrophilic dermatosis, lung, thrombosis) in men over 50 with macrocytic anaemia and glucocorticoid dependence.
+
+@diagnostico|pro|enfermedades/policondritis-recidivante/|macrocitosis
+Q: Un hombre de 66 años con policondritis recidivante tiene anemia con macrocitosis y plaquetas bajas sin déficit de vitamina B12. ¿Qué estudio está indicado?
+= Estudio genético de UBA1 para descartar un síndrome VEXAS
+- Determinación de ANCA anti-PR3 de forma urgente
+- Biopsia de cartílago auricular para confirmar la policondritis
+- Estudio genético de MEFV para descartar fiebre mediterránea
+X: En varones mayores de 45-50 años con macrocitosis o citopenias se estudia UBA1; parte de las policondritis en este perfil hematológico corresponden a VEXAS, con peor pronóstico.
+q: A 66-year-old man with relapsing polychondritis has macrocytic anaemia and low platelets without vitamin B12 deficiency. Which test is indicated?
+= UBA1 genetic testing to rule out VEXAS syndrome
+- Urgent anti-PR3 ANCA testing
+- Ear cartilage biopsy to confirm polychondritis
+- MEFV genetic testing to rule out Mediterranean fever
+x: In men over 45-50 with macrocytosis or cytopenias, UBA1 is tested; some polychondritis cases with this haematological profile are VEXAS, with a worse prognosis.

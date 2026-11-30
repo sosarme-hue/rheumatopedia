@@ -1,0 +1,279 @@
+@tratamiento|pro|tratamientos/tratamiento-de-la-osteoporosis/|terapia hormonal
+Q: Según la guía británica NOGG 2024, ¿en qué mujeres con osteoporosis es la terapia hormonal de la menopausia una opción de primera línea?
+= Mujeres jóvenes posmenopáusicas con síntomas y bajo riesgo de efectos adversos
+- Mujeres mayores de 75 años con una fractura de cadera reciente y caídas
+- Mujeres con antecedente de trombosis venosa profunda o de embolia
+- Mujeres que acaban de suspender varios años de denosumab
+X: NOGG 2024 la considera de primera línea en mujeres jóvenes tras la menopausia con síntomas menopáusicos y bajo riesgo; es una opción sobre todo antes de los 60 años o en los 10 primeros años de menopausia, y aumenta el riesgo de trombosis.
+q: According to the UK NOGG 2024 guideline, in which women with osteoporosis is menopausal hormone therapy a first-line option?
+= Younger postmenopausal women with symptoms and a low risk of adverse effects
+- Women over 75 with a recent hip fracture and frequent falls
+- Women with a history of deep vein thrombosis or embolism
+- Women who have just stopped several years of denosumab
+x: NOGG 2024 regards it as first line in younger postmenopausal women with menopausal symptoms and a low risk; it is mainly an option before 60 or within 10 years of the menopause, and it increases the risk of thrombosis.
+
+@tratamiento|est|tratamientos/infiltraciones-y-artrocentesis/|artrocentesis
+Q: Un hombre de 68 años tiene fiebre y una rodilla caliente, roja e hinchada. ¿Qué debe hacerse antes de plantear una infiltración de corticoide?
+= Puncionar la rodilla y cultivar el líquido para descartar infección
+- Infiltrar corticoide y anestésico para aliviarle cuanto antes
+- Inyectar ácido hialurónico en la rodilla
+- Indicar dos semanas de reposo absoluto
+X: Ante la sospecha de infección se extrae líquido sinovial (artrocentesis) y se cultiva siempre; no se infiltra corticoide hasta descartar una artritis séptica.
+q: A 68-year-old man has a fever and a hot, red, swollen knee. What must be done before considering a steroid injection?
+= Aspirate the knee and culture the fluid to rule out infection
+- Inject steroid and local anaesthetic to relieve him quickly
+- Inject hyaluronic acid into the knee
+- Prescribe two weeks of strict bed rest
+x: When infection is suspected, synovial fluid is aspirated (arthrocentesis) and always cultured; no steroid is injected until septic arthritis has been excluded.
+
+@artrosis-dolor|est|tratamientos/dolor-sueno-y-apoyo-psicologico/|nociplastico
+Q: ¿Cómo se llama el dolor debido a una sensibilización del sistema nervioso sin lesión que lo explique, típico de la fibromialgia?
+= Nociplástico
+- Nociceptivo
+- Neuropático
+- Isquémico
+X: La IASP distingue dolor nociceptivo (lesión o inflamación de tejidos), neuropático (lesión de un nervio) y nociplástico (sensibilización sin lesión), como en la fibromialgia.
+q: What is the name for pain caused by sensitisation of the nervous system without an injury to explain it, typical of fibromyalgia?
+= Nociplastic
+- Nociceptive
+- Neuropathic
+- Ischaemic
+x: The IASP distinguishes nociceptive pain (tissue injury or inflammation), neuropathic pain (nerve injury) and nociplastic pain (sensitisation without injury), as in fibromyalgia.
+
+@tratamiento|pro|tratamientos/cirugia-y-rehabilitacion/|AAHKS
+Q: Una mujer con artritis reumatoide tratada con metotrexato y adalimumab va a recibir una prótesis de rodilla. Según la guía ACR/AAHKS 2022, ¿qué se recomienda?
+= Seguir con el metotrexato y operar al final del intervalo del adalimumab
+- Suspender ambos fármacos tres meses antes
+- Mantener ambos sin cambios y operar en cualquier momento
+- Suspender el metotrexato una semana antes y seguir con el adalimumab
+X: Los FAME convencionales como el metotrexato se continúan; con los biológicos se omite la dosis previa y la cirugía se programa cuando tocaría la siguiente dosis.
+q: A woman with rheumatoid arthritis on methotrexate and adalimumab is due to have a knee replacement. What does the ACR/AAHKS 2022 guideline recommend?
+= Continue methotrexate and operate at the end of the adalimumab dosing interval
+- Stop both drugs three months beforehand
+- Keep both unchanged and operate at any time
+- Stop methotrexate a week beforehand and continue adalimumab
+x: Conventional DMARDs such as methotrexate are continued; with biologics the dose before surgery is withheld and the operation is scheduled when the next dose would be due.
+
+@tratamiento|est|farmacos/metotrexato/|una vez por semana
+Q: ¿Con qué frecuencia se toma el metotrexato para la artritis reumatoide?
+= Una vez por semana, siempre el mismo día
+- Una vez al día, por la mañana
+- Dos veces al día con las comidas
+- Un día sí y otro no
+X: En reumatología se toma un único día a la semana; tomarlo a diario por error ha causado casos graves y mortales, por lo que la EMA y la AEMPS reforzaron los avisos en 2019.
+q: How often is methotrexate taken for rheumatoid arthritis?
+= Once a week, always on the same day
+- Once a day, in the morning
+- Twice a day with meals
+- Every other day
+x: In rheumatology it is taken on a single day each week; taking it daily by mistake has caused serious and fatal cases, so the EMA and the Spanish agency strengthened warnings in 2019.
+
+@tratamiento|est|farmacos/hidroxicloroquina/|retinopatia
+Q: ¿Cuál es el control más importante durante el tratamiento con hidroxicloroquina?
+= La revisión de la retina con OCT y autofluorescencia
+- Un hemograma cada mes
+- Una densitometría cada año
+- Una espirometría con difusión cada seis meses
+X: El efecto adverso clave es la retinopatía, silenciosa al principio e irreversible si avanza; se vigila con una exploración basal y revisiones anuales con OCT y autofluorescencia.
+q: What is the most important monitoring during hydroxychloroquine treatment?
+= Retinal screening with OCT and autofluorescence
+- A full blood count every month
+- A bone density scan every year
+- Spirometry with gas transfer every six months
+x: The key adverse effect is retinopathy, silent at first and irreversible if it progresses; it is monitored with a baseline examination and annual OCT and autofluorescence.
+
+@tratamiento|pro|farmacos/leflunomida/|dihidroorotato
+Q: ¿Qué enzima bloquea la teriflunomida, el metabolito activo de la leflunomida?
+= La dihidroorotato deshidrogenasa
+- La dihidrofolato reductasa
+- La xantina oxidasa
+- La inosina monofosfato deshidrogenasa
+X: Al bloquear la dihidroorotato deshidrogenasa impide fabricar pirimidinas y frena a los linfocitos activados, que dependen de esa vía.
+q: Which enzyme is blocked by teriflunomide, the active metabolite of leflunomide?
+= Dihydroorotate dehydrogenase
+- Dihydrofolate reductase
+- Xanthine oxidase
+- Inosine monophosphate dehydrogenase
+x: By blocking dihydroorotate dehydrogenase it prevents pyrimidine synthesis and slows activated lymphocytes, which depend on that pathway.
+
+@tratamiento|est|farmacos/sulfasalazina/|orina
+Q: Un paciente que empieza sulfasalazina nota la orina de color amarillo anaranjado. ¿Qué significa?
+= Es el color del fármaco y no tiene importancia
+- Indica daño renal y obliga a suspenderla
+- Es un signo de hepatitis por el fármaco
+- Revela una deshidratación grave
+X: La orina, el sudor o las lágrimas pueden teñirse de amarillo anaranjado; es inofensivo, aunque puede manchar las lentillas blandas.
+q: A patient starting sulfasalazine notices orange-yellow urine. What does it mean?
+= It is the colour of the drug and is harmless
+- It indicates kidney damage and the drug must be stopped
+- It is a sign of drug-induced hepatitis
+- It reveals severe dehydration
+x: Urine, sweat or tears may turn orange-yellow; this is harmless, although it can stain soft contact lenses.
+
+@tratamiento|est|farmacos/farmacos-anti-tnf/|tuberculosis latente
+Q: ¿Qué cribado es imprescindible antes de empezar un anti-TNF?
+= Tuberculosis latente y hepatitis B y C
+- Una colonoscopia
+- Una densitometría ósea de columna y cadera
+- Una ergometría
+X: El TNF es esencial para contener la tuberculosis en los granulomas; antes de empezar se buscan tuberculosis latente (IGRA o tuberculina y radiografía) y hepatitis B y C.
+q: Which screening is essential before starting an anti-TNF drug?
+= Latent tuberculosis and hepatitis B and C
+- A colonoscopy
+- A bone density scan of the spine and hip
+- An exercise stress test
+x: TNF is essential for containing tuberculosis in granulomas; before starting, latent tuberculosis (IGRA or tuberculin test and chest X-ray) and hepatitis B and C are screened for.
+
+@tratamiento|pro|farmacos/anti-il-6-tocilizumab-y-sarilumab/|GiACTA
+Q: ¿Qué demostró el ensayo GiACTA con tocilizumab en la arteritis de células gigantes?
+= Más remisión mantenida al año con menos corticoide acumulado
+- La curación definitiva tras seis meses de tratamiento
+- Ningún beneficio frente al placebo
+- Que puede sustituir al corticoide desde el primer día
+X: Con tocilizumab semanal y 26 semanas de corticoide, el 56 % logró remisión mantenida al año frente al 14-18 % con placebo, y la dosis acumulada de corticoide se redujo a la mitad.
+q: What did the GiACTA trial of tocilizumab in giant cell arteritis show?
+= More sustained remission at one year with less cumulative steroid
+- Definitive cure after six months of treatment
+- No benefit over placebo
+- That it can replace steroids from day one
+x: With weekly tocilizumab and a 26-week steroid taper, 56 % achieved sustained remission at one year versus 14-18 % on placebo, and the cumulative steroid dose was halved.
+
+@tratamiento|est|farmacos/anti-il-17-y-anti-il-23/|anti-IL-23
+Q: Un paciente con espondiloartritis axial activa pese a los AINE va a empezar un biológico. ¿Qué familia no ha demostrado eficacia en la columna?
+= Los anti-IL-23, como guselkumab o risankizumab
+- Los anti-IL-17A, como secukinumab o ixekizumab
+- Los anti-TNF, como adalimumab o etanercept
+- El bimekizumab, que bloquea IL-17A e IL-17F
+X: En la columna parte de la IL-17 se produce sin depender de la IL-23; por eso los anti-IL-23 y el ustekinumab fracasaron en la espondiloartritis axial y los anti-IL-17 funcionan.
+q: A patient with active axial spondyloarthritis despite NSAIDs is about to start a biologic. Which class has not shown efficacy in the spine?
+= Anti-IL-23 drugs, such as guselkumab or risankizumab
+- Anti-IL-17A drugs, such as secukinumab or ixekizumab
+- Anti-TNF drugs, such as adalimumab or etanercept
+- Bimekizumab, which blocks IL-17A and IL-17F
+x: In the spine some IL-17 is produced independently of IL-23; that is why anti-IL-23 drugs and ustekinumab failed in axial spondyloarthritis while anti-IL-17 drugs work.
+
+@tratamiento|est|farmacos/rituximab-y-abatacept/|hepatitis B
+Q: Antes de administrar rituximab, ¿qué serología es especialmente importante por el riesgo de una reactivación grave?
+= La de hepatitis B (HBsAg y anti-HBc)
+- La de toxoplasma
+- La de citomegalovirus
+- La de virus de Epstein-Barr
+X: Rituximab puede reactivar la hepatitis B incluso en personas con anti-HBc positivo, con casos fulminantes; si el HBsAg es positivo, la profilaxis antiviral es obligatoria.
+q: Before giving rituximab, which serology is particularly important because of the risk of severe reactivation?
+= Hepatitis B (HBsAg and anti-HBc)
+- Toxoplasma
+- Cytomegalovirus
+- Epstein-Barr virus
+x: Rituximab can reactivate hepatitis B even in people who are anti-HBc positive, with fulminant cases; if HBsAg is positive, antiviral prophylaxis is mandatory.
+
+@tratamiento|est|farmacos/belimumab-y-anifrolumab/|interferon de tipo I
+Q: ¿Qué bloquea el anifrolumab?
+= El receptor del interferón de tipo I
+- La proteína BAFF
+- La molécula CD20
+- El receptor de la interleucina 6
+X: Anifrolumab bloquea la subunidad 1 del receptor del interferón de tipo I (IFNAR1) y apaga la «firma de interferón» del lupus; el belimumab, en cambio, neutraliza BAFF.
+q: What does anifrolumab block?
+= The type I interferon receptor
+- The BAFF protein
+- The CD20 molecule
+- The interleukin 6 receptor
+x: Anifrolumab blocks subunit 1 of the type I interferon receptor (IFNAR1), switching off the "interferon signature" of lupus; belimumab, by contrast, neutralises BAFF.
+
+@tratamiento|est|farmacos/anti-il-1-anakinra-y-canakinumab/|fiebre mediterranea familiar
+Q: Un paciente con fiebre mediterránea familiar resistente a la colchicina empieza canakinumab. ¿Qué se hace con la colchicina?
+= Se mantiene, porque protege frente a la amiloidosis
+- Se suspende para evitar interacciones
+- Se sustituye por corticoides
+- Se toma solo durante las crisis
+X: En la fiebre mediterránea familiar resistente se añade un anti-IL-1 sin retirar la colchicina, que sigue protegiendo frente a la amiloidosis AA.
+q: A patient with colchicine-resistant familial Mediterranean fever starts canakinumab. What happens to the colchicine?
+= It is continued, because it protects against amyloidosis
+- It is stopped to avoid interactions
+- It is replaced with steroids
+- It is taken only during attacks
+x: In resistant familial Mediterranean fever an anti-IL-1 drug is added without stopping colchicine, which continues to protect against AA amyloidosis.
+
+@tratamiento|est|farmacos/micofenolato-azatioprina-y-ciclofosfamida/|micofenolato
+Q: ¿Qué inmunosupresor es el de elección en la enfermedad pulmonar intersticial de la esclerosis sistémica?
+= Micofenolato
+- Azatioprina
+- Hidroxicloroquina
+- Sulfasalazina
+X: El micofenolato es el pilar de la enfermedad pulmonar intersticial de la esclerosis sistémica y de la nefritis lúpica; la ciclofosfamida queda como alternativa en formas graves.
+q: Which immunosuppressant is the drug of choice for interstitial lung disease in systemic sclerosis?
+= Mycophenolate
+- Azathioprine
+- Hydroxychloroquine
+- Sulfasalazine
+x: Mycophenolate is the mainstay for interstitial lung disease in systemic sclerosis and for lupus nephritis; cyclophosphamide remains an alternative in severe disease.
+
+@tratamiento|pro|farmacos/colchicina/|LoDoCo2
+Q: En la enfermedad coronaria crónica, ¿qué dosis de colchicina redujo los eventos cardiovasculares en el ensayo LoDoCo2?
+= 0,5 mg al día
+- 1 mg cada hora hasta la diarrea
+- 2 mg al día
+- 0,5 mg una vez por semana
+X: COLCOT y LoDoCo2 mostraron que 0,5 mg diarios reducían los eventos cardiovasculares en torno a un 23-31 %; su uso con este fin lo decide el cardiólogo.
+q: In chronic coronary disease, what dose of colchicine reduced cardiovascular events in the LoDoCo2 trial?
+= 0.5 mg a day
+- 1 mg every hour until diarrhoea
+- 2 mg a day
+- 0.5 mg once a week
+x: COLCOT and LoDoCo2 showed that 0.5 mg daily reduced cardiovascular events by about 23-31 %; using it for this purpose is the cardiologist's decision.
+
+@hueso-cristales|est|farmacos/alopurinol-y-febuxostat/|6 mg/dl
+Q: En una persona con gota sin tofos tratada con alopurinol, ¿cuál es el objetivo de urato en sangre?
+= Por debajo de 6 mg/dl
+- Por debajo de 8 mg/dl
+- Por debajo de 7 mg/dl, el límite normal del laboratorio
+- Por debajo de 2 mg/dl
+X: El objetivo es < 6 mg/dl (< 5 mg/dl si hay tofos o gota grave); el «normal hasta 7 mg/dl» del laboratorio no es el objetivo terapéutico, y no conviene mantenerlo por debajo de 3 mg/dl durante años.
+q: In a person with gout without tophi treated with allopurinol, what is the target blood urate?
+= Below 6 mg/dl
+- Below 8 mg/dl
+- Below 7 mg/dl, the laboratory's normal limit
+- Below 2 mg/dl
+x: The target is < 6 mg/dl (< 5 mg/dl with tophi or severe gout); the laboratory's "normal up to 7 mg/dl" is not the treatment target, and levels should not be kept below 3 mg/dl for years.
+
+@tratamiento|est|farmacos/bisfosfonatos/|en ayunas
+Q: ¿Cómo debe tomarse el alendronato semanal?
+= En ayunas, con agua del grifo y sin tumbarse después
+- Con el desayuno y un vaso de leche
+- Por la noche, justo antes de acostarse
+- Con un zumo de naranja natural para absorberlo mejor
+X: Se absorbe muy mal y puede irritar el esófago: en ayunas, con agua del grifo, de pie o sentado al menos 30 minutos y sin comer ni tomar otros fármacos en ese tiempo.
+q: How should weekly alendronate be taken?
+= Fasting, with tap water, staying upright afterwards
+- With breakfast and a glass of milk
+- At night, just before going to bed
+- With orange juice to improve absorption
+x: It is poorly absorbed and can irritate the oesophagus: take it fasting with tap water, stay upright for at least 30 minutes and avoid food or other medicines during that time.
+
+@tratamiento|est|farmacos/denosumab/|fracturas vertebrales multiples
+Q: ¿Qué riesgo tiene suspender el denosumab sin pasar a otro fármaco?
+= Fracturas vertebrales múltiples por rebote
+- Una hipercalcemia grave inmediata
+- Ninguno, porque su efecto dura años
+- Una osteonecrosis de mandíbula en todos los casos
+X: Al desaparecer el fármaco los osteoclastos se reactivan de golpe; la densidad ganada se pierde en 1-2 años y algunas personas sufren varias fracturas vertebrales espontáneas.
+q: What is the risk of stopping denosumab without switching to another drug?
+= Rebound multiple vertebral fractures
+- Immediate severe hypercalcaemia
+- None, because its effect lasts for years
+- Certain osteonecrosis of the jaw
+x: When the drug wears off, osteoclasts reactivate abruptly; the density gained is lost within 1-2 years and some people have several spontaneous vertebral fractures.
+
+@tratamiento|est|farmacos/teriparatida-abaloparatida-y-romosozumab/|romosozumab
+Q: ¿Qué antecedente contraindica el romosozumab?
+= Un infarto de miocardio o un ictus
+- Una fractura vertebral reciente
+- Una osteoporosis por glucocorticoides
+- Un T-score inferior a −3
+X: En el ensayo ARCH hubo más eventos cardiovasculares graves con romosozumab el primer año; está contraindicado si ya ha habido infarto o ictus.
+q: Which past history contraindicates romosozumab?
+= A heart attack or a stroke
+- A recent vertebral fracture
+- Glucocorticoid-induced osteoporosis
+- A T-score below −3
+x: In the ARCH trial there were more serious cardiovascular events with romosozumab in the first year; it is contraindicated after a heart attack or stroke.

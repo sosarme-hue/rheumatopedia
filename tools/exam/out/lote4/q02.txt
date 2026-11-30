@@ -1,0 +1,279 @@
+@diagnostico|pro|enfermedades/arteritis-de-takayasu/|60 años o menos
+Q: ¿Qué condiciones de entrada exigen los criterios de clasificación ACR/EULAR 2022 de la arteritis de Takayasu?
+= Edad de 60 años o menos al diagnóstico y vasculitis demostrada por imagen
+- Edad de 50 años o más y biopsia de arteria temporal positiva
+- Edad inferior a 40 años y ANCA anti-PR3 positivos
+- Sexo femenino y velocidad de sedimentación mayor de 50 mm/h
+X: Se aplican a personas de 60 años o menos al diagnóstico con evidencia de vasculitis en imagen, descartadas otras causas; se clasifica como Takayasu con 5 puntos o más.
+q: Which entry conditions do the 2022 ACR/EULAR classification criteria for Takayasu arteritis require?
+= Age 60 years or under at diagnosis and vasculitis shown on imaging
+- Age 50 years or over and a positive temporal artery biopsy
+- Age under 40 years and positive anti-PR3 ANCA
+- Female sex and an erythrocyte sedimentation rate above 50 mm/h
+x: They apply to people aged 60 or under at diagnosis with evidence of vasculitis on imaging, once other causes are excluded; Takayasu is classified with 5 points or more.
+
+@tratamiento|pro|enfermedades/granulomatosis-con-poliangeitis/|MAINRITSAN
+Q: Tras alcanzar la remisión de una granulomatosis con poliangeítis, ¿qué mantenimiento recomienda EULAR de forma preferente?
+= Rituximab 500 mg cada 6 meses durante 24-48 meses
+- Prednisona 30 mg/día de forma indefinida, sin otro fármaco
+- Ciclofosfamida oral diaria durante cinco años
+- Ningún tratamiento, solo revisiones cada año
+X: EULAR recomienda rituximab de mantenimiento (pauta del ensayo MAINRITSAN) durante 24 a 48 meses; azatioprina o metotrexato son alternativas.
+q: After remission of granulomatosis with polyangiitis, which maintenance treatment does EULAR prefer?
+= Rituximab 500 mg every 6 months for 24-48 months
+- Prednisolone 30 mg/day indefinitely, with no other drug
+- Daily oral cyclophosphamide for five years
+- No treatment, just yearly reviews
+x: EULAR recommends maintenance rituximab (the MAINRITSAN regimen) for 24 to 48 months; azathioprine or methotrexate are alternatives.
+
+@vasculitis|est|enfermedades/poliangeitis-microscopica/|granulomas
+Q: ¿Qué rasgo distingue la poliangeítis microscópica de la granulomatosis con poliangeítis?
+= No forma granulomas y rara vez afecta a la nariz
+- Afecta solo a arterias de gran calibre como la aorta
+- Cursa siempre con asma y eosinofilia en sangre
+- Solo aparece en la infancia tras una infección
+X: La poliangeítis microscópica es una vasculitis necrosante de vaso pequeño sin inflamación granulomatosa; afecta sobre todo al riñón y al pulmón, no a la nariz.
+q: Which feature distinguishes microscopic polyangiitis from granulomatosis with polyangiitis?
+= It does not form granulomas and rarely involves the nose
+- It only affects large arteries such as the aorta
+- It always presents with asthma and blood eosinophilia
+- It only appears in childhood after an infection
+x: Microscopic polyangiitis is a necrotising small-vessel vasculitis without granulomatous inflammation; it mainly affects the kidney and lung, not the nose.
+
+@diagnostico|est|enfermedades/granulomatosis-eosinofilica-con-poliangeitis/|principal causa de muerte
+Q: ¿Por qué toda persona con sospecha de GEPA debe tener un estudio cardiaco aunque se encuentre bien?
+= Porque la afectación cardiaca es la principal causa de muerte
+- Porque los corticoides siempre producen arritmias graves
+- Porque el asma solo se confirma con un ecocardiograma
+- Porque los ANCA se miden en el líquido pericárdico
+X: La miocarditis eosinofílica puede no dar síntomas al principio; se estudia con troponina, NT-proBNP, ECG, ecocardiograma y RM cardiaca.
+q: Why should everyone with suspected EGPA have a cardiac assessment even if they feel well?
+= Because heart involvement is the leading cause of death
+- Because glucocorticoids always cause serious arrhythmias
+- Because asthma can only be confirmed by echocardiography
+- Because ANCA are measured in pericardial fluid
+x: Eosinophilic myocarditis may cause no early symptoms; it is assessed with troponin, NT-proBNP, ECG, echocardiography and cardiac MRI.
+
+@tratamiento|pro|enfermedades/poliarteritis-nudosa/|DADA2
+Q: Un joven de 19 años con vasculopatía de tipo poliarteritis nudosa, livedo racemosa e ictus lacunares de repetición tiene déficit de ADA2. ¿Qué tratamiento recomienda el ACR?
+= Un anti-TNF, como etanercept o adalimumab
+- Corticoides orales en monoterapia prolongada
+- Ciclofosfamida intravenosa mensual durante dos años
+- Antivirales como entecavir o tenofovir
+X: El déficit de adenosina desaminasa 2 (DADA2) responde de forma espectacular a los anti-TNF, que previenen los ictus; los corticoides solos no bastan.
+q: A 19-year-old with a polyarteritis nodosa-like vasculopathy, livedo racemosa and recurrent lacunar strokes has ADA2 deficiency. Which treatment does the ACR recommend?
+= An anti-TNF agent, such as etanercept or adalimumab
+- Long-term oral glucocorticoid monotherapy
+- Monthly intravenous cyclophosphamide for two years
+- Antivirals such as entecavir or tenofovir
+x: Adenosine deaminase 2 deficiency (DADA2) responds dramatically to anti-TNF drugs, which prevent strokes; glucocorticoids alone are not enough.
+
+@tratamiento|pro|enfermedades/vasculitis-por-iga/|renina-angiotensina
+Q: Un niño con vasculitis por IgA mantiene proteinuria durante varias semanas con función renal normal. ¿Cuál es el primer escalón de tratamiento según KDIGO 2025?
+= Un IECA o un ARA II (bloqueo renina-angiotensina)
+- Pulsos de metilprednisolona con ciclofosfamida
+- Recambio plasmático urgente
+- Antiinflamatorios no esteroideos a dosis plenas
+X: La proteinuria persistente se trata con IECA o ARA II para reducirla y proteger el riñón, controlando la tensión; los inmunosupresores se reservan para la nefritis moderada o grave.
+q: A child with IgA vasculitis has persistent proteinuria for several weeks with normal kidney function. What is the first treatment step according to KDIGO 2025?
+= An ACE inhibitor or ARB (renin-angiotensin blockade)
+- Methylprednisolone pulses with cyclophosphamide
+- Urgent plasma exchange
+- Full-dose non-steroidal anti-inflammatory drugs
+x: Persistent proteinuria is treated with an ACE inhibitor or ARB to reduce it and protect the kidney, with blood pressure control; immunosuppressants are reserved for moderate or severe nephritis.
+
+@vasculitis|est|enfermedades/vasculitis-crioglobulinemica/|hepatitis C
+Q: Históricamente, ¿qué infección explicaba la gran mayoría de las crioglobulinemias mixtas en Europa?
+= La hepatitis C
+- La tuberculosis
+- La enfermedad de Lyme
+- La mononucleosis infecciosa
+X: El virus de la hepatitis C estimula de forma crónica un clon de linfocitos B; desde los antivirales de acción directa han ganado peso las formas autoinmunes, linfomas y esenciales.
+q: Historically, which infection accounted for the great majority of mixed cryoglobulinaemias in Europe?
+= Hepatitis C
+- Tuberculosis
+- Lyme disease
+- Infectious mononucleosis
+x: Hepatitis C virus chronically stimulates a B-cell clone; since direct-acting antivirals, autoimmune, lymphoma-related and essential forms have become relatively more common.
+
+@diagnostico|est|enfermedades/enfermedad-de-behcet/|fondo de ojo
+Q: ¿Qué exploración debe hacerse a todas las personas al diagnóstico de enfermedad de Behçet, aunque no tengan síntomas?
+= Exploración oftalmológica con fondo de ojo
+- Ileocolonoscopia con biopsias
+- Resonancia magnética cerebral con contraste
+- Angio-TC de tórax
+X: La uveítis posterior puede no doler y dañar la retina; por eso la exploración oftalmológica es obligatoria en todos al diagnóstico y se repite periódicamente.
+q: Which examination should everyone have at the diagnosis of Behçet's disease, even without symptoms?
+= Eye examination including fundoscopy
+- Ileocolonoscopy with biopsies
+- Contrast-enhanced brain MRI
+- CT angiography of the chest
+x: Posterior uveitis may be painless and damage the retina, so an eye examination is mandatory for everyone at diagnosis and is repeated periodically.
+
+@diagnostico|est|enfermedades/gota/|birrefringencia negativa
+Q: Un hombre de 55 años tiene el dedo gordo del pie rojo, caliente y muy doloroso desde la madrugada. ¿Qué hallazgo en el líquido articular confirma la gota?
+= Cristales en aguja con birrefringencia negativa
+- Cristales romboidales con birrefringencia positiva débil
+- Cocos grampositivos en racimos
+- Abundantes eosinófilos sin cristales
+X: Ver cristales de urato monosódico en aguja con birrefringencia negativa con luz polarizada es la prueba de referencia; los romboidales de birrefringencia positiva débil son de pirofosfato cálcico.
+q: A 55-year-old man has had a red, hot and very painful big toe since the early morning. Which joint fluid finding confirms gout?
+= Needle-shaped crystals with negative birefringence
+- Rhomboid crystals with weak positive birefringence
+- Gram-positive cocci in clusters
+- Abundant eosinophils without crystals
+x: Seeing needle-shaped monosodium urate crystals with negative birefringence under polarised light is the reference test; rhomboid weakly positive crystals are calcium pyrophosphate.
+
+@tratamiento|est|enfermedades/deposito-de-pirofosfato-calcico/|no sirven
+Q: ¿Qué papel tienen los fármacos que bajan el ácido úrico, como el alopurinol, en el depósito de pirofosfato cálcico?
+= Ninguno, porque estos cristales no dependen del ácido úrico
+- Disuelven los cristales de pirofosfato en pocos meses
+- Previenen todos los ataques si se toman a diario
+- Son el tratamiento de elección del ataque agudo
+X: Los fármacos que bajan el urato no sirven en la CPPD; no existe ningún fármaco capaz de disolver los cristales de pirofosfato y se trata la inflamación.
+q: What role do urate-lowering drugs such as allopurinol have in calcium pyrophosphate deposition?
+= None, because these crystals do not depend on uric acid
+- They dissolve pyrophosphate crystals within a few months
+- They prevent all attacks if taken daily
+- They are the treatment of choice for an acute attack
+x: Urate-lowering drugs are of no use in CPPD; no drug can dissolve pyrophosphate crystals, so the inflammation is treated.
+
+@hueso-cristales|est|enfermedades/deposito-de-pirofosfato-calcico/|pseudogota
+Q: Una mujer de 82 años, ingresada tras una fractura de cadera, presenta de forma brusca una rodilla hinchada, roja y muy dolorosa. La radiografía muestra calcio en los meniscos. ¿Qué diagnóstico es el más probable, una vez descartada la infección?
+= Artritis aguda por cristales de pirofosfato cálcico
+- Crisis de gota por urato monosódico
+- Artrosis de rodilla agudizada por la inmovilización
+- Bursitis prerrotuliana por roce
+X: La artritis aguda por CPP (la antigua «pseudogota») afecta sobre todo a rodilla o muñeca de personas mayores y suele desencadenarse por una cirugía, un ingreso o una enfermedad aguda.
+q: An 82-year-old woman, admitted after a hip fracture, suddenly develops a swollen, red and very painful knee. The X-ray shows calcium in the menisci. What is the most likely diagnosis once infection has been excluded?
+= Acute calcium pyrophosphate crystal arthritis
+- A gout flare due to monosodium urate
+- Knee osteoarthritis flaring because of immobilisation
+- Prepatellar bursitis due to friction
+x: Acute CPP crystal arthritis (formerly "pseudogout") mainly affects the knee or wrist in older people and is often triggered by surgery, a hospital admission or an acute illness.
+
+@hueso-cristales|est|enfermedades/deposito-de-fosfato-calcico-basico/|supraespinoso
+Q: ¿Cuál es la forma más frecuente de enfermedad por depósito de fosfato cálcico básico (hidroxiapatita)?
+= La tendinitis calcificante del manguito rotador del hombro
+- La artritis aguda de la rodilla en mayores de 80 años
+- La calcinosis de la piel en la esclerosis sistémica
+- El síndrome de la apófisis odontoides coronada
+X: La tendinitis calcificante, sobre todo del supraespinoso, es la forma más frecuente; afecta más a mujeres de 30 a 60 años.
+q: What is the most common form of basic calcium phosphate (hydroxyapatite) deposition disease?
+= Calcific tendinitis of the shoulder rotator cuff
+- Acute knee arthritis in people over 80
+- Skin calcinosis in systemic sclerosis
+- Crowned dens syndrome
+x: Calcific tendinitis, especially of the supraspinatus, is the most common form; it mainly affects women aged 30 to 60.
+
+@tratamiento|est|enfermedades/artropatia-por-hemocromatosis/|rara vez mejora
+Q: Una mujer con hemocromatosis empieza sangrías periódicas. ¿Qué cabe esperar de su dolor articular ya establecido?
+= Que rara vez mejore, aunque protejan otros órganos
+- Que desaparezca por completo tras la primera sangría
+- Que solo mejore si se sigue una dieta sin carne roja
+- Que empeore porque las sangrías dañan el cartílago
+X: Las sangrías protegen el hígado, el corazón y el páncreas, pero la artropatía establecida rara vez mejora e incluso puede avanzar; el dolor se trata con ejercicio, fisioterapia, analgésicos o prótesis.
+q: A woman with haemochromatosis starts regular venesection. What can be expected for her established joint pain?
+= It rarely improves, although other organs are protected
+- It disappears completely after the first venesection
+- It only improves if she follows a diet without red meat
+- It worsens because venesection damages the cartilage
+x: Venesection protects the liver, heart and pancreas, but established arthropathy rarely improves and may even progress; pain is treated with exercise, physiotherapy, analgesics or joint replacement.
+
+@diagnostico|est|enfermedades/fiebre-mediterranea-familiar/|amiloide A sérico
+Q: En el seguimiento de la fiebre mediterránea familiar, ¿qué análisis entre ataques es el marcador más sensible de inflamación subclínica y riesgo de amiloidosis?
+= Amiloide A sérico (SAA)
+- Anticuerpos antinucleares
+- Ácido úrico en sangre
+- Factor reumatoide
+X: El SAA y la PCR deberían normalizarse entre ataques; si siguen altos, el control es insuficiente. Se acompaña de análisis de orina para detectar proteinuria.
+q: In familial Mediterranean fever follow-up, which test between attacks is the most sensitive marker of subclinical inflammation and amyloidosis risk?
+= Serum amyloid A (SAA)
+- Antinuclear antibodies
+- Blood uric acid
+- Rheumatoid factor
+x: SAA and CRP should normalise between attacks; if they remain high, control is inadequate. Urine testing for proteinuria is also done.
+
+@autoinmunidad|est|enfermedades/sindrome-traps/|autosómica dominante
+Q: Una mujer con TRAPS por una variante patogénica de TNFRSF1A pregunta qué probabilidad tiene cada uno de sus hijos de heredarla. ¿Qué se le responde?
+= Un 50 %, porque la herencia es autosómica dominante
+- Un 25 %, porque la herencia es autosómica recesiva
+- Ninguna, porque solo se transmite de padre a hijo varón
+- Un 100 %, porque todos los hijos la heredan
+X: En el TRAPS basta una copia alterada del gen; cada hijo tiene un 50 % de probabilidad de heredarla, aunque la gravedad varía mucho incluso dentro de una familia.
+q: A woman with TRAPS due to a pathogenic TNFRSF1A variant asks what chance each of her children has of inheriting it. What is she told?
+= 50%, because inheritance is autosomal dominant
+- 25%, because inheritance is autosomal recessive
+- None, because it is only passed from father to son
+- 100%, because all children inherit it
+x: In TRAPS one altered copy of the gene is enough; each child has a 50% chance of inheriting it, although severity varies widely even within a family.
+
+@diagnostico|pro|enfermedades/sindromes-caps/|mosaicismo
+Q: Un lactante con meningitis aséptica crónica, edema de papila y sobrecrecimiento de las rodillas tiene un estudio genético convencional de NLRP3 negativo. ¿Qué explicación debe considerarse?
+= Un mosaicismo somático, que requiere secuenciación profunda
+- Que la genética negativa descarta por completo un CAPS
+- Que se trata de una infección congénita confirmada
+- Que la variante solo puede estudiarse en los padres
+X: En el NOMID/CINCA, entre un tercio y la mitad de los casos con genética convencional negativa tienen la variante solo en parte de las células de la sangre.
+q: An infant with chronic aseptic meningitis, papilloedema and knee overgrowth has a negative conventional NLRP3 genetic test. Which explanation should be considered?
+= Somatic mosaicism, which requires deep sequencing
+- That a negative test completely excludes CAPS
+- That it is a confirmed congenital infection
+- That the variant can only be tested in the parents
+x: In NOMID/CINCA, between a third and a half of cases with negative conventional genetics carry the variant in only some of their blood cells.
+
+@diagnostico|pro|enfermedades/deficit-de-mevalonato-cinasa/|ácido mevalónico en orina
+Q: En la sospecha de síndrome hiper-IgD, ¿cuándo es más útil medir el ácido mevalónico en orina como apoyo diagnóstico?
+= Durante un brote, porque entre brotes puede ser normal
+- Entre brotes, porque durante la fiebre se negativiza
+- Solo tras seis meses de tratamiento con canakinumab
+- En cualquier momento, porque siempre está muy elevado
+X: En el HIDS el ácido mevalónico urinario se eleva sobre todo durante los brotes; en la aciduria mevalónica está muy elevado de forma continua. Un valor normal entre brotes no descarta el MKD.
+q: When hyper-IgD syndrome is suspected, when is measuring urinary mevalonic acid most useful to support the diagnosis?
+= During a flare, as it may be normal between flares
+- Between flares, as it becomes negative during fever
+- Only after six months of canakinumab treatment
+- At any time, as it is always very high
+x: In HIDS, urinary mevalonic acid rises mainly during flares; in mevalonic aciduria it is very high all the time. A normal value between flares does not exclude MKD.
+
+@autoinmunidad|est|enfermedades/enfermedad-de-still-del-adulto/|asalmonado
+Q: Una mujer de 24 años tiene desde hace dos semanas fiebre de 39,5 °C en picos al atardecer, una erupción rosada que aparece con la fiebre, dolor de garganta y artritis de muñecas. Tiene leucocitos de 18.000/µL con 88 % de neutrófilos y ferritina de 6.000 ng/mL. ¿Qué diagnóstico hay que sospechar, tras descartar otras causas?
+= Enfermedad de Still del adulto
+- Lupus eritematoso sistémico
+- Artritis reumatoide seropositiva
+- Fiebre reumática aguda
+X: Fiebre en picos, erupción de color rosa asalmonado que va con la fiebre, odinofagia, artritis, neutrofilia y ferritina muy alta son típicos de la enfermedad de Still; es un diagnóstico de exclusión.
+q: A 24-year-old woman has had spiking evening fevers of 39.5 °C for two weeks, a pink rash that appears with the fever, a sore throat and wrist arthritis. Her white cell count is 18,000/µL with 88% neutrophils and ferritin is 6,000 ng/mL. Which diagnosis should be suspected once other causes are excluded?
+= Adult-onset Still's disease
+- Systemic lupus erythematosus
+- Seropositive rheumatoid arthritis
+- Acute rheumatic fever
+x: Spiking fever, a salmon-pink rash that comes with the fever, sore throat, arthritis, neutrophilia and very high ferritin are typical of Still's disease; it is a diagnosis of exclusion.
+
+@vivir|est|enfermedades/sindrome-vexas/|no se hereda
+Q: Un hombre diagnosticado de síndrome VEXAS pregunta si sus hijos deben hacerse un estudio genético. ¿Qué se le responde?
+= No lo necesitan, porque la mutación es adquirida y no se hereda
+- Sí, porque se hereda de forma autosómica dominante
+- Solo las hijas, porque el gen está en el cromosoma X
+- Sí, porque la mutación está en todas sus células
+X: La mutación de UBA1 es somática: surge a lo largo de la vida en células madre de la sangre, por lo que no se transmite a los hijos.
+q: A man diagnosed with VEXAS syndrome asks whether his children should have genetic testing. What is he told?
+= They do not need it, as the mutation is acquired and not inherited
+- Yes, because it is inherited in an autosomal dominant pattern
+- Only his daughters, because the gene is on the X chromosome
+- Yes, because the mutation is present in all his cells
+x: The UBA1 mutation is somatic: it arises during life in blood stem cells, so it is not passed on to children.
+
+@autoinmunidad|est|enfermedades/policondritis-recidivante/|vía aérea
+Q: En la policondritis recidivante, ¿qué afectación es la que más condiciona el pronóstico?
+= La de la laringe, la tráquea y los bronquios
+- La de las articulaciones de las manos
+- La del cartílago de la oreja
+- La de la piel de las piernas
+X: La afectación de la vía aérea puede causar estenosis o colapso traqueal (traqueobroncomalacia) y es la complicación más peligrosa; el estridor o la ronquera brusca son señales de alarma.
+q: In relapsing polychondritis, which involvement most determines the prognosis?
+= Involvement of the larynx, trachea and bronchi
+- Involvement of the hand joints
+- Involvement of the ear cartilage
+- Involvement of the skin of the legs
+x: Airway involvement can cause tracheal stenosis or collapse (tracheobronchomalacia) and is the most dangerous complication; stridor or sudden hoarseness are warning signs.

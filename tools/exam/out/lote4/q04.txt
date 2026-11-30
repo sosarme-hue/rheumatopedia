@@ -1,0 +1,279 @@
+@diagnostico|est|enfermedades/epicondilalgia-lateral/|Cozen
+Q: ¿En qué consiste la prueba de Cozen, útil en la epicondilalgia lateral?
+= Extender la muñeca contra resistencia con el codo estirado y el puño cerrado
+- Flexionar la muñeca al máximo durante un minuto con los dorsos juntos
+- Golpear suavemente sobre el nervio mediano en la cara anterior de la muñeca
+- Doblar el pulgar dentro del puño y desviar la muñeca hacia el cúbito
+X: En la prueba de Cozen la extensión resistida de la muñeca reproduce el dolor en el epicóndilo. Las otras maniobras corresponden a Phalen, Tinel y Finkelstein/Eichhoff.
+q: What does Cozen's test, used in lateral elbow tendinopathy, involve?
+= Extending the wrist against resistance with the elbow straight and fist clenched
+- Fully flexing the wrist for one minute with the backs of the hands together
+- Tapping gently over the median nerve on the front of the wrist
+- Tucking the thumb inside the fist and bending the wrist towards the ulna
+x: In Cozen's test resisted wrist extension reproduces pain at the lateral epicondyle. The other manoeuvres are Phalen's, Tinel's and Finkelstein's/Eichhoff's tests.
+
+@artrosis-dolor|est|enfermedades/tenosinovitis-de-de-quervain/|primer compartimento
+Q: ¿Qué tendones se afectan en la tenosinovitis de De Quervain?
+= El abductor largo y el extensor corto del pulgar
+- El flexor largo del pulgar y el flexor del índice
+- Los extensores radiales largo y corto del carpo
+- El cubital posterior y el extensor del meñique
+X: La enfermedad estrecha el primer compartimento extensor de la muñeca, sobre la estiloides radial, por el que pasan el abductor largo y el extensor corto del pulgar.
+q: Which tendons are affected in De Quervain's tenosynovitis?
+= Abductor pollicis longus and extensor pollicis brevis
+- Flexor pollicis longus and the index finger flexor
+- Extensor carpi radialis longus and brevis
+- Extensor carpi ulnaris and the little finger extensor
+x: The condition narrows the first extensor compartment of the wrist, over the radial styloid, through which abductor pollicis longus and extensor pollicis brevis run.
+
+@tratamiento|pro|enfermedades/dedo-en-resorte/|tenosinovectomia
+Q: En una persona con artritis reumatoide y enganche de un dedo por sinovitis de la vaina flexora, ¿qué se desaconseja?
+= Seccionar la polea A1, por riesgo de desviación cubital
+- Tratar la artritis reumatoide de base con FAME convencionales o biológicos
+- Infiltrar corticoide en la vaina tendinosa
+- Realizar una tenosinovectomía si no responde
+X: En la artritis reumatoide el enganche suele deberse a la sinovitis de la vaina; cortar la polea A1 favorece la desviación cubital, por lo que se trata la enfermedad y, si hace falta, se infiltra o se hace tenosinovectomía.
+q: In a person with rheumatoid arthritis and finger catching due to flexor sheath synovitis, what is advised against?
+= Dividing the A1 pulley, owing to the risk of ulnar drift
+- Treating the underlying rheumatoid arthritis with conventional or biologic DMARDs
+- Injecting corticosteroid into the tendon sheath
+- Performing a tenosynovectomy if it does not respond
+x: In rheumatoid arthritis catching is usually due to sheath synovitis; cutting the A1 pulley promotes ulnar drift, so the disease is treated and, if needed, the sheath is injected or a tenosynovectomy performed.
+
+@tratamiento|est|enfermedades/sindrome-del-tunel-carpiano/|atrofia tenar
+Q: Una persona con túnel carpiano tiene entumecimiento constante y la base del pulgar adelgazada. ¿Qué está indicado?
+= Cirugía de liberación sin demora
+- Esperar a que el dolor sea más intenso
+- Cambiar la férula por una que doble la muñeca hacia atrás
+- Repetir infiltraciones cada mes durante un año
+X: El entumecimiento constante, la debilidad y la atrofia tenar indican daño axonal; la cirugía no debe retrasarse, porque esperar empeora la recuperación.
+q: A person with carpal tunnel syndrome has constant numbness and wasting at the base of the thumb. What is indicated?
+= Release surgery without delay
+- Waiting until the pain becomes more severe
+- Swapping the splint for one that bends the wrist backwards
+- Monthly repeat injections for a year
+x: Constant numbness, weakness and thenar atrophy indicate axonal damage; surgery should not be delayed, as waiting worsens recovery.
+
+@tratamiento|pro|enfermedades/sindrome-de-dolor-trocanterico/|LEAP
+Q: ¿Qué concluyó el ensayo LEAP (BMJ, 2018) en el síndrome de dolor trocantérico?
+= Educación más ejercicio dio más mejoría a las 8 semanas que la infiltración o la espera
+- La infiltración de corticoide fue superior al ejercicio al cabo de un año
+- La cirugía endoscópica fue más eficaz que cualquier tratamiento conservador
+- Ningún tratamiento superó a la espera vigilada en ningún momento
+X: En LEAP, con 204 personas, educación y ejercicio superaron a la infiltración y a la espera a las 8 semanas, y a la espera también al año; la infiltración no fue mejor que esperar a largo plazo.
+q: What did the LEAP trial (BMJ, 2018) conclude in greater trochanteric pain syndrome?
+= Education plus exercise gave more improvement at 8 weeks than injection or wait and see
+- Corticosteroid injection was superior to exercise at one year
+- Endoscopic surgery was more effective than any conservative treatment
+- No treatment outperformed wait and see at any time point
+x: In LEAP, with 204 people, education and exercise outperformed injection and wait and see at 8 weeks, and wait and see at one year too; injection was no better than waiting in the long term.
+
+@diagnostico|est|enfermedades/tendinopatia-aquilea/|Thompson
+Q: Jugando al pádel, un hombre nota una «patada» en la pantorrilla y no puede ponerse de puntillas. Boca abajo, al apretarle la pantorrilla el pie no se mueve. ¿Qué sugiere?
+= Una rotura completa del tendón de Aquiles
+- Una tendinopatía insercional del Aquiles
+- Una fascitis plantar aguda
+- Una bursitis retrocalcánea
+X: La prueba de Thompson positiva (el pie no baja al apretar la pantorrilla) tras un chasquido brusco sugiere rotura completa, que necesita valoración urgente.
+q: Playing padel, a man feels a "kick" in the calf and cannot stand on tiptoe. Lying face down, squeezing his calf does not move the foot. What does this suggest?
+= A complete Achilles tendon rupture
+- Insertional Achilles tendinopathy
+- Acute plantar fasciitis
+- Retrocalcaneal bursitis
+x: A positive Thompson test (the foot does not plantarflex when the calf is squeezed) after a sudden snap suggests a complete rupture, which needs urgent assessment.
+
+@artrosis-dolor|est|enfermedades/fascitis-plantar/|primeros pasos
+Q: ¿Cuál es el síntoma más característico de la fascitis plantar?
+= Dolor en la planta del talón en los primeros pasos al levantarse, que mejora al caminar
+- Hormigueo y quemazón en la planta del pie durante la noche en reposo
+- Dolor en la parte posterior del talón al ponerse un zapato con contrafuerte
+- Hinchazón roja y caliente del dedo gordo que aparece de madrugada
+X: El dolor típico está en la parte interna de la planta del talón y es máximo al dar los primeros pasos tras levantarse o estar sentado; el hormigueo o el dolor nocturno en reposo orientan a otras causas.
+q: What is the most characteristic symptom of plantar fasciitis?
+= Pain under the heel on the first steps after getting up, easing with walking
+- Tingling and burning in the sole of the foot at night at rest
+- Pain at the back of the heel when wearing a shoe with a stiff heel counter
+- Red, hot swelling of the big toe starting in the early hours
+x: The typical pain is on the inner part of the underside of the heel and is worst on the first steps after getting up or sitting; tingling or night pain at rest point to other causes.
+
+@artrosis-dolor|est|enfermedades/fibromialgia/|nociplastico
+Q: ¿Cómo se entiende hoy el origen del dolor en la fibromialgia?
+= Como dolor nociplástico por un procesamiento alterado del dolor en el sistema nervioso
+- Como una inflamación crónica de los músculos que eleva la CK
+- Como un desgaste progresivo del cartílago de muchas articulaciones
+- Como un trastorno imaginario sin base biológica alguna
+X: La fibromialgia es el ejemplo más conocido de dolor nociplástico: el sistema nervioso amplifica las señales de dolor sin lesión de tejidos que lo explique. El dolor es real y no destruye articulaciones ni músculos.
+q: How is the origin of pain in fibromyalgia understood today?
+= As nociplastic pain due to altered pain processing in the nervous system
+- As chronic muscle inflammation that raises CK
+- As progressive wear of the cartilage in many joints
+- As an imaginary disorder with no biological basis
+x: Fibromyalgia is the best-known example of nociplastic pain: the nervous system amplifies pain signals without tissue damage to explain it. The pain is real and does not destroy joints or muscles.
+
+@tratamiento|pro|enfermedades/sindrome-de-dolor-regional-complejo/|neridronato
+Q: ¿En qué situación tienen más respaldo los bisfosfonatos intravenosos, como el neridronato, en el síndrome de dolor regional complejo?
+= En fases precoces con hueso hipercaptante
+- En el SDRC de muchos años de evolución en fase fría
+- Como prevención en toda persona con fractura de muñeca
+- Solo cuando existe una osteoporosis densitométrica previa
+X: Los ensayos positivos se han hecho en fases precoces con hueso hipercaptante; el neridronato está autorizado en Italia y en España se usa fuera de ficha técnica.
+q: In which situation do intravenous bisphosphonates, such as neridronate, have most support in complex regional pain syndrome?
+= In early stages with increased bone uptake
+- In long-standing CRPS in the cold phase
+- As prevention for everyone with a wrist fracture
+- Only when prior densitometric osteoporosis is present
+x: Positive trials were carried out in early stages with increased bone uptake; neridronate is licensed in Italy and used off-label in Spain.
+
+@diagnostico|pro|enfermedades/dolor-miofascial/|Delphi
+Q: Según el consenso Delphi de 2018, ¿cuántos de los tres hallazgos (banda tensa, punto hipersensible, dolor referido) deben estar presentes para identificar un punto gatillo?
+= Al menos dos de los tres
+- Basta con uno de los tres
+- Los tres, más una CK elevada
+- Los tres, más una ecografía alterada
+X: Otros signos como la respuesta de espasmo local apoyan el diagnóstico; la fiabilidad entre exploradores es moderada y no hay pruebas de imagen que lo confirmen.
+q: According to the 2018 Delphi consensus, how many of the three findings (taut band, hypersensitive spot, referred pain) must be present to identify a trigger point?
+= At least two of the three
+- Any one of the three is enough
+- All three, plus a raised CK
+- All three, plus an abnormal ultrasound
+x: Other signs such as the local twitch response support the diagnosis; inter-examiner reliability is moderate and no imaging test confirms it.
+
+@infancia-organos|est|enfermedades/polimialgia-reumatica/|rigidez matutina
+Q: Una mujer de 74 años tiene desde hace tres semanas dolor en ambos hombros y caderas, con rigidez matutina de más de una hora y dificultad para levantarse de la silla. La VSG y la PCR están elevadas. ¿Cuál es el diagnóstico más probable?
+= Polimialgia reumática
+- Fibromialgia
+- Artrosis de cadera
+- Dolor miofascial
+X: Dolor y rigidez bilateral de cinturas de inicio rápido en mayores de 50 años, con rigidez matutina de más de 45 minutos y reactantes elevados, es el cuadro típico de la polimialgia reumática.
+q: A 74-year-old woman has had pain in both shoulders and hips for three weeks, with morning stiffness lasting over an hour and difficulty getting up from a chair. ESR and CRP are raised. What is the most likely diagnosis?
+= Polymyalgia rheumatica
+- Fibromyalgia
+- Hip osteoarthritis
+- Myofascial pain
+x: Rapid-onset bilateral girdle pain and stiffness over the age of 50, with morning stiffness over 45 minutes and raised inflammatory markers, is the typical picture of polymyalgia rheumatica.
+
+@diagnostico|est|enfermedades/artritis-idiopatica-juvenil/|leucemia
+Q: Un niño de 5 años con dolor articular tiene dolor nocturno intenso, palidez y hematomas. ¿Qué hay que descartar antes de diagnosticar AIJ?
+= Una leucemia linfoblástica aguda
+- Una fibromialgia juvenil
+- Una tendinopatía aquílea
+- Un dedo en resorte pediátrico
+X: La leucemia y el neuroblastoma pueden debutar con dolor óseo o articular; el dolor nocturno, la palidez, los hematomas o un hemograma alterado obligan a descartarlos.
+q: A 5-year-old boy with joint pain has severe night pain, pallor and bruising. What must be ruled out before diagnosing JIA?
+= Acute lymphoblastic leukaemia
+- Juvenile fibromyalgia
+- Achilles tendinopathy
+- Paediatric trigger thumb
+x: Leukaemia and neuroblastoma can present with bone or joint pain; night pain, pallor, bruising or an abnormal blood count mean they must be excluded.
+
+@diagnostico|est|enfermedades/enfermedad-de-kawasaki/|conjuntivitis bilateral
+Q: Un niño de 2 años lleva 6 días con fiebre alta, ojos rojos sin legañas, labios agrietados con lengua en fresa, erupción en el tronco y manos hinchadas. ¿Qué diagnóstico se sospecha?
+= Enfermedad de Kawasaki completa
+- Artritis séptica de cadera
+- Fiebre reumática aguda
+- Artritis de Lyme
+X: Fiebre de 5 días o más con al menos 4 de 5 criterios (conjuntivitis bilateral sin secreción, cambios en labios y boca, exantema, cambios en manos y pies, adenopatía cervical) define la forma completa.
+q: A 2-year-old boy has had high fever for 6 days, red eyes without discharge, cracked lips with a strawberry tongue, a rash on the trunk and swollen hands. Which diagnosis is suspected?
+= Complete Kawasaki disease
+- Septic arthritis of the hip
+- Acute rheumatic fever
+- Lyme arthritis
+x: Fever for 5 days or more with at least 4 of 5 criteria (bilateral non-exudative conjunctivitis, lip and mouth changes, rash, hand and foot changes, cervical lymphadenopathy) defines the complete form.
+
+@infancia-organos|est|enfermedades/artritis-septica/|Kingella kingae
+Q: ¿Qué bacteria, difícil de cultivar, es una causa importante de artritis séptica en niños de 6 meses a 4 años?
+= Kingella kingae
+- Pseudomonas aeruginosa
+- Pasteurella multocida
+- Borrelia burgdorferi
+X: Kingella kingae se detecta mejor con pruebas moleculares (PCR) del líquido articular, que la guía IDSA/PIDS de 2024 recomienda sobre todo en menores de 4 años si el cultivo es negativo.
+q: Which hard-to-culture bacterium is an important cause of septic arthritis in children aged 6 months to 4 years?
+= Kingella kingae
+- Pseudomonas aeruginosa
+- Pasteurella multocida
+- Borrelia burgdorferi
+x: Kingella kingae is best detected by molecular tests (PCR) on joint fluid, which the 2024 IDSA/PIDS guideline recommends especially in children under 4 if culture is negative.
+
+@infancia-organos|est|enfermedades/artritis-de-lyme/|derrame muy abundante
+Q: ¿Cuál es la presentación típica de la artritis de Lyme?
+= Una rodilla con derrame muy abundante y dolor moderado, en ataques que van y vienen
+- Dolor en las pequeñas articulaciones de ambas manos con rigidez de horas
+- Fiebre alta con una articulación roja e insoportable desde hace horas
+- Dolor generalizado sin hinchazón con cansancio y mal sueño
+X: Es una mono u oligoartritis de grandes articulaciones, casi siempre la rodilla, con pocos síntomas generales; aparece de media unos 6 meses tras la picadura, a menudo sin que se recuerde la garrapata.
+q: What is the typical presentation of Lyme arthritis?
+= A knee with a very large effusion and moderate pain, in attacks that come and go
+- Pain in the small joints of both hands with hours of stiffness
+- High fever with a red, unbearably painful joint for a few hours
+- Widespread pain without swelling, with tiredness and poor sleep
+x: It is a mono- or oligoarthritis of large joints, nearly always the knee, with few systemic symptoms; it appears on average about 6 months after the bite, often with no remembered tick.
+
+@diagnostico|pro|enfermedades/fiebre-reumatica-aguda/|Jones
+Q: Según los criterios de Jones revisados (AHA 2015), ¿qué se necesita para diagnosticar un primer episodio de fiebre reumática?
+= Infección estreptocócica reciente y 2 criterios mayores, o 1 mayor y 2 menores
+- Un ASLO elevado aislado, aunque no haya síntomas
+- Tres criterios menores sin demostrar infección estreptocócica
+- Un criterio mayor y un menor con cultivo faríngeo negativo
+X: En las recaídas también bastan 3 criterios menores; la corea aislada puede ser suficiente aunque no se demuestre la infección. El ecocardiograma está indicado en todos los casos.
+q: According to the revised Jones criteria (AHA 2015), what is needed to diagnose a first episode of rheumatic fever?
+= Recent streptococcal infection plus 2 major criteria, or 1 major and 2 minor
+- An isolated raised ASO titre, even without symptoms
+- Three minor criteria without evidence of streptococcal infection
+- One major and one minor criterion with a negative throat culture
+x: In recurrences 3 minor criteria are also sufficient; isolated chorea may suffice even without proven infection. Echocardiography is indicated in every case.
+
+@tratamiento|est|enfermedades/sarcoidosis/|vitamina D
+Q: Una persona con sarcoidosis quiere tomar suplementos de vitamina D por su cuenta. ¿Qué conviene saber?
+= No tomarlos sin control: pueden causar hipercalcemia
+- Son imprescindibles para todos y curan los granulomas
+- Solo están contraindicados si toma metotrexato
+- No tienen ninguna relación con el calcio en la sarcoidosis
+X: Los granulomas fabrican vitamina D activa; los suplementos sin control pueden provocar hipercalcemia, con sed, orina abundante, náuseas, confusión y daño renal.
+q: A person with sarcoidosis wants to take vitamin D supplements on their own. What should they know?
+= Not to take them unsupervised: they can cause hypercalcaemia
+- They are essential for everyone and cure the granulomas
+- They are only contraindicated with methotrexate
+- They have no relationship with calcium in sarcoidosis
+x: Granulomas produce active vitamin D; unsupervised supplements can cause hypercalcaemia, with thirst, passing a lot of urine, nausea, confusion and kidney damage.
+
+@tratamiento|pro|enfermedades/fenomeno-de-raynaud/|nifedipino
+Q: ¿Qué fármacos son la primera línea cuando los episodios de Raynaud limitan la vida diaria?
+= Antagonistas del calcio como el nifedipino o el amlodipino
+- Verapamilo o diltiazem como primera opción terapéutica
+- Bosentán para reducir la frecuencia de los episodios
+- Betabloqueantes cardioselectivos a dosis bajas
+X: Reducen de forma modesta la frecuencia e intensidad de los episodios; en la esclerosis sistémica EULAR 2023 sitúa también los inhibidores de la fosfodiesterasa 5 en primera línea. El bosentán se usa para prevenir nuevas úlceras digitales.
+q: Which drugs are first line when Raynaud's attacks limit daily life?
+= Calcium channel blockers such as nifedipine or amlodipine
+- Verapamil or diltiazem as first-choice treatment
+- Bosentan to reduce attack frequency
+- Low-dose cardioselective beta-blockers
+x: They modestly reduce the frequency and severity of attacks; in systemic sclerosis EULAR 2023 also places phosphodiesterase-5 inhibitors first line. Bosentan is used to prevent new digital ulcers.
+
+@infancia-organos|est|enfermedades/uveitis-y-escleritis/|taladrante
+Q: Una mujer con artritis reumatoide tiene un ojo de color violáceo con dolor profundo y «taladrante» que la despierta por la noche y se irradia a la sien. ¿Qué se sospecha?
+= Una escleritis
+- Una epiescleritis
+- Una uveítis de la AIJ
+- Una conjuntivitis alérgica
+X: La escleritis es mucho más dolorosa y grave que la epiescleritis; hasta la mitad se asocia a enfermedad sistémica, sobre todo artritis reumatoide y granulomatosis con poliangeítis.
+q: A woman with rheumatoid arthritis has a violaceous eye with deep, "boring" pain that wakes her at night and radiates to the temple. What is suspected?
+= Scleritis
+- Episcleritis
+- JIA-associated uveitis
+- Allergic conjunctivitis
+x: Scleritis is far more painful and serious than episcleritis; up to half of cases are associated with systemic disease, mainly rheumatoid arthritis and granulomatosis with polyangiitis.
+
+@tratamiento|pro|enfermedades/enfermedad-pulmonar-intersticial-autoinmune/|SENSCIS
+Q: ¿Qué demostró el ensayo SENSCIS (NEJM, 2019) en la enfermedad pulmonar intersticial de la esclerosis sistémica?
+= El nintedanib redujo la pérdida anual de capacidad vital forzada frente a placebo
+- La prednisona a dosis altas normalizó la TC de alta resolución en el primer año
+- La pirfenidona revirtió por completo la fibrosis
+- El metotrexato causó la mayoría de las neumonitis
+X: Con nintedanib la pérdida anual de FVC fue de −52 frente a −93 ml/año con placebo; su efecto adverso más frecuente es la diarrea. Los antifibróticos frenan la fibrosis pero no la revierten.
+q: What did the SENSCIS trial (NEJM, 2019) show in systemic sclerosis-associated interstitial lung disease?
+= Nintedanib reduced the annual loss of forced vital capacity compared with placebo
+- High-dose prednisone normalised the high-resolution CT within the first year
+- Pirfenidone completely reversed the fibrosis
+- Methotrexate caused most of the pneumonitis cases
+x: With nintedanib annual FVC loss was −52 versus −93 ml/year with placebo; its commonest adverse effect is diarrhoea. Antifibrotics slow fibrosis but do not reverse it.

@@ -1,0 +1,20 @@
+tratamientos/tratamiento-de-la-osteoporosis/ | Tratamiento de la osteoporosis | Tratamientos
+tratamientos/infiltraciones-y-artrocentesis/ | Infiltraciones y artrocentesis | Tratamientos
+tratamientos/dolor-sueno-y-apoyo-psicologico/ | Dolor, sueño y apoyo psicológico | Tratamientos
+tratamientos/cirugia-y-rehabilitacion/ | Cirugía y rehabilitación | Tratamientos
+farmacos/metotrexato/ | Metotrexato | FAME convencionales
+farmacos/hidroxicloroquina/ | Hidroxicloroquina | FAME convencionales
+farmacos/leflunomida/ | Leflunomida | FAME convencionales
+farmacos/sulfasalazina/ | Sulfasalazina | FAME convencionales
+farmacos/farmacos-anti-tnf/ | Fármacos anti-TNF | Biológicos
+farmacos/anti-il-6-tocilizumab-y-sarilumab/ | Anti-IL-6: tocilizumab y sarilumab | Biológicos
+farmacos/anti-il-17-y-anti-il-23/ | Anti-IL-17 y anti-IL-23 | Biológicos
+farmacos/rituximab-y-abatacept/ | Rituximab y abatacept | Biológicos
+farmacos/belimumab-y-anifrolumab/ | Belimumab y anifrolumab | Biológicos
+farmacos/anti-il-1-anakinra-y-canakinumab/ | Anti-IL-1: anakinra y canakinumab | Biológicos
+farmacos/micofenolato-azatioprina-y-ciclofosfamida/ | Micofenolato, azatioprina y ciclofosfamida | Inmunosupresores
+farmacos/colchicina/ | Colchicina | Gota
+farmacos/alopurinol-y-febuxostat/ | Alopurinol y febuxostat | Gota
+farmacos/bisfosfonatos/ | Bisfosfonatos | Hueso
+farmacos/denosumab/ | Denosumab | Hueso
+farmacos/teriparatida-abaloparatida-y-romosozumab/ | Teriparatida, abaloparatida y romosozumab | Hueso

@@ -1,0 +1,20 @@
+personajes/philip-hench-y-edward-kendall-la-cortisona/ | Philip Hench y Edward Kendall: la cortisona | Personajes
+personajes/alfred-baring-garrod-y-la-gota/ | Alfred Baring Garrod y la gota | Personajes
+personajes/augustin-jacob-landre-beauvais-y-la-artritis-reumatoide/ | Augustin Jacob Landré-Beauvais y la artritis reumatoide | Personajes
+personajes/moriz-kaposi-y-el-lupus/ | Moriz Kaposi y el lupus | Personajes
+personajes/malcolm-hargraves-y-la-celula-le/ | Malcolm Hargraves y la célula LE | Personajes
+personajes/henrik-sjogren/ | Henrik Sjögren | Personajes
+personajes/hulusi-behcet/ | Hulusi Behçet | Personajes
+personajes/tomisaku-kawasaki/ | Tomisaku Kawasaki | Personajes
+personajes/graham-hughes-y-el-sindrome-antifosfolipido/ | Graham Hughes y el síndrome antifosfolípido | Personajes
+personajes/george-frederic-still/ | George Frederic Still | Personajes
+preguntas-frecuentes/un-ana-positivo-significa-lupus/ | ¿Un ANA positivo significa lupus? | Preguntas
+preguntas-frecuentes/artrosis-y-artritis-son-lo-mismo/ | ¿Artrosis y artritis son lo mismo? | Preguntas
+preguntas-frecuentes/la-fibromialgia-es-una-enfermedad-real/ | ¿La fibromialgia es una enfermedad real? | Preguntas
+preguntas-frecuentes/se-pueden-dejar-los-corticoides-de-golpe/ | ¿Se pueden dejar los corticoides de golpe? | Preguntas
+preguntas-frecuentes/el-frio-y-la-humedad-empeoran-el-reuma/ | ¿El frío y la humedad empeoran el reuma? | Preguntas
+preguntas-frecuentes/que-hago-si-me-olvido-una-dosis-de-metotrexato/ | ¿Qué hago si me olvido una dosis de metotrexato? | Preguntas
+preguntas-frecuentes/puedo-tomar-alcohol-con-mi-tratamiento/ | ¿Puedo tomar alcohol con mi tratamiento? | Preguntas
+preguntas-frecuentes/cuando-ir-a-urgencias-por-dolor-articular/ | ¿Cuándo ir a urgencias por dolor articular? | Preguntas
+preguntas-frecuentes/las-enfermedades-reumaticas-se-heredan/ | ¿Las enfermedades reumáticas se heredan? | Preguntas
+preguntas-frecuentes/esta-web-puede-diagnosticarme/ | ¿Esta web puede diagnosticarme? | Preguntas

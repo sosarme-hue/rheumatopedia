@@ -1,0 +1,279 @@
+@tratamiento|est|diagnostico/antifosfolipidos/|portador asintomatico
+Q: Una persona sin trombosis previas tiene un perfil de antifosfolípidos de alto riesgo. ¿Qué recomiendan las guías EULAR 2019?
+= Ácido acetilsalicílico a dosis baja
+- Anticoagulación indefinida con warfarina
+- Heparina de bajo peso molecular diaria
+- Ningún tratamiento ni seguimiento
+X: Al portador asintomático de alto riesgo se le recomienda aspirina a dosis baja (75-100 mg/día); sin trombosis previa no se anticoagula.
+q: A person with no previous thrombosis has a high-risk antiphospholipid profile. What do the EULAR 2019 recommendations advise?
+= Low-dose aspirin
+- Indefinite anticoagulation with warfarin
+- Daily low-molecular-weight heparin
+- No treatment or follow-up
+x: Low-dose aspirin (75-100 mg/day) is recommended for high-risk asymptomatic carriers; without previous thrombosis, anticoagulation is not used.
+
+@diagnostico|est|diagnostico/ck-y-autoanticuerpos-de-miositis/|polimialgia reumatica
+Q: Una mujer de 72 años tiene dolor y rigidez en hombros y caderas. ¿Cómo suele estar la CK si se trata de una polimialgia reumática?
+= Normal
+- Más de 10 veces el límite superior
+- Entre 5 y 10 veces el límite superior
+- Indetectable en sangre
+X: En la polimialgia reumática la CK es normal, y precisamente eso ayuda a distinguirla de una miositis, en la que suele haber daño muscular.
+q: A 72-year-old woman has pain and stiffness in her shoulders and hips. What is the CK usually like if this is polymyalgia rheumatica?
+= Normal
+- More than 10 times the upper limit
+- Between 5 and 10 times the upper limit
+- Undetectable in the blood
+x: In polymyalgia rheumatica the CK is normal, which is precisely what helps to distinguish it from myositis, where there is usually muscle damage.
+
+@diagnostico|est|diagnostico/hla-b27/|una vez en la vida
+Q: ¿Cada cuánto hay que repetir el HLA-B27 en una persona con espondiloartritis?
+= No se repite: basta una vez en la vida
+- Cada 3 meses, para medir la actividad
+- Cada año, para ajustar el tratamiento
+- Cada vez que hay un brote de dolor
+X: El HLA-B27 es una prueba genética: no cambia con el tiempo ni con los tratamientos y no mide la actividad, así que basta con hacerlo una vez.
+q: How often should HLA-B27 be repeated in a person with spondyloarthritis?
+= It is not repeated: once in a lifetime is enough
+- Every 3 months, to measure activity
+- Every year, to adjust treatment
+- Every time there is a flare of pain
+x: HLA-B27 is a genetic test: it does not change over time or with treatment and does not measure activity, so testing once is enough.
+
+@diagnostico|est|diagnostico/urato-y-liquido-sinovial/|artritis septica
+Q: Una mujer tiene fiebre y una rodilla caliente e hinchada. ¿Qué es lo más importante antes de empezar antibióticos?
+= Analizar el líquido sinovial con Gram y cultivo
+- Medir el urato en sangre y esperar el resultado
+- Hacer una densitometría de la rodilla
+- Pautar colchicina y revisar en una semana
+X: Una monoartritis aguda con fiebre puede ser una artritis séptica, que destruye el cartílago en días; el líquido debe analizarse antes de empezar antibióticos.
+q: A woman has a fever and a hot, swollen knee. What is the most important step before starting antibiotics?
+= Analyse the synovial fluid with Gram stain and culture
+- Measure serum urate and wait for the result
+- Perform a bone density scan of the knee
+- Prescribe colchicine and review in a week
+x: Acute monoarthritis with fever may be septic arthritis, which destroys cartilage within days; the fluid must be analysed before antibiotics are started.
+
+@diagnostico|est|diagnostico/hemograma-rinon-higado-y-orina/|corticoides
+Q: Una persona que empezó prednisona hace una semana tiene neutrófilos altos, sin fiebre ni otros datos de infección. ¿Qué explica mejor el hallazgo?
+= Los corticoides suben los neutrófilos sin infección
+- Es una leucemia hasta que se demuestre lo contrario
+- Indica una infección oculta que exige antibióticos
+- Es un error del laboratorio que no se repite
+X: Los corticoides suben los neutrófilos y bajan los linfocitos y los eosinófilos sin que haya infección.
+q: A person who started prednisolone a week ago has raised neutrophils, with no fever or other signs of infection. What best explains the finding?
+= Corticosteroids raise neutrophils without infection
+- It is leukaemia until proven otherwise
+- It indicates hidden infection requiring antibiotics
+- It is a laboratory error that is not repeated
+x: Corticosteroids raise neutrophils and lower lymphocytes and eosinophils without any infection.
+
+@diagnostico|est|diagnostico/ecografia-y-doppler/|doble contorno
+Q: ¿Qué sugiere el signo ecográfico del «doble contorno» sobre el cartílago articular?
+= Depósito de urato propio de la gota
+- Rotura completa de un tendón
+- Erosión típica de la artritis reumatoide
+- Depósito de pirofosfato dentro del menisco
+X: El doble contorno es una línea brillante sobre la superficie del cartílago, paralela a la del hueso, y sugiere depósito de urato; el pirofosfato se deposita dentro del cartílago.
+q: What does the "double contour" ultrasound sign over joint cartilage suggest?
+= Urate deposition typical of gout
+- Complete rupture of a tendon
+- An erosion typical of rheumatoid arthritis
+- Pyrophosphate deposition inside the meniscus
+x: The double contour is a bright line on the cartilage surface, parallel to the bone line, and suggests urate deposition; pyrophosphate is deposited within the cartilage.
+
+@diagnostico|pro|diagnostico/radiografia-y-resonancia/|edema de la medula osea subcondral
+Q: Según la definición ASAS, ¿qué hallazgo de la RM de sacroilíacas define una sacroileítis activa?
+= Edema de la médula ósea subcondral
+- Metaplasia grasa aislada en T1
+- Un único osteofito en la articulación
+- Condrocalcinosis en la sínfisis del pubis
+X: ASAS considera sacroileítis activa el edema de médula ósea subcondral claramente presente y muy sugestivo de espondiloartritis; las lesiones estructurales aumentan la especificidad.
+q: According to the ASAS definition, which sacroiliac MRI finding defines active sacroiliitis?
+= Subchondral bone marrow oedema
+- Isolated fat metaplasia on T1
+- A single osteophyte in the joint
+- Chondrocalcinosis in the pubic symphysis
+x: ASAS considers active sacroiliitis to be clearly present subchondral bone marrow oedema highly suggestive of spondyloarthritis; structural lesions increase specificity.
+
+@artrosis-dolor|pro|diagnostico/radiografia-y-resonancia/|NG226
+Q: Según NICE NG226, ¿cómo se diagnostica la artrosis en una persona de más de 45 años con síntomas típicos?
+= Clínicamente, sin necesidad de imagen
+- Con una resonancia magnética de la articulación
+- Con una radiografía en carga obligatoria
+- Con una artroscopia diagnóstica
+X: La guía NICE NG226 (2022) indica que, en mayores de 45 años con síntomas típicos, la artrosis se diagnostica sin imagen.
+q: According to NICE NG226, how is osteoarthritis diagnosed in a person over 45 with typical symptoms?
+= Clinically, without the need for imaging
+- With an MRI scan of the joint
+- With a mandatory weight-bearing X-ray
+- With diagnostic arthroscopy
+x: NICE guideline NG226 (2022) states that, in people over 45 with typical symptoms, osteoarthritis is diagnosed without imaging.
+
+@diagnostico|est|diagnostico/densitometria-dxa/|Z-score
+Q: ¿Qué valor de la densitometría se usa para interpretar el resultado de una mujer premenopáusica de 35 años?
+= El Z-score, que compara con su misma edad y sexo
+- El T-score, que compara con adultos jóvenes
+- El FRAX, que sustituye a la densidad mineral
+- El TBS, que se usa solo en la infancia
+X: En niños, mujeres premenopáusicas y hombres menores de 50 años se usa el Z-score; un valor de −2,0 o menos obliga a buscar causas secundarias.
+q: Which bone densitometry value is used to interpret the result of a 35-year-old premenopausal woman?
+= The Z-score, which compares with the same age and sex
+- The T-score, which compares with young adults
+- The FRAX score, which replaces bone mineral density
+- The TBS, which is used only in childhood
+x: In children, premenopausal women and men under 50, the Z-score is used; a value of −2.0 or lower prompts a search for secondary causes.
+
+@autoinmunidad|pro|diagnostico/capilaroscopia/|zonas avasculares
+Q: ¿Qué caracteriza la fase tardía del patrón esclerodérmico de Cutolo?
+= Pérdida intensa de capilares con zonas avasculares
+- Muchos capilares gigantes y microhemorragias frecuentes
+- Arquitectura casi normal con pocos capilares gigantes
+- Capilares finos en horquilla con densidad normal
+X: En la fase tardía hay escasos capilares gigantes, pérdida intensa con zonas avasculares y capilares ramificados; se asocia a más úlceras digitales y afectación de órganos.
+q: What characterises the late phase of Cutolo's scleroderma pattern?
+= Severe capillary loss with avascular areas
+- Many giant capillaries and frequent microhaemorrhages
+- Near-normal architecture with few giant capillaries
+- Thin hairpin capillaries with normal density
+x: In the late phase there are few giant capillaries, severe loss with avascular areas and branching capillaries; it is associated with more digital ulcers and organ involvement.
+
+@autoinmunidad|est|diagnostico/biopsias-y-pruebas-de-organo/|glandula salival menor
+Q: ¿Qué biopsia se utiliza con frecuencia para apoyar el diagnóstico de la enfermedad de Sjögren?
+= La de glándula salival menor del labio
+- La de arteria temporal junto a la sien
+- La de grasa abdominal con aguja fina
+- La de nervio sural en el tobillo
+X: En la cara interna del labio inferior se extraen 4-6 glándulas salivales menores; el hallazgo típico es una sialoadenitis linfocitaria focal.
+q: Which biopsy is often used to support the diagnosis of Sjögren's disease?
+= Minor salivary gland biopsy from the lip
+- Temporal artery biopsy beside the temple
+- Fine-needle abdominal fat biopsy
+- Sural nerve biopsy at the ankle
+x: Four to six minor salivary glands are taken from the inner lower lip; the typical finding is focal lymphocytic sialadenitis.
+
+@tratamiento|est|diagnostico/seguridad-antes-de-inmunosupresion/|vacuna recombinante
+Q: Una persona que va a tomar un inhibidor de JAK pregunta por la vacuna del herpes zóster. ¿Qué es correcto?
+= Se recomienda la vacuna recombinante, que no es atenuada
+- Está prohibida cualquier vacuna del zóster
+- Solo puede ponerse la vacuna viva atenuada
+- No es necesaria porque los JAK protegen del zóster
+X: La vacuna recombinante del zóster (dos dosis) es muy recomendable con inhibidores de JAK y glucocorticoides; no es atenuada y puede ponerse durante el tratamiento.
+q: A person about to take a JAK inhibitor asks about the shingles vaccine. What is correct?
+= The recombinant vaccine is recommended, as it is not live
+- Any shingles vaccine is prohibited
+- Only the live attenuated vaccine can be given
+- It is unnecessary because JAK inhibitors protect against shingles
+x: The recombinant zoster vaccine (two doses) is strongly recommended with JAK inhibitors and glucocorticoids; it is not live and can be given during treatment.
+
+@tratamiento|est|tratamientos/ejercicio-fisioterapia-y-terapia-ocupacional/|semaforo
+Q: Según el «semáforo» del dolor, ¿qué hacer si el dolor tras el ejercicio supera 5 sobre 10 o es peor al día siguiente?
+= Reducir la intensidad o el volumen la siguiente vez, sin abandonar
+- Seguir progresando porque es una molestia normal
+- Dejar definitivamente cualquier tipo de ejercicio
+- Duplicar la carga para acostumbrar a la articulación
+X: Un dolor de 0-2 permite progresar, de 3-5 es aceptable si a la mañana siguiente se está igual, y más de 5 o peor al día siguiente obliga a reducir la carga, no a abandonar.
+q: According to the pain "traffic light", what should be done if pain after exercise is above 5 out of 10 or worse the next day?
+= Reduce the intensity or volume next time, without giving up
+- Keep progressing because it is normal discomfort
+- Stop all types of exercise for good
+- Double the load to get the joint used to it
+x: Pain of 0-2 allows progression, 3-5 is acceptable if you feel the same the next morning, and above 5 or worse the next day means reducing the load, not giving up.
+
+@tratamiento|est|tratamientos/analgesicos-y-aine/|agranulocitosis
+Q: Una mujer que toma metamizol empieza con fiebre, dolor de garganta y llagas en la boca. ¿Qué debe hacer?
+= Suspenderlo y hacerse un hemograma urgente
+- Doblar la dosis para bajar la fiebre
+- Añadir paracetamol y seguir igual
+- Esperar una semana a ver si mejora
+X: El metamizol puede causar agranulocitosis, rara pero potencialmente mortal; ante fiebre, dolor de garganta o llagas hay que suspenderlo y hacer un hemograma urgente.
+q: A woman taking metamizole develops fever, sore throat and mouth ulcers. What should she do?
+= Stop it and have an urgent full blood count
+- Double the dose to bring the fever down
+- Add paracetamol and carry on as before
+- Wait a week to see whether it improves
+x: Metamizole can cause agranulocytosis, rare but potentially fatal; with fever, sore throat or mouth ulcers it must be stopped and an urgent full blood count done.
+
+@tratamiento|est|tratamientos/glucocorticoides/|insuficiencia suprarrenal
+Q: Un hombre toma prednisona desde hace dos meses y quiere dejarla de golpe porque se encuentra bien. ¿Qué riesgo tiene?
+= Insuficiencia suprarrenal
+- Una reacción alérgica grave inmediata
+- Una subida brusca del ácido úrico
+- Una hemorragia digestiva por rebote
+X: Tras semanas de glucocorticoides las suprarrenales dejan de fabricar cortisol; si se suspenden de golpe puede aparecer una insuficiencia suprarrenal, incluso una crisis con riesgo vital.
+q: A man has been taking prednisolone for two months and wants to stop it suddenly because he feels well. What is the risk?
+= Adrenal insufficiency
+- An immediate severe allergic reaction
+- A sudden rise in uric acid
+- Rebound gastrointestinal bleeding
+x: After weeks of glucocorticoids the adrenal glands stop making cortisol; stopping suddenly can cause adrenal insufficiency, even a life-threatening crisis.
+
+@tratamiento|est|tratamientos/fame-convencionales/|colestiramina
+Q: Una mujer con artritis reumatoide en tratamiento con leflunomida quiere quedarse embarazada. ¿Qué se recomienda?
+= Suspenderla y hacer un lavado con colestiramina
+- Mantenerla porque es compatible con el embarazo
+- Bajar la dosis a 10 mg y seguir con ella
+- Cambiarla por metotrexato durante el embarazo
+X: La leflunomida es teratógena y se elimina muy lentamente; si se planifica un embarazo se suspende y se hace un lavado con colestiramina.
+q: A woman with rheumatoid arthritis on leflunomide wants to become pregnant. What is recommended?
+= Stop it and perform a colestyramine washout
+- Continue it because it is compatible with pregnancy
+- Reduce the dose to 10 mg and carry on
+- Switch to methotrexate during pregnancy
+x: Leflunomide is teratogenic and is eliminated very slowly; if pregnancy is planned it is stopped and a colestyramine washout is performed.
+
+@tratamiento|est|tratamientos/biologicos-y-biosimilares/|rotavirus
+Q: Un bebé estuvo expuesto a un biológico durante el tercer trimestre del embarazo. ¿Qué precaución se toma?
+= Retrasar sus vacunas vivas, como rotavirus o BCG
+- Evitar todas las vacunas durante cinco años
+- Suspender la lactancia de forma obligatoria
+- Repetir todas las vacunas inactivadas dos veces
+X: Si el bebé se expuso a un biológico en el tercer trimestre, se retrasan sus vacunas vivas (rotavirus, BCG) según indique el pediatra.
+q: A baby was exposed to a biologic during the third trimester of pregnancy. What precaution is taken?
+= Delay the baby's live vaccines, such as rotavirus or BCG
+- Avoid all vaccines for five years
+- Stop breastfeeding as a compulsory measure
+- Give every inactivated vaccine twice
+x: If the baby was exposed to a biologic in the third trimester, live vaccines (rotavirus, BCG) are delayed as advised by the paediatrician.
+
+@tratamiento|est|tratamientos/inhibidores-de-jak/|vida media corta
+Q: ¿Qué diferencia práctica tienen los inhibidores de JAK frente a los biológicos?
+= Se toman por boca y su efecto cesa en pocos días al dejarlos
+- Se inyectan cada ocho semanas en el hospital de día
+- Generan con frecuencia anticuerpos contra el fármaco
+- Tardan al menos seis meses en empezar a actuar
+X: Los JAKi son moléculas pequeñas orales, actúan en 1-2 semanas y, por su vida media corta, su efecto desaparece en pocos días; no generan anticuerpos contra el fármaco.
+q: What is a practical difference between JAK inhibitors and biologics?
+= They are taken by mouth and their effect fades within days
+- They are injected every eight weeks in the day unit
+- They often trigger antibodies against the drug
+- They take at least six months to start working
+x: JAK inhibitors are small oral molecules, work within 1-2 weeks and, because of their short half-life, their effect wears off within days; they do not trigger anti-drug antibodies.
+
+@autoinmunidad|pro|tratamientos/inmunosupresores-y-terapias-de-organo/|nintedanib
+Q: ¿Qué fármaco antifibrótico frena la caída de la capacidad vital en la enfermedad pulmonar intersticial de la esclerosis sistémica?
+= Nintedanib
+- Hidroxicloroquina
+- Colchicina
+- Bosentán
+X: El nintedanib frena la caída de la capacidad vital en la esclerosis sistémica (ensayo SENSCIS) y en la fibrosis pulmonar progresiva, y puede combinarse con micofenolato.
+q: Which antifibrotic drug slows the decline in vital capacity in interstitial lung disease due to systemic sclerosis?
+= Nintedanib
+- Hydroxychloroquine
+- Colchicine
+- Bosentan
+x: Nintedanib slows the decline in vital capacity in systemic sclerosis (SENSCIS trial) and in progressive pulmonary fibrosis, and can be combined with mycophenolate.
+
+@hueso-cristales|est|tratamientos/tratamiento-de-la-gota/|colchicina 0,5-1 mg
+Q: Al empezar el tratamiento hipouricemiante, ¿qué se añade para evitar las crisis de los primeros meses?
+= Colchicina a dosis bajas durante 3-6 meses
+- Paracetamol a dosis altas de forma continua
+- Un diurético tiazídico durante un año
+- Ácido acetilsalicílico a dosis analgésicas
+X: Al bajar el urato los cristales se desprenden y aumentan las crisis; se da colchicina 0,5-1 mg al día durante 3-6 meses, y una crisis en esa fase no significa que el fármaco falle.
+q: When starting urate-lowering treatment, what is added to prevent attacks in the first few months?
+= Low-dose colchicine for 3-6 months
+- Continuous high-dose paracetamol
+- A thiazide diuretic for a year
+- Aspirin at analgesic doses
+x: As urate falls, crystals are shed and attacks increase; colchicine 0.5-1 mg daily is given for 3-6 months, and an attack during this phase does not mean the drug is failing.

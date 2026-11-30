@@ -1,0 +1,279 @@
+@tratamiento|est|enfermedades/arteritis-de-takayasu/|metotrexato
+Q: Según EULAR, ¿qué se recomienda desde el inicio, junto con los corticoides, en todas las personas con arteritis de Takayasu?
+= Un inmunosupresor convencional, como el metotrexato
+- Anticoagulación oral indefinida con warfarina
+- Una angioplastia de las arterias estrechadas
+- Antibióticos frente a la tuberculosis durante seis meses
+X: EULAR recomienda asociar desde el principio un FAME convencional (metotrexato, azatioprina, micofenolato o leflunomida) para ahorrar corticoides y reducir recaídas.
+q: According to EULAR, what is recommended from the outset, together with glucocorticoids, for everyone with Takayasu arteritis?
+= A conventional immunosuppressant, such as methotrexate
+- Indefinite oral anticoagulation with warfarin
+- Angioplasty of the narrowed arteries
+- Antituberculous antibiotics for six months
+x: EULAR recommends adding a conventional DMARD (methotrexate, azathioprine, mycophenolate or leflunomide) from the start to spare glucocorticoids and reduce relapses.
+
+@diagnostico|est|enfermedades/granulomatosis-con-poliangeitis/|anti-PR3
+Q: ¿Qué anticuerpo es positivo en la mayoría de las personas con granulomatosis con poliangeítis generalizada?
+= ANCA anti-proteinasa 3 (anti-PR3)
+- Anticuerpos anti-ADN de doble cadena
+- Factor reumatoide de tipo IgM
+- Anticuerpos anti-centrómero
+X: Los ANCA anti-PR3 (patrón c-ANCA) aparecen en el 65-80 % de la GPA generalizada; un 10 % tiene ANCA negativos.
+q: Which antibody is positive in most people with generalised granulomatosis with polyangiitis?
+= Anti-proteinase 3 ANCA (anti-PR3)
+- Anti-double-stranded DNA antibodies
+- IgM rheumatoid factor
+- Anti-centromere antibodies
+x: Anti-PR3 ANCA (c-ANCA pattern) are found in 65-80% of generalised GPA; about 10% are ANCA negative.
+
+@vasculitis|est|enfermedades/poliangeitis-microscopica/|sílice
+Q: ¿Qué exposición laboral se asocia a la poliangeítis microscópica y conviene evitar con protección adecuada?
+= El polvo de sílice (cuarzo artificial, canteras)
+- El ruido intenso en talleres y fábricas
+- El trabajo nocturno a turnos rotatorios
+- La exposición prolongada a pantallas de ordenador
+X: La exposición a sílice (canteras, construcción, cerámica, cuarzo artificial) se asocia a la enfermedad; se recomienda aspiración, agua y mascarillas adecuadas.
+q: Which occupational exposure is associated with microscopic polyangiitis and should be avoided with proper protection?
+= Silica dust (engineered quartz, quarries)
+- Loud noise in workshops and factories
+- Night work on rotating shifts
+- Prolonged exposure to computer screens
+x: Exposure to silica (quarries, construction, ceramics, engineered quartz) is associated with the disease; extraction, water suppression and suitable masks are recommended.
+
+@vasculitis|est|enfermedades/granulomatosis-eosinofilica-con-poliangeitis/|pólipos nasales
+Q: Una mujer de 45 años con asma de inicio adulto y pólipos nasales presenta eosinófilos de 3.000/µL y hormigueos en un pie. ¿Qué enfermedad hay que sospechar?
+= Granulomatosis eosinofílica con poliangeítis
+- Aspergilosis broncopulmonar alérgica
+- Poliarteritis nudosa asociada a hepatitis B
+- Enfermedad de Behçet
+X: El asma de inicio adulto con pólipos nasales y eosinofilia marcada, seguida de mononeuritis, púrpura o síntomas cardiacos, es el perfil de la GEPA (antiguo síndrome de Churg-Strauss).
+q: A 45-year-old woman with adult-onset asthma and nasal polyps has eosinophils of 3,000/µL and tingling in one foot. Which disease should be suspected?
+= Eosinophilic granulomatosis with polyangiitis
+- Allergic bronchopulmonary aspergillosis
+- Hepatitis B-associated polyarteritis nodosa
+- Behçet's disease
+x: Adult-onset asthma with nasal polyps and marked eosinophilia, followed by mononeuritis, purpura or cardiac symptoms, is the profile of EGPA (formerly Churg-Strauss syndrome).
+
+@vasculitis|est|enfermedades/poliarteritis-nudosa/|testicular
+Q: Un hombre de 50 años tiene fiebre, pérdida de 8 kg, dolor intenso en las pantorrillas, dolor testicular y pie caído brusco. Los ANCA son negativos. ¿Qué diagnóstico es más probable?
+= Poliarteritis nudosa
+- Polimialgia reumática
+- Vasculitis por IgA
+- Arteritis de Takayasu
+X: Síntomas generales, mialgias, mononeuritis múltiple y orquitis con ANCA negativos son típicos de la poliarteritis nudosa; el dolor testicular es muy característico.
+q: A 50-year-old man has fever, 8 kg weight loss, severe calf pain, testicular pain and a sudden foot drop. ANCA are negative. What is the most likely diagnosis?
+= Polyarteritis nodosa
+- Polymyalgia rheumatica
+- IgA vasculitis
+- Takayasu arteritis
+x: Systemic symptoms, myalgia, mononeuritis multiplex and orchitis with negative ANCA are typical of polyarteritis nodosa; testicular pain is very characteristic.
+
+@vasculitis|est|enfermedades/vasculitis-por-iga/|más frecuente de la infancia
+Q: Un niño de 6 años presenta, dos semanas después de un catarro, manchas violáceas en relieve en piernas y nalgas, dolor de tobillos y dolor abdominal cólico. ¿Qué diagnóstico es el más probable?
+= Vasculitis por IgA
+- Enfermedad de Kawasaki
+- Poliarteritis nudosa cutánea
+- Granulomatosis con poliangeítis
+X: La vasculitis por IgA es la vasculitis más frecuente de la infancia; combina púrpura palpable en piernas, artralgias, dolor abdominal y a veces nefritis, a menudo tras una infección respiratoria.
+q: A 6-year-old boy develops, two weeks after a cold, raised purple spots on his legs and buttocks, ankle pain and colicky abdominal pain. What is the most likely diagnosis?
+= IgA vasculitis
+- Kawasaki disease
+- Cutaneous polyarteritis nodosa
+- Granulomatosis with polyangiitis
+x: IgA vasculitis is the most common vasculitis of childhood; it combines palpable purpura on the legs, joint pain, abdominal pain and sometimes nephritis, often after a respiratory infection.
+
+@diagnostico|est|enfermedades/vasculitis-crioglobulinemica/|precalentados
+Q: ¿Cómo debe manejarse la muestra de sangre para detectar crioglobulinas y evitar un falso negativo?
+= En tubos precalentados, a 37 °C hasta separar el suero
+- Congelarla de inmediato a −20 °C tras la extracción
+- Guardarla en nevera a 4 °C antes de centrifugarla
+- Extraerla siempre en ayunas y por la tarde
+X: Si la muestra se enfría antes de separar el suero, las crioglobulinas precipitan en el coágulo y el resultado sale falsamente negativo; luego el suero se guarda a 4 °C hasta 7 días.
+q: How should the blood sample be handled to detect cryoglobulins and avoid a false negative?
+= In pre-warmed tubes, at 37 °C until the serum is separated
+- Frozen immediately at −20 °C after collection
+- Stored in a fridge at 4 °C before centrifugation
+- Always drawn fasting and in the afternoon
+x: If the sample cools before the serum is separated, cryoglobulins precipitate in the clot and the result is falsely negative; the serum is then kept at 4 °C for up to 7 days.
+
+@vasculitis|est|enfermedades/enfermedad-de-behcet/|aftas orales
+Q: ¿Cuál es la manifestación más constante de la enfermedad de Behçet, presente en casi todas las personas afectadas?
+= Aftas orales recurrentes
+- Fenómeno de Raynaud
+- Artritis erosiva de manos
+- Púrpura palpable en piernas
+X: Las aftas orales aparecen en el 95-100 % de los casos, al menos tres veces al año, y suelen preceder durante años a las demás manifestaciones.
+q: What is the most consistent feature of Behçet's disease, present in almost everyone affected?
+= Recurrent mouth ulcers
+- Raynaud's phenomenon
+- Erosive arthritis of the hands
+- Palpable purpura on the legs
+x: Mouth ulcers occur in 95-100% of cases, at least three times a year, and often precede the other manifestations by years.
+
+@tratamiento|pro|enfermedades/gota/|100 mg cada 2-4 semanas
+Q: ¿Cómo se recomienda iniciar el alopurinol en una persona con gota y función renal normal?
+= Empezar con 100 mg/día y subir 100 mg cada 2-4 semanas hasta el objetivo
+- Empezar con 900 mg/día y bajar la dosis cuando cedan las crisis
+- Tomar 300 mg solo los días en que hay dolor
+- Empezar con 600 mg/día durante una semana y suspenderlo después
+X: Se empieza con dosis bajas y se sube progresivamente controlando el urato; las dosis iniciales altas aumentan el riesgo de reacción cutánea grave.
+q: How is allopurinol recommended to be started in a person with gout and normal kidney function?
+= Start at 100 mg/day and increase by 100 mg every 2-4 weeks to target
+- Start at 900 mg/day and reduce the dose when flares settle
+- Take 300 mg only on days when there is pain
+- Start at 600 mg/day for one week and then stop it
+x: It is started at a low dose and increased gradually while monitoring urate; high starting doses increase the risk of a severe skin reaction.
+
+@tratamiento|pro|enfermedades/deposito-de-pirofosfato-calcico/|COLCHICORT
+Q: En el ensayo COLCHICORT, en personas de 65 años o más ingresadas con artritis aguda por pirofosfato cálcico, ¿qué se observó al comparar colchicina y prednisona?
+= Alivio del dolor equivalente, con más diarrea con colchicina
+- La colchicina fue claramente superior en el alivio del dolor
+- La prednisona disolvió los cristales y la colchicina no
+- Ambas fueron inferiores al placebo a las 24 horas
+X: El alivio a las 24 horas fue equivalente; la colchicina causó más diarrea (22 % frente a 6 %) y la prednisona más hiperglucemia, hipertensión e insomnio, por lo que la elección se individualiza.
+q: In the COLCHICORT trial, in people aged 65 or over admitted with acute calcium pyrophosphate arthritis, what was found when comparing colchicine and prednisone?
+= Equivalent pain relief, with more diarrhoea on colchicine
+- Colchicine was clearly superior for pain relief
+- Prednisone dissolved the crystals and colchicine did not
+- Both were inferior to placebo at 24 hours
+x: Pain relief at 24 hours was equivalent; colchicine caused more diarrhoea (22% vs 6%) and prednisone more hyperglycaemia, hypertension and insomnia, so the choice is individualised.
+
+@diagnostico|est|enfermedades/deposito-de-fosfato-calcico-basico/|luz polarizada
+Q: ¿Por qué el análisis del líquido sinovial ayuda poco a confirmar una enfermedad por fosfato cálcico básico?
+= Porque sus cristales son tan pequeños que no se ven con luz polarizada
+- Porque estos cristales solo aparecen en la sangre
+- Porque el líquido articular siempre está infectado
+- Porque los cristales se disuelven al calentar la muestra
+X: Los cristales de BCP no se ven con el microscopio de luz polarizada habitual; el líquido sirve sobre todo para descartar infección, gota o pirofosfato.
+q: Why does synovial fluid analysis help little in confirming basic calcium phosphate disease?
+= Because its crystals are too small to be seen under polarised light
+- Because these crystals only appear in the blood
+- Because the joint fluid is always infected
+- Because the crystals dissolve when the sample is warmed
+x: BCP crystals cannot be seen with the usual polarised light microscope; the fluid is mainly used to exclude infection, gout or pyrophosphate.
+
+@diagnostico|est|enfermedades/artropatia-por-hemocromatosis/|saturación de transferrina
+Q: ¿Qué análisis es lo primero que se altera en la hemocromatosis hereditaria y orienta el diagnóstico?
+= Saturación de transferrina por encima del 45 %
+- Hemoglobina por debajo de 10 g/dL
+- Vitamina D por debajo de 20 ng/mL
+- Velocidad de sedimentación por encima de 100 mm/h
+X: La saturación de transferrina > 45 % (mejor en ayunas y repetida) es lo primero que se altera; se completa con ferritina y estudio del gen HFE.
+q: Which blood test is the first to become abnormal in hereditary haemochromatosis and points to the diagnosis?
+= Transferrin saturation above 45%
+- Haemoglobin below 10 g/dL
+- Vitamin D below 20 ng/mL
+- Erythrocyte sedimentation rate above 100 mm/h
+x: Transferrin saturation > 45% (ideally fasting and repeated) is the first abnormality; it is completed with ferritin and HFE gene testing.
+
+@vivir|est|enfermedades/fiebre-mediterranea-familiar/|lactancia
+Q: Una mujer con fiebre mediterránea familiar quiere quedarse embarazada. ¿Qué se recomienda sobre la colchicina?
+= Mantenerla en el embarazo y la lactancia
+- Suspenderla tres meses antes de intentar el embarazo
+- Sustituirla por un anti-IL-1 durante todo el embarazo
+- Retirarla solo durante la lactancia
+X: Según EULAR/PReS 2024 y las recomendaciones EULAR de embarazo, la colchicina se mantiene en el embarazo y la lactancia; los varones tampoco necesitan suspenderla para concebir.
+q: A woman with familial Mediterranean fever wants to become pregnant. What is recommended about colchicine?
+= Continue it during pregnancy and breastfeeding
+- Stop it three months before trying to conceive
+- Replace it with an anti-IL-1 drug throughout pregnancy
+- Withdraw it only during breastfeeding
+x: According to EULAR/PReS 2024 and EULAR pregnancy recommendations, colchicine is continued in pregnancy and breastfeeding; men do not need to stop it to conceive either.
+
+@tratamiento|pro|enfermedades/sindrome-traps/|infliximab
+Q: Una persona con TRAPS no tolera los anti-IL-1. ¿Qué fármaco anti-TNF puede ser una alternativa?
+= Etanercept, el receptor soluble del TNF
+- Infliximab, anticuerpo monoclonal anti-TNF
+- Adalimumab, anticuerpo monoclonal anti-TNF
+- Certolizumab, fragmento de anticuerpo anti-TNF
+X: El etanercept es eficaz en parte de los pacientes; en cambio, los anticuerpos monoclonales como infliximab y adalimumab pueden desencadenar brotes y se evitan.
+q: A person with TRAPS cannot tolerate anti-IL-1 drugs. Which anti-TNF drug may be an alternative?
+= Etanercept, the soluble TNF receptor
+- Infliximab, a monoclonal anti-TNF antibody
+- Adalimumab, a monoclonal anti-TNF antibody
+- Certolizumab, an anti-TNF antibody fragment
+x: Etanercept works in some patients; in contrast, monoclonal antibodies such as infliximab and adalimumab can trigger flares and are avoided.
+
+@tratamiento|pro|enfermedades/sindromes-caps/|cada 8 semanas
+Q: ¿Cómo se administra el canakinumab en un adulto de más de 40 kg con síndrome CAPS?
+= 150 mg por vía subcutánea cada 8 semanas
+- 100 mg por vía subcutánea cada día
+- 8 mg/kg por vía intravenosa cada 4 semanas
+- 1 g por vía intravenosa cada 6 meses
+X: El canakinumab (anti-IL-1β) se da cada 8 semanas, con posibilidad de aumentar la dosis; la anakinra, en cambio, es una inyección diaria.
+q: How is canakinumab given to an adult weighing over 40 kg with CAPS?
+= 150 mg subcutaneously every 8 weeks
+- 100 mg subcutaneously every day
+- 8 mg/kg intravenously every 4 weeks
+- 1 g intravenously every 6 months
+x: Canakinumab (anti-IL-1β) is given every 8 weeks, with the option of increasing the dose; anakinra, by contrast, is a daily injection.
+
+@vivir|est|enfermedades/deficit-de-mevalonato-cinasa/|no deben evitarse
+Q: Los padres de un niño con déficit de mevalonato cinasa preguntan si deben dejar de vacunarle porque las vacunas le provocan brotes. ¿Qué se les recomienda?
+= Mantenerlas con un plan de tratamiento a demanda
+- Suspender todas las vacunas hasta la edad adulta
+- Vacunar solo durante un brote para aprovechar la fiebre
+- Sustituir las vacunas por inmunoglobulinas mensuales
+X: Las vacunas no deben evitarse: las infecciones también desencadenan brotes y son más peligrosas; se puede planificar un tratamiento a demanda alrededor de la vacunación.
+q: The parents of a child with mevalonate kinase deficiency ask whether to stop vaccinations because they trigger flares. What are they advised?
+= Continue them with an on-demand treatment plan
+- Stop all vaccinations until adulthood
+- Vaccinate only during a flare to make use of the fever
+- Replace vaccines with monthly immunoglobulin
+x: Vaccines should not be avoided: infections also trigger flares and are more dangerous; on-demand treatment can be planned around vaccination.
+
+@diagnostico|est|enfermedades/enfermedad-de-still-del-adulto/|linfomas
+Q: Ante una sospecha de enfermedad de Still del adulto con ferritina muy alta, ¿qué es imprescindible antes de confirmar el diagnóstico?
+= Descartar infecciones, linfomas y otros tumores
+- Demostrar factor reumatoide y ANA positivos
+- Comprobar que la ferritina supera 50.000 ng/mL
+- Encontrar una variante en el gen MEFV
+X: La ferritina alta es muy sugestiva pero no específica (sube en infecciones, linfomas y hepatopatías); por eso se piden cultivos, serologías, imagen y a veces biopsia de médula o ganglio.
+q: When adult-onset Still's disease with very high ferritin is suspected, what is essential before confirming the diagnosis?
+= Excluding infections, lymphomas and other cancers
+- Showing positive rheumatoid factor and ANA
+- Checking that ferritin exceeds 50,000 ng/mL
+- Finding a variant in the MEFV gene
+x: High ferritin is very suggestive but not specific (it rises in infections, lymphomas and liver disease), so cultures, serology, imaging and sometimes bone marrow or lymph node biopsy are requested.
+
+@diagnostico|pro|enfermedades/enfermedad-de-still-del-adulto/|Yamaguchi
+Q: ¿Qué exigen los criterios de Yamaguchi para clasificar una enfermedad de Still del adulto?
+= Al menos 5 criterios, con 2 o más mayores, tras excluir otras causas
+- Al menos 3 criterios menores, sin necesidad de excluir otras causas
+- Ferritina glicosilada igual o inferior al 20 % como requisito obligatorio
+- Una biopsia cutánea con vasculitis leucocitoclástica
+X: Los criterios mayores son fiebre ≥ 39 °C ≥ 1 semana, artralgia o artritis ≥ 2 semanas, erupción típica y leucocitosis con neutrofilia; la ferritina glicosilada forma parte de los criterios de Fautrel.
+q: What do the Yamaguchi criteria require to classify adult-onset Still's disease?
+= At least 5 criteria, including 2 or more major ones, after excluding other causes
+- At least 3 minor criteria, without needing to exclude other causes
+- Glycosylated ferritin of 20% or less as a mandatory requirement
+- A skin biopsy showing leucocytoclastic vasculitis
+x: The major criteria are fever ≥ 39 °C for ≥ 1 week, arthralgia or arthritis for ≥ 2 weeks, typical rash and leucocytosis with neutrophilia; glycosylated ferritin is part of the Fautrel criteria.
+
+@tratamiento|pro|enfermedades/sindrome-vexas/|ruxolitinib
+Q: En el registro francés de VEXAS, ¿qué inhibidor de JAK obtuvo más respuestas y permitió reducir los corticoides?
+= Ruxolitinib
+- Tofacitinib
+- Baricitinib
+- Upadacitinib
+X: El ruxolitinib obtuvo más respuestas que tofacitinib o baricitinib; su uso es fuera de ficha técnica y obliga a vigilar citopenias, infecciones y trombosis.
+q: In the French VEXAS registry, which JAK inhibitor achieved the most responses and allowed glucocorticoids to be reduced?
+= Ruxolitinib
+- Tofacitinib
+- Baricitinib
+- Upadacitinib
+x: Ruxolitinib achieved more responses than tofacitinib or baricitinib; its use is off-label and requires monitoring for cytopenias, infections and thrombosis.
+
+@vivir|est|enfermedades/policondritis-recidivante/|intubación
+Q: Una persona con policondritis recidivante va a operarse con anestesia general. ¿Qué información es especialmente importante que conozca el equipo?
+= Que la intubación puede ser difícil
+- Que no puede recibir ningún analgésico tras la cirugía
+- Que debe suspender todos los fármacos un mes antes
+- Que el frío del quirófano desencadena siempre un brote
+X: Conviene llevar un informe que mencione la posible dificultad de intubación y el tratamiento; las decisiones sobre la vía aérea se toman con neumología y otorrinolaringología.
+q: A person with relapsing polychondritis is going to have surgery under general anaesthesia. Which information is especially important for the team to know?
+= That intubation may be difficult
+- That no painkillers can be given after surgery
+- That all medicines must be stopped a month beforehand
+- That the cold operating theatre always triggers a flare
+x: It is advisable to carry a report mentioning possible difficult intubation and current treatment; airway decisions are made with respiratory medicine and ENT.

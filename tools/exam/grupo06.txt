@@ -1,0 +1,19 @@
+diagnostico/antifosfolipidos/ | Antifosfolípidos | Pruebas
+diagnostico/ck-y-autoanticuerpos-de-miositis/ | CK y autoanticuerpos de miositis | Pruebas
+diagnostico/hla-b27/ | HLA-B27 | Pruebas
+diagnostico/urato-y-liquido-sinovial/ | Urato y líquido sinovial | Pruebas
+diagnostico/hemograma-rinon-higado-y-orina/ | Hemograma, riñón, hígado y orina | Pruebas
+diagnostico/ecografia-y-doppler/ | Ecografía y Doppler | Pruebas
+diagnostico/radiografia-y-resonancia/ | Radiografía y resonancia | Pruebas
+diagnostico/densitometria-dxa/ | Densitometría DXA | Pruebas
+diagnostico/capilaroscopia/ | Capilaroscopia | Pruebas
+diagnostico/biopsias-y-pruebas-de-organo/ | Biopsias y pruebas de órgano | Pruebas
+diagnostico/seguridad-antes-de-inmunosupresion/ | Seguridad antes de inmunosupresión | Pruebas
+tratamientos/ejercicio-fisioterapia-y-terapia-ocupacional/ | Ejercicio, fisioterapia y terapia ocupacional | Tratamientos
+tratamientos/analgesicos-y-aine/ | Analgésicos y AINE | Tratamientos
+tratamientos/glucocorticoides/ | Glucocorticoides | Tratamientos
+tratamientos/fame-convencionales/ | FAME convencionales | Tratamientos
+tratamientos/biologicos-y-biosimilares/ | Biológicos y biosimilares | Tratamientos
+tratamientos/inhibidores-de-jak/ | Inhibidores de JAK | Tratamientos
+tratamientos/inmunosupresores-y-terapias-de-organo/ | Inmunosupresores y terapias de órgano | Tratamientos
+tratamientos/tratamiento-de-la-gota/ | Tratamiento de la gota | Tratamientos

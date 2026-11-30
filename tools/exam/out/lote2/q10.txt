@@ -1,0 +1,279 @@
+@historia|est|personajes/philip-hench-y-edward-kendall-la-cortisona/|Reichstein
+Q: ¿Con quién compartieron Hench y Kendall el Premio Nobel de Fisiología o Medicina de 1950?
+= Con el químico suizo Tadeus Reichstein
+- Con el químico de Merck Lewis Sarett
+- Con su colega Charles Slocumb
+- Con el reumatólogo Howard Polley
+X: El Nobel de 1950 premió a Hench, Kendall y Reichstein por sus descubrimientos sobre las hormonas de la corteza suprarrenal; Reichstein trabajaba en paralelo en Basilea.
+q: With whom did Hench and Kendall share the 1950 Nobel Prize in Physiology or Medicine?
+= With the Swiss chemist Tadeus Reichstein
+- With the Merck chemist Lewis Sarett
+- With their colleague Charles Slocumb
+- With the rheumatologist Howard Polley
+x: The 1950 Nobel Prize honoured Hench, Kendall and Reichstein for their discoveries on the hormones of the adrenal cortex; Reichstein worked in parallel in Basel.
+
+@historia|est|personajes/alfred-baring-garrod-y-la-gota/|rheumatoid arthritis
+Q: ¿Qué término propuso Garrod en su libro de 1859 para la poliartritis crónica que no era gota ni fiebre reumática?
+= Artritis reumatoide
+- Gota asténica primitiva
+- Reumatismo articular agudo
+- Espondilitis anquilosante
+X: Garrod acuñó «rheumatoid arthritis» para separar esta poliartritis crónica de la gota; el nombre tardó décadas en imponerse.
+q: Which term did Garrod propose in his 1859 book for chronic polyarthritis that was neither gout nor rheumatic fever?
+= Rheumatoid arthritis
+- Primary asthenic gout
+- Acute articular rheumatism
+- Ankylosing spondylitis
+x: Garrod coined "rheumatoid arthritis" to separate this chronic polyarthritis from gout; the name took decades to become established.
+
+@diagnostico|pro|personajes/augustin-jacob-landre-beauvais-y-la-artritis-reumatoide/|6 o más puntos
+Q: ¿Cuál es el umbral y la finalidad de los criterios ACR/EULAR 2010 de artritis reumatoide?
+= Clasifican con 6 o más puntos de 10, para investigación
+- Diagnostican con 4 o más puntos de 7 en la consulta diaria
+- Clasifican con 3 puntos clínicos y 3 de laboratorio
+- Diagnostican solo si el factor reumatoide es positivo
+X: Los criterios de 2010 clasifican con al menos 6 puntos de 10; se diseñaron para agrupar pacientes en estudios y no sustituyen el juicio clínico.
+q: What are the threshold and purpose of the 2010 ACR/EULAR rheumatoid arthritis criteria?
+= They classify with 6 or more points out of 10, for research
+- They diagnose with 4 or more points out of 7 in everyday clinic
+- They classify with 3 clinical and 3 laboratory points
+- They diagnose only if rheumatoid factor is positive
+x: The 2010 criteria classify with at least 6 points out of 10; they were designed to group patients in studies and do not replace clinical judgement.
+
+@historia|est|personajes/moriz-kaposi-y-el-lupus/|herpesvirus humano 8
+Q: Kaposi describió en 1872 un «sarcoma pigmentado múltiple idiopático». ¿Qué se sabe hoy de este tumor?
+= Lo causa el herpesvirus humano 8 y se asoció al sida
+- Es una forma cutánea del lupus discoide
+- Lo causa la tuberculosis de la piel
+- Es una complicación tardía del tratamiento con glucocorticoides
+X: El sarcoma de Kaposi se hizo célebre en los años ochenta asociado al sida; su causa es el herpesvirus humano 8.
+q: In 1872 Kaposi described an "idiopathic multiple pigmented sarcoma". What is known about this tumour today?
+= It is caused by human herpesvirus 8 and became linked to AIDS
+- It is a skin form of discoid lupus
+- It is caused by tuberculosis of the skin
+- It is a late complication of glucocorticoid treatment
+x: Kaposi's sarcoma became well known in the 1980s in association with AIDS; it is caused by human herpesvirus 8.
+
+@diagnostico|est|personajes/malcolm-hargraves-y-la-celula-le/|tart
+Q: ¿En qué se diferencia la célula «tart» de la célula LE, ambas presentadas por Hargraves?
+= Conserva la estructura del núcleo engullido y no es específica
+- Contiene cristales de urato que solo se ven con luz polarizada
+- Solo aparece en personas con lupus grave
+- Es un linfocito en lugar de un neutrófilo
+X: En la célula tart el material fagocitado mantiene la estructura nuclear y carece de especificidad; distinguirla evitó falsos diagnósticos.
+q: How does the "tart" cell differ from the LE cell, both presented by Hargraves?
+= It keeps the engulfed nucleus's structure and is not specific
+- It contains urate crystals seen only under polarised light
+- It appears only in people with severe lupus
+- It is a lymphocyte rather than a neutrophil
+x: In the tart cell the engulfed material retains nuclear structure and lacks specificity; recognising it avoided false diagnoses.
+
+@historia|est|personajes/henrik-sjogren/|queratoconjuntivitis seca
+Q: ¿Qué defendió Henrik Sjögren en su tesis de 1933?
+= Que el ojo seco era parte de una enfermedad general
+- Que el ojo seco se debía siempre a una infección local del párpado
+- Que la boca seca era un efecto de la vejez
+- Que la artritis era la causa del ojo seco
+X: Sjögren reunió 19 mujeres con ojo seco y boca seca, 13 de ellas con artritis crónica, y concluyó que se trataba de una sola enfermedad sistémica.
+q: What did Henrik Sjögren argue in his 1933 thesis?
+= That dry eye was part of a general disease
+- That dry eye was always due to a local infection of the eyelid
+- That dry mouth was simply an effect of ageing
+- That arthritis was the cause of dry eye
+x: Sjögren gathered 19 women with dry eyes and dry mouth, 13 of whom had chronic arthritis, and concluded that it was a single systemic disease.
+
+@diagnostico|pro|personajes/hulusi-behcet/|ICBD
+Q: Un hombre de 28 años tiene aftas orales recurrentes y úlceras genitales, sin otros hallazgos. ¿Qué indican los criterios ICBD 2014?
+= Suma 4 puntos y cumple la clasificación de enfermedad de Behçet
+- Suma 2 puntos y no se puede clasificar
+- Necesita una patergia positiva obligatoria
+- Necesita además una uveítis o vasculitis retiniana para clasificarse
+X: En los ICBD las aftas orales y las úlceras genitales valen 2 puntos cada una, y 4 o más clasifican; aun así, no sustituyen el juicio clínico.
+q: A 28-year-old man has recurrent mouth ulcers and genital ulcers, with no other findings. What do the 2014 ICBD criteria indicate?
+= He scores 4 points and meets classification for Behçet's disease
+- He scores 2 points and cannot be classified
+- A positive pathergy test is mandatory
+- Uveitis or retinal vasculitis is also needed before classification
+x: In the ICBD, oral and genital ulcers score 2 points each and 4 or more classifies; even so, they do not replace clinical judgement.
+
+@diagnostico|est|personajes/tomisaku-kawasaki/|conjuntivitis bilateral
+Q: Un niño de 3 años lleva 6 días con fiebre, ojos rojos sin legañas, labios agrietados, exantema y manos hinchadas. ¿Qué sospechar?
+= Enfermedad de Kawasaki
+- Faringoamigdalitis estreptocócica
+- Artritis idiopática juvenil oligoarticular
+- Conjuntivitis vírica simple
+X: Fiebre de 5 días o más con 4 de los 5 signos (conjuntivitis bilateral sin secreción, cambios en labios, exantema, cambios en extremidades, adenopatía) define la enfermedad de Kawasaki.
+q: A 3-year-old has had fever for 6 days with red eyes without discharge, cracked lips, a rash and swollen hands. What should be suspected?
+= Kawasaki disease
+- Streptococcal tonsillopharyngitis
+- Oligoarticular juvenile idiopathic arthritis
+- Simple viral conjunctivitis
+x: Fever for 5 days or more with 4 of the 5 signs (bilateral non-exudative conjunctivitis, lip changes, rash, limb changes, lymphadenopathy) defines Kawasaki disease.
+
+@diagnostico|pro|personajes/graham-hughes-y-el-sindrome-antifosfolipido/|12 semanas
+Q: Tras un primer resultado positivo de anticuerpos antifosfolípido, ¿cómo se confirma que son relevantes?
+= Repitiendo las pruebas al cabo de 12 semanas para ver si persisten
+- Repitiendo solo el ANA al cabo de un mes
+- Con una única determinación durante la infección
+- Midiendo el INR y el dímero D una semana después del primer análisis
+X: Los anticuerpos pueden aparecer de forma transitoria en infecciones o en personas sanas, por eso se repiten a las 12 semanas.
+q: After a first positive antiphospholipid antibody result, how is their relevance confirmed?
+= By repeating the tests after 12 weeks to see whether they persist
+- By repeating only the ANA after a month
+- With a single measurement during the infection
+- By measuring INR and D-dimer a week after the first test
+x: The antibodies can appear transiently in infections or in healthy people, so they are repeated at 12 weeks.
+
+@historia|est|personajes/george-frederic-still/|soplo
+Q: Además de la artritis infantil, ¿qué otro hallazgo lleva el nombre de George Frederic Still?
+= Un soplo cardiaco inocente, vibratorio y musical
+- Un tipo de sarcoma cutáneo pigmentado
+- Una prueba de patergia en la piel
+- Un patrón de anticuerpos antinucleares
+X: El soplo de Still es un soplo inocente frecuente en niños sanos; Still también hizo una de las primeras descripciones de lo que hoy llamamos TDAH.
+q: Apart from childhood arthritis, what other finding bears George Frederic Still's name?
+= An innocent, vibratory, musical heart murmur
+- A type of pigmented skin sarcoma
+- A pathergy test on the skin
+- A pattern of antinuclear antibodies
+x: Still's murmur is an innocent murmur common in healthy children; Still also gave one of the first descriptions of what we now call ADHD.
+
+@diagnostico|est|preguntas-frecuentes/un-ana-positivo-significa-lupus/|no mide la actividad
+Q: ¿Qué relación tiene el título del ANA con la gravedad del lupus?
+= Ninguna fiable: el título no mide la actividad ni la gravedad
+- Un título más alto indica siempre un lupus más grave
+- El título sirve para ajustar la dosis de corticoide
+- El título baja siempre cuando el lupus remite
+X: El título no sirve para seguir la evolución; para la actividad se usan otras pruebas (anti-ADN, complemento, orina) y la clínica.
+q: How does the ANA titre relate to the severity of lupus?
+= Not reliably: the titre does not measure activity or severity
+- A higher titre always means more severe lupus
+- The titre is used to adjust the glucocorticoid dose
+- The titre always falls when lupus goes into remission
+x: The titre is not used to monitor the disease; activity is assessed with other tests (anti-DNA, complement, urine) and clinically.
+
+@artrosis-dolor|est|preguntas-frecuentes/artrosis-y-artritis-son-lo-mismo/|rigidez matutina
+Q: ¿Qué duración de la rigidez matutina orienta más a una artritis inflamatoria que a una artrosis?
+= Más de 1 hora
+- Menos de 5 minutos
+- Solo al final del día
+- Menos de 30 minutos
+X: En la artrosis la rigidez es breve (menos de 30 minutos) y el dolor aparece con el uso; en la artritis inflamatoria suele superar la hora y hay dolor en reposo.
+q: Which duration of morning stiffness points more to inflammatory arthritis than to osteoarthritis?
+= More than 1 hour
+- Less than 5 minutes
+- Only at the end of the day
+- Less than 30 minutes
+x: In osteoarthritis stiffness is brief (under 30 minutes) and pain comes with use; in inflammatory arthritis it usually exceeds an hour and there is pain at rest.
+
+@tratamiento|pro|preguntas-frecuentes/la-fibromialgia-es-una-enfermedad-real/|opioides potentes
+Q: ¿Qué fármacos no se recomiendan en la fibromialgia?
+= Los opioides potentes y los corticoides
+- La amitriptilina a dosis bajas y la duloxetina
+- El tramadol con cautela en el dolor intenso
+- Ningún fármaco tiene recomendación en contra
+X: Opioides potentes y corticoides no están recomendados, y los AINE no tienen beneficio demostrado como tratamiento de base.
+q: Which medicines are not recommended in fibromyalgia?
+= Strong opioids and corticosteroids
+- Low-dose amitriptyline and duloxetine
+- Tramadol used cautiously for severe pain
+- No medicine has a recommendation against it
+x: Strong opioids and corticosteroids are not recommended, and NSAIDs have no proven benefit as background treatment.
+
+@tratamiento|pro|preguntas-frecuentes/se-pueden-dejar-los-corticoides-de-golpe/|metilprednisolona
+Q: ¿Qué dosis de metilprednisolona equivale aproximadamente a 5 mg de prednisona?
+= 4 mg
+- 20 mg
+- 0,75 mg
+- 10 mg
+X: Equivalencias aproximadas a 5 mg de prednisona: 4 mg de metilprednisolona, 20 mg de hidrocortisona, 6 mg de deflazacort y 0,75 mg de dexametasona.
+q: Which dose of methylprednisolone is roughly equivalent to 5 mg of prednisone?
+= 4 mg
+- 20 mg
+- 0.75 mg
+- 10 mg
+x: Approximate equivalents to 5 mg of prednisone: methylprednisolone 4 mg, hydrocortisone 20 mg, deflazacort 6 mg and dexamethasone 0.75 mg.
+
+@autoinmunidad|est|preguntas-frecuentes/el-frio-y-la-humedad-empeoran-el-reuma/|Raynaud
+Q: ¿En qué situación el frío sí tiene un efecto claro y bien demostrado?
+= En el fenómeno de Raynaud, al contraer las arterias de los dedos
+- En la artrosis de rodilla, al acelerar el desgaste
+- En la artritis reumatoide, al aumentar las erosiones
+- En la fibromialgia, al dañar los músculos
+X: El frío desencadena el Raynaud (dedos blancos, azulados y luego rojos); se previene con guantes, evitando cambios bruscos y sin fumar.
+q: In which situation does cold have a clear, well-proven effect?
+= In Raynaud's phenomenon, by constricting the finger arteries
+- In knee osteoarthritis, by speeding up wear
+- In rheumatoid arthritis, by increasing erosions
+- In fibromyalgia, by damaging the muscles
+x: Cold triggers Raynaud's (fingers turning white, blue and then red); it is prevented with gloves, avoiding sudden changes and not smoking.
+
+@tratamiento|pro|preguntas-frecuentes/que-hago-si-me-olvido-una-dosis-de-metotrexato/|5 mg a la semana
+Q: ¿Qué pauta de ácido fólico recomienda la guía de la BSR sobre FAME convencionales con metotrexato?
+= Al menos 5 mg semanales, en un día distinto al metotrexato
+- 5 mg cada día de la semana, incluido el día del metotrexato
+- 1 mg solo el mismo día que el metotrexato
+- Ninguna, porque reduce su eficacia
+X: El fólico reduce náuseas, llagas y alteraciones hepáticas; si se mueve el día del metotrexato, se mueve también el fólico para que no coincidan.
+q: What folic acid regimen does the BSR guideline on conventional DMARDs recommend with methotrexate?
+= At least 5 mg weekly, on a different day from methotrexate
+- 5 mg every day of the week, including methotrexate day
+- 1 mg only on the same day as methotrexate
+- None, because it reduces its effectiveness
+x: Folic acid reduces nausea, mouth ulcers and liver abnormalities; if the methotrexate day moves, folic acid moves too so they do not coincide.
+
+@hueso-cristales|est|preguntas-frecuentes/puedo-tomar-alcohol-con-mi-tratamiento/|cerveza
+Q: En una persona con gota, ¿qué bebidas alcohólicas se asocian más a las crisis?
+= La cerveza y los destilados
+- El vino en cantidad baja
+- Solo las bebidas con gas
+- Ninguna, el alcohol no influye en la gota
+X: El alcohol eleva el ácido úrico y provoca crisis, sobre todo la cerveza y los destilados; el vino en cantidad baja parece menos implicado.
+q: In a person with gout, which alcoholic drinks are most linked to attacks?
+= Beer and spirits
+- Wine in small amounts
+- Only fizzy drinks
+- None, alcohol does not affect gout
+x: Alcohol raises uric acid and triggers attacks, especially beer and spirits; wine in small amounts seems less involved.
+
+@diagnostico|pro|preguntas-frecuentes/cuando-ir-a-urgencias-por-dolor-articular/|50.000
+Q: ¿Qué recuento en el líquido sinovial es muy sugestivo de infección articular?
+= Más de 50.000 leucocitos/µl con más del 90 % de neutrófilos
+- Menos de 2.000 leucocitos/µl con linfocitos
+- Entre 2.000 y 10.000 leucocitos/µl sin cristales
+- Ausencia total de leucocitos en el líquido
+X: Más de 50.000 leucocitos/µl sugiere infección, aunque una crisis de cristales puede dar cifras parecidas; el Gram y el cultivo lo confirman.
+q: Which synovial fluid count is highly suggestive of joint infection?
+= More than 50,000 leucocytes/µl with over 90% neutrophils
+- Fewer than 2,000 leucocytes/µl with lymphocytes
+- Between 2,000 and 10,000 leucocytes/µl without crystals
+- No leucocytes at all in the fluid
+x: More than 50,000 leucocytes/µl suggests infection, although a crystal attack can give similar counts; Gram stain and culture confirm it.
+
+@artritis|est|preguntas-frecuentes/las-enfermedades-reumaticas-se-heredan/|No fumar
+Q: ¿Cuál es el factor modificable más claro que puede reducir el riesgo de artritis reumatoide con anti-CCP en un familiar?
+= No fumar
+- Evitar la humedad
+- Tomar suplementos de vitamina C
+- Hacerse un test genético comercial
+X: El tabaco multiplica el riesgo asociado al epítopo compartido HLA-DRB1 en la artritis reumatoide con anti-CCP.
+q: What is the clearest modifiable factor that can reduce the risk of anti-CCP-positive rheumatoid arthritis in a relative?
+= Not smoking
+- Avoiding damp
+- Taking vitamin C supplements
+- Having a commercial genetic test
+x: Smoking multiplies the risk linked to the HLA-DRB1 shared epitope in anti-CCP-positive rheumatoid arthritis.
+
+@diagnostico|est|preguntas-frecuentes/esta-web-puede-diagnosticarme/|criterios de clasificación
+Q: ¿Por qué cumplir los criterios de clasificación de una enfermedad no equivale a tenerla?
+= Porque sirven para seleccionar pacientes en estudios
+- Porque solo se aplican a personas menores de 18 años
+- Porque requieren siempre una biopsia
+- Porque cambian según el país de residencia
+X: Una persona puede tener la enfermedad sin cumplirlos o cumplirlos sin tenerla; no son criterios de diagnóstico.
+q: Why does meeting the classification criteria for a disease not mean having it?
+= They are meant to select patients for studies
+- They apply only to people under the age of 18
+- They always require a biopsy
+- They change according to the country of residence
+x: A person can have the disease without meeting them or meet them without having it; they are not diagnostic criteria.

@@ -1,0 +1,279 @@
+@tratamiento|est|guias-de-actuacion/guia-de-artritis-reumatoide/|ácido fólico
+Q: En la guía de artritis reumatoide, ¿qué se añade al metotrexato desde el diagnóstico para reducir sus efectos adversos?
+= Ácido fólico
+- Vitamina B12 intramuscular
+- Hierro oral diario
+- Calcio con vitamina D
+X: El metotrexato semanal se acompaña de ácido fólico, que reduce las molestias digestivas, las aftas y la alteración de las enzimas hepáticas sin restarle eficacia.
+q: In the rheumatoid arthritis guideline, what is added to methotrexate from diagnosis to reduce its side effects?
+= Folic acid
+- Intramuscular vitamin B12
+- Daily oral iron
+- Calcium with vitamin D
+x: Weekly methotrexate is given with folic acid, which reduces stomach upset, mouth ulcers and raised liver enzymes without making it less effective.
+
+@autoinmunidad|pro|guias-de-actuacion/guia-de-lupus-eritematoso-sistemico/|biopsia renal
+Q: En una persona con lupus, ¿qué hallazgo indica pedir una biopsia renal?
+= Proteinuria de 0,5 g/24 h o más
+- Un ANA positivo a título 1:80
+- Unas plaquetas de 180.000/µL
+- Una artritis de ambas muñecas
+X: La biopsia renal está indicada si la proteinuria es de 0,5 g/24 h o más, hay sedimento activo o deterioro renal sin otra causa; define la clase de nefritis.
+q: In a person with lupus, which finding indicates a kidney biopsy?
+= Proteinuria of 0.5 g/24 h or more
+- A positive ANA at a titre of 1:80
+- A platelet count of 180,000/µL
+- Arthritis of both wrists
+x: Kidney biopsy is indicated if proteinuria is 0.5 g/24 h or more, there is an active sediment or unexplained renal decline; it defines the class of nephritis.
+
+@tratamiento|est|guias-de-actuacion/guia-de-artritis-psoriasica/|etanercept
+Q: Un paciente con artritis psoriásica tiene uveítis anterior recurrente. ¿Qué tipo de anti-TNF se prefiere?
+= Un anticuerpo monoclonal, como adalimumab
+- Etanercept, por ser el anti-TNF más antiguo
+- Cualquier anti-TNF, porque todos protegen igual
+- Ningún anti-TNF: se prefiere apremilast
+X: Para la uveítis se prefieren los anticuerpos monoclonales anti-TNF (adalimumab, infliximab); el etanercept no la previene.
+q: A patient with psoriatic arthritis has recurrent anterior uveitis. Which type of anti-TNF is preferred?
+= A monoclonal antibody, such as adalimumab
+- Etanercept, as it is the oldest anti-TNF
+- Any anti-TNF, as they all protect equally
+- No anti-TNF: apremilast is preferred
+x: Monoclonal anti-TNF antibodies (adalimumab, infliximab) are preferred for uveitis; etanercept does not prevent it.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-espondiloartritis-axial/|4 semanas
+Q: Según ASAS-EULAR 2022, ¿cuándo está indicado pasar a un biológico o inhibidor de JAK en la espondiloartritis axial?
+= ASDAS ≥ 2,1 pese a al menos dos AINE durante 4 semanas en total
+- BASDAI ≥ 2 tras una sola semana de tratamiento con paracetamol
+- HLA-B27 positivo en el análisis, aunque no haya ningún síntoma
+- ASDAS < 1,3 durante más de 6 meses
+X: Se escala si el ASDAS sigue ≥ 2,1 tras probar al menos dos AINE durante 4 semanas en total, con PCR elevada, inflamación en la RM o sacroilitis radiográfica.
+q: According to ASAS-EULAR 2022, when is a switch to a biologic or JAK inhibitor indicated in axial spondyloarthritis?
+= ASDAS ≥ 2.1 despite at least two NSAIDs over a total of 4 weeks
+- BASDAI ≥ 2 after a single week of treatment with paracetamol
+- A positive HLA-B27 blood test, even with no symptoms at all
+- ASDAS < 1.3 for more than 6 months
+x: Treatment is escalated if ASDAS remains ≥ 2.1 after at least two NSAIDs over 4 weeks in total, with raised CRP, MRI inflammation or radiographic sacroiliitis.
+
+@hueso-cristales|est|guias-de-actuacion/guia-de-gota/|primera metatarsofalángica
+Q: ¿Qué articulación se afecta de forma más clásica en el ataque de gota?
+= La primera metatarsofalángica
+- La cadera
+- La articulación temporomandibular
+- La interfalángica distal de la mano
+X: El ataque típico es una monoartritis brusca, a menudo nocturna, de la primera metatarsofalángica (dedo gordo), seguida del tobillo, el empeine y la rodilla.
+q: Which joint is classically affected in an attack of gout?
+= The first metatarsophalangeal joint
+- The hip
+- The temporomandibular joint
+- The distal interphalangeal joint of the hand
+x: The typical attack is a sudden, often nocturnal monoarthritis of the first metatarsophalangeal joint (big toe), followed by the ankle, midfoot and knee.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-osteoporosis/|romosozumab
+Q: ¿En qué paciente con osteoporosis está contraindicado el romosozumab?
+= En quien ha tenido un infarto de miocardio o un ictus
+- En quien tiene un T-score de −3,5
+- En quien ha tenido varias fracturas vertebrales
+- En quien ha tomado antes alendronato
+X: La EMA contraindica el romosozumab si hay antecedente de infarto de miocardio o ictus; por lo demás es un anabólico para el riesgo muy alto.
+q: In which patient with osteoporosis is romosozumab contraindicated?
+= Someone who has had a myocardial infarction or stroke
+- Someone with a T-score of −3.5
+- Someone who has had several vertebral fractures
+- Someone who has previously taken alendronate
+x: The EMA contraindicates romosozumab after a myocardial infarction or stroke; otherwise it is an anabolic agent for very high risk.
+
+@diagnostico|est|guias-de-actuacion/guia-de-polimialgia-reumatica-y-arteritis-de-celulas-gigantes/|signo del halo
+Q: ¿Qué prueba recomienda EULAR como primera ante la sospecha de arteritis de células gigantes?
+= Ecografía Doppler de arterias temporales y axilares
+- Biopsia de arteria temporal en todos los casos
+- Electromiograma de músculos de los hombros
+- Radiografía simple de cráneo
+X: La ecografía Doppler es la primera prueba (signo del halo y de compresión); la biopsia o la PET son alternativas si no está disponible o no es concluyente.
+q: Which test does EULAR recommend first when giant cell arteritis is suspected?
+= Doppler ultrasound of the temporal and axillary arteries
+- Temporal artery biopsy in every case
+- Electromyography of the shoulder muscles
+- Plain skull X-ray
+x: Doppler ultrasound is the first test (halo and compression signs); biopsy or PET are alternatives if it is unavailable or inconclusive.
+
+@vasculitis|est|guias-de-actuacion/guia-de-vasculitis-asociadas-a-anca/|GEPA
+Q: ¿Qué combinación hace sospechar una granulomatosis eosinofílica con poliangeítis (GEPA)?
+= Asma de inicio adulto con eosinofilia y sinusitis
+- Cefalea nueva y dolor al masticar en un mayor de 50 años
+- Dolor lumbar nocturno en un joven con uveítis
+- Monoartritis del dedo gordo tras una comida copiosa
+X: En la GEPA (antes Churg-Strauss) es típico el asma de inicio adulto con eosinofilia y sinusitis; la afectación cardiaca es su principal causa de muerte.
+q: Which combination suggests eosinophilic granulomatosis with polyangiitis (EGPA)?
+= Adult-onset asthma with eosinophilia and sinusitis
+- New headache and jaw pain on chewing in someone over 50
+- Night-time back pain in a young person with uveitis
+- Big-toe monoarthritis after a heavy meal
+x: Adult-onset asthma with eosinophilia and sinusitis is typical of EGPA (formerly Churg-Strauss); cardiac involvement is its main cause of death.
+
+@diagnostico|est|guias-de-actuacion/guia-de-esclerosis-sistemica/|ecocardiograma
+Q: ¿Con qué frecuencia se hace el cribado de hipertensión arterial pulmonar con ecocardiograma en la esclerosis sistémica?
+= Una vez al año
+- Una vez cada diez años
+- Solo si aparece dolor torácico
+- Solo en el momento del diagnóstico
+X: Se recomienda un cribado anual de HAP con ecocardiograma, DLCO y NT-proBNP, aunque no haya síntomas; se confirma con cateterismo cardiaco derecho.
+q: How often is pulmonary arterial hypertension screened for by echocardiogram in systemic sclerosis?
+= Once a year
+- Once every ten years
+- Only if chest pain develops
+- Only at diagnosis
+x: Annual PAH screening with echocardiography, DLCO and NT-proBNP is recommended even without symptoms; it is confirmed by right heart catheterisation.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-esclerosis-sistemica/|crisis renal
+Q: Una paciente con esclerosis sistémica difusa precoz presenta hipertensión brusca y fallo renal agudo. ¿Qué tratamiento es el indicado?
+= Un IECA de inmediato, aumentando la dosis hasta controlar la tensión
+- Pulsos de metilprednisolona a dosis alta durante tres días
+- Un diurético tiazídico a dosis baja
+- Reposo en casa y esperar a que la tensión baje sola
+X: La crisis renal esclerodérmica se trata con un IECA de inmediato y en ingreso; los corticoides aumentan su riesgo.
+q: A patient with early diffuse systemic sclerosis develops sudden hypertension and acute kidney failure. Which treatment is indicated?
+= An ACE inhibitor immediately, increasing the dose until blood pressure is controlled
+- High-dose methylprednisolone pulses for three days
+- A low-dose thiazide diuretic
+- Rest at home and wait for the blood pressure to settle
+x: Scleroderma renal crisis is treated with an ACE inhibitor immediately and in hospital; glucocorticoids increase its risk.
+
+@tratamiento|est|guias-de-actuacion/guia-de-artrosis-de-cadera-rodilla-y-mano/|AINE tópico
+Q: Un hombre de 78 años con artrosis de rodilla e hipertensión sigue con dolor pese al ejercicio. ¿Qué fármaco es de elección?
+= Un AINE tópico en gel
+- Un opioide potente diario
+- Un AINE oral a dosis alta de forma continua
+- Una infiltración de plasma rico en plaquetas
+X: En la rodilla y la mano el AINE tópico es de elección antes que los orales; es muy seguro y preferible en mayores de 75 años y con comorbilidad.
+q: A 78-year-old man with knee osteoarthritis and hypertension still has pain despite exercise. Which medicine is first choice?
+= A topical NSAID gel
+- A strong opioid every day
+- A continuous high-dose oral NSAID
+- A platelet-rich plasma injection
+x: In the knee and hand a topical NSAID is preferred before oral ones; it is very safe and preferable in people over 75 and with comorbidities.
+
+@artrosis-dolor|est|guias-de-actuacion/guia-de-fibromialgia/|única recomendación fuerte
+Q: ¿Qué medida de la fibromialgia recibe la única recomendación fuerte a favor en las recomendaciones EULAR?
+= El ejercicio aeróbico y de fuerza, adaptado y progresivo
+- La pregabalina a dosis alta desde el primer día
+- Las dietas sin gluten aunque no haya intolerancia
+- El reposo en cama durante los brotes
+X: En EULAR, el ejercicio adaptado y progresivo es la única recomendación fuerte a favor; las demás medidas tienen recomendaciones débiles.
+q: Which fibromyalgia measure receives the only strong recommendation in favour in the EULAR recommendations?
+= Adapted, progressive aerobic and strengthening exercise
+- High-dose pregabalin from the first day
+- Gluten-free diets even without intolerance
+- Bed rest during flares
+x: In EULAR, adapted and progressive exercise is the only strong recommendation in favour; other measures have weak recommendations.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-embarazo-y-lactancia-en-enfermedades-reumaticas/|1-3 meses antes
+Q: Una mujer con artritis reumatoide en tratamiento con metotrexato quiere quedarse embarazada. ¿Cuándo debe suspenderlo?
+= Entre 1 y 3 meses antes de concebir
+- Solo cuando el test de embarazo sea positivo
+- Un año antes, con lavado con colestiramina
+- No hace falta suspenderlo en ningún momento
+X: El metotrexato es teratógeno: se suspende 1-3 meses antes de concebir y se mantiene la anticoncepción eficaz mientras se toma; el lavado con colestiramina es propio de la leflunomida.
+q: A woman with rheumatoid arthritis on methotrexate wishes to become pregnant. When should she stop it?
+= Between 1 and 3 months before conception
+- Only once the pregnancy test is positive
+- A year beforehand, with a colestyramine washout
+- It never needs to be stopped
+x: Methotrexate is teratogenic: it is stopped 1-3 months before conception, with effective contraception while it is taken; colestyramine washout applies to leflunomide.
+
+@diagnostico|est|escalas-y-valores/das28-cdai-y-sdai/|tobillos y pies
+Q: ¿Qué articulaciones quedan fuera del recuento de 28 articulaciones del DAS28?
+= Los tobillos y los pies
+- Las muñecas
+- Las rodillas
+- Los hombros
+X: El recuento de 28 incluye hombros, codos, muñecas, metacarpofalángicas, interfalángicas proximales y rodillas, pero no tobillos ni pies; por eso se exploran siempre aparte.
+q: Which joints are left out of the 28-joint count used in DAS28?
+= The ankles and feet
+- The wrists
+- The knees
+- The shoulders
+x: The 28-joint count includes shoulders, elbows, wrists, MCPs, PIPs and knees, but not ankles or feet; these should always be examined separately.
+
+@diagnostico|est|escalas-y-valores/asdas-y-basdai/|enfermedad inactiva
+Q: ¿Qué valor del ASDAS indica enfermedad inactiva?
+= Menos de 1,3
+- Entre 1,3 y 2,1
+- Entre 2,1 y 3,5
+- Más de 3,5
+X: ASDAS < 1,3 es enfermedad inactiva (objetivo ideal); de 1,3 a < 2,1, actividad baja; de 2,1 a 3,5, alta; > 3,5, muy alta.
+q: Which ASDAS value indicates inactive disease?
+= Less than 1.3
+- Between 1.3 and 2.1
+- Between 2.1 and 3.5
+- More than 3.5
+x: ASDAS < 1.3 is inactive disease (the ideal target); 1.3 to < 2.1, low activity; 2.1 to 3.5, high; > 3.5, very high.
+
+@diagnostico|est|escalas-y-valores/dapsa-y-mda-en-artritis-psoriasica/|interfalángicas distales
+Q: A diferencia de los índices de la artritis reumatoide, ¿qué incluye el recuento articular del DAPSA?
+= Pies, tobillos e interfalángicas distales
+- Solo las rodillas y los codos
+- Solo las sacroilíacas
+- Únicamente las muñecas
+X: El DAPSA cuenta 68 articulaciones dolorosas y 66 tumefactas, incluidas pies, tobillos e interfalángicas distales, muy afectadas en la artritis psoriásica.
+q: Unlike rheumatoid arthritis indices, what does the DAPSA joint count include?
+= Feet, ankles and distal interphalangeal joints
+- Only the knees and elbows
+- Only the sacroiliac joints
+- Only the wrists
+x: DAPSA counts 68 tender and 66 swollen joints, including feet, ankles and distal interphalangeal joints, which are often affected in psoriatic arthritis.
+
+@diagnostico|est|escalas-y-valores/sledai-bilag-y-slicc-en-lupus/|BILAG
+Q: En el BILAG-2004, ¿qué indica una letra A en un órgano?
+= Actividad grave que requiere más tratamiento
+- Órgano que nunca ha estado afectado
+- Actividad leve y estable
+- Órgano afectado antes y ahora inactivo
+X: El BILAG gradúa de A (actividad grave) a E (nunca afectado); A suele requerir corticoides a dosis altas o inmunosupresores.
+q: In BILAG-2004, what does a grade A in an organ indicate?
+= Severe activity needing more treatment
+- An organ that has never been affected
+- Mild, stable activity
+- An organ previously affected but now inactive
+x: BILAG grades from A (severe activity) to E (never affected); A usually requires high-dose glucocorticoids or immunosuppressants.
+
+@diagnostico|pro|escalas-y-valores/haq-y-medidas-de-funcion/|0,22
+Q: ¿Cuál es la diferencia mínima clínicamente importante del HAQ más citada en la artritis reumatoide?
+= Unos 0,22 puntos
+- Unos 1,2 puntos
+- Unos 2 puntos
+- Unos 0,01 puntos
+X: Un cambio de unos 0,22 puntos (entre 0,18 y 0,25 según los estudios) se considera el mínimo que la persona nota; es una referencia, no una frontera exacta.
+q: What is the most widely cited minimal clinically important difference for the HAQ in rheumatoid arthritis?
+= About 0.22 points
+- About 1.2 points
+- About 2 points
+- About 0.01 points
+x: A change of about 0.22 points (0.18 to 0.25 across studies) is considered the minimum the person notices; it is a reference, not an exact boundary.
+
+@diagnostico|est|escalas-y-valores/frax-y-t-score/|osteofitos
+Q: Un hombre de 75 años con artrosis lumbar tiene un T-score de columna normal. ¿Qué hay que tener en cuenta?
+= La artrosis y los osteofitos pueden falsear al alza el T-score de columna
+- Un T-score de columna normal descarta la osteoporosis
+- La artrosis baja siempre el T-score
+- La densitometría de columna no se altera nunca
+X: El T-score de columna se falsea al alza con artrosis, osteofitos, calcificación aórtica o fracturas vertebrales; por eso importa el valor más bajo y la cadera.
+q: A 75-year-old man with lumbar osteoarthritis has a normal spinal T-score. What must be taken into account?
+= Osteoarthritis and osteophytes can falsely raise the spinal T-score
+- A normal spinal T-score rules out osteoporosis
+- Osteoarthritis always lowers the T-score
+- Spinal densitometry is never affected
+x: The spinal T-score is falsely raised by osteoarthritis, osteophytes, aortic calcification or vertebral fractures; hence the lowest value and the hip matter.
+
+@autoinmunidad|pro|escalas-y-valores/criterios-de-clasificacion-que-son-y-que-no-son/|1:80
+Q: ¿Cuál es el criterio de entrada de los criterios de clasificación EULAR/ACR 2019 del lupus?
+= ANA a título 1:80 o superior
+- Anti-ADN positivo
+- Proteinuria de más de 0,5 g/24 h
+- Exantema malar
+X: Sin ANA ≥ 1:80 no se aplican; después hacen falta 10 o más puntos con al menos un criterio clínico.
+q: What is the entry criterion of the EULAR/ACR 2019 lupus classification criteria?
+= ANA at a titre of 1:80 or higher
+- Positive anti-DNA
+- Proteinuria above 0.5 g/24 h
+- Malar rash
+x: Without ANA ≥ 1:80 they do not apply; then 10 or more points are needed with at least one clinical criterion.

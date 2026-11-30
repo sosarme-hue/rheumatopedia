@@ -1,0 +1,279 @@
+@diagnostico|est|diagnostico/antifosfolipidos/|anticoagulante lupico
+Q: ¿Cuál de las pruebas de antifosfolípidos es la que mejor predice la trombosis?
+= El anticoagulante lúpico
+- La anticardiolipina IgM aislada
+- La anti-β2-glicoproteína I IgM
+- La serología VDRL de sífilis
+X: El anticoagulante lúpico es el anticuerpo que mejor predice la trombosis; pese a su nombre, en el cuerpo favorece la coagulación y no exige tener lupus.
+q: Which antiphospholipid test best predicts thrombosis?
+= Lupus anticoagulant
+- Isolated IgM anticardiolipin
+- IgM anti-β2-glycoprotein I
+- VDRL syphilis serology
+x: Lupus anticoagulant is the antibody that best predicts thrombosis; despite its name, it promotes clotting in the body and does not require lupus.
+
+@diagnostico|pro|diagnostico/ck-y-autoanticuerpos-de-miositis/|MDA5
+Q: ¿Qué complicación hay que vigilar especialmente en una dermatomiositis con anticuerpos anti-MDA5?
+= Enfermedad pulmonar intersticial rápidamente progresiva
+- Calcinosis extensa en la infancia
+- Miocardiopatía dilatada aislada
+- Insuficiencia renal por depósito de cristales
+X: El anti-MDA5 se asocia a dermatomiositis a menudo amiopática, con úlceras cutáneas y enfermedad pulmonar intersticial rápidamente progresiva, potencialmente mortal.
+q: Which complication must be watched for particularly in dermatomyositis with anti-MDA5 antibodies?
+= Rapidly progressive interstitial lung disease
+- Extensive calcinosis in childhood
+- Isolated dilated cardiomyopathy
+- Renal failure from crystal deposition
+x: Anti-MDA5 is associated with often amyopathic dermatomyositis, skin ulcers and rapidly progressive, potentially fatal interstitial lung disease.
+
+@diagnostico|est|diagnostico/hla-b27/|nunca enferma
+Q: Un hombre sano de 30 años, sin síntomas, descubre que es HLA-B27 positivo. ¿Qué significa?
+= Poco: la gran mayoría de los portadores nunca enferma
+- Que tiene una espondiloartritis aún sin síntomas
+- Que debe empezar tratamiento con AINE preventivo
+- Que necesita una resonancia sacroilíaca anual
+X: En personas sin síntomas el HLA-B27 no significa nada: lo tiene alrededor del 5-8 % de la población española y solo una pequeña parte desarrolla espondiloartritis.
+q: A healthy 30-year-old man with no symptoms finds out he is HLA-B27 positive. What does this mean?
+= Little: the vast majority of carriers never become ill
+- That he has spondyloarthritis not yet causing symptoms
+- That he should start preventive NSAID treatment
+- That he needs a yearly sacroiliac MRI scan
+x: In people without symptoms HLA-B27 means nothing: around 5-8% of the Spanish population carry it and only a small fraction develop spondyloarthritis.
+
+@diagnostico|est|diagnostico/urato-y-liquido-sinovial/|birrefringencia
+Q: ¿Cómo se ven los cristales de urato monosódico con el microscopio de luz polarizada?
+= Agujas finas con birrefringencia fuerte negativa
+- Romboides cortos con birrefringencia débil positiva
+- Partículas diminutas que no se ven sin tinción
+- Esferas grandes sin ninguna birrefringencia
+X: El urato forma agujas largas con birrefringencia fuerte negativa; el pirofosfato cálcico, romboides con birrefringencia débil positiva.
+q: How do monosodium urate crystals appear under polarised light microscopy?
+= Fine needles with strong negative birefringence
+- Short rhomboids with weak positive birefringence
+- Tiny particles not visible without staining
+- Large spheres with no birefringence at all
+x: Urate forms long needles with strong negative birefringence; calcium pyrophosphate forms rhomboids with weak positive birefringence.
+
+@tratamiento|pro|diagnostico/hemograma-rinon-higado-y-orina/|3 veces el limite superior
+Q: Una persona con metotrexato tiene la ALT por encima de 3 veces el límite superior. ¿Qué se hace habitualmente?
+= Suspender temporalmente el fármaco y consultar
+- Mantener la dosis y repetir en seis meses
+- Duplicar la dosis de ácido fólico y seguir igual
+- Pasar a tomar el metotrexato a diario
+X: Las subidas leves (menos de 2-3 veces el límite) suelen bastar con repetir el análisis; por encima de 3 veces lo habitual es suspender temporalmente y consultar.
+q: A person on methotrexate has an ALT above 3 times the upper limit of normal. What is usually done?
+= Temporarily stop the medicine and seek advice
+- Keep the dose and repeat in six months
+- Double the folic acid dose and carry on
+- Switch to taking methotrexate daily
+x: Mild rises (under 2-3 times the limit) usually only need a repeat test; above 3 times the usual approach is to stop temporarily and seek advice.
+
+@vasculitis|est|diagnostico/ecografia-y-doppler/|signo del halo
+Q: Un varón de 74 años con cefalea nueva y claudicación mandibular tiene un halo hipoecoico concéntrico en la arteria temporal. ¿Qué es lo correcto?
+= Sugiere arteritis de células gigantes y no hay que retrasar los corticoides
+- Es un hallazgo normal de la edad que no requiere tratamiento
+- Hay que esperar a la biopsia antes de dar corticoides
+- Indica migraña y se trata con analgésicos
+X: El signo del halo es un engrosamiento inflamatorio de la pared arterial; EULAR 2023 recomienda la ecografía como primera prueba de imagen, sin retrasar el tratamiento.
+q: A 74-year-old man with new headache and jaw claudication has a concentric hypoechoic halo in the temporal artery. What is correct?
+= It is highly suggestive of giant cell arteritis; corticosteroids are not delayed
+- It is a normal age-related finding needing no treatment
+- The biopsy must be awaited before giving corticosteroids
+- It indicates migraine and is treated with analgesics
+x: The halo sign is inflammatory thickening of the arterial wall; EULAR 2023 recommends ultrasound as the first imaging test, without delaying treatment.
+
+@diagnostico|est|diagnostico/radiografia-y-resonancia/|artritis precoz
+Q: Una mujer con 8 semanas de dolor e hinchazón en las manos tiene radiografías de manos normales. ¿Qué se puede concluir?
+= Una radiografía normal no descarta una artritis precoz
+- Se descarta cualquier artritis inflamatoria
+- Demuestra que el dolor es psicológico
+- Indica que basta con analgésicos sin estudiar más
+X: Las erosiones tardan meses o años en verse en la radiografía, así que una radiografía normal no descarta una artritis precoz.
+q: A woman with 8 weeks of pain and swelling in her hands has normal hand X-rays. What can be concluded?
+= A normal X-ray does not rule out early arthritis
+- Any inflammatory arthritis is ruled out
+- It shows that the pain is psychological
+- Analgesics alone are enough without further tests
+x: Erosions take months or years to appear on X-rays, so a normal X-ray does not rule out early arthritis.
+
+@diagnostico|est|diagnostico/densitometria-dxa/|suplementos de calcio
+Q: ¿Qué se recomienda evitar en las 24 horas previas a una densitometría DXA?
+= Tomar suplementos de calcio
+- Comer cualquier alimento sólido
+- Tomar la medicación habitual
+- Beber agua o infusiones
+X: No hace falta ayuno ni suspender la medicación, pero una pastilla de calcio en el intestino puede «sumar» densidad a la medición.
+q: What should be avoided in the 24 hours before a DXA bone density scan?
+= Taking calcium supplements
+- Eating any solid food
+- Taking usual medication
+- Drinking water or herbal teas
+x: Fasting and stopping medication are not needed, but a calcium tablet in the gut can "add" density to the measurement.
+
+@autoinmunidad|pro|diagnostico/capilaroscopia/|Koenig
+Q: Según el estudio de Koenig y colaboradores en personas con Raynaud, ¿qué predecía mejor la evolución a esclerosis sistémica?
+= Tener a la vez un anticuerpo específico y una capilaroscopia anormal
+- Tener los dedos fríos durante más de diez minutos
+- Haber empezado el Raynaud en la adolescencia
+- Tener una VSG elevada en el primer análisis
+X: Capilaroscopia y autoanticuerpos predecían la evolución de forma independiente, y su combinación multiplicaba el riesgo; Raynaud con ANA negativos y capilaroscopia normal tiene un pronóstico excelente.
+q: According to the study by Koenig and colleagues in people with Raynaud's, what best predicted progression to systemic sclerosis?
+= Having both a specific antibody and an abnormal capillaroscopy
+- Having cold fingers for more than ten minutes
+- Onset of Raynaud's during adolescence
+- A raised ESR on the first blood test
+x: Capillaroscopy and autoantibodies independently predicted progression, and their combination greatly increased the risk; Raynaud's with negative ANA and normal capillaroscopy has an excellent prognosis.
+
+@diagnostico|est|diagnostico/biopsias-y-pruebas-de-organo/|adormecimiento
+Q: ¿Cuál es el riesgo principal de una biopsia de glándula salival del labio?
+= Adormecimiento transitorio de una zona del labio
+- Hemorragia que suele requerir transfusión
+- Neumotórax en las horas siguientes
+- Parálisis facial completa y permanente
+X: El riesgo principal de la biopsia salival es el adormecimiento de una pequeña zona del labio, que casi siempre se resuelve.
+q: What is the main risk of a lip salivary gland biopsy?
+= Temporary numbness of part of the lip
+- Bleeding that usually needs a transfusion
+- Pneumothorax in the following hours
+- Complete and permanent facial palsy
+x: The main risk of salivary gland biopsy is numbness of a small area of the lip, which almost always resolves.
+
+@tratamiento|est|diagnostico/seguridad-antes-de-inmunosupresion/|TPMT
+Q: ¿Qué prueba específica se recomienda antes de empezar azatioprina?
+= Actividad o genotipo de TPMT (y NUDT15 si está disponible)
+- HLA-B*58:01 por riesgo de reacción cutánea
+- Revisión de retina con OCT y campo visual
+- Densitometría ósea de columna y cadera
+X: Con actividad de TPMT muy baja, el riesgo de aplasia medular con azatioprina es alto, por lo que se mide antes de empezar.
+q: Which specific test is recommended before starting azathioprine?
+= TPMT activity or genotype (and NUDT15 if available)
+- HLA-B*58:01 for the risk of skin reaction
+- Retinal check with OCT and visual fields
+- Bone density scan of spine and hip
+x: With very low TPMT activity, the risk of bone marrow aplasia with azathioprine is high, so it is measured before starting.
+
+@tratamiento|pro|diagnostico/seguridad-antes-de-inmunosupresion/|Pneumocystis
+Q: Según EULAR 2022, ¿con qué dosis de glucocorticoides parece beneficiosa la profilaxis frente a Pneumocystis?
+= Prednisona por encima de 15-30 mg/día durante más de 2-4 semanas
+- Cualquier dosis de prednisona durante más de un día
+- Prednisona de 5 mg/día durante más de un año
+- Solo con infiltraciones intraarticulares repetidas
+X: EULAR 2022 considera beneficiosa la profilaxis, habitualmente con cotrimoxazol, con prednisona o equivalente por encima de 15-30 mg/día durante más de 2-4 semanas, valorando otros inmunosupresores.
+q: According to EULAR 2022, at what glucocorticoid dose does Pneumocystis prophylaxis appear beneficial?
+= Prednisolone above 15-30 mg/day for more than 2-4 weeks
+- Any dose of prednisolone for more than one day
+- Prednisolone 5 mg/day for more than a year
+- Only with repeated intra-articular injections
+x: EULAR 2022 considers prophylaxis, usually with co-trimoxazole, beneficial with prednisolone or equivalent above 15-30 mg/day for more than 2-4 weeks, also weighing other immunosuppressants.
+
+@tratamiento|est|tratamientos/ejercicio-fisioterapia-y-terapia-ocupacional/|150-300 minutos
+Q: ¿Cuánto ejercicio aeróbico moderado recomiendan la OMS (2020) y EULAR para adultos con enfermedades reumáticas?
+= 150-300 minutos a la semana
+- 30-60 minutos a la semana
+- 10 minutos al mes
+- 600-900 minutos a la semana
+X: La referencia son 150-300 minutos semanales de aeróbico moderado (o 75-150 de intensidad vigorosa), más fuerza 2 o más días a la semana; si no se alcanza, algo es mejor que nada.
+q: How much moderate aerobic exercise do the WHO (2020) and EULAR recommend for adults with rheumatic diseases?
+= 150-300 minutes a week
+- 30-60 minutes a week
+- 10 minutes a month
+- 600-900 minutes a week
+x: The reference is 150-300 minutes of moderate aerobic activity a week (or 75-150 of vigorous intensity), plus strength work on 2 or more days a week; if this is not reached, something is better than nothing.
+
+@artritis|est|tratamientos/analgesicos-y-aine/|no frenan el dano
+Q: Una persona con artritis reumatoide dice que el ibuprofeno diario le controla bien el dolor. ¿Qué es lo correcto?
+= Revisar el tratamiento de fondo, porque el AINE no frena el daño
+- Mantener el ibuprofeno como único tratamiento indefinido
+- Cambiarlo por un opioide potente para proteger las articulaciones
+- Añadir un segundo AINE para potenciar el efecto
+X: En la artritis reumatoide los AINE solo alivian síntomas y no frenan el daño; si se necesitan a diario, hay que revisar el tratamiento con FAME.
+q: A person with rheumatoid arthritis says daily ibuprofen controls their pain well. What is correct?
+= Review the background treatment, because the NSAID does not stop joint damage
+- Keep ibuprofen as the sole long-term treatment
+- Switch it to a strong opioid to protect the joints
+- Add a second NSAID to boost the effect
+x: In rheumatoid arthritis NSAIDs only relieve symptoms and do not stop damage; if they are needed daily, DMARD treatment must be reviewed.
+
+@hueso-cristales|pro|tratamientos/glucocorticoides/|2,5 mg/dia
+Q: Según la guía ACR 2022, ¿a partir de qué exposición a glucocorticoides debe valorarse el riesgo de fractura?
+= Prednisona ≥ 2,5 mg/día durante más de 3 meses
+- Prednisona ≥ 30 mg/día durante más de 2 años
+- Cualquier infiltración articular aislada
+- Solo tras una primera fractura vertebral
+X: El ACR 2022 recomienda valorar el riesgo de fractura (densitometría y FRAX ajustado) en quien tome ≥ 2,5 mg/día de prednisona más de 3 meses, y añadir tratamiento si el riesgo es moderado o alto.
+q: According to the ACR 2022 guideline, from what glucocorticoid exposure should fracture risk be assessed?
+= Prednisolone ≥ 2.5 mg/day for more than 3 months
+- Prednisolone ≥ 30 mg/day for more than 2 years
+- Any single joint injection
+- Only after a first vertebral fracture
+x: ACR 2022 recommends assessing fracture risk (bone densitometry and adjusted FRAX) in anyone taking ≥ 2.5 mg/day of prednisolone for more than 3 months, adding treatment if risk is moderate or high.
+
+@tratamiento|est|tratamientos/fame-convencionales/|cotrimoxazol
+Q: Un paciente que toma metotrexato va a recibir un antibiótico para una infección urinaria. ¿Cuál es peligroso combinar?
+= Cotrimoxazol (trimetoprima)
+- Fosfomicina en dosis única
+- Nitrofurantoína durante cinco días
+- Amoxicilina con ácido clavulánico
+X: La combinación de metotrexato con cotrimoxazol (trimetoprima) es peligrosa por toxicidad sobre la médula ósea; hay que avisar siempre de que se toma metotrexato.
+q: A patient on methotrexate is to receive an antibiotic for a urinary tract infection. Which one is dangerous to combine?
+= Co-trimoxazole (trimethoprim)
+- Single-dose fosfomycin
+- Nitrofurantoin for five days
+- Co-amoxiclav
+x: Combining methotrexate with co-trimoxazole (trimethoprim) is dangerous because of bone marrow toxicity; always mention that you take methotrexate.
+
+@tratamiento|est|tratamientos/biologicos-y-biosimilares/|intercambiables
+Q: A un paciente le proponen cambiar su adalimumab original por un biosimilar. ¿Qué es correcto?
+= Es tan eficaz y seguro como el original
+- Es una copia más barata con menos controles de calidad
+- Es idéntico molécula a molécula al original
+- Obliga a repetir todo el cribado de tuberculosis y hepatitis
+X: Un biosimilar es muy parecido al original, sin diferencias clínicamente relevantes; en 2022 la EMA y las agencias europeas declararon intercambiables los biosimilares aprobados en la UE.
+q: A patient is offered a switch from originator adalimumab to a biosimilar. What is correct?
+= It is as effective and safe as the original
+- It is a cheaper copy with fewer quality controls
+- It is identical to the original molecule by molecule
+- It requires repeating all tuberculosis and hepatitis screening
+x: A biosimilar is very similar to the original, with no clinically relevant differences; in 2022 the EMA and European agencies declared biosimilars approved in the EU interchangeable.
+
+@tratamiento|est|tratamientos/inhibidores-de-jak/|herpes zoster
+Q: ¿Qué infección es claramente más frecuente con los inhibidores de JAK que con los biológicos?
+= El herpes zóster
+- La gota tofácea
+- La hepatitis A
+- La candidiasis vaginal exclusivamente
+X: El herpes zóster es claramente más frecuente con los JAKi; por eso se recomienda la vacuna recombinante del zóster antes de empezar.
+q: Which infection is clearly more common with JAK inhibitors than with biologics?
+= Shingles (herpes zoster)
+- Tophaceous gout
+- Hepatitis A
+- Vaginal thrush only
+x: Shingles is clearly more common with JAK inhibitors; that is why the recombinant zoster vaccine is recommended before starting.
+
+@vasculitis|pro|tratamientos/inmunosupresores-y-terapias-de-organo/|PEXIVAS
+Q: En la inducción de una vasculitis asociada a ANCA grave, ¿qué demostró el ensayo PEXIVAS sobre los corticoides?
+= Una pauta de dosis reducida es igual de eficaz y causa menos infecciones
+- Las dosis muy altas mantenidas durante un año reducen la mortalidad
+- Los corticoides pueden omitirse por completo desde el inicio
+- Solo son útiles combinados con recambio plasmático sistemático
+X: PEXIVAS mostró que una dosis menor de corticoides es igual de eficaz y causa menos infecciones; la inducción se hace con rituximab o ciclofosfamida.
+q: In induction for severe ANCA-associated vasculitis, what did the PEXIVAS trial show about corticosteroids?
+= A reduced-dose regimen is equally effective and causes fewer infections
+- Very high doses maintained for a year reduce mortality
+- Corticosteroids can be omitted entirely from the start
+- They are only useful combined with routine plasma exchange
+x: PEXIVAS showed that a lower corticosteroid dose is equally effective and causes fewer infections; induction uses rituximab or cyclophosphamide.
+
+@tratamiento|est|tratamientos/tratamiento-de-la-gota/|azatioprina y mercaptopurina
+Q: ¿Con qué fármaco tiene el alopurinol una interacción grave que obliga a evitar o ajustar la combinación?
+= Azatioprina
+- Losartán
+- Omeprazol
+- Paracetamol
+X: El alopurinol y el febuxostat tienen una interacción grave con la azatioprina y la mercaptopurina, que pueden alcanzar niveles tóxicos.
+q: Which drug has a serious interaction with allopurinol that requires the combination to be avoided or adjusted?
+= Azathioprine
+- Losartan
+- Omeprazole
+- Paracetamol
+x: Allopurinol and febuxostat have a serious interaction with azathioprine and mercaptopurine, which can reach toxic levels.

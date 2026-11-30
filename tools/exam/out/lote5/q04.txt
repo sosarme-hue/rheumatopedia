@@ -1,0 +1,279 @@
+@artrosis-dolor|est|enfermedades/epicondilalgia-lateral/|codo de tenista
+Q: ¿Qué afirmación sobre la epicondilalgia lateral («codo de tenista») es correcta?
+= Suele relacionarse con el trabajo manual o las tareas domésticas
+- Afecta sobre todo a menores de 25 años que practican deportes de raqueta
+- Se debe al desgaste del cartílago de la articulación del codo
+- Suele producir hinchazón y enrojecimiento visibles del codo
+X: Menos del 10 % de las personas afectadas juega al tenis; la mayoría la relaciona con tareas manuales repetitivas. Es más frecuente entre los 35 y 55 años y no produce hinchazón.
+q: Which statement about lateral elbow tendinopathy ("tennis elbow") is correct?
+= It is usually linked to manual work or household tasks
+- It mainly affects people under 25 who play racket sports
+- It is caused by wear of the elbow joint cartilage
+- It usually causes visible swelling and redness of the elbow
+x: Fewer than 10% of people affected play tennis; most link it to repetitive manual tasks. It is commonest between 35 and 55 years of age and does not cause swelling.
+
+@tratamiento|pro|enfermedades/tenosinovitis-de-de-quervain/|tabique
+Q: ¿Qué hallazgo anatómico explica algunos fracasos de la infiltración o de la cirugía en la tenosinovitis de De Quervain?
+= Un tabique que aísla el extensor corto en un subcompartimento propio
+- Una rotura completa del tendón del flexor largo del pulgar
+- Una compresión del nervio mediano bajo el ligamento transverso
+- Un nódulo en el tendón flexor a nivel de la polea A1
+X: En muchas personas un tabique separa el extensor corto del pulgar; si no se tiene en cuenta, el fármaco o la liberación quirúrgica no alcanzan ese tendón. La ecografía puede detectarlo.
+q: Which anatomical finding explains some failures of injection or surgery in De Quervain's tenosynovitis?
+= A septum isolating extensor pollicis brevis in its own subcompartment
+- A complete rupture of the flexor pollicis longus tendon
+- Compression of the median nerve under the transverse ligament
+- A nodule in the flexor tendon at the A1 pulley
+x: In many people a septum separates extensor pollicis brevis; if it is missed, the drug or the surgical release does not reach that tendon. Ultrasound can detect it.
+
+@artrosis-dolor|est|enfermedades/dedo-en-resorte/|polea
+Q: ¿Dónde se produce el enganche del tendón en el dedo en resorte del adulto?
+= En la primera polea (A1), en la palma a la altura de la base del dedo
+- En la articulación interfalángica distal, junto a la uña
+- En el túnel carpiano, bajo el ligamento transverso del carpo
+- En el dorso de la muñeca, en el primer compartimento extensor
+X: La polea A1 se engrosa y el tendón flexor forma un nódulo que pasa con dificultad, se engancha y salta como un gatillo; por eso se palpa un nódulo en el pliegue de la base del dedo.
+q: Where does the tendon catch in adult trigger finger?
+= At the first (A1) pulley, in the palm at the base of the finger
+- At the distal interphalangeal joint, next to the nail
+- In the carpal tunnel, under the transverse carpal ligament
+- On the back of the wrist, in the first extensor compartment
+x: The A1 pulley thickens and the flexor tendon forms a nodule that passes with difficulty, catches and snaps like a trigger; hence a nodule is felt at the crease at the base of the finger.
+
+@diagnostico|pro|enfermedades/sindrome-del-tunel-carpiano/|CTS-6
+Q: Según la guía de la AAOS de 2024, ¿qué puntuación en la escala clínica CTS-6 indica una probabilidad alta de síndrome del túnel carpiano?
+= Superior a 12 puntos
+- Superior a 4 puntos
+- Superior a 20 puntos
+- Exactamente 26 puntos
+X: La CTS-6 suma hasta 26 puntos con seis elementos clínicos (entumecimiento nocturno, Phalen, Tinel, atrofia tenar…); por encima de 12 la probabilidad ronda el 80 % y no hace falta EMG sistemático ante un cuadro típico.
+q: According to the 2024 AAOS guideline, what score on the CTS-6 clinical scale indicates a high probability of carpal tunnel syndrome?
+= More than 12 points
+- More than 4 points
+- More than 20 points
+- Exactly 26 points
+x: The CTS-6 adds up to 26 points from six clinical items (night-time numbness, Phalen's, Tinel's, thenar atrophy…); above 12 the probability is about 80% and routine nerve conduction studies are not needed for a typical picture.
+
+@artrosis-dolor|est|enfermedades/sindrome-de-dolor-trocanterico/|almohada entre las rodillas
+Q: Una mujer de 55 años con dolor trocantérico no puede dormir de lado. ¿Qué consejo postural es adecuado?
+= Dormir boca arriba o del lado sano con una almohada entre las rodillas
+- Dormir de lado con la pierna de arriba cruzada por delante
+- Dormir sobre el lado doloroso para «endurecer» el tendón
+- Dormir sentada en un sillón bajo con las piernas cruzadas
+X: Las posturas en aducción (pierna de arriba caída, piernas cruzadas, asientos bajos) comprimen el tendón; la almohada entre las rodillas evita esa compresión durante la noche.
+q: A 55-year-old woman with trochanteric pain cannot sleep on her side. What positional advice is appropriate?
+= Sleep on the back or on the unaffected side with a pillow between the knees
+- Sleep on the side with the top leg crossed in front
+- Sleep on the painful side to "toughen up" the tendon
+- Sleep sitting in a low armchair with the legs crossed
+x: Adducted postures (top leg dropped, crossed legs, low seats) compress the tendon; a pillow between the knees avoids this compression at night.
+
+@diagnostico|est|enfermedades/tendinopatia-aquilea/|xantomas
+Q: Un hombre de 40 años tiene ambos tendones de Aquiles engrosados por depósitos amarillentos (xantomas). ¿Qué análisis está indicado?
+= Un perfil lipídico, por posible hipercolesterolemia familiar
+- Una determinación de vitamina D y de calcio en sangre
+- Una serología de Lyme
+- Una medición de anticuerpos antinucleares
+X: Los xantomas son depósitos de colesterol que engrosan el tendón y lo hacen doloroso; son una pista para medir el colesterol y descartar hipercolesterolemia familiar.
+q: A 40-year-old man has both Achilles tendons thickened by yellowish deposits (xanthomas). Which test is indicated?
+= A lipid profile, for possible familial hypercholesterolaemia
+- Blood vitamin D and calcium levels
+- Lyme serology
+- Antinuclear antibody testing
+x: Xanthomas are cholesterol deposits that thicken the tendon and make it painful; they are a clue to measure cholesterol and rule out familial hypercholesterolaemia.
+
+@tratamiento|est|enfermedades/fascitis-plantar/|atrofia de la almohadilla grasa
+Q: ¿Qué riesgo tienen las infiltraciones repetidas de corticoide en la fascitis plantar?
+= Atrofia de la almohadilla grasa del talón y rotura de la fascia
+- Calcificación del tendón de Aquiles y pie cavo
+- Aparición de un espolón calcáneo de gran tamaño
+- Fractura del primer metatarsiano a los pocos días
+X: La infiltración alivia durante semanas o pocos meses, pero repetida puede atrofiar la grasa del talón y romper la fascia; mejor guiada por ecografía y sin repetir muchas veces.
+q: What is the risk of repeated corticosteroid injections for plantar fasciitis?
+= Heel fat pad atrophy and plantar fascia rupture
+- Achilles tendon calcification and a high-arched foot
+- Development of a large calcaneal spur
+- Fracture of the first metatarsal within days
+x: Injection relieves pain for weeks or a few months, but repeated injections can cause heel fat atrophy and fascia rupture; it is best ultrasound-guided and not repeated many times.
+
+@diagnostico|pro|enfermedades/fibromialgia/|WPI
+Q: ¿Qué combinación cumple los criterios ACR 2016 de fibromialgia, junto con dolor en al menos 4 de 5 regiones durante 3 meses o más?
+= Índice de dolor generalizado (WPI) ≥ 7 y escala de gravedad de síntomas (SSS) ≥ 5
+- Al menos 11 de 18 puntos dolorosos a la presión en la exploración
+- WPI ≥ 2 y SSS ≥ 2 con VSG elevada
+- WPI ≥ 19 y SSS de 12 con ANA positivo
+X: Los criterios 2016 aceptan WPI ≥ 7 con SSS ≥ 5, o WPI 4-6 con SSS ≥ 9; los 18 puntos dolorosos eran los criterios antiguos de 1990. El diagnóstico es válido aunque existan otras enfermedades.
+q: Which combination meets the 2016 ACR fibromyalgia criteria, together with pain in at least 4 of 5 regions for 3 months or more?
+= Widespread Pain Index (WPI) ≥ 7 and Symptom Severity Scale (SSS) ≥ 5
+- At least 11 of 18 tender points on examination
+- WPI ≥ 2 and SSS ≥ 2 with a raised ESR
+- WPI ≥ 19 and SSS of 12 with positive ANA
+x: The 2016 criteria accept WPI ≥ 7 with SSS ≥ 5, or WPI 4-6 with SSS ≥ 9; the 18 tender points were the old 1990 criteria. The diagnosis is valid even when other diseases are present.
+
+@diagnostico|pro|enfermedades/sindrome-de-dolor-regional-complejo/|Budapest
+Q: En la versión clínica de los criterios de Budapest para el síndrome de dolor regional complejo, además del dolor desproporcionado y de excluir otras causas, ¿qué se exige?
+= Síntomas en al menos 3 de 4 categorías y signos en al menos 2 de 4
+- Síntomas en las 4 categorías y signos en las 4 categorías
+- Una gammagrafía ósea con hipercaptación en tres fases
+- Una lesión nerviosa demostrada en el electromiograma
+X: Las categorías son sensitiva, vasomotora, sudomotora/edema y motora/trófica. La versión de investigación es más estricta (síntomas en las 4). No hay prueba que confirme el SDRC.
+q: In the clinical version of the Budapest criteria for complex regional pain syndrome, besides disproportionate pain and exclusion of other causes, what is required?
+= Symptoms in at least 3 of 4 categories and signs in at least 2 of 4
+- Symptoms in all 4 categories and signs in all 4 categories
+- A three-phase bone scan showing increased uptake
+- A nerve injury demonstrated on electromyography
+x: The categories are sensory, vasomotor, sudomotor/oedema and motor/trophic. The research version is stricter (symptoms in all 4). No test confirms CRPS.
+
+@tratamiento|est|enfermedades/dolor-miofascial/|anestesico local
+Q: En el dolor miofascial, ¿qué intervención sobre el punto gatillo tiene la evidencia más consistente?
+= La infiltración con anestésico local, como apoyo al ejercicio
+- La infiltración con corticoide de forma sistemática
+- La toxina botulínica, claramente superior al placebo
+- Los opioides a largo plazo
+X: La infiltración con anestésico local alivia y facilita el ejercicio; añadir corticoide no aporta beneficio y la toxina botulínica no ha superado al placebo de forma consistente.
+q: In myofascial pain, which trigger point intervention has the most consistent evidence?
+= Local anaesthetic injection, as an aid to exercise
+- Routine corticosteroid injection
+- Botulinum toxin, clearly superior to placebo
+- Long-term opioids
+x: Local anaesthetic injection relieves pain and makes exercise easier; adding corticosteroid gives no benefit and botulinum toxin has not consistently beaten placebo.
+
+@infancia-organos|est|enfermedades/polimialgia-reumatica/|arteritis de celulas gigantes
+Q: Una persona con polimialgia reumática nota dolor en la mandíbula al masticar y visión borrosa pasajera. ¿Qué debe hacer?
+= Acudir a urgencias el mismo día por posible arteritis de células gigantes
+- Esperar a la siguiente revisión programada en dos meses
+- Bajar por su cuenta la dosis de corticoide
+- Tomar un antiinflamatorio y descansar unos días
+X: La cefalea nueva, la claudicación mandibular, el dolor en el cuero cabelludo o las alteraciones visuales sugieren arteritis de células gigantes, que requiere corticoides a dosis altas de inmediato para evitar la ceguera.
+q: A person with polymyalgia rheumatica notices jaw pain on chewing and transient blurred vision. What should they do?
+= Go to A&E the same day for possible giant cell arteritis
+- Wait for the next scheduled review in two months
+- Reduce the corticosteroid dose on their own
+- Take an anti-inflammatory and rest for a few days
+x: New headache, jaw claudication, scalp tenderness or visual disturbance suggest giant cell arteritis, which needs high-dose corticosteroids immediately to prevent blindness.
+
+@tratamiento|est|enfermedades/artritis-idiopatica-juvenil/|triamcinolona hexacetonida
+Q: ¿Cuál es el tratamiento de primera elección de una oligoartritis de rodilla en la AIJ?
+= Infiltración intraarticular de triamcinolona hexacetonida
+- Prednisona oral a dosis altas durante seis meses
+- Inhibidor de JAK como primer fármaco
+- Solo antiinflamatorios durante un año
+X: La infiltración es muy eficaz en la oligoartritis, con AINE como apoyo; si recae o se extiende se pasa a metotrexato y después a un biológico.
+q: What is the first-choice treatment for knee oligoarthritis in JIA?
+= Intra-articular triamcinolone hexacetonide injection
+- High-dose oral prednisone for six months
+- A JAK inhibitor as the first drug
+- Anti-inflammatories alone for a year
+x: Injection is very effective in oligoarthritis, with NSAIDs as support; if it relapses or extends, methotrexate and then a biologic are used.
+
+@infancia-organos|est|enfermedades/enfermedad-de-kawasaki/|arterias coronarias
+Q: ¿Cuál es la complicación más temida de la enfermedad de Kawasaki?
+= Los aneurismas de las arterias coronarias
+- La insuficiencia renal crónica
+- La ceguera por uveítis posterior
+- La destrucción de las articulaciones de las manos
+X: Sin tratamiento, alrededor del 25 % de los niños desarrollan aneurismas coronarios, que pueden causar infartos años después; con inmunoglobulinas a tiempo la cifra baja al 4-5 %.
+q: What is the most feared complication of Kawasaki disease?
+= Coronary artery aneurysms
+- Chronic kidney failure
+- Blindness from posterior uveitis
+- Destruction of the hand joints
+x: Without treatment about 25% of children develop coronary aneurysms, which can cause heart attacks years later; with timely immunoglobulin the figure falls to 4-5%.
+
+@diagnostico|pro|enfermedades/artritis-septica/|50.000
+Q: En el líquido sinovial, ¿qué recuento de leucocitos aumenta claramente la probabilidad de artritis séptica?
+= Más de 50.000/µL, y aún más si supera 100.000/µL
+- Menos de 2.000/µL con predominio de linfocitos
+- Entre 200 y 2.000/µL con líquido transparente
+- Cualquier recuento si se ven cristales de urato
+X: Más de 50.000/µL tiene una razón de verosimilitud cercana a 7,7 y más de 100.000/µL cercana a 28; un recuento bajo no la descarta del todo, y los cristales no excluyen una infección simultánea.
+q: In synovial fluid, which white cell count clearly increases the likelihood of septic arthritis?
+= More than 50,000/µL, and even more if over 100,000/µL
+- Less than 2,000/µL with a lymphocyte predominance
+- Between 200 and 2,000/µL with clear fluid
+- Any count if urate crystals are seen
+x: More than 50,000/µL has a likelihood ratio of about 7.7 and more than 100,000/µL of about 28; a low count does not fully exclude it, and crystals do not rule out coexisting infection.
+
+@tratamiento|pro|enfermedades/artritis-de-lyme/|refractaria
+Q: Tras dos ciclos correctos de antibiótico, la rodilla de un paciente con artritis de Lyme sigue hinchada y la PCR de Borrelia del líquido es negativa. ¿Qué se recomienda?
+= Tratarla como una artritis inflamatoria, por ejemplo con metotrexato
+- Un tercer y cuarto ciclo de antibiótico intravenoso prolongado
+- Antibióticos orales indefinidos hasta que se negativice la serología
+- Ningún tratamiento, porque se trata de una fibromialgia
+X: La artritis de Lyme refractaria es una respuesta inmune posinfecciosa sin bacterias vivas; más antibióticos no aportan beneficio, y responde a los tratamientos de las artritis inflamatorias o a la sinovectomía.
+q: After two adequate antibiotic courses, a patient's knee with Lyme arthritis remains swollen and Borrelia PCR on the fluid is negative. What is recommended?
+= Treating it as inflammatory arthritis, for example with methotrexate
+- A third and fourth prolonged course of intravenous antibiotics
+- Indefinite oral antibiotics until the serology turns negative
+- No treatment, as it is fibromyalgia
+x: Refractory Lyme arthritis is a post-infectious immune response without live bacteria; further antibiotics give no benefit, and it responds to treatments for inflammatory arthritis or to synovectomy.
+
+@infancia-organos|est|enfermedades/fiebre-reumatica-aguda/|mimetismo molecular
+Q: ¿Por qué se produce el daño de los tejidos en la fiebre reumática aguda?
+= Porque la respuesta inmune contra el estreptococo ataca tejidos propios
+- Porque el estreptococo invade directamente las válvulas y forma pus en el corazón
+- Porque las toxinas del estreptococo destruyen el cartílago articular
+- Porque los antibióticos usados en la faringitis dañan el corazón
+X: Proteínas del estreptococo del grupo A, sobre todo la proteína M, se parecen a proteínas del corazón, las articulaciones, la piel y el cerebro (mimetismo molecular); es una complicación no supurativa.
+q: Why does tissue damage occur in acute rheumatic fever?
+= Because the immune response against streptococcus attacks the body's own tissues
+- Because streptococcus directly invades the valves and forms pus inside the heart
+- Because streptococcal toxins destroy the joint cartilage
+- Because the antibiotics used for sore throat damage the heart
+x: Group A streptococcal proteins, especially the M protein, resemble proteins in the heart, joints, skin and brain (molecular mimicry); it is a non-suppurative complication.
+
+@infancia-organos|est|enfermedades/sarcoidosis/|Lofgren
+Q: En primavera, una mujer de 32 años presenta fiebre, bultos rojos dolorosos en las espinillas, inflamación de ambos tobillos y adenopatías hiliares bilaterales en la radiografía. ¿Qué cuadro es y cuál es su pronóstico?
+= Síndrome de Löfgren, con pronóstico excelente
+- Síndrome de Heerfordt, con mal pronóstico neurológico
+- Sarcoidosis cardiaca, con alto riesgo de muerte súbita
+- Lupus pernio, con evolución crónica y fibrosis
+X: El síndrome de Löfgren se resuelve en la mayoría de los casos en uno o dos años, a menudo solo con AINE, y la guía ATS sugiere no biopsiar sistemáticamente la forma clásica.
+q: In spring, a 32-year-old woman has fever, painful red lumps on her shins, inflammation of both ankles and bilateral hilar lymphadenopathy on chest X-ray. What is the syndrome and its prognosis?
+= Löfgren's syndrome, with an excellent prognosis
+- Heerfordt's syndrome, with a poor neurological prognosis
+- Cardiac sarcoidosis, with a high risk of sudden death
+- Lupus pernio, with a chronic course and fibrosis
+x: Löfgren's syndrome resolves in most cases within one or two years, often with NSAIDs alone, and the ATS guideline suggests not routinely biopsying the classic form.
+
+@diagnostico|est|enfermedades/fenomeno-de-raynaud/|capilaroscopia
+Q: ¿Qué pruebas se usan para distinguir un fenómeno de Raynaud primario de uno secundario?
+= Capilaroscopia del lecho ungueal y anticuerpos antinucleares (ANA)
+- Radiografía de ambas manos y densitometría ósea de columna y cadera
+- Electromiograma y ecografía del túnel carpiano
+- Prueba de esfuerzo y ecocardiograma
+X: En el primario la capilaroscopia es normal y los ANA negativos o a título bajo; un patrón esclerodermiforme con ANA específicos predice una futura esclerosis sistémica.
+q: Which tests are used to distinguish primary from secondary Raynaud's phenomenon?
+= Nailfold capillaroscopy and antinuclear antibodies (ANA)
+- X-rays of both hands and bone densitometry of the spine and hip
+- Electromyography and carpal tunnel ultrasound
+- Exercise testing and echocardiography
+x: In primary Raynaud's capillaroscopy is normal and ANA negative or low-titre; a scleroderma pattern with specific ANA predicts future systemic sclerosis.
+
+@tratamiento|est|enfermedades/uveitis-y-escleritis/|colirios de corticoides
+Q: ¿Por qué no deben usarse colirios de corticoides «sobrantes» sin control oftalmológico?
+= Porque pueden causar glaucoma, cataratas e infecciones por herpes
+- Porque pierden toda su eficacia una vez abiertos
+- Porque producen una uveítis por HLA-B27
+- Porque provocan escleritis necrosante en pocas horas
+X: Los colirios de corticoides son eficaces en la uveítis anterior pero, sin control, pueden causar glaucoma, cataratas e infecciones, por eso se pautan y retiran de forma gradual por oftalmología.
+q: Why should "left-over" corticosteroid eye drops not be used without ophthalmic supervision?
+= Because they can cause glaucoma, cataracts and herpes infections
+- Because they lose all effect once opened
+- Because they cause HLA-B27 uveitis
+- Because they cause necrotising scleritis within hours
+x: Corticosteroid drops work in anterior uveitis but, unsupervised, can cause glaucoma, cataracts and infection, so they are prescribed and tapered by ophthalmology.
+
+@tratamiento|est|enfermedades/enfermedad-pulmonar-intersticial-autoinmune/|crisis renal
+Q: En la enfermedad pulmonar intersticial de la esclerosis sistémica, ¿por qué se evitan los corticoides?
+= Porque no ayudan al pulmón y aumentan el riesgo de crisis renal
+- Porque empeoran el fenómeno de Raynaud de forma inmediata
+- Porque son incompatibles con la rehabilitación respiratoria
+- Porque provocan anticuerpos anti-Scl-70
+X: La ACR lo recomienda con fuerza: dosis de prednisona de 15 mg/día o más aumentan el riesgo de crisis renal; el micofenolato es la primera línea.
+q: In systemic sclerosis-associated interstitial lung disease, why are corticosteroids avoided?
+= Because they do not help the lungs and raise the risk of renal crisis
+- Because they immediately worsen Raynaud's phenomenon
+- Because they are incompatible with pulmonary rehabilitation
+- Because they trigger anti-Scl-70 antibodies
+x: The ACR recommends this strongly: prednisone doses of 15 mg/day or more increase the risk of renal crisis; mycophenolate is first line.

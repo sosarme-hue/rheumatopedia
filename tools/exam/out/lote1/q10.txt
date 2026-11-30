@@ -1,0 +1,279 @@
+@historia|est|personajes/philip-hench-y-edward-kendall-la-cortisona/|compuesto E
+Q: ¿Qué sustancia inyectaron Hench y Slocumb en septiembre de 1948 a una mujer con artritis reumatoide grave en la Clínica Mayo?
+= El compuesto E, futura cortisona
+- La tiroxina recién aislada por Kendall
+- Un extracto de sales de oro
+- La primera dosis de metotrexato
+X: Kendall había aislado varios esteroides suprarrenales que nombró por letras; el compuesto E, rebautizado cortisona, mejoró a la paciente en pocos días.
+q: What substance did Hench and Slocumb inject in September 1948 into a woman with severe rheumatoid arthritis at the Mayo Clinic?
+= Compound E, the future cortisone
+- The thyroxine newly isolated by Kendall
+- An extract of gold salts
+- The first dose of methotrexate
+x: Kendall had isolated several adrenal steroids named by letters; compound E, renamed cortisone, improved the patient within a few days.
+
+@tratamiento|pro|personajes/alfred-baring-garrod-y-la-gota/|6 mg/dl
+Q: En la estrategia de tratar por objetivos de la gota (ACR 2020 y EULAR), ¿qué urato sérico se busca con el hipouricemiante?
+= Por debajo de 6 mg/dl, y de 5 mg/dl en gota tofácea grave
+- Por debajo de 8 mg/dl en todos los pacientes
+- Por debajo de 3 mg/dl, sea cual sea la forma clínica de gota
+- Un urato normal solo durante la crisis aguda
+X: Bajar el urato por debajo de 6 mg/dl (5 mg/dl en gota tofácea grave según EULAR) con alopurinol o febuxostat disuelve los cristales, y el objetivo se mantiene de forma indefinida.
+q: In the treat-to-target strategy for gout (ACR 2020 and EULAR), what serum urate is aimed for with urate-lowering therapy?
+= Below 6 mg/dl, and below 5 mg/dl in severe tophaceous gout
+- Below 8 mg/dl in all patients
+- Below 3 mg/dl, whatever the clinical form of gout
+- A normal urate only during the acute attack
+x: Lowering urate below 6 mg/dl (5 mg/dl in severe tophaceous gout according to EULAR) with allopurinol or febuxostat dissolves the crystals, and the target is maintained indefinitely.
+
+@historia|est|personajes/augustin-jacob-landre-beauvais-y-la-artritis-reumatoide/|Pinel
+Q: ¿De quién fue ayudante Landré-Beauvais en la Salpêtrière a partir de 1796?
+= De Philippe Pinel
+- De Jean-Martin Charcot
+- De Alfred Baring Garrod
+- De Ferdinand von Hebra
+X: Entró como ayudante de Philippe Pinel; Charcot trabajó en el mismo hospital medio siglo después.
+q: Whose assistant was Landré-Beauvais at the Salpêtrière from 1796?
+= Philippe Pinel's
+- Jean-Martin Charcot's
+- Alfred Baring Garrod's
+- Ferdinand von Hebra's
+x: He joined as assistant to Philippe Pinel; Charcot worked in the same hospital half a century later.
+
+@historia|est|personajes/moriz-kaposi-y-el-lupus/|Kaposvár
+Q: ¿De dónde procede el apellido Kaposi, que Moriz Kohn adoptó hacia 1871?
+= De Kaposvár, su ciudad natal en Hungría
+- Del nombre de su maestro y suegro
+- De una lesión cutánea que describió en Viena
+- De un barrio de Viena donde tenía consulta
+X: Nació como Moriz Kohn en Kaposvár y tomó el apellido Kaposi derivado del nombre de esa ciudad; los motivos del cambio no están confirmados.
+q: Where does the surname Kaposi, adopted by Moriz Kohn around 1871, come from?
+= From Kaposvár, his home town in Hungary
+- From the name of his teacher and father-in-law
+- From a skin lesion he described in Vienna
+- From a district of Vienna where he practised
+x: He was born Moriz Kohn in Kaposvár and took the surname Kaposi from the town's name; the reasons for the change are not confirmed.
+
+@diagnostico|est|personajes/malcolm-hargraves-y-la-celula-le/|neutrófilos
+Q: ¿Qué es una célula LE, descrita por Hargraves en 1948?
+= Un neutrófilo que ha engullido material nuclear alterado
+- Un linfocito B activado que fabrica anticuerpos anti-ADN en exceso
+- Un glóbulo rojo con inclusiones de hierro
+- Una célula de la piel con lesión por el sol
+X: La célula LE es un neutrófilo con una masa homogénea violácea de núcleo desnaturalizado por anticuerpos antinucleares, que desplaza su propio núcleo.
+q: What is an LE cell, as described by Hargraves in 1948?
+= A neutrophil that has engulfed altered nuclear material
+- An activated B lymphocyte producing excess anti-DNA antibodies
+- A red blood cell with iron inclusions
+- A skin cell damaged by sunlight
+x: The LE cell is a neutrophil containing a homogeneous violet mass of nucleus denatured by antinuclear antibodies, which pushes its own nucleus aside.
+
+@diagnostico|pro|personajes/henrik-sjogren/|Schirmer
+Q: ¿Qué resultado del test de Schirmer suma 1 punto en los criterios ACR/EULAR 2016 de Sjögren?
+= ≤ 5 mm en 5 minutos en al menos un ojo
+- ≤ 15 mm en 1 minuto en ambos ojos
+- ≥ 10 mm en 5 minutos en un ojo
+- ≤ 0,1 ml/min en los dos ojos
+X: El Schirmer mide la lágrima con una tira de papel de filtro; ≤ 5 mm en 5 minutos en al menos un ojo suma 1 punto (el umbral de 0,1 ml/min es del flujo salival).
+q: Which Schirmer's test result scores 1 point in the 2016 ACR/EULAR Sjögren's criteria?
+= ≤ 5 mm in 5 minutes in at least one eye
+- ≤ 15 mm in 1 minute in both eyes
+- ≥ 10 mm in 5 minutes in one eye
+- ≤ 0.1 ml/min in both eyes
+x: Schirmer's test measures tears with a strip of filter paper; ≤ 5 mm in 5 minutes in at least one eye scores 1 point (the 0.1 ml/min threshold applies to salivary flow).
+
+@tratamiento|pro|personajes/hulusi-behcet/|ciclosporina
+Q: Según las recomendaciones EULAR 2018 de Behçet, ¿qué fármaco debe evitarse si hay afectación del sistema nervioso central?
+= La ciclosporina
+- La colchicina
+- La azatioprina
+- El infliximab
+X: La ciclosporina es útil en la uveítis posterior, pero debe evitarse en la afectación del sistema nervioso central.
+q: According to the 2018 EULAR Behçet's recommendations, which drug should be avoided when the central nervous system is involved?
+= Ciclosporin
+- Colchicine
+- Azathioprine
+- Infliximab
+x: Ciclosporin is useful in posterior uveitis but should be avoided when the central nervous system is involved.
+
+@historia|est|personajes/tomisaku-kawasaki/|mucocutáneo ganglionar
+Q: ¿Con qué nombre publicó Tomisaku Kawasaki sus 50 casos en 1967?
+= Síndrome mucocutáneo ganglionar agudo febril
+- Escarlatina atípica de la infancia
+- Síndrome inflamatorio multisistémico pediátrico
+- Poliarteritis nudosa infantil
+X: Kawasaki lo llamó síndrome mucocutáneo ganglionar (MCLS); sus colegas pensaban que eran formas atípicas de escarlatina o de Stevens-Johnson.
+q: Under what name did Tomisaku Kawasaki publish his 50 cases in 1967?
+= Acute febrile mucocutaneous lymph node syndrome
+- Atypical scarlet fever of childhood
+- Paediatric inflammatory multisystem syndrome
+- Infantile polyarteritis nodosa
+x: Kawasaki called it mucocutaneous lymph node syndrome (MCLS); colleagues thought the cases were atypical scarlet fever or Stevens-Johnson syndrome.
+
+@tratamiento|est|personajes/graham-hughes-y-el-sindrome-antifosfolipido/|heparina de bajo peso molecular
+Q: ¿Cuál es el tratamiento recomendado durante el embarazo en el síndrome antifosfolípido obstétrico?
+= Aspirina a dosis bajas más heparina de bajo peso molecular
+- Warfarina durante todo el embarazo
+- Rivaroxabán desde la primera falta
+- Prednisona a dosis altas durante todo el embarazo, sin anticoagulación
+X: EULAR 2019 recomienda ácido acetilsalicílico a dosis bajas con heparina de bajo peso molecular en el embarazo y el puerperio; la hidroxicloroquina puede añadirse en casos refractarios.
+q: What is the recommended treatment during pregnancy in obstetric antiphospholipid syndrome?
+= Low-dose aspirin plus low-molecular-weight heparin
+- Warfarin throughout pregnancy
+- Rivaroxaban from the first missed period
+- High-dose prednisone throughout pregnancy, without anticoagulation
+x: EULAR 2019 recommends low-dose aspirin with low-molecular-weight heparin in pregnancy and the puerperium; hydroxychloroquine can be added in refractory cases.
+
+@historia|est|personajes/george-frederic-still/|1897
+Q: ¿Qué demostró George Frederic Still en su trabajo de 1897?
+= Que la artritis crónica infantil difiere de la del adulto
+- Que la artritis infantil se debe a la fiebre reumática
+- Que la artritis infantil se cura sola en la adolescencia
+- Que los niños con artritis tienen siempre factor reumatoide
+X: Still describió una veintena de niños y mostró que la artritis infantil era un conjunto de enfermedades distintas, base de la clasificación actual de la AIJ.
+q: What did George Frederic Still show in his 1897 paper?
+= That chronic childhood arthritis differs from the adult disease
+- That childhood arthritis is caused by rheumatic fever
+- That childhood arthritis resolves on its own in adolescence
+- That children with arthritis always have rheumatoid factor
+x: Still described about twenty children and showed that childhood arthritis was a group of distinct diseases, the basis of today's JIA classification.
+
+@diagnostico|est|preguntas-frecuentes/un-ana-positivo-significa-lupus/|DFS70
+Q: ¿Qué indica un patrón DFS70 (moteado denso fino) aislado en un ANA positivo?
+= Hace menos probable una enfermedad autoinmune sistémica
+- Confirma el diagnóstico de lupus
+- Es típico de la esclerosis sistémica
+- Obliga a iniciar hidroxicloroquina aunque no haya síntomas
+X: El patrón DFS70 es típico de personas sanas y, cuando aparece aislado, reduce la probabilidad de una enfermedad autoinmune sistémica.
+q: What does an isolated DFS70 (dense fine speckled) pattern on a positive ANA indicate?
+= It makes a systemic autoimmune disease less likely
+- It confirms a diagnosis of lupus
+- It is typical of systemic sclerosis
+- It requires starting hydroxychloroquine even without symptoms
+x: The DFS70 pattern is typical of healthy people and, when isolated, lowers the likelihood of a systemic autoimmune disease.
+
+@tratamiento|est|preguntas-frecuentes/artrosis-y-artritis-son-lo-mismo/|ejercicio terapéutico
+Q: ¿Cuál es la primera línea de tratamiento de la artrosis?
+= Ejercicio terapéutico, educación y control del peso
+- Metotrexato una vez por semana
+- Reposo prolongado de la articulación
+- Suplementos de condroitina y glucosamina en todos los casos
+X: El ejercicio, la pérdida de peso y la educación reducen el dolor tanto o más que muchos fármacos; el reposo prolongado debilita el músculo.
+q: What is the first-line treatment for osteoarthritis?
+= Therapeutic exercise, education and weight control
+- Methotrexate once a week
+- Prolonged rest of the joint
+- Chondroitin and glucosamine supplements in every case
+x: Exercise, weight loss and education reduce pain as much as or more than many medicines; prolonged rest weakens the muscles.
+
+@diagnostico|est|preguntas-frecuentes/la-fibromialgia-es-una-enfermedad-real/|diagnóstico de exclusión
+Q: Una persona con artritis reumatoide tiene además dolor generalizado, cansancio y mal sueño. ¿Puede diagnosticarse también fibromialgia?
+= Sí: el diagnóstico es válido aunque existan otras enfermedades
+- No: la fibromialgia es un diagnóstico de exclusión
+- Solo si la artritis reumatoide está en remisión completa
+- Solo si los ANA son positivos
+X: La fibromialgia no es un diagnóstico de exclusión y es más frecuente en personas con otras enfermedades reumáticas, en torno a 1 de cada 5 con artritis reumatoide o lupus.
+q: A person with rheumatoid arthritis also has widespread pain, tiredness and poor sleep. Can fibromyalgia also be diagnosed?
+= Yes: the diagnosis is valid even when other diseases are present
+- No: fibromyalgia is a diagnosis of exclusion
+- Only if the rheumatoid arthritis is in complete remission
+- Only if the ANA is positive
+x: Fibromyalgia is not a diagnosis of exclusion and is more common in people with other rheumatic diseases, around 1 in 5 of those with rheumatoid arthritis or lupus.
+
+@vivir|est|preguntas-frecuentes/se-pueden-dejar-los-corticoides-de-golpe/|doblar
+Q: Una persona que toma prednisona desde hace meses tiene fiebre por una infección que la obliga a guardar cama. ¿Qué se recomienda normalmente?
+= Doblar la dosis esos días, según las instrucciones de su médico
+- Suspender el corticoide hasta que pase la fiebre
+- Reducir la dosis a la mitad para no bajar defensas
+- Mantener la dosis y no avisar a nadie
+X: Con enfermedad el cuerpo necesita más cortisol; unos días de dosis extra son mucho menos peligrosos que una crisis suprarrenal.
+q: A person who has taken prednisone for months has fever from an infection that keeps them in bed. What is usually advised?
+= Double the dose for those days, following their doctor's instructions
+- Stop the steroid until the fever settles
+- Halve the dose so as not to lower immunity
+- Keep the same dose and tell no one
+x: During illness the body needs more cortisol; a few days of extra dose are far less dangerous than an adrenal crisis.
+
+@vivir|est|preguntas-frecuentes/el-frio-y-la-humedad-empeoran-el-reuma/|sesgos de memoria
+Q: ¿Qué explica en parte que tanta gente crea que sus articulaciones «predicen la lluvia»?
+= Los sesgos de memoria y de atención
+- Que la humedad penetra en las articulaciones
+- Que la lluvia aumenta la PCR en sangre
+- Que el frío provoca cristales de urato
+X: Recordamos los días de lluvia con dolor y olvidamos los demás; además, con mal tiempo nos movemos menos y dormimos peor.
+q: What partly explains why so many people believe their joints "predict rain"?
+= Memory and attention biases
+- Humidity penetrating into the joints
+- Rain raising CRP in the blood
+- Cold producing urate crystals
+x: We remember rainy days with pain and forget the others; in addition, in bad weather we move less and sleep worse.
+
+@tratamiento|est|preguntas-frecuentes/que-hago-si-me-olvido-una-dosis-de-metotrexato/|olvidos frecuentes
+Q: ¿Por qué importan los olvidos frecuentes de metotrexato, aunque una dosis aislada no suela tener consecuencias?
+= Porque la dosis real baja y puede parecer que el fármaco no funciona
+- Porque cada olvido provoca una intoxicación hepática
+- Porque obligan a suspender el metotrexato para siempre
+- Porque producen un efecto rebote con fiebre alta
+X: Si se pierden dosis a menudo, la enfermedad puede no alcanzar la remisión y el equipo podría escalar a un biológico cuando el problema era la toma.
+q: Why do frequent missed doses of methotrexate matter, even though a single missed dose rarely has consequences?
+= The real dose falls and the drug may seem not to work
+- Each missed dose causes liver poisoning
+- They mean methotrexate must be stopped for good
+- They cause a rebound effect with high fever
+x: If doses are often missed, the disease may not reach remission and the team might escalate to a biologic when the problem was adherence.
+
+@vivir|est|preguntas-frecuentes/puedo-tomar-alcohol-con-mi-tratamiento/|20 g
+Q: ¿Qué límite de consumo de bajo riesgo fija el Ministerio de Sanidad de España desde 2020?
+= 20 g de alcohol al día en hombres y 10 g en mujeres
+- 40 g de alcohol puro al día en hombres y 30 g en mujeres
+- 14 unidades al día para todos
+- Cualquier cantidad si se bebe con comida
+X: Equivale a unas dos consumiciones en hombres y una en mujeres, recordando que cuanto menos, mejor, y sin días de consumo intensivo.
+q: What low-risk drinking limit has Spain's Ministry of Health set since 2020?
+= 20 g of alcohol a day for men and 10 g for women
+- 40 g of pure alcohol a day for men and 30 g for women
+- 14 units a day for everyone
+- Any amount if taken with food
+x: This is about two drinks for men and one for women, remembering that less is better and avoiding binge-drinking days.
+
+@vivir|est|preguntas-frecuentes/cuando-ir-a-urgencias-por-dolor-articular/|artritis séptica
+Q: Un hombre de 70 años tiene la rodilla caliente, roja, hinchada y muy dolorosa con fiebre y escalofríos. ¿Qué hacer?
+= Ir a urgencias hoy por posible artritis séptica
+- Pedir cita con reumatología en unas semanas
+- Tomar ibuprofeno y esperar a ver si cede
+- Hacer reposo en casa y aplicar calor
+X: La artritis séptica puede destruir el cartílago en pocos días y extenderse a la sangre; horas de retraso cambian el pronóstico.
+q: A 70-year-old man has a hot, red, swollen, very painful knee with fever and chills. What should he do?
+= Go to the emergency department today for possible septic arthritis
+- Book a rheumatology appointment in a few weeks
+- Take ibuprofen and wait to see if it settles
+- Rest at home and apply heat
+x: Septic arthritis can destroy cartilage within days and spread to the blood; hours of delay change the outcome.
+
+@infancia-organos|pro|preguntas-frecuentes/las-enfermedades-reumaticas-se-heredan/|lupus neonatal
+Q: ¿A qué se debe el lupus neonatal, que a menudo se confunde con herencia?
+= Al paso de anticuerpos anti-Ro maternos a través de la placenta
+- A una mutación heredada del gen MEFV
+- Al HLA-B27 transmitido por el padre
+- A una infección vírica que el bebé contrae durante el parto vaginal
+X: No se debe a genes y desaparece en los meses siguientes, salvo el bloqueo cardiaco, que requiere vigilancia durante el embarazo.
+q: What causes neonatal lupus, which is often mistaken for inheritance?
+= Maternal anti-Ro antibodies crossing the placenta
+- An inherited mutation in the MEFV gene
+- HLA-B27 passed on by the father
+- A viral infection the baby catches during vaginal birth
+x: It is not due to genes and disappears in the following months, except for heart block, which needs monitoring during pregnancy.
+
+@vivir|est|preguntas-frecuentes/esta-web-puede-diagnosticarme/|no busques en internet
+Q: Una persona de 60 años tiene una cefalea nueva y pérdida de visión mientras lee sobre sus síntomas en la web. ¿Qué debe hacer?
+= Llamar al 112 o acudir a urgencias en lugar de seguir leyendo
+- Terminar de leer todas las fichas relacionadas
+- Consultar un chat de inteligencia artificial
+- Pedir cita ordinaria con su médico de familia
+X: Ante señales de alarma como pérdida de visión con cefalea nueva a partir de los 50 años, la indicación es no buscar en internet y pedir ayuda urgente.
+q: A 60-year-old with a new headache and loss of vision is reading about the symptoms online. What should they do?
+= Call 112 or go to the emergency department instead of reading on
+- Finish reading all the related pages
+- Ask an artificial intelligence chatbot
+- Book a routine appointment with their GP
+x: With warning signs such as loss of vision with a new headache from age 50, the advice is not to search online but to get urgent help.

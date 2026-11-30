@@ -1,0 +1,279 @@
+@tratamiento|est|tratamientos/tratamiento-de-la-osteoporosis/|unidades de coordinacion de fracturas
+Q: ¿Qué hacen las unidades de coordinación de fracturas (Fracture Liaison Services)?
+= Aseguran que quien llega con una fractura reciba estudio y tratamiento
+- Operan todas las fracturas de cadera en las primeras 24 horas del ingreso
+- Ofrecen rehabilitación a domicilio tras una prótesis
+- Administran el denosumab en los centros de salud
+X: Estas unidades detectan a las personas que llegan con una fractura y garantizan que reciban estudio y tratamiento de la osteoporosis; son una de las medidas más eficaces y menos usadas.
+q: What do Fracture Liaison Services do?
+= Identify people presenting with a fracture and ensure they are assessed and treated
+- Operate on every hip fracture within 24 hours of admission
+- Provide home rehabilitation after joint replacement
+- Give denosumab injections in primary care
+x: These services identify people who present with a fracture and make sure they receive osteoporosis assessment and treatment; they are among the most effective and least used measures.
+
+@tratamiento|est|tratamientos/infiltraciones-y-artrocentesis/|intervalo
+Q: Según la práctica más extendida, ¿con qué frecuencia puede repetirse una infiltración de corticoide en la misma articulación?
+= Con unos 3 meses de intervalo y no más de 3-4 veces al año
+- Cada semana mientras persista el dolor, sin límite anual
+- Cada 15 días durante el primer mes y luego cada mes
+- Una sola vez en toda la vida
+X: No hay un límite único demostrado, pero se aconseja no repetir antes de unos 3 meses ni más de 3-4 veces al año; necesitar infiltraciones frecuentes obliga a revisar el tratamiento de fondo.
+q: According to the most widespread practice, how often can a steroid injection be repeated in the same joint?
+= About 3 months apart and no more than 3-4 times a year
+- Every week while the pain persists, with no yearly limit
+- Every 15 days in the first month, then monthly
+- Only once in a lifetime
+x: There is no single proven limit, but repeats are usually no sooner than about 3 months and no more than 3-4 times a year; needing frequent injections means the background treatment should be reviewed.
+
+@tratamiento|pro|tratamientos/dolor-sueno-y-apoyo-psicologico/|NG193
+Q: En el dolor crónico primario, como la fibromialgia, ¿qué grupo de fármacos admite la guía NICE NG193?
+= Los antidepresivos
+- Los opioides
+- Los gabapentinoides
+- Las benzodiacepinas
+X: NICE NG193 desaconseja iniciar opioides, gabapentinoides, benzodiacepinas, AINE o paracetamol en el dolor crónico primario, pero admite los antidepresivos.
+q: In chronic primary pain, such as fibromyalgia, which group of medicines does the NICE NG193 guideline allow?
+= Antidepressants
+- Opioids
+- Gabapentinoids
+- Benzodiazepines
+x: NICE NG193 advises against starting opioids, gabapentinoids, benzodiazepines, NSAIDs or paracetamol for chronic primary pain, but it allows antidepressants.
+
+@tratamiento|est|tratamientos/cirugia-y-rehabilitacion/|pantorrilla
+Q: Tres semanas después de una prótesis de rodilla, un hombre nota la pantorrilla hinchada y dolorosa. ¿Qué hay que sospechar?
+= Una trombosis venosa
+- Una rotura del tendón de Aquiles
+- Una molestia normal de la rehabilitación
+- Un aflojamiento de la prótesis
+X: Una pantorrilla hinchada y dolorosa tras una operación sugiere trombosis y obliga a consultar de inmediato; si hay falta de aire o dolor en el pecho, hay que llamar al 112.
+q: Three weeks after a knee replacement, a man notices a swollen, painful calf. What should be suspected?
+= Deep vein thrombosis
+- An Achilles tendon rupture
+- Normal soreness from rehabilitation
+- Loosening of the prosthesis
+x: A swollen, painful calf after surgery suggests thrombosis and needs urgent assessment; breathlessness or chest pain means calling emergency services (112 in Spain).
+
+@tratamiento|est|farmacos/metotrexato/|teratogeno
+Q: Una mujer que toma metotrexato quiere quedarse embarazada. Según EULAR 2024, ¿qué debe hacer?
+= Dejarlo entre 1 y 3 meses antes y pasar a un fármaco compatible
+- Seguir con él y doblar el ácido fólico
+- Seguir con él y suspenderlo el día que la prueba de embarazo salga positiva
+- Cambiar a la vía subcutánea durante el embarazo
+X: El metotrexato es teratógeno: se suspende 1-3 meses antes de buscar el embarazo y se cambia por un fármaco compatible. En los hombres puede mantenerse.
+q: A woman taking methotrexate wants to become pregnant. According to EULAR 2024, what should she do?
+= Stop it 1 to 3 months beforehand and switch to a compatible drug
+- Continue it and double the folic acid
+- Carry on and stop it on the day of a positive pregnancy test
+- Switch to the subcutaneous route during pregnancy
+x: Methotrexate is teratogenic: it is stopped 1-3 months before trying to conceive and replaced with a compatible drug. Men can continue it.
+
+@tratamiento|pro|farmacos/hidroxicloroquina/|peso real
+Q: ¿Cuál es la dosis diaria máxima de hidroxicloroquina recomendada para una persona de 60 kg de peso real?
+= 300 mg
+- 400 mg
+- 500 mg
+- 600 mg
+X: La dosis no debe superar 5 mg por kilo de peso real al día; con 60 kg, el máximo es 300 mg/día. Dosis más altas aumentan el riesgo de retinopatía.
+q: What is the maximum recommended daily dose of hydroxychloroquine for a person with an actual body weight of 60 kg?
+= 300 mg
+- 400 mg
+- 500 mg
+- 600 mg
+x: The dose should not exceed 5 mg per kilogram of actual body weight per day; at 60 kg the maximum is 300 mg/day. Higher doses increase the risk of retinopathy.
+
+@tratamiento|est|farmacos/leflunomida/|colestiramina
+Q: Una mujer que toma leflunomida descubre que está embarazada. ¿Qué se recomienda?
+= Suspenderla y hacer cuanto antes un lavado con colestiramina
+- Seguir con ella hasta terminar el primer trimestre
+- Bajar a 10 mg y continuar
+- Cambiarla por metotrexato
+X: La leflunomida permanece hasta 2 años en el cuerpo; si hay embarazo se suspende y se hace el lavado con colestiramina cuanto antes, con seguimiento obligado.
+q: A woman taking leflunomide finds out she is pregnant. What is recommended?
+= Stop it and start a colestyramine washout as soon as possible
+- Continue until the end of the first trimester
+- Reduce to 10 mg and carry on
+- Switch to methotrexate
+x: Leflunomide can stay in the body for up to 2 years; if pregnancy occurs it is stopped and a colestyramine washout done as soon as possible, with close follow-up.
+
+@tratamiento|est|farmacos/sulfasalazina/|espermatozoides
+Q: Un hombre que toma sulfasalazina pregunta por su fertilidad. ¿Qué es correcto?
+= Puede reducir los espermatozoides de forma reversible
+- Produce una esterilidad permanente
+- No tiene ningún efecto sobre el semen
+- Obliga a congelar semen siempre antes de empezar
+X: Puede disminuir el número y la movilidad de los espermatozoides, que se recuperan a los 2-3 meses de suspenderla; EULAR 2024 la considera compatible con la paternidad.
+q: A man taking sulfasalazine asks about his fertility. Which statement is correct?
+= It can reduce sperm count reversibly
+- It causes permanent sterility
+- It has no effect on semen at all
+- Sperm must be frozen before starting
+x: It can lower sperm count and motility, which recover 2-3 months after stopping; EULAR 2024 considers it compatible with fathering a child.
+
+@tratamiento|pro|farmacos/farmacos-anti-tnf/|TA375
+Q: En el Reino Unido, según la guía NICE TA375, ¿cuándo se financian los anti-TNF en la artritis reumatoide grave?
+= Con DAS28 > 5,1 tras fracasar al menos dos FAME convencionales
+- Con DAS28 > 2,6 tras fracasar un AINE
+- Con DAS28 > 3,2 como primer tratamiento
+- Con DAS28 > 5,1 aunque no se haya probado ningún FAME
+X: NICE TA375 los financia en la artritis reumatoide grave (DAS28 > 5,1) tras al menos dos FAME convencionales; desde 2021 (TA715) algunos también en la enfermedad moderada.
+q: In the UK, under NICE TA375, when are anti-TNF drugs funded for severe rheumatoid arthritis?
+= With DAS28 > 5.1 after failure of at least two conventional DMARDs
+- With DAS28 > 2.6 after failure of one NSAID
+- With DAS28 > 3.2 as first treatment
+- With DAS28 > 5.1 even if no DMARD has been tried
+x: NICE TA375 funds them in severe rheumatoid arthritis (DAS28 > 5.1) after at least two conventional DMARDs; since 2021 (TA715) some are also funded in moderate disease.
+
+@tratamiento|est|farmacos/anti-il-6-tocilizumab-y-sarilumab/|diverticulitis
+Q: ¿En qué persona se evita un anti-IL-6 por el riesgo de perforación intestinal?
+= En quien ha tenido diverticulitis
+- En quien tiene hipotiroidismo
+- En quien sufre migrañas
+- En quien tiene artrosis de cadera
+X: La perforación intestinal es más probable con diverticulitis previa, sobre todo si se asocian corticoides o AINE; un dolor abdominal intenso obliga a consultar.
+q: In which person is an anti-IL-6 drug avoided because of the risk of bowel perforation?
+= Someone who has had diverticulitis
+- Someone with hypothyroidism
+- Someone who has migraines
+- Someone with hip osteoarthritis
+x: Bowel perforation is more likely after previous diverticulitis, especially with steroids or NSAIDs; severe abdominal pain needs urgent assessment.
+
+@tratamiento|est|farmacos/anti-il-17-y-anti-il-23/|bimekizumab
+Q: ¿Qué distingue al bimekizumab del secukinumab?
+= Bloquea a la vez la IL-17A y la IL-17F
+- Bloquea la subunidad p19 de la IL-23
+- Se toma en comprimidos
+- Solo está indicado en la psoriasis de la piel
+X: Secukinumab e ixekizumab bloquean la IL-17A; bimekizumab bloquea la IL-17A y la IL-17F, y está aprobado en artritis psoriásica y espondiloartritis axial.
+q: What distinguishes bimekizumab from secukinumab?
+= It blocks both IL-17A and IL-17F
+- It blocks the p19 subunit of IL-23
+- It is taken as tablets
+- It is only licensed for skin psoriasis
+x: Secukinumab and ixekizumab block IL-17A; bimekizumab blocks IL-17A and IL-17F and is licensed for psoriatic arthritis and axial spondyloarthritis.
+
+@tratamiento|pro|farmacos/rituximab-y-abatacept/|siguiente ciclo
+Q: Según la guía ACR 2022, en una persona en tratamiento con rituximab, ¿cuándo conviene poner una vacuna inactivada?
+= Unas 2 semanas antes del siguiente ciclo
+- El mismo día de la infusión
+- Una semana después de la infusión
+- Nunca, porque está contraindicada
+X: Sin linfocitos B la respuesta vacunal cae mucho; se vacuna unas 2 semanas antes del siguiente ciclo, cuando empiezan a volver, y se retrasa el ciclo al menos 2 semanas tras la vacuna.
+q: According to the ACR 2022 guideline, in a person on rituximab, when is it best to give an inactivated vaccine?
+= About 2 weeks before the next course
+- On the day of the infusion
+- One week after the infusion
+- Never, because it is contraindicated
+x: Without B cells the vaccine response drops sharply; vaccines are given about 2 weeks before the next course, when B cells begin to return, delaying that course until at least 2 weeks after vaccination.
+
+@tratamiento|est|farmacos/belimumab-y-anifrolumab/|herpes zoster
+Q: ¿Qué infección es claramente más frecuente con anifrolumab que con placebo?
+= El herpes zóster
+- La tuberculosis
+- La candidiasis oral
+- La hepatitis C
+X: Con anifrolumab el herpes zóster es más frecuente, casi siempre cutáneo y localizado; por eso conviene valorar la vacuna recombinante antes de empezar.
+q: Which infection is clearly more frequent with anifrolumab than with placebo?
+= Shingles (herpes zoster)
+- Tuberculosis
+- Oral candidiasis
+- Hepatitis C
+x: Shingles is more common with anifrolumab, almost always cutaneous and localised, so the recombinant zoster vaccine should be considered before starting.
+
+@tratamiento|est|farmacos/anti-il-1-anakinra-y-canakinumab/|enfermedad de Still
+Q: Según las recomendaciones EULAR/PReS 2024, ¿cómo se trata la enfermedad de Still?
+= Pronto, con anti-IL-1 o anti-IL-6 y corticoide breve
+- Solo con AINE durante al menos un año
+- Con corticoides a dosis altas de forma indefinida
+- Con metotrexato como única opción posible
+X: Consideran la forma juvenil sistémica y la del adulto una misma enfermedad y recomiendan bloquear pronto la IL-1 o la IL-6, buscando la remisión sin corticoides.
+q: According to the EULAR/PReS 2024 recommendations, how is Still's disease treated?
+= Early, with IL-1 or IL-6 blockade and brief steroids
+- With NSAIDs alone for at least a year
+- With high-dose steroids indefinitely
+- With methotrexate as the only possible option
+x: They regard systemic juvenile and adult-onset forms as one disease and recommend early IL-1 or IL-6 blockade, aiming for steroid-free remission.
+
+@tratamiento|pro|farmacos/micofenolato-azatioprina-y-ciclofosfamida/|6 semanas antes
+Q: Una mujer con nefritis lúpica en mantenimiento con micofenolato desea un embarazo. ¿Qué se recomienda?
+= Suspenderlo al menos 6 semanas antes y cambiar a azatioprina
+- Mantenerlo durante todo el embarazo
+- Cambiar a ciclofosfamida oral
+- Mantenerlo y suspenderlo cuando se confirme el embarazo
+X: El micofenolato es teratógeno (alto riesgo de aborto y malformaciones); se cambia a azatioprina, compatible con el embarazo, al menos 6 semanas antes.
+q: A woman with lupus nephritis on maintenance mycophenolate wants to become pregnant. What is recommended?
+= Stop it at least 6 weeks beforehand and switch to azathioprine
+- Continue it throughout pregnancy
+- Switch to oral cyclophosphamide
+- Continue it and stop once pregnancy is confirmed
+x: Mycophenolate is teratogenic (high risk of miscarriage and malformations); it is switched to azathioprine, which is compatible with pregnancy, at least 6 weeks beforehand.
+
+@tratamiento|est|farmacos/colchicina/|diarrea
+Q: ¿Cuál suele ser la primera señal de que la dosis de colchicina es excesiva?
+= La diarrea
+- El estreñimiento
+- La tos seca
+- El aumento de peso
+X: La diarrea es el primer aviso de dosis excesiva; si aparece, se suspende la colchicina y se consulta.
+q: What is usually the first sign that the dose of colchicine is too high?
+= Diarrhoea
+- Constipation
+- A dry cough
+- Weight gain
+x: Diarrhoea is the first warning of an excessive dose; if it appears, colchicine is stopped and medical advice sought.
+
+@tratamiento|pro|farmacos/alopurinol-y-febuxostat/|enfermedad cardiovascular grave
+Q: ¿En qué personas indicaron la EMA y la AEMPS evitar el febuxostat salvo que no haya otra opción?
+= Con enfermedad cardiovascular grave previa
+- Con enfermedad renal crónica leve
+- Con tofos en las manos
+- Menores de 40 años
+X: Tras el ensayo CARES, con más muertes cardiovasculares con febuxostat que con alopurinol, las agencias aconsejaron evitarlo en enfermedad cardiovascular grave previa; el ensayo FAST no confirmó ese exceso.
+q: In which people did the EMA and the Spanish medicines agency advise avoiding febuxostat unless there is no other option?
+= People with previous serious cardiovascular disease
+- People with mild kidney disease
+- People with tophi in the hands
+- People under 40
+x: After the CARES trial, with more cardiovascular deaths on febuxostat than allopurinol, the agencies advised avoiding it in previous serious cardiovascular disease; the FAST trial did not confirm that excess.
+
+@tratamiento|est|farmacos/bisfosfonatos/|ibandronato
+Q: ¿Qué bisfosfonato no ha demostrado reducir la fractura de cadera?
+= Ibandronato
+- Alendronato
+- Risedronato
+- Ácido zoledrónico
+X: El ibandronato reduce las fracturas vertebrales, pero no ha demostrado efecto en la cadera; alendronato, risedronato y zoledrónico sí lo han hecho.
+q: Which bisphosphonate has not been shown to reduce hip fractures?
+= Ibandronate
+- Alendronate
+- Risedronate
+- Zoledronic acid
+x: Ibandronate reduces vertebral fractures but has not been shown to work at the hip; alendronate, risedronate and zoledronic acid have.
+
+@tratamiento|pro|farmacos/denosumab/|hipocalcemia
+Q: ¿En qué pacientes con denosumab advirtió la FDA en 2024 de hipocalcemia grave, máxima entre las semanas 2 y 5 tras la dosis?
+= Con enfermedad renal crónica avanzada
+- En los que tienen artritis reumatoide con biológicos
+- En los que tienen hipertensión arterial
+- En los menores de 50 años
+X: La FDA añadió un recuadro negro por hipocalcemia grave en la enfermedad renal crónica avanzada; hay que corregir calcio y vitamina D y controlar el calcio en las semanas siguientes.
+q: In which patients on denosumab did the FDA warn in 2024 of severe hypocalcaemia, peaking 2 to 5 weeks after a dose?
+= Those with advanced chronic kidney disease
+- Those with rheumatoid arthritis on biologics
+- Those with high blood pressure
+- Those under 50
+x: The FDA added a boxed warning for severe hypocalcaemia in advanced chronic kidney disease; calcium and vitamin D must be corrected and calcium checked in the following weeks.
+
+@tratamiento|est|farmacos/teriparatida-abaloparatida-y-romosozumab/|radioterapia
+Q: ¿Cuál de estos antecedentes contraindica la teriparatida?
+= Una radioterapia previa sobre el esqueleto
+- Una fractura vertebral reciente
+- Haber tomado bisfosfonatos durante más de cinco años
+- Ser varón con osteoporosis
+X: La radioterapia previa sobre el hueso, los tumores óseos, la enfermedad de Paget, la hipercalcemia o el hiperparatiroidismo contraindican la teriparatida y la abaloparatida.
+q: Which of these histories contraindicates teriparatide?
+= Previous radiotherapy to the skeleton
+- A recent vertebral fracture
+- Bisphosphonate use for more than five years
+- Being a man with osteoporosis
+x: Previous radiotherapy to bone, bone tumours, Paget's disease, hypercalcaemia or hyperparathyroidism contraindicate teriparatide and abaloparatide.

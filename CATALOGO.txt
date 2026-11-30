@@ -1,0 +1,205 @@
+# sección ES | sección EN | nº | slug ES | slug EN | Título ES | Title EN | grupo ES | grupo EN | img
+## ENFERMEDADES (enfermedades / conditions)
+enfermedades|conditions|01|artritis-reumatoide|rheumatoid-arthritis|Artritis reumatoide|Rheumatoid arthritis|Artritis inflamatorias|Inflammatory arthritis|artritis-artritis-reumatoide
+enfermedades|conditions|02|artritis-psoriasica|psoriatic-arthritis|Artritis psoriásica|Psoriatic arthritis|Artritis inflamatorias|Inflammatory arthritis|artritis-artritis-psoriasica
+enfermedades|conditions|03|espondiloartritis-axial|axial-spondyloarthritis|Espondiloartritis axial|Axial spondyloarthritis|Artritis inflamatorias|Inflammatory arthritis|artritis-espondiloartritis-axial
+enfermedades|conditions|04|espondiloartritis-periferica|peripheral-spondyloarthritis|Espondiloartritis periférica|Peripheral spondyloarthritis|Artritis inflamatorias|Inflammatory arthritis|artritis-espondiloartritis-perife
+enfermedades|conditions|05|artritis-reactiva|reactive-arthritis|Artritis reactiva|Reactive arthritis|Artritis inflamatorias|Inflammatory arthritis|artritis-artritis-reactiva
+enfermedades|conditions|06|artritis-asociada-a-enfermedad-intestinal|enteropathic-arthritis|Artritis asociada a enfermedad intestinal|Enteropathic arthritis|Artritis inflamatorias|Inflammatory arthritis|artritis-artritis-asociada-a-enfe
+enfermedades|conditions|07|artritis-indiferenciada|undifferentiated-arthritis|Artritis indiferenciada|Undifferentiated arthritis|Artritis inflamatorias|Inflammatory arthritis|artritis-artritis-indiferenciada
+enfermedades|conditions|08|reumatismo-palindromico|palindromic-rheumatism|Reumatismo palindrómico|Palindromic rheumatism|Artritis inflamatorias|Inflammatory arthritis|artritis-reumatismo-palindromico
+enfermedades|conditions|09|lupus-eritematoso-sistemico|systemic-lupus-erythematosus|Lupus eritematoso sistémico|Systemic lupus erythematosus|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-lupus-eritematoso-sistem
+enfermedades|conditions|10|enfermedad-de-sjogren|sjogren-disease|Enfermedad de Sjögren|Sjögren disease|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-enfermedad-de-sjogren
+enfermedades|conditions|11|esclerosis-sistemica|systemic-sclerosis|Esclerosis sistémica|Systemic sclerosis|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-esclerosis-sistemica
+enfermedades|conditions|12|enfermedad-mixta-del-tejido-conectivo|mixed-connective-tissue-disease|Enfermedad mixta del tejido conectivo|Mixed connective tissue disease|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-enfermedad-mixta-del-tej
+enfermedades|conditions|13|conectivopatia-indiferenciada|undifferentiated-connective-tissue-disease|Conectivopatía indiferenciada|Undifferentiated connective tissue disease|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-conectivopatia-indiferen
+enfermedades|conditions|14|dermatomiositis|dermatomyositis|Dermatomiositis|Dermatomyositis|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-dermatomiositis
+enfermedades|conditions|15|miopatia-necrosante-inmunomediada|immune-mediated-necrotising-myopathy|Miopatía necrosante inmunomediada|Immune-mediated necrotising myopathy|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-miopatia-necrosante-inmu
+enfermedades|conditions|16|sindrome-antisintetasa|antisynthetase-syndrome|Síndrome antisintetasa|Antisynthetase syndrome|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-sindrome-antisintetasa
+enfermedades|conditions|17|miositis-por-cuerpos-de-inclusion|inclusion-body-myositis|Miositis por cuerpos de inclusión|Inclusion body myositis|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-miositis-por-cuerpos-de
+enfermedades|conditions|18|sindrome-antifosfolipido|antiphospholipid-syndrome|Síndrome antifosfolípido|Antiphospholipid syndrome|Autoinmunidad sistémica|Systemic autoimmunity|sistemicas-sindrome-antifosfolipido
+enfermedades|conditions|19|arteritis-de-celulas-gigantes|giant-cell-arteritis|Arteritis de células gigantes|Giant cell arteritis|Vasculitis|Vasculitis|vasculitis-arteritis-de-celulas-gig
+enfermedades|conditions|20|arteritis-de-takayasu|takayasu-arteritis|Arteritis de Takayasu|Takayasu arteritis|Vasculitis|Vasculitis|vasculitis-arteritis-de-takayasu
+enfermedades|conditions|21|granulomatosis-con-poliangeitis|granulomatosis-with-polyangiitis|Granulomatosis con poliangeítis|Granulomatosis with polyangiitis|Vasculitis|Vasculitis|vasculitis-granulomatosis-con-polia
+enfermedades|conditions|22|poliangeitis-microscopica|microscopic-polyangiitis|Poliangeítis microscópica|Microscopic polyangiitis|Vasculitis|Vasculitis|vasculitis-poliangeitis-microscopic
+enfermedades|conditions|23|granulomatosis-eosinofilica-con-poliangeitis|eosinophilic-granulomatosis-with-polyangiitis|Granulomatosis eosinofílica con poliangeítis|Eosinophilic granulomatosis with polyangiitis|Vasculitis|Vasculitis|vasculitis-granulomatosis-eosinofil
+enfermedades|conditions|24|poliarteritis-nudosa|polyarteritis-nodosa|Poliarteritis nudosa|Polyarteritis nodosa|Vasculitis|Vasculitis|vasculitis-poliarteritis-nudosa
+enfermedades|conditions|25|vasculitis-por-iga|iga-vasculitis|Vasculitis por IgA|IgA vasculitis|Vasculitis|Vasculitis|vasculitis-vasculitis-por-iga
+enfermedades|conditions|26|vasculitis-crioglobulinemica|cryoglobulinaemic-vasculitis|Vasculitis crioglobulinémica|Cryoglobulinaemic vasculitis|Vasculitis|Vasculitis|vasculitis-vasculitis-crioglobuline
+enfermedades|conditions|27|enfermedad-de-behcet|behcet-disease|Enfermedad de Behçet|Behçet disease|Vasculitis|Vasculitis|vasculitis-enfermedad-de-behcet
+enfermedades|conditions|28|gota|gout|Gota|Gout|Cristales y metabolismo|Crystals and metabolism|cristales-gota
+enfermedades|conditions|29|deposito-de-pirofosfato-calcico|calcium-pyrophosphate-deposition|Depósito de pirofosfato cálcico (CPPD)|Calcium pyrophosphate deposition (CPPD)|Cristales y metabolismo|Crystals and metabolism|cristales-deposito-de-pirofosfato
+enfermedades|conditions|30|deposito-de-fosfato-calcico-basico|basic-calcium-phosphate-deposition|Depósito de fosfato cálcico básico|Basic calcium phosphate deposition|Cristales y metabolismo|Crystals and metabolism|cristales-deposito-de-fosfato-calc
+enfermedades|conditions|31|artropatia-por-hemocromatosis|haemochromatosis-arthropathy|Artropatía por hemocromatosis|Haemochromatosis arthropathy|Cristales y metabolismo|Crystals and metabolism|cristales-artropatia-por-hemocroma
+enfermedades|conditions|32|fiebre-mediterranea-familiar|familial-mediterranean-fever|Fiebre mediterránea familiar|Familial Mediterranean fever|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-fiebre-mediterranea-fami
+enfermedades|conditions|33|sindrome-traps|traps-syndrome|Síndrome TRAPS|TRAPS syndrome|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-sindrome-traps
+enfermedades|conditions|34|sindromes-caps|caps-syndromes|Síndromes CAPS|CAPS syndromes|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-sindromes-caps
+enfermedades|conditions|35|deficit-de-mevalonato-cinasa|mevalonate-kinase-deficiency|Déficit de mevalonato cinasa|Mevalonate kinase deficiency|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-deficit-de-mevalonato-ci
+enfermedades|conditions|36|enfermedad-de-still-del-adulto|adult-onset-still-disease|Enfermedad de Still del adulto|Adult-onset Still disease|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-enfermedad-de-still-del
+enfermedades|conditions|37|sindrome-vexas|vexas-syndrome|Síndrome VEXAS|VEXAS syndrome|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-sindrome-vexas
+enfermedades|conditions|38|policondritis-recidivante|relapsing-polychondritis|Policondritis recidivante|Relapsing polychondritis|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-policondritis-recidivant
+enfermedades|conditions|39|enfermedad-relacionada-con-igg4|igg4-related-disease|Enfermedad relacionada con IgG4|IgG4-related disease|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-enfermedad-relacionada-c
+enfermedades|conditions|40|osteomielitis-cronica-no-bacteriana|chronic-non-bacterial-osteomyelitis|Osteomielitis crónica no bacteriana|Chronic non-bacterial osteomyelitis|Autoinflamación y enfermedades raras|Autoinflammation and rare conditions|autoinflamacion-osteomielitis-cronica-no
+enfermedades|conditions|41|artrosis-de-rodilla|knee-osteoarthritis|Artrosis de rodilla|Knee osteoarthritis|Artrosis y columna|Osteoarthritis and spine|artrosis-artrosis-de-rodilla
+enfermedades|conditions|42|artrosis-de-cadera|hip-osteoarthritis|Artrosis de cadera|Hip osteoarthritis|Artrosis y columna|Osteoarthritis and spine|artrosis-artrosis-de-cadera
+enfermedades|conditions|43|artrosis-de-manos|hand-osteoarthritis|Artrosis de manos|Hand osteoarthritis|Artrosis y columna|Osteoarthritis and spine|artrosis-artrosis-de-manos
+enfermedades|conditions|44|artrosis-de-la-base-del-pulgar|thumb-base-osteoarthritis|Artrosis de la base del pulgar|Thumb-base osteoarthritis|Artrosis y columna|Osteoarthritis and spine|artrosis-artrosis-de-la-base-del
+enfermedades|conditions|45|espondilosis-cervical|cervical-spondylosis|Espondilosis cervical|Cervical spondylosis|Artrosis y columna|Osteoarthritis and spine|artrosis-espondilosis-cervical
+enfermedades|conditions|46|dolor-lumbar-inespecifico|non-specific-low-back-pain|Dolor lumbar inespecífico|Non-specific low back pain|Artrosis y columna|Osteoarthritis and spine|artrosis-dolor-lumbar-inespecific
+enfermedades|conditions|47|estenosis-del-canal-lumbar|lumbar-spinal-stenosis|Estenosis del canal lumbar|Lumbar spinal stenosis|Artrosis y columna|Osteoarthritis and spine|artrosis-estenosis-del-canal-lumb
+enfermedades|conditions|48|hiperostosis-esqueletica-difusa|diffuse-idiopathic-skeletal-hyperostosis|Hiperostosis esquelética difusa (DISH)|Diffuse idiopathic skeletal hyperostosis (DISH)|Artrosis y columna|Osteoarthritis and spine|artrosis-hiperostosis-esqueletica
+enfermedades|conditions|49|osteoporosis-posmenopausica|postmenopausal-osteoporosis|Osteoporosis posmenopáusica|Postmenopausal osteoporosis|Hueso y fragilidad|Bone and fragility|hueso-osteoporosis-posmenopaus
+enfermedades|conditions|50|osteoporosis-en-el-varon|osteoporosis-in-men|Osteoporosis en el varón|Osteoporosis in men|Hueso y fragilidad|Bone and fragility|hueso-osteoporosis-en-el-varon
+enfermedades|conditions|51|osteoporosis-por-glucocorticoides|glucocorticoid-induced-osteoporosis|Osteoporosis por glucocorticoides|Glucocorticoid-induced osteoporosis|Hueso y fragilidad|Bone and fragility|hueso-osteoporosis-por-glucoco
+enfermedades|conditions|52|fracturas-por-fragilidad|fragility-fractures|Fracturas por fragilidad|Fragility fractures|Hueso y fragilidad|Bone and fragility|hueso-fracturas-por-fragilidad
+enfermedades|conditions|53|osteomalacia|osteomalacia|Osteomalacia|Osteomalacia|Hueso y fragilidad|Bone and fragility|hueso-osteomalacia
+enfermedades|conditions|54|enfermedad-osea-de-paget|paget-disease-of-bone|Enfermedad ósea de Paget|Paget disease of bone|Hueso y fragilidad|Bone and fragility|hueso-enfermedad-osea-de-paget
+enfermedades|conditions|55|osteonecrosis|osteonecrosis|Osteonecrosis|Osteonecrosis|Hueso y fragilidad|Bone and fragility|hueso-osteonecrosis
+enfermedades|conditions|56|tendinopatia-del-manguito-rotador|rotator-cuff-tendinopathy|Tendinopatía del manguito rotador|Rotator cuff tendinopathy|Tendones y partes blandas|Tendons and soft tissues|blandas-tendinopatia-del-manguit
+enfermedades|conditions|57|capsulitis-adhesiva|adhesive-capsulitis|Capsulitis adhesiva|Adhesive capsulitis|Tendones y partes blandas|Tendons and soft tissues|blandas-capsulitis-adhesiva
+enfermedades|conditions|58|epicondilalgia-lateral|lateral-elbow-tendinopathy|Epicondilalgia lateral|Lateral elbow tendinopathy|Tendones y partes blandas|Tendons and soft tissues|blandas-epicondilalgia-lateral
+enfermedades|conditions|59|tenosinovitis-de-de-quervain|de-quervain-tenosynovitis|Tenosinovitis de De Quervain|De Quervain tenosynovitis|Tendones y partes blandas|Tendons and soft tissues|blandas-tenosinovitis-de-de-quer
+enfermedades|conditions|60|dedo-en-resorte|trigger-finger|Dedo en resorte|Trigger finger|Tendones y partes blandas|Tendons and soft tissues|blandas-dedo-en-resorte
+enfermedades|conditions|61|sindrome-del-tunel-carpiano|carpal-tunnel-syndrome|Síndrome del túnel carpiano|Carpal tunnel syndrome|Tendones y partes blandas|Tendons and soft tissues|blandas-sindrome-del-tunel-carpi
+enfermedades|conditions|62|sindrome-de-dolor-trocanterico|greater-trochanteric-pain-syndrome|Síndrome de dolor trocantérico|Greater trochanteric pain syndrome|Tendones y partes blandas|Tendons and soft tissues|blandas-sindrome-de-dolor-trocan
+enfermedades|conditions|63|tendinopatia-aquilea|achilles-tendinopathy|Tendinopatía aquílea|Achilles tendinopathy|Tendones y partes blandas|Tendons and soft tissues|blandas-tendinopatia-aquilea
+enfermedades|conditions|64|fascitis-plantar|plantar-fasciitis|Fascitis plantar|Plantar fasciitis|Tendones y partes blandas|Tendons and soft tissues|blandas-fascitis-plantar
+enfermedades|conditions|65|fibromialgia|fibromyalgia|Fibromialgia|Fibromyalgia|Dolor persistente|Persistent pain|dolor-fibromialgia
+enfermedades|conditions|66|sindrome-de-dolor-regional-complejo|complex-regional-pain-syndrome|Síndrome de dolor regional complejo|Complex regional pain syndrome|Dolor persistente|Persistent pain|dolor-sindrome-de-dolor-region
+enfermedades|conditions|67|dolor-miofascial|myofascial-pain|Dolor miofascial|Myofascial pain|Dolor persistente|Persistent pain|dolor-dolor-miofascial
+enfermedades|conditions|68|polimialgia-reumatica|polymyalgia-rheumatica|Polimialgia reumática|Polymyalgia rheumatica|Infancia y órganos conectados|Childhood and connected organs|interfaces-polimialgia-reumatica
+enfermedades|conditions|69|artritis-idiopatica-juvenil|juvenile-idiopathic-arthritis|Artritis idiopática juvenil|Juvenile idiopathic arthritis|Infancia y órganos conectados|Childhood and connected organs|interfaces-artritis-idiopatica-juve
+enfermedades|conditions|70|enfermedad-de-kawasaki|kawasaki-disease|Enfermedad de Kawasaki|Kawasaki disease|Infancia y órganos conectados|Childhood and connected organs|interfaces-enfermedad-de-kawasaki
+enfermedades|conditions|71|artritis-septica|septic-arthritis|Artritis séptica|Septic arthritis|Infancia y órganos conectados|Childhood and connected organs|interfaces-artritis-septica
+enfermedades|conditions|72|artritis-de-lyme|lyme-arthritis|Artritis de Lyme|Lyme arthritis|Infancia y órganos conectados|Childhood and connected organs|interfaces-artritis-de-lyme
+enfermedades|conditions|73|fiebre-reumatica-aguda|acute-rheumatic-fever|Fiebre reumática aguda|Acute rheumatic fever|Infancia y órganos conectados|Childhood and connected organs|interfaces-fiebre-reumatica-aguda
+enfermedades|conditions|74|sarcoidosis|sarcoidosis|Sarcoidosis|Sarcoidosis|Infancia y órganos conectados|Childhood and connected organs|interfaces-sarcoidosis
+enfermedades|conditions|75|fenomeno-de-raynaud|raynaud-phenomenon|Fenómeno de Raynaud|Raynaud phenomenon|Infancia y órganos conectados|Childhood and connected organs|interfaces-fenomeno-de-raynaud
+enfermedades|conditions|76|uveitis-y-escleritis|uveitis-and-scleritis|Uveítis y escleritis|Uveitis and scleritis|Infancia y órganos conectados|Childhood and connected organs|interfaces-uveitis-y-escleritis
+enfermedades|conditions|77|enfermedad-pulmonar-intersticial-autoinmune|autoimmune-interstitial-lung-disease|Enfermedad pulmonar intersticial autoinmune|Autoimmune interstitial lung disease|Infancia y órganos conectados|Childhood and connected organs|interfaces-enfermedad-pulmonar-inte
+enfermedades|conditions|78|nefritis-lupica|lupus-nephritis|Nefritis lúpica|Lupus nephritis|Infancia y órganos conectados|Childhood and connected organs|interfaces-nefritis-lupica
+enfermedades|conditions|79|sindromes-reumaticos-paraneoplasicos|paraneoplastic-rheumatic-syndromes|Síndromes reumáticos paraneoplásicos|Paraneoplastic rheumatic syndromes|Infancia y órganos conectados|Childhood and connected organs|interfaces-sindromes-reumaticos-par
+## SINTOMAS (sintomas / symptoms)
+sintomas|symptoms|01|dolor-articular-como-distinguir-sus-causas|joint-pain-telling-the-causes-apart|Dolor articular: cómo distinguir sus causas|Joint pain: telling the causes apart|Síntomas|Symptoms|s-dolor-articular-como-dis
+sintomas|symptoms|02|articulaciones-hinchadas|swollen-joints|Articulaciones hinchadas|Swollen joints|Síntomas|Symptoms|s-articulaciones-hinchadas
+sintomas|symptoms|03|rigidez-matutina|morning-stiffness|Rigidez matutina|Morning stiffness|Síntomas|Symptoms|s-rigidez-matutina
+sintomas|symptoms|04|dolor-de-espalda-inflamatorio-o-mecanico|inflammatory-or-mechanical-back-pain|Dolor de espalda inflamatorio o mecánico|Inflammatory or mechanical back pain|Síntomas|Symptoms|s-dolor-de-espalda-inflama
+sintomas|symptoms|05|dolor-de-hombro|shoulder-pain|Dolor de hombro|Shoulder pain|Síntomas|Symptoms|s-dolor-de-hombro
+sintomas|symptoms|06|dolor-de-rodilla|knee-pain|Dolor de rodilla|Knee pain|Síntomas|Symptoms|s-dolor-de-rodilla
+sintomas|symptoms|07|dolor-de-manos-y-dedos|hand-and-finger-pain|Dolor de manos y dedos|Hand and finger pain|Síntomas|Symptoms|s-dolor-de-manos-y-dedos
+sintomas|symptoms|08|dolor-generalizado-y-fatiga|widespread-pain-and-fatigue|Dolor generalizado y fatiga|Widespread pain and fatigue|Síntomas|Symptoms|s-dolor-generalizado-y-fat
+sintomas|symptoms|09|sequedad-de-ojos-y-boca|dry-eyes-and-dry-mouth|Sequedad de ojos y boca|Dry eyes and dry mouth|Síntomas|Symptoms|s-sequedad-de-ojos-y-boca
+sintomas|symptoms|10|debilidad-muscular|muscle-weakness|Debilidad muscular|Muscle weakness|Síntomas|Symptoms|s-debilidad-muscular
+sintomas|symptoms|11|fiebre-recurrente-e-inflamacion-sin-causa-clara|recurrent-fever-and-unexplained-inflammation|Fiebre recurrente e inflamación sin causa clara|Recurrent fever and unexplained inflammation|Síntomas|Symptoms|s-fiebre-recurrente-e-infl
+sintomas|symptoms|12|manchas-en-la-piel-fotosensibilidad-y-aftas|skin-rashes-photosensitivity-and-mouth-ulcers|Manchas en la piel, fotosensibilidad y aftas|Skin rashes, photosensitivity and mouth ulcers|Síntomas|Symptoms|s-manchas-en-la-piel-fotos
+## DIAGNOSTICO (diagnostico / diagnosis)
+diagnostico|diagnosis|01|pcr-y-vsg|crp-and-esr|PCR y VSG|CRP and ESR|Pruebas|Tests|d-pcr-y-vsg
+diagnostico|diagnosis|02|factor-reumatoide-y-anti-ccp|rheumatoid-factor-and-anti-ccp|Factor reumatoide y anti-CCP|Rheumatoid factor and anti-CCP|Pruebas|Tests|d-factor-reumatoide-y-anti
+diagnostico|diagnosis|03|ana-patrones-y-ena|ana-patterns-and-ena|ANA, patrones y ENA|ANA, patterns and ENA|Pruebas|Tests|d-ana-patrones-y-ena
+diagnostico|diagnosis|04|anti-adn-y-complemento-c3-c4|anti-dsdna-and-c3-c4-complement|Anti-ADN y complemento C3/C4|Anti-dsDNA and C3/C4 complement|Pruebas|Tests|d-anti-adn-y-complemento-c
+diagnostico|diagnosis|05|anca-pr3-y-mpo|anca-pr3-and-mpo|ANCA, PR3 y MPO|ANCA, PR3 and MPO|Pruebas|Tests|d-anca-pr3-y-mpo
+diagnostico|diagnosis|06|antifosfolipidos|antiphospholipid-antibodies|Antifosfolípidos|Antiphospholipid antibodies|Pruebas|Tests|d-antifosfolipidos
+diagnostico|diagnosis|07|ck-y-autoanticuerpos-de-miositis|ck-and-myositis-antibodies|CK y autoanticuerpos de miositis|CK and myositis antibodies|Pruebas|Tests|d-ck-y-autoanticuerpos-de
+diagnostico|diagnosis|08|hla-b27|hla-b27|HLA-B27|HLA-B27|Pruebas|Tests|d-hla-b27
+diagnostico|diagnosis|09|urato-y-liquido-sinovial|urate-and-synovial-fluid|Urato y líquido sinovial|Urate and synovial fluid|Pruebas|Tests|d-urato-y-liquido-sinovial
+diagnostico|diagnosis|10|hemograma-rinon-higado-y-orina|blood-count-kidney-liver-and-urine|Hemograma, riñón, hígado y orina|Blood count, kidney, liver and urine|Pruebas|Tests|d-hemograma-rinon-higado-y
+diagnostico|diagnosis|11|ecografia-y-doppler|ultrasound-and-doppler|Ecografía y Doppler|Ultrasound and Doppler|Pruebas|Tests|d-ecografia-y-doppler
+diagnostico|diagnosis|12|radiografia-y-resonancia|x-ray-and-mri|Radiografía y resonancia|X-ray and MRI|Pruebas|Tests|d-radiografia-y-resonancia
+diagnostico|diagnosis|13|densitometria-dxa|dxa-bone-density-scan|Densitometría DXA|DXA bone density scan|Pruebas|Tests|d-densitometria-dxa
+diagnostico|diagnosis|14|capilaroscopia|capillaroscopy|Capilaroscopia|Capillaroscopy|Pruebas|Tests|d-capilaroscopia
+diagnostico|diagnosis|15|biopsias-y-pruebas-de-organo|biopsies-and-organ-tests|Biopsias y pruebas de órgano|Biopsies and organ tests|Pruebas|Tests|d-biopsias-y-pruebas-de-or
+diagnostico|diagnosis|16|seguridad-antes-de-inmunosupresion|safety-before-immunosuppression|Seguridad antes de inmunosupresión|Safety before immunosuppression|Pruebas|Tests|d-seguridad-antes-de-inmun
+## TRATAMIENTOS (tratamientos / treatments)
+tratamientos|treatments|01|ejercicio-fisioterapia-y-terapia-ocupacional|exercise-physiotherapy-and-occupational-therapy|Ejercicio, fisioterapia y terapia ocupacional|Exercise, physiotherapy and occupational therapy|Tratamientos|Treatments|t-ejercicio-fisioterapia-y
+tratamientos|treatments|02|analgesicos-y-aine|analgesics-and-nsaids|Analgésicos y AINE|Analgesics and NSAIDs|Tratamientos|Treatments|t-analgesicos-y-aine
+tratamientos|treatments|03|glucocorticoides|glucocorticoids|Glucocorticoides|Glucocorticoids|Tratamientos|Treatments|t-glucocorticoides
+tratamientos|treatments|04|fame-convencionales|conventional-dmards|FAME convencionales|Conventional DMARDs|Tratamientos|Treatments|t-fame-convencionales
+tratamientos|treatments|05|biologicos-y-biosimilares|biologics-and-biosimilars|Biológicos y biosimilares|Biologics and biosimilars|Tratamientos|Treatments|t-biologicos-y-biosimilare
+tratamientos|treatments|06|inhibidores-de-jak|jak-inhibitors|Inhibidores de JAK|JAK inhibitors|Tratamientos|Treatments|t-inhibidores-de-jak
+tratamientos|treatments|07|inmunosupresores-y-terapias-de-organo|immunosuppressants-and-organ-directed-therapy|Inmunosupresores y terapias de órgano|Immunosuppressants and organ-directed therapy|Tratamientos|Treatments|t-inmunosupresores-y-terap
+tratamientos|treatments|08|tratamiento-de-la-gota|gout-treatment|Tratamiento de la gota|Gout treatment|Tratamientos|Treatments|t-tratamiento-de-la-gota
+tratamientos|treatments|09|tratamiento-de-la-osteoporosis|osteoporosis-treatment|Tratamiento de la osteoporosis|Osteoporosis treatment|Tratamientos|Treatments|t-tratamiento-de-la-osteop
+tratamientos|treatments|10|infiltraciones-y-artrocentesis|injections-and-joint-aspiration|Infiltraciones y artrocentesis|Injections and joint aspiration|Tratamientos|Treatments|t-infiltraciones-y-artroce
+tratamientos|treatments|11|dolor-sueno-y-apoyo-psicologico|pain-sleep-and-psychological-support|Dolor, sueño y apoyo psicológico|Pain, sleep and psychological support|Tratamientos|Treatments|t-dolor-sueno-y-apoyo-psic
+tratamientos|treatments|12|cirugia-y-rehabilitacion|surgery-and-rehabilitation|Cirugía y rehabilitación|Surgery and rehabilitation|Tratamientos|Treatments|t-cirugia-y-rehabilitacion
+## FARMACOS (farmacos / medicines)
+farmacos|medicines|01|metotrexato|methotrexate|Metotrexato|Methotrexate|FAME convencionales|Conventional DMARDs|f-metotrexato
+farmacos|medicines|02|hidroxicloroquina|hydroxychloroquine|Hidroxicloroquina|Hydroxychloroquine|FAME convencionales|Conventional DMARDs|f-hidroxicloroquina
+farmacos|medicines|03|leflunomida|leflunomide|Leflunomida|Leflunomide|FAME convencionales|Conventional DMARDs|f-leflunomida
+farmacos|medicines|04|sulfasalazina|sulfasalazine|Sulfasalazina|Sulfasalazine|FAME convencionales|Conventional DMARDs|f-sulfasalazina
+farmacos|medicines|05|farmacos-anti-tnf|anti-tnf-medicines|Fármacos anti-TNF|Anti-TNF medicines|Biológicos|Biologics|f-farmacos-anti-tnf
+farmacos|medicines|06|anti-il-6-tocilizumab-y-sarilumab|anti-il-6-tocilizumab-and-sarilumab|Anti-IL-6: tocilizumab y sarilumab|Anti-IL-6: tocilizumab and sarilumab|Biológicos|Biologics|f-anti-il-6-tocilizumab-y
+farmacos|medicines|07|anti-il-17-y-anti-il-23|anti-il-17-and-anti-il-23-medicines|Anti-IL-17 y anti-IL-23|Anti-IL-17 and anti-IL-23 medicines|Biológicos|Biologics|f-anti-il-17-y-anti-il-23
+farmacos|medicines|08|rituximab-y-abatacept|rituximab-and-abatacept|Rituximab y abatacept|Rituximab and abatacept|Biológicos|Biologics|f-rituximab-y-abatacept
+farmacos|medicines|09|belimumab-y-anifrolumab|belimumab-and-anifrolumab|Belimumab y anifrolumab|Belimumab and anifrolumab|Biológicos|Biologics|f-belimumab-y-anifrolumab
+farmacos|medicines|10|anti-il-1-anakinra-y-canakinumab|anti-il-1-anakinra-and-canakinumab|Anti-IL-1: anakinra y canakinumab|Anti-IL-1: anakinra and canakinumab|Biológicos|Biologics|f-anti-il-1-anakinra-y-can
+farmacos|medicines|11|micofenolato-azatioprina-y-ciclofosfamida|mycophenolate-azathioprine-and-cyclophosphamide|Micofenolato, azatioprina y ciclofosfamida|Mycophenolate, azathioprine and cyclophosphamide|Inmunosupresores|Immunosuppressants|f-micofenolato-azatioprina
+farmacos|medicines|12|colchicina|colchicine|Colchicina|Colchicine|Gota|Gout|f-colchicina
+farmacos|medicines|13|alopurinol-y-febuxostat|allopurinol-and-febuxostat|Alopurinol y febuxostat|Allopurinol and febuxostat|Gota|Gout|f-alopurinol-y-febuxostat
+farmacos|medicines|14|bisfosfonatos|bisphosphonates|Bisfosfonatos|Bisphosphonates|Hueso|Bone|f-bisfosfonatos
+farmacos|medicines|15|denosumab|denosumab|Denosumab|Denosumab|Hueso|Bone|f-denosumab
+farmacos|medicines|16|teriparatida-abaloparatida-y-romosozumab|teriparatide-abaloparatide-and-romosozumab|Teriparatida, abaloparatida y romosozumab|Teriparatide, abaloparatide and romosozumab|Hueso|Bone|f-teriparatida-abaloparati
+## GUIAS-DE-ACTUACION (guias-de-actuacion / treatment-guides)
+guias-de-actuacion|treatment-guides|01|guia-de-artritis-reumatoide|rheumatoid-arthritis-guideline|Guía de artritis reumatoide|Rheumatoid arthritis guideline|Guías|Guidelines|g-guia-de-artritis-reumato
+guias-de-actuacion|treatment-guides|02|guia-de-lupus-eritematoso-sistemico|systemic-lupus-erythematosus-guideline|Guía de lupus eritematoso sistémico|Systemic lupus erythematosus guideline|Guías|Guidelines|g-guia-de-lupus-eritematos
+guias-de-actuacion|treatment-guides|03|guia-de-artritis-psoriasica|psoriatic-arthritis-guideline|Guía de artritis psoriásica|Psoriatic arthritis guideline|Guías|Guidelines|g-guia-de-artritis-psorias
+guias-de-actuacion|treatment-guides|04|guia-de-espondiloartritis-axial|axial-spondyloarthritis-guideline|Guía de espondiloartritis axial|Axial spondyloarthritis guideline|Guías|Guidelines|g-guia-de-espondiloartriti
+guias-de-actuacion|treatment-guides|05|guia-de-gota|gout-guideline|Guía de gota|Gout guideline|Guías|Guidelines|g-guia-de-gota
+guias-de-actuacion|treatment-guides|06|guia-de-osteoporosis|osteoporosis-guideline|Guía de osteoporosis|Osteoporosis guideline|Guías|Guidelines|g-guia-de-osteoporosis
+guias-de-actuacion|treatment-guides|07|guia-de-polimialgia-reumatica-y-arteritis-de-celulas-gigantes|polymyalgia-rheumatica-and-giant-cell-arteritis-guideline|Guía de polimialgia reumática y arteritis de células gigantes|Polymyalgia rheumatica and giant cell arteritis guideline|Guías|Guidelines|g-guia-de-polimialgia-reum
+guias-de-actuacion|treatment-guides|08|guia-de-vasculitis-asociadas-a-anca|anca-associated-vasculitis-guideline|Guía de vasculitis asociadas a ANCA|ANCA-associated vasculitis guideline|Guías|Guidelines|g-guia-de-vasculitis-asoci
+guias-de-actuacion|treatment-guides|09|guia-de-esclerosis-sistemica|systemic-sclerosis-guideline|Guía de esclerosis sistémica|Systemic sclerosis guideline|Guías|Guidelines|g-guia-de-esclerosis-siste
+guias-de-actuacion|treatment-guides|10|guia-de-artrosis-de-cadera-rodilla-y-mano|hip-knee-and-hand-osteoarthritis-guideline|Guía de artrosis de cadera, rodilla y mano|Hip, knee and hand osteoarthritis guideline|Guías|Guidelines|g-guia-de-artrosis-de-cade
+guias-de-actuacion|treatment-guides|11|guia-de-fibromialgia|fibromyalgia-guideline|Guía de fibromialgia|Fibromyalgia guideline|Guías|Guidelines|g-guia-de-fibromialgia
+guias-de-actuacion|treatment-guides|12|guia-de-embarazo-y-lactancia-en-enfermedades-reumaticas|pregnancy-and-breastfeeding-in-rheumatic-disease-guideline|Guía de embarazo y lactancia en enfermedades reumáticas|Pregnancy and breastfeeding in rheumatic disease guideline|Guías|Guidelines|g-guia-de-embarazo-y-lacta
+## ESCALAS-Y-VALORES (escalas-y-valores / scores-and-values)
+escalas-y-valores|scores-and-values|01|das28-cdai-y-sdai|das28-cdai-and-sdai|DAS28, CDAI y SDAI|DAS28, CDAI and SDAI|Escalas|Scores|v-das28-cdai-y-sdai
+escalas-y-valores|scores-and-values|02|asdas-y-basdai|asdas-and-basdai|ASDAS y BASDAI|ASDAS and BASDAI|Escalas|Scores|v-asdas-y-basdai
+escalas-y-valores|scores-and-values|03|dapsa-y-mda-en-artritis-psoriasica|dapsa-and-mda-in-psoriatic-arthritis|DAPSA y MDA en artritis psoriásica|DAPSA and MDA in psoriatic arthritis|Escalas|Scores|v-dapsa-y-mda-en-artritis
+escalas-y-valores|scores-and-values|04|sledai-bilag-y-slicc-en-lupus|sledai-bilag-and-slicc-in-lupus|SLEDAI, BILAG y SLICC en lupus|SLEDAI, BILAG and SLICC in lupus|Escalas|Scores|v-sledai-bilag-y-slicc-en
+escalas-y-valores|scores-and-values|05|haq-y-medidas-de-funcion|haq-and-measures-of-function|HAQ y medidas de función|HAQ and measures of function|Escalas|Scores|v-haq-y-medidas-de-funcion
+escalas-y-valores|scores-and-values|06|frax-y-t-score|frax-and-t-score|FRAX y T-score|FRAX and T-score|Escalas|Scores|v-frax-y-t-score
+escalas-y-valores|scores-and-values|07|criterios-de-clasificacion-que-son-y-que-no-son|classification-criteria-what-they-are-and-are-not|Criterios de clasificación: qué son y qué no son|Classification criteria: what they are and are not|Escalas|Scores|v-criterios-de-clasificaci
+escalas-y-valores|scores-and-values|08|valores-de-referencia-en-reumatologia|reference-values-in-rheumatology|Valores de referencia en reumatología|Reference values in rheumatology|Escalas|Scores|v-valores-de-referencia-en
+## VIVIR-CON-UNA-ENFERMEDAD-REUMATICA (vivir-con-una-enfermedad-reumatica / living-well)
+vivir-con-una-enfermedad-reumatica|living-well|01|moverse-con-un-plan-ejercicio-en-enfermedades-reumaticas|moving-with-a-plan-exercise-in-rheumatic-disease|Moverse con un plan: ejercicio en enfermedades reumáticas|Moving with a plan: exercise in rheumatic disease|Vivir|Living|c-moverse-con-un-plan-ejer
+vivir-con-una-enfermedad-reumatica|living-well|02|embarazo-fertilidad-y-lactancia|pregnancy-fertility-and-breastfeeding|Embarazo, fertilidad y lactancia|Pregnancy, fertility and breastfeeding|Vivir|Living|c-embarazo-fertilidad-y-la
+vivir-con-una-enfermedad-reumatica|living-well|03|vacunas-e-infecciones-con-tratamiento-inmunosupresor|vaccines-and-infections-on-immunosuppressive-treatment|Vacunas e infecciones con tratamiento inmunosupresor|Vaccines and infections on immunosuppressive treatment|Vivir|Living|c-vacunas-e-infecciones-co
+vivir-con-una-enfermedad-reumatica|living-well|04|trabajo-descanso-y-autonomia|work-rest-and-independence|Trabajo, descanso y autonomía|Work, rest and independence|Vivir|Living|c-trabajo-descanso-y-auton
+vivir-con-una-enfermedad-reumatica|living-well|05|corazon-tabaco-y-metabolismo|heart-smoking-and-metabolism|Corazón, tabaco y metabolismo|Heart, smoking and metabolism|Vivir|Living|c-corazon-tabaco-y-metabol
+vivir-con-una-enfermedad-reumatica|living-well|06|infancia-adolescencia-y-transicion|childhood-adolescence-and-transition|Infancia, adolescencia y transición|Childhood, adolescence and transition|Vivir|Living|c-infancia-adolescencia-y
+vivir-con-una-enfermedad-reumatica|living-well|07|alimentacion-peso-y-suplementos|diet-weight-and-supplements|Alimentación, peso y suplementos|Diet, weight and supplements|Vivir|Living|c-alimentacion-peso-y-supl
+vivir-con-una-enfermedad-reumatica|living-well|08|sueno-animo-y-dolor|sleep-mood-and-pain|Sueño, ánimo y dolor|Sleep, mood and pain|Vivir|Living|c-sueno-animo-y-dolor
+vivir-con-una-enfermedad-reumatica|living-well|09|como-afrontar-un-brote|how-to-manage-a-flare|Cómo afrontar un brote|How to manage a flare|Vivir|Living|c-como-afrontar-un-brote
+vivir-con-una-enfermedad-reumatica|living-well|10|viajar-con-una-enfermedad-reumatica|travelling-with-a-rheumatic-condition|Viajar con una enfermedad reumática|Travelling with a rheumatic condition|Vivir|Living|c-viajar-con-una-enfermeda
+## NOVEDADES (novedades / advances)
+novedades|advances|01|terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes|car-t-therapy-in-lupus-and-other-autoimmune-diseases|Terapia CAR-T en lupus y otras enfermedades autoinmunes|CAR-T therapy in lupus and other autoimmune diseases|Novedades|Advances|n-terapia-car-t-en-lupus-y
+novedades|advances|02|anifrolumab-y-nuevas-dianas-en-lupus|anifrolumab-and-new-targets-in-lupus|Anifrolumab y nuevas dianas en lupus|Anifrolumab and new targets in lupus|Novedades|Advances|n-anifrolumab-y-nuevas-dia
+novedades|advances|03|obinutuzumab-y-voclosporina-en-nefritis-lupica|obinutuzumab-and-voclosporin-in-lupus-nephritis|Obinutuzumab y voclosporina en nefritis lúpica|Obinutuzumab and voclosporin in lupus nephritis|Novedades|Advances|n-obinutuzumab-y-voclospor
+novedades|advances|04|sindrome-vexas-una-enfermedad-descubierta-en-2020|vexas-syndrome-a-disease-discovered-in-2020|Síndrome VEXAS: una enfermedad descubierta en 2020|VEXAS syndrome: a disease discovered in 2020|Novedades|Advances|n-sindrome-vexas-una-enfer
+novedades|advances|05|prevencion-de-la-artritis-reumatoide-en-personas-en-riesgo|preventing-rheumatoid-arthritis-in-people-at-risk|Prevención de la artritis reumatoide en personas en riesgo|Preventing rheumatoid arthritis in people at risk|Novedades|Advances|n-prevencion-de-la-artriti
+novedades|advances|06|inteligencia-artificial-e-imagen-en-reumatologia|artificial-intelligence-and-imaging-in-rheumatology|Inteligencia artificial e imagen en reumatología|Artificial intelligence and imaging in rheumatology|Novedades|Advances|n-inteligencia-artificial
+novedades|advances|07|inhibidores-de-jak-lo-que-enseno-el-estudio-oral-surveillance|jak-inhibitors-lessons-from-oral-surveillance|Inhibidores de JAK: lo que enseñó el estudio ORAL Surveillance|JAK inhibitors: lessons from ORAL Surveillance|Novedades|Advances|n-inhibidores-de-jak-lo-qu
+novedades|advances|08|nuevos-tratamientos-para-la-artrosis|new-treatments-for-osteoarthritis|Nuevos tratamientos para la artrosis|New treatments for osteoarthritis|Novedades|Advances|n-nuevos-tratamientos-para
+## PERSONAJES (personajes / people)
+personajes|people|01|philip-hench-y-edward-kendall-la-cortisona|philip-hench-and-edward-kendall-cortisone|Philip Hench y Edward Kendall: la cortisona|Philip Hench and Edward Kendall: cortisone|Personajes|People|p-philip-hench-y-edward-ke
+personajes|people|02|alfred-baring-garrod-y-la-gota|alfred-baring-garrod-and-gout|Alfred Baring Garrod y la gota|Alfred Baring Garrod and gout|Personajes|People|p-alfred-baring-garrod-y-l
+personajes|people|03|augustin-jacob-landre-beauvais-y-la-artritis-reumatoide|augustin-jacob-landre-beauvais-and-rheumatoid-arthritis|Augustin Jacob Landré-Beauvais y la artritis reumatoide|Augustin Jacob Landré-Beauvais and rheumatoid arthritis|Personajes|People|p-augustin-jacob-landre-be
+personajes|people|04|moriz-kaposi-y-el-lupus|moriz-kaposi-and-lupus|Moriz Kaposi y el lupus|Moriz Kaposi and lupus|Personajes|People|p-moriz-kaposi-y-el-lupus
+personajes|people|05|malcolm-hargraves-y-la-celula-le|malcolm-hargraves-and-the-le-cell|Malcolm Hargraves y la célula LE|Malcolm Hargraves and the LE cell|Personajes|People|p-malcolm-hargraves-y-la-c
+personajes|people|06|henrik-sjogren|henrik-sjogren|Henrik Sjögren|Henrik Sjögren|Personajes|People|p-henrik-sjogren
+personajes|people|07|hulusi-behcet|hulusi-behcet|Hulusi Behçet|Hulusi Behçet|Personajes|People|p-hulusi-behcet
+personajes|people|08|tomisaku-kawasaki|tomisaku-kawasaki|Tomisaku Kawasaki|Tomisaku Kawasaki|Personajes|People|p-tomisaku-kawasaki
+personajes|people|09|graham-hughes-y-el-sindrome-antifosfolipido|graham-hughes-and-antiphospholipid-syndrome|Graham Hughes y el síndrome antifosfolípido|Graham Hughes and antiphospholipid syndrome|Personajes|People|p-graham-hughes-y-el-sindr
+personajes|people|10|george-frederic-still|george-frederic-still|George Frederic Still|George Frederic Still|Personajes|People|p-george-frederic-still
+## PREGUNTAS-FRECUENTES (preguntas-frecuentes / faq)
+preguntas-frecuentes|faq|01|un-ana-positivo-significa-lupus|does-a-positive-ana-mean-lupus|¿Un ANA positivo significa lupus?|Does a positive ANA mean lupus?|Preguntas|Questions|q-un-ana-positivo-signific
+preguntas-frecuentes|faq|02|artrosis-y-artritis-son-lo-mismo|are-osteoarthritis-and-arthritis-the-same|¿Artrosis y artritis son lo mismo?|Are osteoarthritis and arthritis the same?|Preguntas|Questions|q-artrosis-y-artritis-son
+preguntas-frecuentes|faq|03|la-fibromialgia-es-una-enfermedad-real|is-fibromyalgia-a-real-condition|¿La fibromialgia es una enfermedad real?|Is fibromyalgia a real condition?|Preguntas|Questions|q-la-fibromialgia-es-una-e
+preguntas-frecuentes|faq|04|se-pueden-dejar-los-corticoides-de-golpe|can-steroids-be-stopped-suddenly|¿Se pueden dejar los corticoides de golpe?|Can steroids be stopped suddenly?|Preguntas|Questions|q-se-pueden-dejar-los-cort
+preguntas-frecuentes|faq|05|el-frio-y-la-humedad-empeoran-el-reuma|do-cold-and-damp-weather-make-rheumatism-worse|¿El frío y la humedad empeoran el reuma?|Do cold and damp weather make rheumatism worse?|Preguntas|Questions|q-el-frio-y-la-humedad-emp
+preguntas-frecuentes|faq|06|que-hago-si-me-olvido-una-dosis-de-metotrexato|what-should-i-do-if-i-miss-a-methotrexate-dose|¿Qué hago si me olvido una dosis de metotrexato?|What should I do if I miss a methotrexate dose?|Preguntas|Questions|q-que-hago-si-me-olvido-un
+preguntas-frecuentes|faq|07|puedo-tomar-alcohol-con-mi-tratamiento|can-i-drink-alcohol-with-my-treatment|¿Puedo tomar alcohol con mi tratamiento?|Can I drink alcohol with my treatment?|Preguntas|Questions|q-puedo-tomar-alcohol-con
+preguntas-frecuentes|faq|08|cuando-ir-a-urgencias-por-dolor-articular|when-should-joint-pain-send-me-to-a-e|¿Cuándo ir a urgencias por dolor articular?|When should joint pain send me to A&E?|Preguntas|Questions|q-cuando-ir-a-urgencias-po
+preguntas-frecuentes|faq|09|las-enfermedades-reumaticas-se-heredan|are-rheumatic-diseases-inherited|¿Las enfermedades reumáticas se heredan?|Are rheumatic diseases inherited?|Preguntas|Questions|q-las-enfermedades-reumati
+preguntas-frecuentes|faq|10|esta-web-puede-diagnosticarme|can-this-website-diagnose-me|¿Esta web puede diagnosticarme?|Can this website diagnose me?|Preguntas|Questions|q-esta-web-puede-diagnosti

@@ -1,0 +1,19 @@
+enfermedades/nefritis-lupica/ | Nefritis lúpica | Infancia y órganos conectados
+enfermedades/sindromes-reumaticos-paraneoplasicos/ | Síndromes reumáticos paraneoplásicos | Infancia y órganos conectados
+sintomas/dolor-articular-como-distinguir-sus-causas/ | Dolor articular: cómo distinguir sus causas | Síntomas
+sintomas/articulaciones-hinchadas/ | Articulaciones hinchadas | Síntomas
+sintomas/rigidez-matutina/ | Rigidez matutina | Síntomas
+sintomas/dolor-de-espalda-inflamatorio-o-mecanico/ | Dolor de espalda inflamatorio o mecánico | Síntomas
+sintomas/dolor-de-hombro/ | Dolor de hombro | Síntomas
+sintomas/dolor-de-rodilla/ | Dolor de rodilla | Síntomas
+sintomas/dolor-de-manos-y-dedos/ | Dolor de manos y dedos | Síntomas
+sintomas/dolor-generalizado-y-fatiga/ | Dolor generalizado y fatiga | Síntomas
+sintomas/sequedad-de-ojos-y-boca/ | Sequedad de ojos y boca | Síntomas
+sintomas/debilidad-muscular/ | Debilidad muscular | Síntomas
+sintomas/fiebre-recurrente-e-inflamacion-sin-causa-clara/ | Fiebre recurrente e inflamación sin causa clara | Síntomas
+sintomas/manchas-en-la-piel-fotosensibilidad-y-aftas/ | Manchas en la piel, fotosensibilidad y aftas | Síntomas
+diagnostico/pcr-y-vsg/ | PCR y VSG | Pruebas
+diagnostico/factor-reumatoide-y-anti-ccp/ | Factor reumatoide y anti-CCP | Pruebas
+diagnostico/ana-patrones-y-ena/ | ANA, patrones y ENA | Pruebas
+diagnostico/anti-adn-y-complemento-c3-c4/ | Anti-ADN y complemento C3/C4 | Pruebas
+diagnostico/anca-pr3-y-mpo/ | ANCA, PR3 y MPO | Pruebas

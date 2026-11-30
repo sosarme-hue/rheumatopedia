@@ -1,0 +1,279 @@
+@diagnostico|est|enfermedades/enfermedad-relacionada-con-igg4/|IgG4 normal
+Q: Una mujer con fibrosis retroperitoneal tiene una IgG4 sérica normal. ¿Qué implica ese resultado?
+= No descarta la enfermedad: la IgG4 es normal en un 30-40 % de los casos
+- Descarta la enfermedad, porque una IgG4 alta es imprescindible para el diagnóstico
+- Confirma una fibrosis retroperitoneal de origen tumoral
+- Obliga a repetir la IgG4 cada semana hasta que se eleve
+X: Hasta un tercio de las personas, sobre todo con afectación retroperitoneal, tienen IgG4 normal; y una IgG4 alta aislada tampoco basta para diagnosticarla.
+q: A woman with retroperitoneal fibrosis has a normal serum IgG4. What does this result imply?
+= It does not rule out the disease: IgG4 is normal in 30-40% of cases
+- It rules out the disease, because a high IgG4 is essential for the diagnosis
+- It confirms retroperitoneal fibrosis of tumour origin
+- It means IgG4 must be repeated weekly until it rises
+x: Up to a third of people, especially with retroperitoneal involvement, have normal IgG4; and an isolated high IgG4 is not enough to diagnose it either.
+
+@autoinmunidad|est|enfermedades/osteomielitis-cronica-no-bacteriana/|autoinflamatoria
+Q: ¿Qué es la osteomielitis crónica no bacteriana?
+= Una inflamación estéril del hueso por un trastorno de la inmunidad innata
+- Una infección ósea por bacterias de crecimiento muy lento
+- Un tumor óseo benigno que aparece cerca del cartílago de crecimiento
+- Un reblandecimiento del hueso por falta de vitamina D durante la infancia
+X: Es una enfermedad autoinflamatoria: las lesiones parecen una infección ósea, pero no hay bacterias y no mejoran con antibióticos.
+q: What is chronic non-bacterial osteomyelitis?
+= A sterile inflammation of bone due to a disorder of innate immunity
+- A bone infection caused by very slow-growing bacteria
+- A benign bone tumour arising near the growth plate
+- A softening of bone caused by a lack of vitamin D during childhood
+x: It is an autoinflammatory disease: the lesions resemble a bone infection, but there are no bacteria and they do not improve with antibiotics.
+
+@artrosis-dolor|est|enfermedades/artrosis-de-rodilla/|NG226
+Q: Una mujer de 61 años tiene dolor en la rodilla al subir escaleras y rigidez de 10 minutos al levantarse, sin calor ni derrame. Según la guía NICE NG226, ¿qué es lo adecuado?
+= Diagnosticar artrosis por la clínica, sin necesidad de imagen
+- Pedir una resonancia para confirmar la rotura de menisco
+- Solicitar factor reumatoide y anti-CCP antes de decidir
+- Realizar una artroscopia diagnóstica para ver el estado del cartílago
+X: NICE recomienda diagnosticar clínicamente la artrosis en personas de 45 años o más con dolor relacionado con la actividad y rigidez matutina de 30 minutos o menos.
+q: A 61-year-old woman has knee pain when climbing stairs and 10 minutes of stiffness on getting up, with no warmth or effusion. According to NICE guideline NG226, what is appropriate?
+= Diagnose osteoarthritis clinically, without imaging
+- Request an MRI to confirm a meniscal tear
+- Request rheumatoid factor and anti-CCP before deciding
+- Perform a diagnostic arthroscopy to inspect the state of the cartilage
+x: NICE recommends diagnosing osteoarthritis clinically in people aged 45 or over with activity-related pain and morning stiffness of 30 minutes or less.
+
+@diagnostico|est|enfermedades/artrosis-de-cadera/|rotación interna
+Q: En la exploración de una persona con artrosis de cadera, ¿qué movimiento suele limitarse primero y reproduce el dolor en la ingle?
+= La rotación interna de la cadera
+- La extensión de la rodilla
+- La rotación externa del hombro
+- La flexión lateral de la columna
+X: La rotación interna es lo primero que se limita en la coxartrosis; después se pierden también la flexión y la abducción.
+q: When examining a person with hip osteoarthritis, which movement is usually limited first and reproduces the groin pain?
+= Internal rotation of the hip
+- Extension of the knee
+- External rotation of the shoulder
+- Lateral flexion of the spine
+x: Internal rotation is the first movement lost in hip osteoarthritis; flexion and abduction are lost later as well.
+
+@artrosis-dolor|est|enfermedades/artrosis-de-manos/|metacarpofalángicas
+Q: En una mujer de 60 años con nódulos en los dedos, ¿qué hallazgo obliga a pensar en una artritis inflamatoria y no solo en artrosis de manos?
+= Hinchazón blanda de los nudillos con rigidez matutina de más de una hora
+- Nódulos duros y deformidad en las interfalángicas distales de varios dedos
+- Rigidez de menos de 30 minutos al levantarse
+- Dolor en la base del pulgar al abrir frascos
+X: Las metacarpofalángicas y la muñeca se afectan poco en la artrosis primaria; la hinchazón blanda en ellas o la rigidez prolongada sugieren artritis reumatoide u otra artritis.
+q: In a 60-year-old woman with finger nodes, which finding should raise suspicion of an inflammatory arthritis rather than hand osteoarthritis alone?
+= Soft swelling of the knuckles with morning stiffness lasting over an hour
+- Hard nodes and deformity of the distal interphalangeal joints of several fingers
+- Stiffness lasting less than 30 minutes on getting up
+- Pain at the base of the thumb when opening jars
+x: The metacarpophalangeal joints and wrist are seldom affected in primary osteoarthritis; soft swelling there or prolonged stiffness suggests rheumatoid or another arthritis.
+
+@tratamiento|pro|enfermedades/artrosis-de-la-base-del-pulgar/|Eaton-Littler
+Q: Una mujer con rizartrosis en estadio IV de Eaton-Littler (con artrosis escafotrapeciotrapezoidea) mantiene dolor invalidante pese a meses de tratamiento conservador. ¿Qué técnica suele preferirse?
+= La trapeciectomía
+- La prótesis trapeciometacarpiana
+- La osteotomía del primer metacarpiano
+- La reconstrucción ligamentosa aislada
+X: En el estadio IV la artrosis escafotrapeciotrapezoidea contraindica la prótesis; la trapeciectomía es la técnica más estudiada y la preferida en este estadio.
+q: A woman with Eaton-Littler stage IV rhizarthrosis (with scaphotrapeziotrapezoid osteoarthritis) still has disabling pain despite months of conservative treatment. Which procedure is usually preferred?
+= Trapeziectomy
+- Trapeziometacarpal joint replacement
+- Osteotomy of the first metacarpal
+- Isolated ligament reconstruction
+x: In stage IV, scaphotrapeziotrapezoid osteoarthritis rules out joint replacement; trapeziectomy is the most studied procedure and the preferred one at this stage.
+
+@diagnostico|est|enfermedades/espondilosis-cervical/|Spurling
+Q: ¿Cómo se interpreta la maniobra de Spurling en la sospecha de radiculopatía cervical?
+= Si es positiva apoya la radiculopatía; si es negativa no la descarta
+- Si es negativa descarta la radiculopatía con seguridad
+- Es diagnóstica de mielopatía cuando provoca descargas
+- Solo es válida si se acompaña de una radiografía cervical normal y reciente
+X: Spurling (extensión y rotación del cuello con presión axial) tiene especificidad alta y sensibilidad baja: reproduce el dolor radicular, pero una prueba negativa no excluye el problema.
+q: How is Spurling's manoeuvre interpreted when cervical radiculopathy is suspected?
+= If positive it supports radiculopathy; if negative it does not rule it out
+- If negative it reliably rules out radiculopathy
+- It is diagnostic of myelopathy when it provokes electric shocks
+- It is valid only if accompanied by a recent, normal cervical radiograph
+x: Spurling's test (neck extension and rotation with axial pressure) has high specificity and low sensitivity: it reproduces radicular pain, but a negative test does not exclude the problem.
+
+@tratamiento|pro|enfermedades/dolor-lumbar-inespecifico/|PACE
+Q: ¿Qué mostró el ensayo PACE (Lancet, 2014) en el dolor lumbar agudo?
+= Que el paracetamol no fue mejor que el placebo
+- Que la oxicodona redujo el dolor a un año
+- Que la pregabalina acortó la duración del episodio
+- Que la resonancia precoz mejoró la evolución
+X: En PACE el paracetamol no superó al placebo y el NICE desaconseja usarlo solo; el ensayo OPAL tampoco encontró beneficio de la oxicodona.
+q: What did the PACE trial (Lancet, 2014) show in acute low back pain?
+= That paracetamol was no better than placebo
+- That oxycodone reduced pain at one year
+- That pregabalin shortened the episode
+- That early MRI improved the outcome
+x: In PACE paracetamol did not outperform placebo, and NICE advises against using it alone; the OPAL trial likewise found no benefit from oxycodone.
+
+@diagnostico|pro|enfermedades/dolor-lumbar-inespecifico/|STarT Back
+Q: Una persona con lumbalgia obtiene riesgo alto en el cuestionario STarT Back por miedo al movimiento, catastrofismo y ánimo bajo. ¿Qué abordaje orienta esta clasificación?
+= Un programa combinado físico y psicológico
+- Solo información y analgesia si hace falta
+- Una resonancia lumbar urgente
+- Derivación directa a cirugía de fusión vertebral
+X: STarT Back estratifica el riesgo de cronificación: el riesgo bajo se maneja con información y autocuidado, el medio añade fisioterapia y el alto requiere un programa físico y psicológico combinado.
+q: A person with low back pain scores high risk on the STarT Back tool because of fear of movement, catastrophising and low mood. Which approach does this classification point to?
+= A combined physical and psychological programme
+- Information only, with analgesia if needed
+- An urgent lumbar MRI scan
+- Direct referral for spinal fusion surgery
+x: STarT Back stratifies the risk of chronicity: low risk is managed with information and self-care, medium risk adds physiotherapy, and high risk calls for a combined physical and psychological programme.
+
+@diagnostico|est|enfermedades/estenosis-del-canal-lumbar/|milímetros
+Q: La resonancia de un hombre de 72 años informa de estenosis lumbar «grave», pero camina sin apenas molestias. ¿Qué implica?
+= Se decide por cuánto limitan los síntomas, no por los milímetros
+- Hay que operar cuanto antes para evitar una parálisis de las piernas
+- Debe dejar de caminar para no dañar los nervios
+- Necesita infiltraciones epidurales periódicas de por vida
+X: La gravedad en la imagen se relaciona poco con los síntomas; muchas personas con canales muy estrechos no tienen molestias y caminar dentro del propio margen es seguro.
+q: A 72-year-old man's MRI reports "severe" lumbar stenosis, but he walks with hardly any discomfort. What does this imply?
+= Treatment depends on how limiting the symptoms are, not the millimetres
+- He must have surgery as soon as possible to avoid paralysis of the legs
+- He should stop walking to avoid damaging the nerves
+- He needs regular epidural injections for life
+x: Severity on imaging correlates poorly with symptoms; many people with very narrow canals have no complaints, and walking within one's own limits is safe.
+
+@artrosis-dolor|est|enfermedades/hiperostosis-esqueletica-difusa/|radiografía simple
+Q: Un hombre de 72 años con DISH se cae desde su propia altura y desde entonces tiene un dolor dorsal nuevo; la radiografía simple parece normal. ¿Qué es lo adecuado?
+= Hacer una TC: estas fracturas a menudo no se ven en la radiografía
+- Tranquilizarle y pautar reposo, ya que una columna soldada no se rompe
+- Repetir la radiografía simple dentro de seis meses
+- Iniciar un AINE y fisioterapia intensiva desde el día siguiente
+X: La columna osificada se rompe con facilidad, la fractura suele ser inestable y con frecuencia no aparece en la radiografía; si no se detecta, puede desplazarse y dañar la médula.
+q: A 72-year-old man with DISH falls from standing height and has had new thoracic back pain since; the plain radiograph looks normal. What is appropriate?
+= Arrange a CT scan, as these fractures are often missed on radiographs
+- Reassure him and advise rest, as a fused spine cannot break
+- Repeat the plain radiograph in six months
+- Start an NSAID and intensive physiotherapy from the next day
+x: An ossified spine breaks easily, the fracture is usually unstable and is often not visible on radiographs; if missed, it may displace and damage the spinal cord.
+
+@hueso-cristales|est|enfermedades/osteoporosis-posmenopausica/|1.000-1.200 mg
+Q: ¿Qué aporte diario de calcio se recomienda en la osteoporosis posmenopáusica y de dónde conviene obtenerlo?
+= Unos 1.000-1.200 mg al día, preferiblemente de la dieta
+- Unos 3.000 mg al día, siempre en suplementos
+- Unos 200-300 mg al día, ya que más calcio calcifica las arterias
+- No hace falta calcio si se toma un bisfosfonato
+X: Se aconsejan 1.000-1.200 mg diarios de la dieta (lácteos, sardinas en lata, almendras, agua rica en calcio), con suplementos solo si la dieta no llega; el calcio solo no evita fracturas en quien tiene riesgo alto.
+q: What daily calcium intake is recommended in postmenopausal osteoporosis, and where should it preferably come from?
+= About 1,000-1,200 mg a day, preferably from the diet
+- About 3,000 mg a day, always from supplements
+- About 200-300 mg a day, since more calcium calcifies the arteries
+- No calcium is needed if a bisphosphonate is taken
+x: 1,000-1,200 mg daily from the diet is advised (dairy, tinned sardines, almonds, calcium-rich water), with supplements only if the diet falls short; calcium alone does not prevent fractures in people at high risk.
+
+@tratamiento|pro|enfermedades/osteoporosis-en-el-varon/|TRAVERSE
+Q: Un hombre con hipogonadismo y riesgo alto de fractura recibe testosterona. Según los datos actuales, incluido el subestudio del ensayo TRAVERSE, ¿qué es lo adecuado?
+= Añadir un fármaco para la osteoporosis: la testosterona no ha reducido fracturas
+- Mantener solo la testosterona, que reduce las fracturas tanto como el alendronato
+- Suspender la testosterona, porque está contraindicada en la osteoporosis
+- Esperar 5 años a ver si la densidad mejora antes de añadir nada
+X: La testosterona mejora la densidad en el hipogonadismo, pero en TRAVERSE las fracturas no disminuyeron; si el riesgo es alto, se añade un bisfosfonato, denosumab u otro fármaco.
+q: A man with hypogonadism and a high fracture risk is receiving testosterone. According to current evidence, including the TRAVERSE trial substudy, what is appropriate?
+= Add an osteoporosis medicine: testosterone has not been shown to cut fractures
+- Continue testosterone alone, which reduces fractures as much as alendronate
+- Stop testosterone, as it is contraindicated in osteoporosis
+- Wait 5 years to see whether density improves before adding anything
+x: Testosterone improves density in hypogonadism, but in TRAVERSE fractures did not decrease; if the risk is high, a bisphosphonate, denosumab or another medicine is added.
+
+@tratamiento|pro|enfermedades/osteoporosis-por-glucocorticoides/|teriparatida
+Q: En la osteoporosis por glucocorticoides con riesgo muy alto, ¿qué fármaco redujo las fracturas vertebrales nuevas frente al alendronato (0,6 % frente a 6,1 % a 18 meses)?
+= Teriparatida
+- Ácido zoledrónico
+- Romosozumab
+- Calcitonina
+X: Tiene sentido biológico porque los corticoides frenan al osteoblasto; en el ensayo de Saag (2007) la teriparatida superó al alendronato y es de elección en riesgo muy alto durante 24 meses.
+q: In glucocorticoid-induced osteoporosis at very high risk, which medicine reduced new vertebral fractures compared with alendronate (0.6% versus 6.1% at 18 months)?
+= Teriparatide
+- Zoledronic acid
+- Romosozumab
+- Calcitonin
+x: It makes biological sense because glucocorticoids suppress osteoblasts; in Saag's trial (2007) teriparatide outperformed alendronate, and it is the drug of choice at very high risk, for 24 months.
+
+@hueso-cristales|est|enfermedades/fracturas-por-fragilidad/|Fracture Liaison Service
+Q: ¿Qué es una unidad de coordinación de fracturas (Fracture Liaison Service)?
+= Un equipo que identifica, estudia y sigue a quien tiene una fractura por fragilidad
+- Un quirófano reservado para operar fracturas de cadera en fin de semana
+- Una consulta de traumatología que solo revisa la consolidación en radiografías seriadas
+- Un servicio de ambulancias para trasladar a personas mayores que se caen
+X: Las FLS, a menudo lideradas por enfermería, son la medida con más pruebas para cerrar la brecha de tratamiento tras una fractura y son coste-efectivas.
+q: What is a Fracture Liaison Service?
+= A team that identifies, assesses and follows up people with fragility fractures
+- An operating theatre reserved for weekend hip fracture surgery
+- A trauma clinic that only checks fracture healing on serial radiographs
+- An ambulance service for transporting older people who fall
+x: Fracture Liaison Services, often nurse-led, are the measure with the strongest evidence for closing the treatment gap after a fracture and are cost-effective.
+
+@tratamiento|pro|enfermedades/osteomalacia/|carboximaltosa férrica
+Q: Una mujer con anemia ferropénica recibe infusiones repetidas de hierro intravenoso y desarrolla dolor óseo con fosfato muy bajo y vitamina D normal. ¿Qué formulación se ha relacionado con esta osteomalacia?
+= Carboximaltosa férrica
+- Sulfato ferroso oral
+- Gluconato cálcico intravenoso
+- Colecalciferol oral
+X: La carboximaltosa férrica repetida puede causar pérdida renal de fosfato mediada por FGF23; se mide el fosfato y se cambia a otra formulación de hierro junto con el especialista.
+q: A woman with iron-deficiency anaemia receives repeated intravenous iron infusions and develops bone pain with very low phosphate and normal vitamin D. Which formulation has been linked to this osteomalacia?
+= Ferric carboxymaltose
+- Oral ferrous sulphate
+- Intravenous calcium gluconate
+- Oral colecalciferol
+x: Repeated ferric carboxymaltose can cause FGF23-mediated renal phosphate wasting; phosphate is measured and the iron formulation is changed together with the specialist.
+
+@tratamiento|est|enfermedades/enfermedad-osea-de-paget/|ácido zoledrónico
+Q: Una mujer de 68 años con enfermedad de Paget de la tibia tiene dolor óseo atribuible a la enfermedad. ¿Cuál es el tratamiento de primera elección?
+= Una sola infusión intravenosa de ácido zoledrónico
+- Calcitonina subcutánea diaria durante varios años
+- Denosumab subcutáneo cada 6 meses
+- Glucocorticoides orales a dosis altas
+X: El ácido zoledrónico (5 mg en una infusión) es el más eficaz y da remisiones largas; la calcitonina ya no se recomienda y el denosumab no está autorizado en esta enfermedad.
+q: A 68-year-old woman with Paget's disease of the tibia has bone pain attributable to the disease. What is first-choice treatment?
+= A single intravenous infusion of zoledronic acid
+- Daily subcutaneous calcitonin for several years
+- Subcutaneous denosumab every 6 months
+- High-dose oral glucocorticoids
+x: Zoledronic acid (5 mg as one infusion) is the most effective and gives long remissions; calcitonin is no longer recommended and denosumab is not licensed for this disease.
+
+@tratamiento|est|enfermedades/osteonecrosis/|descompresión central
+Q: Un hombre de 41 años tiene una osteonecrosis de la cabeza femoral en estadio ARCO II, de tamaño mediano y sin hundimiento. ¿Qué técnica es la más usada para intentar conservar la cadera?
+= La descompresión central de la cabeza femoral
+- La prótesis total de cadera inmediata
+- La artrodesis de la cadera
+- La artroscopia de lavado articular con desbridamiento
+X: En los estadios I-II y algunos IIIA la descompresión central, a menudo con concentrado de médula ósea o injerto, es la técnica conservadora más usada, con mejores resultados cuanto más precoz; la prótesis se reserva para el hundimiento avanzado o la artrosis.
+q: A 41-year-old man has ARCO stage II osteonecrosis of the femoral head, medium-sized and without collapse. Which procedure is most often used to try to preserve the hip?
+= Core decompression of the femoral head
+- Immediate total hip replacement
+- Hip arthrodesis
+- Arthroscopic joint lavage with debridement
+x: In stages I-II and some IIIA, core decompression, often with bone marrow concentrate or grafting, is the most widely used joint-preserving procedure, with better results the earlier it is done; replacement is reserved for advanced collapse or osteoarthritis.
+
+@tratamiento|est|enfermedades/tendinopatia-del-manguito-rotador/|ondas de choque
+Q: Una mujer de 45 años tiene una tendinopatía calcificante del supraespinoso que sigue doliendo pese al ejercicio y la analgesia. ¿Qué opción ha demostrado utilidad en esta forma concreta?
+= Ondas de choque extracorpóreas
+- Ultrasonido terapéutico
+- Descompresión subacromial
+- Infiltraciones de ácido hialurónico
+X: Las ondas de choque son útiles en la tendinopatía calcificante (no en la no calcificante); el lavado percutáneo guiado por ecografía es otra opción, y muchas calcificaciones se reabsorben solas.
+q: A 45-year-old woman has calcific supraspinatus tendinopathy that remains painful despite exercise and analgesia. Which option has shown benefit in this particular form?
+= Extracorporeal shockwave therapy
+- Therapeutic ultrasound
+- Subacromial decompression
+- Hyaluronic acid injections
+x: Shockwave therapy is useful in calcific tendinopathy (not in non-calcific forms); ultrasound-guided percutaneous lavage is another option, and many calcifications resorb on their own.
+
+@diagnostico|est|enfermedades/capsulitis-adhesiva/|HbA1c
+Q: A una mujer de 52 años se le diagnostica una capsulitis adhesiva sin causa aparente. ¿Qué análisis es razonable pedir?
+= Glucemia o HbA1c y función tiroidea
+- Factor reumatoide y anti-CCP de forma sistemática
+- Ácido úrico y cristales en líquido sinovial
+- HLA-B27 y enzimas musculares
+X: La capsulitis puede ser la primera pista de una diabetes no conocida, el factor de riesgo más importante, y se asocia también a enfermedad tiroidea.
+q: A 52-year-old woman is diagnosed with adhesive capsulitis with no apparent cause. Which blood tests are reasonable?
+= Blood glucose or HbA1c and thyroid function
+- Routine rheumatoid factor and anti-CCP
+- Uric acid and synovial fluid crystals
+- HLA-B27 and muscle enzymes
+x: Capsulitis may be the first clue to undiagnosed diabetes, the most important risk factor, and it is also associated with thyroid disease.

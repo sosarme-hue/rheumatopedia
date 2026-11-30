@@ -1,0 +1,279 @@
+@historia|est|personajes/philip-hench-y-edward-kendall-la-cortisona/|reumatismo palindrómico
+Q: Además de la cortisona, ¿qué cuadro describió Philip Hench en 1941 junto con Edward Rosenberg?
+= El reumatismo palindrómico
+- La polimialgia reumática
+- La enfermedad de Still del adulto
+- El síndrome antifosfolípido
+X: Hench y Rosenberg describieron el reumatismo palindrómico: crisis de artritis que aparecen y desaparecen sin dejar secuelas.
+q: Apart from cortisone, which condition did Philip Hench describe in 1941 together with Edward Rosenberg?
+= Palindromic rheumatism
+- Polymyalgia rheumatica
+- Adult-onset Still's disease
+- Antiphospholipid syndrome
+x: Hench and Rosenberg described palindromic rheumatism: attacks of arthritis that come and go without leaving damage.
+
+@diagnostico|est|personajes/alfred-baring-garrod-y-la-gota/|hilo
+Q: ¿En qué consistía la «prueba del hilo» de Garrod?
+= Suero acidificado con un hilo de lino donde crecían cristales
+- Un hilo atado al dedo gordo para medir la hinchazón
+- Una sutura en el tofo para extraer su contenido
+- Un hilo empapado en la orina de la mañana que cambiaba de color
+X: Garrod acidificaba suero con ácido acético, sumergía un hilo fino de lino y, si sobraba ácido úrico, aparecían cristales visibles al microscopio en un par de días.
+q: What did Garrod's "thread test" consist of?
+= Acidified serum with a linen thread on which crystals grew
+- A thread tied round the big toe to measure swelling
+- A suture placed in a tophus to drain its contents
+- A thread soaked in morning urine that changed colour
+x: Garrod acidified serum with acetic acid, immersed a fine linen thread and, if uric acid was in excess, crystals visible under the microscope appeared within a couple of days.
+
+@artritis|est|personajes/augustin-jacob-landre-beauvais-y-la-artritis-reumatoide/|muchas articulaciones
+Q: ¿Qué rasgo distinguía la enfermedad descrita por Landré-Beauvais de la gota clásica de su época?
+= Afectaba a muchas articulaciones desde el inicio
+- Empezaba siempre en el dedo gordo del pie
+- Aparecía en hombres robustos y adinerados
+- Cursaba en ataques breves y muy dolorosos con periodos de calma
+X: La gota clásica era monoarticular, en ataques y propia de hombres ricos; sus pacientes tenían una poliartritis persistente desde el principio, como la artritis reumatoide.
+q: Which feature distinguished the disease described by Landré-Beauvais from the classical gout of his time?
+= It involved many joints from the outset
+- It always began in the big toe
+- It occurred in robust, wealthy men
+- It ran in brief, very painful attacks with quiet periods
+x: Classical gout was monoarticular, episodic and typical of wealthy men; his patients had a persistent polyarthritis from the start, as in rheumatoid arthritis.
+
+@historia|est|personajes/moriz-kaposi-y-el-lupus/|diseminada
+Q: ¿Qué aportó Moriz Kaposi en 1872 al conocimiento del lupus eritematoso?
+= Separó una forma discoide de otra diseminada y sistémica
+- Describió la célula LE en la médula ósea
+- Demostró los anticuerpos antinucleares por inmunofluorescencia
+- Introdujo la hidroxicloroquina como tratamiento
+X: Kaposi reconoció que el lupus podía acompañarse de fiebre, artritis, ganglios y afectación grave, el primer paso hacia el concepto de lupus sistémico.
+q: What did Moriz Kaposi contribute in 1872 to the understanding of lupus erythematosus?
+= He separated a discoid form from a disseminated, systemic one
+- He described the LE cell in the bone marrow
+- He demonstrated antinuclear antibodies by immunofluorescence
+- He introduced hydroxychloroquine as treatment
+x: Kaposi recognised that lupus could come with fever, arthritis, enlarged lymph nodes and severe involvement, the first step towards the concept of systemic lupus.
+
+@diagnostico|pro|personajes/malcolm-hargraves-y-la-celula-le/|1997
+Q: ¿Qué ocurrió con la célula LE en los criterios de clasificación del lupus?
+= Figuró en los de 1971 y 1982 y se eliminó en la actualización de 1997
+- Se mantiene como criterio de entrada desde 2019
+- Nunca formó parte de ningún criterio de clasificación
+- Sustituyó al ANA en los criterios de 2019
+X: La célula LE estaba en los criterios ARA de 1971 y 1982 y se retiró en 1997; los criterios EULAR/ACR 2019 usan un ANA de al menos 1:80 como entrada.
+q: What happened to the LE cell in the classification criteria for lupus?
+= It was included in 1971 and 1982 and removed in the 1997 update
+- It has been the entry criterion since 2019
+- It was never part of any classification criteria
+- It replaced ANA in the 2019 criteria
+x: The LE cell was part of the 1971 and 1982 ARA criteria and was removed in 1997; the 2019 EULAR/ACR criteria use an ANA of at least 1:80 as entry.
+
+@historia|est|personajes/henrik-sjogren/|Hamilton
+Q: ¿Qué hizo que la tesis de Sjögren se conociera fuera de Escandinavia?
+= Su traducción al inglés por John Bruce Hamilton en 1943
+- La concesión del Premio Nobel en 1957
+- Su publicación en francés por el dermatólogo Henri Gougerot
+- Un congreso de dermatología en Ginebra
+X: La tesis, escrita en alemán y con nota baja, apenas se leyó hasta que el oftalmólogo australiano Hamilton la tradujo; desde entonces se extendió el epónimo.
+q: What made Sjögren's thesis known outside Scandinavia?
+= Its English translation by John Bruce Hamilton in 1943
+- The award of the Nobel Prize in 1957
+- Its publication in French by the dermatologist Henri Gougerot
+- A dermatology congress in Geneva
+x: The thesis, written in German and given a low mark, was hardly read until the Australian ophthalmologist Hamilton translated it; the eponym then spread.
+
+@vasculitis|est|personajes/hulusi-behcet/|vaso variable
+Q: ¿Cómo clasifica la enfermedad de Behçet la nomenclatura de Chapel Hill de 2012?
+= Como vasculitis de vaso variable (arterias y venas)
+- Como vasculitis de vaso grande exclusivamente arterial
+- Como vasculitis de vaso pequeño asociada a ANCA
+- Como vasculitis de vaso mediano propia de la infancia
+X: El Behçet puede inflamar arterias y venas de cualquier tamaño, por eso es una vasculitis de vaso variable.
+q: How does the 2012 Chapel Hill nomenclature classify Behçet's disease?
+= As a variable-vessel vasculitis (arteries and veins)
+- As a purely arterial large-vessel vasculitis
+- As an ANCA-associated small-vessel vasculitis
+- As a medium-vessel vasculitis of childhood
+x: Behçet's can inflame arteries and veins of any size, which is why it is a variable-vessel vasculitis.
+
+@infancia-organos|pro|personajes/tomisaku-kawasaki/|z-score
+Q: Según la declaración científica de la AHA de 2024, ¿qué niños con Kawasaki se consideran de alto riesgo?
+= Menores de 6 meses o con z-score coronario ≥ 2,5 al diagnóstico
+- Mayores de 5 años o con fiebre de más de 7 días seguidos sin tratar
+- Los que tienen plaquetas altas en la segunda semana
+- Las niñas con exantema en la zona del pañal
+X: En los de alto riesgo puede intensificarse el tratamiento inicial con glucocorticoides o infliximab, y se recomienda revisión a la semana del alta.
+q: According to the 2024 AHA scientific statement, which children with Kawasaki disease are high risk?
+= Infants under 6 months or with a coronary z-score ≥ 2.5 at diagnosis
+- Children over 5 years or with untreated fever lasting over 7 days
+- Those with a high platelet count in the second week
+- Girls with a rash in the nappy area
+x: In high-risk children initial treatment may be intensified with glucocorticoids or infliximab, and review a week after discharge is advised.
+
+@autoinmunidad|est|personajes/graham-hughes-y-el-sindrome-antifosfolipido/|abortos de repetición
+Q: ¿Qué cuadro describió Graham Hughes en 1983 asociado a los anticuerpos antifosfolípido?
+= Trombosis, abortos de repetición y problemas neurológicos
+- Aftas orales, úlceras genitales y uveítis
+- Fiebre en picos, erupción asalmonada fugaz y ferritina muy alta
+- Ojo seco, boca seca y linfoma
+X: El síndrome antifosfolípido, o síndrome de Hughes, une trombosis, pérdidas de embarazo y problemas neurológicos con anticoagulante lúpico o anticardiolipina.
+q: What picture did Graham Hughes describe in 1983 in association with antiphospholipid antibodies?
+= Thrombosis, recurrent miscarriage and neurological problems
+- Mouth ulcers, genital ulcers and uveitis
+- Spiking fever, fleeting salmon-pink rash and very high ferritin
+- Dry eyes, dry mouth and lymphoma
+x: Antiphospholipid syndrome, or Hughes syndrome, links thrombosis, pregnancy loss and neurological problems with lupus anticoagulant or anticardiolipin.
+
+@tratamiento|pro|personajes/george-frederic-still/|anakinra
+Q: Según las recomendaciones EULAR/PReS de 2024, ¿cuál es el tratamiento de elección de la enfermedad de Still activa?
+= Inhibidores de IL-1 o IL-6 precoces, con corticoide solo un tiempo corto
+- Glucocorticoides a dosis altas como monoterapia prolongada durante años
+- Metotrexato semanal como primera y única opción
+- AINE de forma indefinida sin otros fármacos
+X: Anakinra, canakinumab o tocilizumab precoces son la elección; los glucocorticoides se asocian durante poco tiempo con retirada progresiva.
+q: According to the 2024 EULAR/PReS recommendations, what is the treatment of choice for active Still's disease?
+= Early IL-1 or IL-6 inhibitors, with glucocorticoids only briefly
+- High-dose glucocorticoids as long-term monotherapy for years
+- Weekly methotrexate as the first and only option
+- Indefinite NSAIDs without other drugs
+x: Early anakinra, canakinumab or tocilizumab are the choice; glucocorticoids are added only for a short time and tapered.
+
+@diagnostico|est|preguntas-frecuentes/un-ana-positivo-significa-lupus/|1 de cada 3
+Q: Aproximadamente, ¿qué proporción de personas sanas tiene un ANA positivo a título 1/40?
+= Alrededor de 1 de cada 3
+- Alrededor de 1 de cada 1.000
+- Prácticamente ninguna
+- Alrededor de 1 de cada 100
+X: El ANA es muy sensible pero poco específico: a títulos bajos es positivo en muchas personas sanas, sobre todo mujeres y mayores.
+q: Roughly what proportion of healthy people have a positive ANA at a titre of 1/40?
+= About 1 in 3
+- About 1 in 1,000
+- Practically none
+- About 1 in 100
+x: ANA is very sensitive but not very specific: at low titres it is positive in many healthy people, especially women and older adults.
+
+@diagnostico|pro|preguntas-frecuentes/artrosis-y-artritis-son-lo-mismo/|NG226
+Q: Según la guía NICE NG226 (2022), ¿cuándo puede diagnosticarse la artrosis sin pruebas de imagen?
+= Con ≥ 45 años, dolor al usarla y rigidez ≤ 30 minutos
+- Con cualquier edad si la PCR es normal
+- Solo tras una resonancia magnética normal
+- Con 30 años o más, dolor nocturno y rigidez de más de 1 hora
+X: NICE permite el diagnóstico clínico de artrosis en mayores de 45 años con dolor relacionado con la actividad y rigidez breve, sin radiografía.
+q: According to NICE guideline NG226 (2022), when can osteoarthritis be diagnosed without imaging?
+= Age ≥ 45, activity-related pain and stiffness ≤ 30 minutes
+- At any age if the CRP is normal
+- Only after a normal MRI scan
+- Age 30 or over, night pain and stiffness lasting over 1 hour
+x: NICE allows a clinical diagnosis of osteoarthritis in people aged 45 or over with activity-related pain and short stiffness, without an X-ray.
+
+@artrosis-dolor|est|preguntas-frecuentes/la-fibromialgia-es-una-enfermedad-real/|nociplástico
+Q: ¿Qué tipo de dolor es el de la fibromialgia según la IASP?
+= Nociplástico, por sensibilización central
+- Nociceptivo, por lesión de los tejidos
+- Neuropático, por lesión de un nervio
+- Psicógeno, sin base biológica
+X: La IASP llama nociplástico desde 2017 al dolor por alteración del procesamiento en el sistema nervioso, y la fibromialgia es su ejemplo más conocido.
+q: What type of pain is fibromyalgia pain according to the IASP?
+= Nociplastic, due to central sensitisation
+- Nociceptive, due to tissue injury
+- Neuropathic, due to nerve injury
+- Psychogenic, with no biological basis
+x: Since 2017 the IASP has called pain due to altered processing in the nervous system nociplastic, and fibromyalgia is its best-known example.
+
+@diagnostico|pro|preguntas-frecuentes/se-pueden-dejar-los-corticoides-de-golpe/|300 nmol/L
+Q: Al llegar a unos 5 mg de prednisona se mide el cortisol a primera hora. ¿Qué valor sugiere que la recuperación suprarrenal es probable?
+= Por encima de unos 300 nmol/L (10 µg/dL)
+- Por debajo de unos 150 nmol/L (5 µg/dL)
+- Cualquier valor si se mide por la tarde
+- Por debajo de 50 nmol/L tras la dosis
+X: Según la guía de 2024, por encima de unos 300 nmol/L la recuperación es probable y por debajo de unos 150 nmol/L es probable que persista la insuficiencia; se mide antes de la dosis del día.
+q: On reaching about 5 mg of prednisone, early-morning cortisol is measured. Which value suggests adrenal recovery is likely?
+= Above about 300 nmol/L (10 µg/dL)
+- Below about 150 nmol/L (5 µg/dL)
+- Any value if measured in the afternoon
+- Below 50 nmol/L after the dose
+x: According to the 2024 guideline, above about 300 nmol/L recovery is likely and below about 150 nmol/L insufficiency probably persists; it is measured before that day's dose.
+
+@vivir|est|preguntas-frecuentes/el-frio-y-la-humedad-empeoran-el-reuma/|necrosis
+Q: Una persona con Raynaud tiene un dedo negro con dolor intenso que no mejora al calentarlo. ¿Qué debe hacer?
+= Consultar de forma urgente por riesgo de necrosis
+- Esperar a que llegue el verano
+- Aplicar hielo para reducir el dolor
+- Pedir una cita ordinaria con su médico dentro de unos meses
+X: Dedos negros, úlceras que no cicatrizan o dolor intenso que no cede al calentar son señales de alarma de isquemia.
+q: A person with Raynaud's has a black finger with severe pain that does not improve on warming. What should they do?
+= Seek urgent care because of the risk of necrosis
+- Wait for the summer to arrive
+- Apply ice to reduce the pain
+- Book a routine appointment with their doctor in a few months
+x: Black fingers, ulcers that do not heal or severe pain that does not ease with warming are warning signs of ischaemia.
+
+@tratamiento|est|preguntas-frecuentes/que-hago-si-me-olvido-una-dosis-de-metotrexato/|dos dosis juntas
+Q: ¿Qué no se debe hacer nunca tras olvidar una dosis de metotrexato?
+= Tomar dos dosis juntas para compensarla
+- Anotar el olvido para contarlo en consulta
+- Saltarla si ya casi toca la siguiente
+- Seguir la pauta escrita del equipo
+X: Duplicar la dosis aumenta la toxicidad sin aportar beneficio; ante la duda, mejor una dosis de menos que una de más.
+q: What should never be done after missing a dose of methotrexate?
+= Take two doses together to make up for it
+- Note the missed dose to mention in clinic
+- Skip it if the next one is nearly due
+- Follow the team's written instructions
+x: Doubling the dose increases toxicity without any benefit; when in doubt, one dose too few is better than one too many.
+
+@hueso-cristales|pro|preguntas-frecuentes/puedo-tomar-alcohol-con-mi-tratamiento/|FRAX
+Q: ¿Qué consumo de alcohol cuenta como factor de riesgo en la herramienta FRAX de fractura?
+= Más de 3 UBE al día
+- Más de 1 UBE a la semana
+- Cualquier consumo en mujeres
+- Solo el consumo de destilados
+X: El alcohol favorece la osteoporosis y las caídas; más de 3 unidades al día se suma al riesgo de fractura en el FRAX.
+q: What alcohol intake counts as a risk factor in the FRAX fracture tool?
+= More than 3 standard units a day
+- More than 1 standard unit a week
+- Any intake in women
+- Only drinking spirits
+x: Alcohol promotes osteoporosis and falls; more than 3 units a day adds to fracture risk in FRAX.
+
+@diagnostico|est|preguntas-frecuentes/cuando-ir-a-urgencias-por-dolor-articular/|sin descartar infección
+Q: En una artrocentesis de una rodilla caliente con fiebre aparecen cristales de urato. ¿Qué implica?
+= Orienta a gota, pero no descarta una infección asociada
+- Descarta por completo una artritis séptica
+- Indica que ya no hace falta enviar el líquido articular a cultivo
+- Confirma que la fiebre es un efecto del urato
+X: Cristales e infección pueden coexistir; por eso el líquido se envía también a cultivo y, si se sospecha infección, se dan antibióticos tras tomar las muestras.
+q: Joint aspiration of a hot knee with fever shows urate crystals. What does this mean?
+= It points to gout but does not exclude an associated infection
+- It completely rules out septic arthritis
+- It means the joint fluid need no longer be sent for culture
+- It confirms the fever is caused by urate
+x: Crystals and infection can coexist; the fluid is therefore also sent for culture and, if infection is suspected, antibiotics are given after taking samples.
+
+@vivir|est|preguntas-frecuentes/las-enfermedades-reumaticas-se-heredan/|predisposición
+Q: ¿Cómo se heredan la mayoría de las enfermedades reumáticas frecuentes, como la artritis reumatoide o el lupus?
+= Se hereda una predisposición, no la enfermedad
+- Siguen siempre una herencia dominante clásica
+- Pasan siempre de madres a hijas
+- No tienen ningún componente genético
+X: Son enfermedades complejas: la predisposición se reparte en muchos genes y hacen falta factores como tabaco, infecciones, hormonas o azar.
+q: How are most common rheumatic diseases, such as rheumatoid arthritis or lupus, inherited?
+= A predisposition is inherited, not the disease itself
+- They always follow classical dominant inheritance
+- They always pass from mothers to daughters
+- They have no genetic component at all
+x: They are complex diseases: the predisposition is spread across many genes and factors such as smoking, infections, hormones or chance are needed.
+
+@vivir|est|preguntas-frecuentes/esta-web-puede-diagnosticarme/|inteligencia artificial
+Q: En reumatología, ¿para qué se investiga sobre todo la inteligencia artificial?
+= Como ayuda al profesional para leer imágenes o capilaroscopias
+- Como sustituto del reumatólogo en la consulta
+- Para recetar fármacos biológicos sin médico
+- Para curar enfermedades autoinmunes con suplementos
+X: Los asistentes de IA pueden ordenar información, pero se equivocan con frecuencia y no exploran ni conocen la historia completa.
+q: In rheumatology, what is artificial intelligence mainly being researched for?
+= As an aid for professionals reading images or capillaroscopies
+- As a replacement for the rheumatologist in clinic
+- To prescribe biologic drugs without a doctor
+- To cure autoimmune diseases with supplements
+x: AI assistants can organise information, but they are often wrong and neither examine the patient nor know the full history.

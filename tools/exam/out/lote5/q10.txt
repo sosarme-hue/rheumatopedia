@@ -1,0 +1,279 @@
+@historia|est|personajes/philip-hench-y-edward-kendall-la-cortisona/|ictericia
+Q: ¿Qué observación clínica llevó a Hench a sospechar la existencia de una «sustancia X» antiinflamatoria?
+= La artritis reumatoide mejoraba durante una ictericia
+- La artritis empeoraba de forma llamativa tras extirpar el tiroides
+- La gota desaparecía con una dieta vegetariana
+- El lupus mejoraba al exponerse al sol
+X: En 1929 Hench vio que la artritis reumatoide mejoraba durante una ictericia (y también en el embarazo) y volvía al resolverse, y dedujo que el cuerpo fabricaba un factor antiinflamatorio.
+q: Which clinical observation led Hench to suspect an anti-inflammatory "substance X"?
+= Rheumatoid arthritis improved during an episode of jaundice
+- Arthritis worsened markedly after removal of the thyroid
+- Gout disappeared on a vegetarian diet
+- Lupus improved with sun exposure
+x: In 1929 Hench noticed that rheumatoid arthritis improved during jaundice (and also in pregnancy) and returned when it resolved, and reasoned that the body made an anti-inflammatory factor.
+
+@historia|est|personajes/alfred-baring-garrod-y-la-gota/|1848
+Q: ¿Qué demostró Alfred Baring Garrod en 1848 sobre la gota?
+= Que la sangre de las personas con gota tiene exceso de ácido úrico
+- Que la gota se debe a cristales de pirofosfato cálcico en el cartílago
+- Que la gota es una infección articular crónica
+- Que el ácido úrico solo aparece en la orina
+X: Garrod demostró la hiperuricemia en la gota y propuso que el depósito de urato en los tejidos causa la inflamación, no que sea un simple residuo.
+q: What did Alfred Baring Garrod demonstrate about gout in 1848?
+= That the blood of people with gout contains excess uric acid
+- That gout is caused by calcium pyrophosphate crystals in the cartilage
+- That gout is a chronic joint infection
+- That uric acid appears only in the urine
+x: Garrod demonstrated hyperuricaemia in gout and proposed that urate deposited in the tissues causes the inflammation, rather than being a mere residue.
+
+@historia|est|personajes/augustin-jacob-landre-beauvais-y-la-artritis-reumatoide/|gota asténica primitiva
+Q: ¿Con qué nombre describió Landré-Beauvais en 1800 la enfermedad que hoy llamamos artritis reumatoide?
+= Gota asténica primitiva
+- Reumatismo palindrómico
+- Artritis deformante juvenil
+- Enfermedad del colágeno
+X: En su tesis de 1800 la consideró una nueva variedad de gota, «asténica» por el debilitamiento general que la acompañaba.
+q: Under what name did Landré-Beauvais describe in 1800 the disease we now call rheumatoid arthritis?
+= Primary asthenic gout
+- Palindromic rheumatism
+- Juvenile deforming arthritis
+- Collagen disease
+x: In his 1800 thesis he considered it a new variety of gout, "asthenic" because of the general weakness that accompanied it.
+
+@tratamiento|est|personajes/moriz-kaposi-y-el-lupus/|hidroxicloroquina
+Q: Según las recomendaciones EULAR de 2023 sobre el lupus sistémico, ¿a quién se recomienda la hidroxicloroquina?
+= A todas, salvo contraindicación
+- Solo a quienes tienen nefritis lúpica
+- Solo durante los brotes cutáneos
+- Solo si fracasan belimumab y anifrolumab
+X: La hidroxicloroquina es el tratamiento de base de todo lupus sistémico salvo contraindicación, mientras que el glucocorticoide se reduce a 5 mg/día o menos.
+q: According to the 2023 EULAR recommendations on systemic lupus, who should receive hydroxychloroquine?
+= Everyone with lupus, unless contraindicated
+- Only those with lupus nephritis
+- Only during skin flares
+- Only if belimumab and anifrolumab fail
+x: Hydroxychloroquine is the background treatment for all systemic lupus unless contraindicated, while glucocorticoids are reduced to 5 mg/day or less.
+
+@historia|est|personajes/malcolm-hargraves-y-la-celula-le/|1948
+Q: ¿Qué coincidencia histórica une a Hargraves con Hench y Kendall?
+= En 1948 la Clínica Mayo vio la célula LE y la primera cortisona
+- Los tres compartieron el Premio Nobel de 1950
+- Hargraves aisló el compuesto E en Boston
+- Los tres describieron juntos el síndrome antifosfolípido en Londres
+X: Hargraves trabajaba en la Clínica Mayo de Rochester, donde 1948 fue a la vez el año de la célula LE y de la primera inyección de cortisona.
+q: Which historical coincidence links Hargraves with Hench and Kendall?
+= In 1948 the Mayo Clinic saw both the LE cell and the first cortisone
+- All three shared the 1950 Nobel Prize
+- Hargraves isolated compound E in Boston
+- All three described antiphospholipid syndrome together in London
+x: Hargraves worked at the Mayo Clinic in Rochester, where 1948 was both the year of the LE cell and of the first cortisone injection.
+
+@autoinmunidad|est|personajes/henrik-sjogren/|Consenso internacional de Roma
+Q: ¿Qué recomienda el Consenso internacional de Roma sobre nomenclatura publicado en 2025?
+= Decir «enfermedad» de Sjögren en lugar de «síndrome»
+- Llamarla «enfermedad de Mikulicz» en todos los casos
+- Reservar el nombre para la forma con artritis
+- Llamar «secundario» al Sjögren con lupus
+X: El consenso propone «enfermedad de Sjögren», porque «síndrome» sonaba vago a los pacientes, y hablar de Sjögren «asociado» en lugar de «secundario».
+q: What does the international Rome consensus on nomenclature, published in 2025, recommend?
+= Saying Sjögren's "disease" instead of "syndrome"
+- Calling it "Mikulicz disease" in all cases
+- Keeping the name for the form with arthritis
+- Calling Sjögren with lupus "secondary"
+x: The consensus proposes "Sjögren's disease", because "syndrome" sounded vague to patients, and "associated" rather than "secondary" Sjögren's.
+
+@vasculitis|est|personajes/hulusi-behcet/|HLA-B51
+Q: ¿Cuál es el principal factor genético conocido de la enfermedad de Behçet?
+= HLA-B51
+- HLA-B27
+- HLA-DRB1 (epítopo compartido)
+- Mutación del gen MEFV
+X: El HLA-B51 es el principal factor genético; la enfermedad es más frecuente en los países de la antigua Ruta de la Seda.
+q: What is the main known genetic factor in Behçet's disease?
+= HLA-B51
+- HLA-B27
+- HLA-DRB1 (shared epitope)
+- A mutation in the MEFV gene
+x: HLA-B51 is the main genetic factor; the disease is more common in countries along the old Silk Road.
+
+@tratamiento|pro|personajes/tomisaku-kawasaki/|2 g/kg
+Q: ¿Cuál es el tratamiento de elección de la enfermedad de Kawasaki?
+= Inmunoglobulina intravenosa 2 g/kg en una infusión, con ácido acetilsalicílico
+- Metilprednisolona 1 g/día durante tres días, sin aspirina
+- Infliximab como primera línea en todos los niños
+- Amoxicilina oral durante 10 días
+X: La inmunoglobulina intravenosa (2 g/kg en una sola infusión), idealmente en los 10 primeros días de fiebre, junto con aspirina, reduce las anomalías coronarias de 1 de cada 4 a en torno al 4 %.
+q: What is the treatment of choice for Kawasaki disease?
+= Intravenous immunoglobulin 2 g/kg as one infusion, with aspirin
+- Methylprednisolone 1 g/day for three days, without aspirin
+- Infliximab as first line in every child
+- Oral amoxicillin for 10 days
+x: Intravenous immunoglobulin (2 g/kg as a single infusion), ideally within the first 10 days of fever, with aspirin, cuts coronary abnormalities from 1 in 4 to around 4%.
+
+@tratamiento|pro|personajes/graham-hughes-y-el-sindrome-antifosfolipido/|TRAPS
+Q: ¿Qué mostró el ensayo TRAPS (2018) en personas con síndrome antifosfolípido triple positivo?
+= El rivaroxabán causó más trombosis arteriales que la warfarina
+- El rivaroxabán fue tan eficaz y seguro como la warfarina
+- La aspirina sola bastó para prevenir nuevas trombosis
+- La heparina oral sustituyó a la warfarina
+X: El ensayo se detuvo antes de tiempo; por eso no se recomiendan los anticoagulantes orales directos en el triple positivo, y la AEMPS y la EMA lo advirtieron.
+q: What did the TRAPS trial (2018) show in people with triple-positive antiphospholipid syndrome?
+= Rivaroxaban caused more arterial thrombosis than warfarin
+- Rivaroxaban was as effective and safe as warfarin
+- Aspirin alone was enough to prevent new thrombosis
+- Oral heparin replaced warfarin
+x: The trial was stopped early; for this reason direct oral anticoagulants are not recommended in triple positivity, as the Spanish agency and the EMA warned.
+
+@diagnostico|est|personajes/george-frederic-still/|asalmonada
+Q: Una mujer de 25 años tiene fiebre en picos de 39 °C cada tarde con una erupción rosada fugaz, dolor articular y ferritina muy alta. ¿Qué sugiere?
+= Enfermedad de Still
+- Lupus eritematoso sistémico
+- Artritis reumatoide seropositiva
+- Fibromialgia
+X: Fiebre en picos ≥ 39 °C con erupción asalmonada que aparece con la fiebre, leucocitosis y ferritina elevada orientan a enfermedad de Still, tras descartar infecciones y tumores.
+q: A 25-year-old woman has fever spiking to 39 °C every evening with a fleeting pink rash, joint pain and very high ferritin. What does this suggest?
+= Still's disease
+- Systemic lupus erythematosus
+- Seropositive rheumatoid arthritis
+- Fibromyalgia
+x: Spiking fever ≥ 39 °C with a salmon-pink rash appearing with the fever, high white cell count and raised ferritin point to Still's disease, once infection and cancer are excluded.
+
+@diagnostico|pro|preguntas-frecuentes/un-ana-positivo-significa-lupus/|anti-Sm
+Q: ¿Qué anticuerpo es muy específico de lupus aunque solo aparece en una minoría de pacientes?
+= Anti-Sm
+- Anti-Scl-70
+- Anticentrómero
+- Anti-U1-RNP
+X: El anti-Sm, como el anti-ADN de doble cadena, es muy específico de lupus; anticentrómero y anti-Scl-70 orientan a esclerosis sistémica y el anti-U1-RNP a enfermedad mixta.
+q: Which antibody is highly specific for lupus although it appears in only a minority of patients?
+= Anti-Sm
+- Anti-Scl-70
+- Anticentromere
+- Anti-U1-RNP
+x: Anti-Sm, like anti-double-stranded DNA, is highly specific for lupus; anticentromere and anti-Scl-70 point to systemic sclerosis and anti-U1-RNP to mixed connective tissue disease.
+
+@tratamiento|est|preguntas-frecuentes/artrosis-y-artritis-son-lo-mismo/|glucosamina
+Q: ¿Qué dicen las guías sobre la condroitina y la glucosamina en la artrosis?
+= Su beneficio es dudoso y no se recomiendan de forma general
+- Frenan la enfermedad y son de primera línea
+- Sustituyen al ejercicio en personas mayores
+- Solo se recomiendan en la artrosis de cadera
+X: En la artrosis todavía no hay fármacos que frenen la enfermedad; estos suplementos tienen beneficio dudoso.
+q: What do guidelines say about chondroitin and glucosamine in osteoarthritis?
+= Their benefit is doubtful and they are not generally recommended
+- They slow the disease and are first line
+- They replace exercise in older people
+- They are recommended only for hip osteoarthritis
+x: There are still no medicines that slow osteoarthritis; these supplements have doubtful benefit.
+
+@tratamiento|est|preguntas-frecuentes/la-fibromialgia-es-una-enfermedad-real/|fuerte a favor
+Q: ¿Qué tratamiento de la fibromialgia recibió la única recomendación «fuerte a favor» de EULAR 2016?
+= El ejercicio aeróbico y de fuerza, progresivo
+- La pregabalina a dosis altas
+- Los opioides potentes en los casos de dolor más intenso
+- La dieta de eliminación sin gluten
+X: El ejercicio adaptado y progresivo es el tratamiento con más pruebas; el resto de opciones recibió recomendaciones débiles o en contra.
+q: Which fibromyalgia treatment received the only "strong for" recommendation in EULAR 2016?
+= Progressive aerobic and strengthening exercise
+- High-dose pregabalin
+- Strong opioids in cases of the most severe pain
+- A gluten-free elimination diet
+x: Adapted, progressive exercise is the treatment with the most evidence; other options received weak recommendations or recommendations against.
+
+@vivir|est|preguntas-frecuentes/se-pueden-dejar-los-corticoides-de-golpe/|hidrocortisona inyectada
+Q: Una persona en tratamiento prolongado con corticoides tiene vómitos que le impiden tomar la pastilla. ¿Qué debe hacer?
+= Acudir a urgencias, porque necesita hidrocortisona inyectada
+- Esperar al día siguiente y tomar entonces una dosis doble por la mañana
+- Saltarse el corticoide hasta que paren los vómitos
+- Tomar un antiemético y no hacer nada más
+X: Si no puede tomar ni absorber la pastilla, hay riesgo de crisis suprarrenal y necesita hidrocortisona inyectada (urgencias o 112).
+q: A person on long-term corticosteroids is vomiting and cannot keep the tablet down. What should they do?
+= Go to the emergency department, as they need injected hydrocortisone
+- Wait until the next day and then take a double dose in the morning
+- Skip the steroid until the vomiting stops
+- Take an anti-sickness tablet and do nothing else
+x: If the tablet cannot be taken or absorbed there is a risk of adrenal crisis and injected hydrocortisone is needed (emergency department or 112).
+
+@vivir|est|preguntas-frecuentes/el-frio-y-la-humedad-empeoran-el-reuma/|pequeño
+Q: ¿Qué muestran los estudios mejor diseñados sobre el tiempo y el dolor reumático?
+= Un efecto pequeño o inconstante, sin daño articular
+- Que la humedad aumenta las erosiones articulares con los años
+- Que el frío causa artritis reumatoide
+- Que mudarse a un clima cálido cambia la evolución
+X: El tiempo puede influir algo en la percepción del dolor, pero no daña las articulaciones ni hace avanzar la enfermedad.
+q: What do the best-designed studies show about weather and rheumatic pain?
+= A small or inconsistent effect, with no joint damage
+- That humidity increases joint erosions over the years
+- That cold causes rheumatoid arthritis
+- That moving to a warm climate changes the course
+x: Weather may slightly influence how pain is perceived, but it does not damage joints or make the disease progress.
+
+@tratamiento|pro|preguntas-frecuentes/que-hago-si-me-olvido-una-dosis-de-metotrexato/|ácido folínico
+Q: Una persona ha tomado metotrexato varios días seguidos por error. ¿Qué antídoto existe, más eficaz cuanto antes se use?
+= El ácido folínico
+- El ácido fólico oral de 5 mg
+- La vitamina K intravenosa
+- La N-acetilcisteína
+X: La sobredosis puede dar llagas, diarrea y bajada de defensas días después; hay que llamar ya al médico o al 112 aunque se encuentre bien.
+q: A person has taken methotrexate on several consecutive days by mistake. Which antidote exists, working better the sooner it is used?
+= Folinic acid
+- Oral folic acid 5 mg
+- Intravenous vitamin K
+- N-acetylcysteine
+x: Overdose can cause mouth ulcers, diarrhoea and low blood counts days later; the doctor or 112 should be called at once even if the person feels well.
+
+@tratamiento|pro|preguntas-frecuentes/puedo-tomar-alcohol-con-mi-tratamiento/|14 unidades
+Q: En personas con artritis reumatoide que toman metotrexato, ¿a partir de qué consumo aumentaba claramente el riesgo de transaminasas alteradas (Humphreys, 2017)?
+= Por encima de 14 unidades semanales
+- Con cualquier consumo, incluso una copa al mes
+- Solo por encima de 50 unidades semanales
+- Solo si se bebía el mismo día de la toma
+X: Por eso en el Reino Unido se acepta como máximo 14 unidades a la semana con metotrexato, y la BSR considera el alcohol motivo para vigilar más el hígado.
+q: In people with rheumatoid arthritis on methotrexate, above what intake did the risk of abnormal transaminases clearly rise (Humphreys, 2017)?
+= Above 14 units a week
+- With any intake, even one drink a month
+- Only above 50 units a week
+- Only when drinking on the day of the dose
+x: This is why in the United Kingdom a maximum of 14 units a week is accepted with methotrexate, and the BSR regards alcohol as a reason for closer liver monitoring.
+
+@infancia-organos|pro|preguntas-frecuentes/cuando-ir-a-urgencias-por-dolor-articular/|Kocher
+Q: En un niño que cojea con fiebre, ¿qué datos aumentan la probabilidad de artritis séptica de cadera según los criterios de Kocher?
+= Fiebre > 38,5 °C, no apoyar, VSG > 40 mm/h y leucocitos > 12.000
+- Fiebre < 37,5 °C, dolor nocturno y plaquetas bajas
+- Rigidez matutina > 1 hora y ANA positivo
+- Erupción asalmonada y ferritina alta
+X: Estos cuatro datos ayudan a distinguir la artritis séptica de cadera de una sinovitis transitoria; un niño febril que no apoya debe ir a urgencias pediátricas.
+q: In a child who is limping with fever, which findings increase the likelihood of septic arthritis of the hip according to Kocher's criteria?
+= Fever > 38.5 °C, non-weight-bearing, ESR > 40 mm/h and white cells > 12,000
+- Fever < 37.5 °C, night pain and low platelets
+- Morning stiffness > 1 hour and positive ANA
+- Salmon-pink rash and high ferritin
+x: These four findings help distinguish septic arthritis of the hip from transient synovitis; a febrile child who will not bear weight should go to paediatric emergency care.
+
+@autoinmunidad|pro|preguntas-frecuentes/las-enfermedades-reumaticas-se-heredan/|UBA1
+Q: El síndrome VEXAS se debe a una mutación del gen UBA1. ¿Por qué no se transmite a los hijos?
+= Porque la mutación es somática, adquirida en las células de la sangre
+- Porque es una herencia recesiva con penetrancia completa
+- Porque solo se transmite por vía materna
+- Porque la mutación está en el ADN mitocondrial
+X: En VEXAS la mutación de UBA1 aparece a lo largo de la vida en células sanguíneas; no está en la línea germinal y no se hereda.
+q: VEXAS syndrome is caused by a mutation in the UBA1 gene. Why is it not passed on to children?
+= Because the mutation is somatic, acquired in blood cells
+- Because it is recessive with complete penetrance
+- Because it is passed on only through the mother
+- Because the mutation is in mitochondrial DNA
+x: In VEXAS the UBA1 mutation arises during life in blood cells; it is not in the germline and is not inherited.
+
+@vivir|est|preguntas-frecuentes/esta-web-puede-diagnosticarme/|divulgativa
+Q: ¿Puede Rheumatopedia diagnosticar una enfermedad reumática?
+= No: es divulgativa y no sustituye a una valoración clínica
+- Sí, siempre que se lean con calma todas las fichas relacionadas
+- Sí, si se combina con un análisis de sangre
+- Solo en enfermedades poco frecuentes
+X: La web ayuda a entender, preparar la consulta y reconocer urgencias, pero el diagnóstico exige historia, exploración y pruebas interpretadas por un profesional.
+q: Can Rheumatopedia diagnose a rheumatic disease?
+= No: it is educational and does not replace a clinical assessment
+- Yes, as long as all the related pages are read carefully
+- Yes, if combined with a blood test
+- Only for rare diseases
+x: The site helps people understand, prepare for appointments and recognise emergencies, but diagnosis requires a history, examination and tests interpreted by a professional.

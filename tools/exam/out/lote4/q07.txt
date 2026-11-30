@@ -1,0 +1,279 @@
+@hueso-cristales|est|tratamientos/tratamiento-de-la-osteoporosis/|riesgo inminente
+Q: Una mujer de 72 años acaba de sufrir una fractura vertebral por fragilidad. ¿Cuándo es especialmente alto el riesgo de una nueva fractura?
+= Durante los dos años siguientes
+- Solo durante el primer mes
+- A partir de los diez años
+- Solo cuando cumpla los 85 años
+X: Tras una primera fractura por fragilidad, el riesgo de otra es especialmente alto en los dos años siguientes (riesgo inminente), por lo que es el mejor momento para tratar.
+q: A 72-year-old woman has just had a fragility vertebral fracture. When is the risk of another fracture particularly high?
+= During the following two years
+- Only during the first month
+- From ten years onwards
+- Only once she turns 85
+x: After a first fragility fracture, the risk of another is particularly high over the next two years (imminent risk), which makes it the best time to start treatment.
+
+@tratamiento|pro|tratamientos/infiltraciones-y-artrocentesis/|plasma rico en plaquetas
+Q: ¿Qué recomienda la guía ACR 2019 sobre el plasma rico en plaquetas en la artrosis de rodilla?
+= Una recomendación fuerte en contra
+- Una recomendación fuerte a favor
+- Usarlo antes del ejercicio como primera línea
+- Reservarlo para cuando falla una prótesis
+X: La ACR 2019 lo desaconseja de forma fuerte y NICE lo limita a la investigación; el ensayo RESTORE (JAMA, 2021) no mostró beneficio frente a suero salino.
+q: What does the ACR 2019 guideline recommend about platelet-rich plasma for knee osteoarthritis?
+= A strong recommendation against it
+- A strong recommendation in favour of it
+- Using it as first line before exercise
+- Keeping it for when a joint replacement fails
+x: ACR 2019 strongly recommends against it and NICE restricts it to research; the RESTORE trial (JAMA, 2021) showed no benefit over saline.
+
+@tratamiento|est|tratamientos/dolor-sueno-y-apoyo-psicologico/|fatiga
+Q: Según las recomendaciones EULAR sobre la fatiga en las enfermedades reumáticas inflamatorias, ¿qué se aconseja?
+= Medirla de rutina y ofrecer actividad física
+- Recomendar reposo prolongado hasta que desaparezca
+- Tratarla siempre con un psicoestimulante
+- Atribuirla a la enfermedad sin buscar otras causas
+X: EULAR pide medir la fatiga de rutina, tratar sus causas modificables (actividad, anemia, hipotiroidismo, fármacos, sueño, depresión) y ofrecer actividad física e intervenciones psicoeducativas.
+q: According to the EULAR recommendations on fatigue in inflammatory rheumatic diseases, what is advised?
+= Measuring it routinely and offering physical activity
+- Recommending prolonged rest until it goes away
+- Always treating it with a psychostimulant
+- Putting it down to the disease without looking for other causes
+x: EULAR asks for routine measurement of fatigue, treatment of modifiable causes (disease activity, anaemia, hypothyroidism, drugs, poor sleep, depression) and physical activity plus psychoeducational interventions.
+
+@tratamiento|est|tratamientos/cirugia-y-rehabilitacion/|artroscopia
+Q: ¿Qué se sabe del lavado y desbridamiento por artroscopia en la artrosis de rodilla sin bloqueo mecánico?
+= No alivia el dolor más que el ejercicio y NICE lo desaconseja
+- Es el tratamiento de elección antes de una prótesis
+- Retrasa la prótesis una media de diez años
+- Está indicado tras cada infiltración que no funciona
+X: La artroscopia para «limpiar» la artrosis o tratar roturas degenerativas de menisco no supera al ejercicio; NICE NG226 la desaconseja salvo bloqueo mecánico real.
+q: What is known about arthroscopic lavage and debridement for knee osteoarthritis without true mechanical locking?
+= It relieves pain no better than exercise and NICE advises against it
+- It is the treatment of choice before a knee replacement
+- It delays joint replacement by ten years on average
+- It is indicated after every injection that fails
+x: Arthroscopy to "clean out" osteoarthritis or treat degenerative meniscal tears is no better than exercise; NICE NG226 advises against it unless there is true mechanical locking.
+
+@tratamiento|pro|farmacos/metotrexato/|filtrado glomerular
+Q: ¿Por debajo de qué filtrado glomerular está contraindicado el metotrexato?
+= 30 mL/min
+- 45 mL/min
+- 60 mL/min
+- 90 mL/min
+X: El metotrexato se elimina por el riñón y se acumula: con filtrado < 60 mL/min se reduce la dosis y se vigila más, y por debajo de 30 mL/min está contraindicado.
+q: Below what glomerular filtration rate is methotrexate contraindicated?
+= 30 mL/min
+- 45 mL/min
+- 60 mL/min
+- 90 mL/min
+x: Methotrexate is cleared by the kidneys and accumulates: below 60 mL/min the dose is reduced and monitoring increased, and below 30 mL/min it is contraindicated.
+
+@tratamiento|est|farmacos/hidroxicloroquina/|virus vivos
+Q: Una persona con lupus toma solo hidroxicloroquina. ¿Qué ocurre con las vacunas?
+= Es compatible con todas, incluidas las de virus vivos
+- Están contraindicadas todas las vacunas
+- Debe suspenderla un mes antes de cualquier vacuna
+- Solo puede recibir la vacuna de la gripe
+X: No es un inmunosupresor en sentido estricto ni aumenta de forma relevante las infecciones; si no se toman otros inmunosupresores, admite todas las vacunas.
+q: A person with lupus takes only hydroxychloroquine. What about vaccines?
+= It is compatible with all of them, including live vaccines
+- All vaccines are contraindicated
+- It must be stopped a month before any vaccine
+- Only the flu vaccine can be given
+x: It is not strictly an immunosuppressant and does not meaningfully increase infections; if no other immunosuppressants are taken, all vaccines can be given.
+
+@tratamiento|est|farmacos/leflunomida/|contraindicado
+Q: Según EULAR 2025 para la artritis reumatoide, ¿cuándo se considera la leflunomida como primer FAME?
+= Cuando el metotrexato está contraindicado o no se tolera
+- Siempre antes que el metotrexato
+- Solo si hay afectación de la columna
+- Solo tras fracasar al menos dos biológicos distintos
+X: Se empieza por metotrexato y, si está contraindicado o no se tolera, se considera leflunomida o sulfasalazina. No es eficaz en el dolor de la columna de la espondiloartritis axial.
+q: According to EULAR 2025 for rheumatoid arthritis, when is leflunomide considered as the first DMARD?
+= When methotrexate is contraindicated or not tolerated
+- Always before methotrexate
+- Only if the spine is involved
+- Only after at least two different biologics have failed
+x: Treatment starts with methotrexate and, if it is contraindicated or not tolerated, leflunomide or sulfasalazine is considered. It does not work for spinal pain in axial spondyloarthritis.
+
+@artritis|est|farmacos/sulfasalazina/|artritis periferica
+Q: En la espondiloartritis, ¿para qué es útil la sulfasalazina?
+= Para la artritis periférica
+- Para el dolor inflamatorio de la columna
+- Para la sacroilitis aislada
+- Para la afectación axial con ASDAS alto
+X: La sulfasalazina no mejora la afectación de la columna; ASAS-EULAR 2022 solo la contempla si hay artritis periférica. Para el dolor axial, tras los AINE vienen los biológicos o los inhibidores de JAK.
+q: In spondyloarthritis, what is sulfasalazine useful for?
+= Peripheral arthritis
+- Inflammatory back pain
+- Isolated sacroiliitis
+- Axial disease with a high ASDAS
+x: Sulfasalazine does not help spinal disease; ASAS-EULAR 2022 only considers it when there is peripheral arthritis. For axial pain, biologics or JAK inhibitors follow NSAIDs.
+
+@tratamiento|pro|farmacos/farmacos-anti-tnf/|certolizumab
+Q: Si se quiere reducir al mínimo el paso de anti-TNF al feto durante el embarazo, ¿qué fármaco es una opción preferente?
+= Certolizumab pegol, porque no tiene porción Fc
+- Infliximab, porque se administra por vía intravenosa
+- Adalimumab, porque es un anticuerpo humano
+- Golimumab, porque se administra una vez al mes
+X: Los anticuerpos con porción Fc atraviesan la placenta sobre todo desde la semana 20; el certolizumab, sin Fc, apenas pasa. EULAR 2024 admite todos los anti-TNF en el embarazo tras valorar el caso.
+q: If transfer of an anti-TNF to the fetus during pregnancy is to be kept to a minimum, which drug is a preferred option?
+= Certolizumab pegol, because it has no Fc portion
+- Infliximab, because it is given intravenously
+- Adalimumab, because it is a human antibody
+- Golimumab, because it is given once a month
+x: Antibodies with an Fc portion cross the placenta mainly from week 20; certolizumab, lacking Fc, barely crosses. EULAR 2024 allows all anti-TNF drugs in pregnancy after individual assessment.
+
+@tratamiento|est|farmacos/anti-il-6-tocilizumab-y-sarilumab/|monoterapia
+Q: ¿Qué ventaja práctica tienen el tocilizumab y el sarilumab en la artritis reumatoide?
+= Funcionan bien en monoterapia, sin metotrexato
+- Se toman por vía oral
+- No necesitan cribado de tuberculosis
+- No modifican el colesterol
+X: Son especialmente útiles cuando no se tolera ningún FAME convencional; en ADACTA y MONARCH, en monoterapia, superaron a adalimumab en monoterapia.
+q: What practical advantage do tocilizumab and sarilumab have in rheumatoid arthritis?
+= They work well as monotherapy, without methotrexate
+- They are taken by mouth
+- They do not need tuberculosis screening
+- They do not affect cholesterol
+x: They are especially useful when no conventional DMARD is tolerated; in ADACTA and MONARCH, as monotherapy, they outperformed adalimumab monotherapy.
+
+@tratamiento|est|farmacos/anti-il-17-y-anti-il-23/|colitis ulcerosa
+Q: Una mujer con artritis psoriásica tiene además colitis ulcerosa. ¿Qué familia de biológicos se evita?
+= Los anti-IL-17
+- Los anti-TNF monoclonales
+- Los anti-IL-23
+- El ustekinumab
+X: Los anti-IL-17 pueden desencadenar o empeorar la enfermedad inflamatoria intestinal; se prefieren un anti-TNF monoclonal, un anti-IL-23 o ustekinumab, que tratan ambas.
+q: A woman with psoriatic arthritis also has ulcerative colitis. Which biologic class is avoided?
+= Anti-IL-17 drugs
+- Monoclonal anti-TNF drugs
+- Anti-IL-23 drugs
+- Ustekinumab
+x: Anti-IL-17 drugs can trigger or worsen inflammatory bowel disease; a monoclonal anti-TNF, an anti-IL-23 or ustekinumab, which treat both, is preferred.
+
+@tratamiento|pro|farmacos/rituximab-y-abatacept/|hipogammaglobulinemia
+Q: ¿Qué análisis se recomienda antes de cada ciclo de rituximab?
+= Las inmunoglobulinas (IgG, IgA e IgM)
+- La vitamina B12
+- El factor reumatoide y los anti-CCP
+- El ácido úrico
+X: Los ciclos repetidos pueden causar hipogammaglobulinemia y más infecciones; si la IgG es baja y hay infecciones de repetición, se valora otro fármaco o inmunoglobulinas.
+q: Which test is recommended before each course of rituximab?
+= Immunoglobulins (IgG, IgA and IgM)
+- Vitamin B12
+- Rheumatoid factor and anti-CCP
+- Uric acid
+x: Repeated courses can cause hypogammaglobulinaemia and more infections; if IgG is low and infections recur, another drug or immunoglobulin replacement is considered.
+
+@tratamiento|est|farmacos/belimumab-y-anifrolumab/|nefritis lupica
+Q: ¿Qué biológico está aprobado para la nefritis lúpica, añadido a micofenolato o a ciclofosfamida a dosis bajas?
+= Belimumab
+- Anifrolumab
+- Secukinumab
+- Etanercept
+X: Belimumab está aprobado en la nefritis lúpica desde 2021 (ensayo BLISS-LN); anifrolumab no lo está y se investiga en el ensayo IRIS.
+q: Which biologic is licensed for lupus nephritis, added to mycophenolate or low-dose cyclophosphamide?
+= Belimumab
+- Anifrolumab
+- Secukinumab
+- Etanercept
+x: Belimumab has been licensed for lupus nephritis since 2021 (BLISS-LN trial); anifrolumab is not licensed for it and is being studied in the IRIS trial.
+
+@autoinmunidad|est|farmacos/anti-il-1-anakinra-y-canakinumab/|autoinflamatorias
+Q: ¿Qué diferencia a las enfermedades autoinflamatorias de las autoinmunes?
+= No hay autoanticuerpos, sino un exceso de inflamación innata
+- Siempre tienen anticuerpos antinucleares positivos
+- Se deben a una infección crónica oculta
+- Solo afectan a la piel
+X: En las autoinflamatorias no hay autoanticuerpos ni linfocitos autorreactivos, sino un inflamasoma «encendido»; dan brotes de fiebre y, a largo plazo, riesgo de amiloidosis AA.
+q: What distinguishes autoinflammatory from autoimmune diseases?
+= There are no autoantibodies: the problem is excess innate inflammation
+- Antinuclear antibodies are always positive
+- They are caused by a hidden chronic infection
+- They affect only the skin
+x: In autoinflammatory diseases there are no autoantibodies or autoreactive lymphocytes but an inflammasome "switched on"; they cause bouts of fever and a long-term risk of AA amyloidosis.
+
+@tratamiento|pro|farmacos/micofenolato-azatioprina-y-ciclofosfamida/|TPMT
+Q: ¿Qué se debe medir antes de empezar la azatioprina?
+= La actividad o el genotipo de la TPMT
+- El HLA-B*58:01
+- La G6PD, solo en mujeres
+- Los niveles de teriflunomida
+X: Si la TPMT es muy baja, la azatioprina puede causar una aplasia medular grave y está contraindicada; si es intermedia, se reduce la dosis. En personas de origen asiático se mide también NUDT15.
+q: What should be measured before starting azathioprine?
+= TPMT activity or genotype
+- HLA-B*58:01
+- G6PD, in women only
+- Teriflunomide levels
+x: If TPMT is very low, azathioprine can cause severe marrow aplasia and is contraindicated; if intermediate, the dose is reduced. In people of Asian origin NUDT15 is also tested.
+
+@tratamiento|est|farmacos/colchicina/|claritromicina
+Q: Un paciente que toma colchicina tiene una neumonía. ¿Qué antibiótico conviene evitar por riesgo de intoxicación?
+= Claritromicina
+- Amoxicilina
+- Cefuroxima
+- Levofloxacino
+X: La colchicina se elimina por la CYP3A4 y la glicoproteína P; la claritromicina las bloquea y puede causar una intoxicación incluso mortal.
+q: A patient taking colchicine has pneumonia. Which antibiotic should be avoided because of the risk of toxicity?
+= Clarithromycin
+- Amoxicillin
+- Cefuroxime
+- Levofloxacin
+x: Colchicine is cleared by CYP3A4 and P-glycoprotein; clarithromycin blocks them and can cause toxicity that may be fatal.
+
+@tratamiento|est|farmacos/alopurinol-y-febuxostat/|hiperuricemia asintomatica
+Q: Un análisis de rutina muestra un ácido úrico de 8 mg/dl en una persona sin ataques ni tofos. ¿Qué recomiendan las guías?
+= No iniciar alopurinol ni febuxostat
+- Iniciar alopurinol 300 mg al día
+- Iniciar febuxostat 80 mg al día
+- Tomar colchicina de forma indefinida
+X: La hiperuricemia sin gota no se trata; los ensayos CKD-FIX, PERL y ALL-HEART no mostraron beneficio renal ni cardiovascular con alopurinol.
+q: A routine blood test shows uric acid of 8 mg/dl in a person with no attacks or tophi. What do the guidelines recommend?
+= Not starting allopurinol or febuxostat
+- Starting allopurinol 300 mg a day
+- Starting febuxostat 80 mg a day
+- Taking colchicine indefinitely
+x: Hyperuricaemia without gout is not treated; the CKD-FIX, PERL and ALL-HEART trials showed no kidney or cardiovascular benefit from allopurinol.
+
+@tratamiento|est|farmacos/bisfosfonatos/|reaccion de fase aguda
+Q: Tras la primera infusión de ácido zoledrónico, una mujer tiene fiebre y dolores musculares durante dos días. ¿De qué se trata?
+= De una reacción de fase aguda, que no suele repetirse
+- De una osteonecrosis de mandíbula
+- De una alergia que impide nuevas dosis
+- De una fractura atípica de fémur
+X: Hasta 1 de cada 3 personas la presenta con la primera dosis; dura 1-3 días, se trata con paracetamol y es mucho menos frecuente en las siguientes.
+q: After her first zoledronic acid infusion, a woman has fever and muscle aches for two days. What is this?
+= An acute-phase reaction, which does not usually recur
+- Osteonecrosis of the jaw
+- An allergy that rules out further doses
+- An atypical femoral fracture
+x: Up to 1 in 3 people have it with the first dose; it lasts 1-3 days, is treated with paracetamol and is much less frequent with later doses.
+
+@tratamiento|pro|farmacos/denosumab/|acido zoledronico
+Q: Tras 2 años de denosumab se decide suspenderlo. ¿Cuál es la estrategia de salida habitual?
+= Ácido zoledrónico unos 6 meses después de la última dosis
+- Suspenderlo y repetir la densitometría a los 5 años
+- Dejar solo calcio y vitamina D
+- Espaciarlo a una dosis al año
+X: Con hasta 2-2,5 años de tratamiento se suele dar zoledrónico unos 6 meses después de la última dosis (o alendronato), con control de marcadores; reduce el rebote, aunque no lo anula.
+q: After 2 years of denosumab, the decision is made to stop. What is the usual exit strategy?
+= Zoledronic acid about 6 months after the last dose
+- Stop it and repeat the bone density scan in 5 years
+- Continue calcium and vitamin D alone
+- Space it out to one dose a year
+x: After up to 2-2.5 years of treatment, zoledronic acid is usually given about 6 months after the last dose (or alendronate), with bone marker monitoring; it reduces but does not abolish the rebound.
+
+@tratamiento|est|farmacos/teriparatida-abaloparatida-y-romosozumab/|mareo ortostatico
+Q: ¿Qué consejo se da para las primeras inyecciones de teriparatida o abaloparatida?
+= Ponérselas sentado o tumbado por si aparece mareo
+- Ponérselas en ayunas con un vaso de agua
+- Ponérselas justo después de hacer ejercicio
+- Ponérselas en días alternos
+X: Pueden causar mareo ortostático, palpitaciones o taquicardia tras la inyección, algo más con abaloparatida; las primeras dosis se ponen sentado o tumbado.
+q: What advice is given for the first injections of teriparatide or abaloparatide?
+= Give them sitting or lying down in case of dizziness
+- Give them fasting with a glass of water
+- Give them straight after exercise
+- Give them on alternate days
+x: They can cause orthostatic dizziness, palpitations or a fast heart rate after injection, slightly more with abaloparatide; the first doses are given sitting or lying down.

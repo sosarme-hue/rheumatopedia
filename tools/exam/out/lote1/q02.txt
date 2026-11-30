@@ -1,0 +1,279 @@
+@tratamiento|pro|enfermedades/arteritis-de-takayasu/|enfermedad inactiva
+Q: Una mujer con arteritis de Takayasu tiene una estenosis de arteria renal con hipertensión difícil de controlar. Según EULAR, ¿cuándo conviene hacer la revascularización si no es urgente?
+= Preferiblemente con la enfermedad inactiva y en un centro experto
+- En plena fase activa, para evitar que la estenosis progrese
+- Solo después de suspender todos los inmunosupresores
+- Nunca, porque la cirugía está contraindicada en esta enfermedad
+X: La angioplastia, el stent o el bypass deben hacerse preferiblemente con la enfermedad inactiva, salvo urgencias, y en centros expertos; el bypass suele ser más duradero.
+q: A woman with Takayasu arteritis has renal artery stenosis with hard-to-control hypertension. According to EULAR, when should revascularisation be done if it is not urgent?
+= Preferably with inactive disease and in an expert centre
+- During the active phase, to stop the stenosis progressing
+- Only after stopping all immunosuppressants
+- Never, because surgery is contraindicated in this disease
+x: Angioplasty, stenting or bypass should preferably be done with inactive disease, except in emergencies, and in expert centres; bypass tends to last longer.
+
+@tratamiento|pro|enfermedades/granulomatosis-con-poliangeitis/|avacopán
+Q: ¿Qué fármaco oral, que actúa sobre la vía del complemento (C5a), se usa con rituximab o ciclofosfamida para reducir mucho los corticoides en la GPA?
+= Avacopán
+- Anakinra
+- Belimumab
+- Apremilast
+X: El avacopán (30 mg dos veces al día) fue igual de eficaz que la prednisona a las 26 semanas y superior en remisión mantenida a las 52 en el ensayo ADVOCATE; hay que vigilar el hígado.
+q: Which oral drug, acting on the complement pathway (C5a), is used with rituximab or cyclophosphamide to greatly reduce glucocorticoids in GPA?
+= Avacopan
+- Anakinra
+- Belimumab
+- Apremilast
+x: Avacopan (30 mg twice daily) was as effective as prednisolone at 26 weeks and superior for sustained remission at 52 weeks in the ADVOCATE trial; liver tests must be monitored.
+
+@diagnostico|est|enfermedades/granulomatosis-con-poliangeitis/|no duele
+Q: ¿Por qué es tan importante el análisis de orina en cualquier sospecha de granulomatosis con poliangeítis?
+= Porque el daño renal no duele al principio
+- Porque permite medir directamente los ANCA en la orina
+- Porque sustituye a la biopsia renal en todos los casos
+- Porque detecta la afectación de los senos paranasales
+X: La glomerulonefritis es silenciosa al principio; la tira reactiva y el sedimento (hematíes dismórficos, cilindros, proteinuria) la detectan y se repiten en cada visita.
+q: Why is urine testing so important whenever granulomatosis with polyangiitis is suspected?
+= Because early kidney damage is painless
+- Because it allows ANCA to be measured directly in urine
+- Because it replaces kidney biopsy in every case
+- Because it detects involvement of the paranasal sinuses
+x: Glomerulonephritis is silent at first; dipstick and urine microscopy (dysmorphic red cells, casts, proteinuria) detect it and are repeated at every visit.
+
+@diagnostico|est|enfermedades/poliangeitis-microscopica/|anti-MPO
+Q: Un hombre de 68 años tiene cansancio, sangre en la orina y creatinina en ascenso. ¿Qué anticuerpo es positivo en la mayoría de las personas con poliangeítis microscópica?
+= ANCA anti-mieloperoxidasa (anti-MPO)
+- Anticuerpos anti-Ro/SSA
+- Anticuerpos anti-péptido citrulinado
+- Anticuerpos anti-histona
+X: Los ANCA anti-MPO, con patrón p-ANCA en inmunofluorescencia, aparecen en el 60-80 % de la poliangeítis microscópica; un 10 % tiene ANCA negativos.
+q: A 68-year-old man has tiredness, blood in his urine and a rising creatinine. Which antibody is positive in most people with microscopic polyangiitis?
+= Anti-myeloperoxidase ANCA (anti-MPO)
+- Anti-Ro/SSA antibodies
+- Anti-citrullinated peptide antibodies
+- Anti-histone antibodies
+x: Anti-MPO ANCA, with a p-ANCA pattern on immunofluorescence, are found in 60-80% of microscopic polyangiitis; about 10% are ANCA negative.
+
+@diagnostico|est|enfermedades/granulomatosis-eosinofilica-con-poliangeitis/|Strongyloides
+Q: Un hombre nacido en una zona tropical tiene eosinofilia y sospecha de GEPA. ¿Qué conviene descartar antes de iniciar corticoides a dosis altas?
+= Infestación por Strongyloides stercoralis mediante serología
+- Infección por virus de Epstein-Barr con anticuerpos
+- Déficit de vitamina B12 en sangre
+- Celiaquía con anticuerpos antitransglutaminasa
+X: Los corticoides a dosis altas pueden provocar una infestación masiva grave por Strongyloides; por eso se pide su serología en personas de zonas endémicas o viajeras.
+q: A man born in a tropical area has eosinophilia and suspected EGPA. What should be excluded before starting high-dose glucocorticoids?
+= Strongyloides stercoralis infestation, by serology
+- Epstein-Barr virus infection, by antibody testing
+- Vitamin B12 deficiency, by blood test
+- Coeliac disease, by anti-transglutaminase antibodies
+x: High-dose glucocorticoids can trigger a severe overwhelming Strongyloides infestation, so serology is requested in people from endemic areas or travellers.
+
+@vasculitis|est|enfermedades/poliarteritis-nudosa/|arterias de tamaño mediano
+Q: ¿Qué rasgo define a la poliarteritis nudosa frente a las vasculitis asociadas a ANCA?
+= Afecta a arterias medianas, sin glomerulonefritis y con ANCA negativos
+- Afecta a capilares del riñón con glomerulonefritis y ANCA positivos
+- Afecta sobre todo a la aorta y sus ramas en mujeres jóvenes
+- Afecta a venas superficiales con trombosis y aftas orales
+X: La poliarteritis nudosa es una arteritis necrosante de arterias medianas o pequeñas, sin glomerulonefritis ni afectación capilar y no asociada a ANCA.
+q: Which feature defines polyarteritis nodosa compared with ANCA-associated vasculitis?
+= It affects medium-sized arteries, without glomerulonephritis, with negative ANCA
+- It affects kidney capillaries, with glomerulonephritis and positive ANCA
+- It mainly affects the aorta and its branches in young women
+- It affects superficial veins, with thrombosis and mouth ulcers
+x: Polyarteritis nodosa is a necrotising arteritis of medium or small arteries, without glomerulonephritis or capillary involvement, and not associated with ANCA.
+
+@diagnostico|est|enfermedades/vasculitis-por-iga/|6 meses
+Q: Las manchas de una niña con vasculitis por IgA desaparecieron hace una semana. ¿Qué seguimiento se recomienda?
+= Tira de orina y tensión arterial durante al menos 6 meses
+- Ningún control si las manchas han desaparecido
+- Una ecografía abdominal cada semana durante un año
+- Análisis de IgA sérica cada mes hasta normalizarse
+X: La nefritis casi siempre aparece en las primeras 4-6 semanas y la gran mayoría en los 6 primeros meses; por eso SHARE y KDIGO recomiendan vigilar orina y tensión al menos 6 meses.
+q: The spots of a girl with IgA vasculitis disappeared a week ago. Which follow-up is recommended?
+= Urine dipstick and blood pressure checks for at least 6 months
+- No checks once the spots have disappeared
+- A weekly abdominal ultrasound for one year
+- A monthly serum IgA test until it normalises
+x: Nephritis almost always appears in the first 4-6 weeks and the vast majority within 6 months, so SHARE and KDIGO recommend monitoring urine and blood pressure for at least 6 months.
+
+@tratamiento|pro|enfermedades/vasculitis-crioglobulinemica/|acción directa
+Q: Un hombre con vasculitis crioglobulinémica leve por hepatitis C alcanza respuesta viral sostenida con antivirales de acción directa. ¿Qué afirmación es correcta?
+= Suele mejorar, pero puede persistir y precisa seguimiento
+- La vasculitis desaparece siempre en cuanto se cura el virus
+- Debe añadirse interferón para asegurar la curación
+- Ya no necesita ningún control hepático posterior
+X: Los antivirales de acción directa curan el virus en más del 95 % y mejoran la vasculitis en la mayoría, pero en algunos persiste el clon B y la vasculitis; el seguimiento hepático continúa.
+q: A man with mild cryoglobulinaemic vasculitis due to hepatitis C achieves a sustained virological response with direct-acting antivirals. Which statement is correct?
+= It usually improves but may persist and needs follow-up
+- The vasculitis always disappears as soon as the virus is cured
+- Interferon must be added to ensure cure
+- He no longer needs any further liver monitoring
+x: Direct-acting antivirals cure the virus in over 95% and improve the vasculitis in most, but in some the B-cell clone and vasculitis persist; liver follow-up continues.
+
+@diagnostico|est|enfermedades/enfermedad-de-behcet/|patergia
+Q: ¿En qué consiste la prueba de patergia que se usa como apoyo diagnóstico en la enfermedad de Behçet?
+= Aparición de una pápula o pústula a las 48 horas de un pinchazo estéril
+- Medición del flujo de saliva durante cinco minutos
+- Cambio de color de los dedos al sumergirlos en agua fría
+- Aparición de una roncha tras rascar la piel con un objeto romo
+X: Una pápula de 2 mm o más a las 48 h de un pinchazo con aguja estéril es positiva; lo es con mucha más frecuencia en Turquía y Japón que en Europa occidental.
+q: What does the pathergy test, used to support the diagnosis of Behçet's disease, involve?
+= A papule or pustule appearing 48 hours after a sterile needle prick
+- Measuring saliva flow over five minutes
+- Colour change of the fingers when placed in cold water
+- A weal appearing after the skin is scratched with a blunt object
+x: A papule of 2 mm or more 48 hours after a sterile needle prick is positive; it is positive far more often in Turkey and Japan than in Western Europe.
+
+@tratamiento|est|enfermedades/gota/|360
+Q: ¿Qué objetivo de urato en sangre se busca con el tratamiento hipouricemiante en la mayoría de las personas con gota?
+= Menos de 6 mg/dl (360 µmol/l), y menos de 5 mg/dl si hay tofos
+- Menos de 8 mg/dl (480 µmol/l), y menos de 7 mg/dl si hay tofos
+- Menos de 3 mg/dl (180 µmol/l) en todas las personas
+- Basta con que el urato baje a la mitad del valor inicial
+X: EULAR, ACR y SER proponen tratar por objetivos: urato < 6 mg/dl (360 µmol/l) y < 5 mg/dl (300 µmol/l) en la gota grave, hasta disolver los cristales.
+q: Which blood urate target is sought with urate-lowering therapy in most people with gout?
+= Below 6 mg/dl (360 µmol/l), and below 5 mg/dl if tophi are present
+- Below 8 mg/dl (480 µmol/l), and below 7 mg/dl if tophi are present
+- Below 3 mg/dl (180 µmol/l) in everyone
+- It is enough for urate to fall to half the initial value
+x: EULAR, ACR and SER propose a treat-to-target approach: urate < 6 mg/dl (360 µmol/l), and < 5 mg/dl (300 µmol/l) in severe gout, until the crystals dissolve.
+
+@diagnostico|est|enfermedades/deposito-de-pirofosfato-calcico/|odontoides coronada
+Q: Una mujer de 79 años tiene dolor cervical intenso, rigidez de cuello, fiebre y PCR muy alta. Se sospecha un síndrome de la apófisis odontoides coronada. ¿Qué prueba es de elección para confirmarlo?
+= TC de la columna cervical
+- Biopsia de arteria temporal
+- Radiografía de manos
+- Densitometría ósea
+X: En la odontoides coronada los cristales se depositan alrededor de la segunda vértebra cervical; la TC muestra la calcificación y ayuda a distinguirlo de una meningitis, una arteritis de células gigantes o una polimialgia.
+q: A 79-year-old woman has severe neck pain, neck stiffness, fever and a very high CRP. Crowned dens syndrome is suspected. Which test is preferred to confirm it?
+= CT of the cervical spine
+- Temporal artery biopsy
+- Hand X-ray
+- Bone densitometry
+x: In crowned dens syndrome, crystals deposit around the second cervical vertebra; CT shows the calcification and helps distinguish it from meningitis, giant cell arteritis or polymyalgia.
+
+@tratamiento|pro|enfermedades/deposito-de-fosfato-calcico-basico/|ondas de choque
+Q: Una mujer con tendinitis calcificante del hombro mantiene dolor tras 6 meses de AINE, una infiltración y fisioterapia. ¿Qué opción tiene ensayos que muestran menos dolor y menos calcio frente a placebo?
+= Ondas de choque extracorpóreas de alta energía
+- Dieta sin lácteos durante un año
+- Suplementos de magnesio y vinagre
+- Inmovilización del hombro con cabestrillo durante meses
+X: En el dolor persistente de más de 3-6 meses se plantean ondas de choque o punción-lavado guiado por ecografía en casos seleccionados; las dietas y «disolventes del calcio» no funcionan.
+q: A woman with calcific tendinitis of the shoulder still has pain after 6 months of NSAIDs, an injection and physiotherapy. Which option has trials showing less pain and less calcium than placebo?
+= High-energy extracorporeal shock waves
+- A dairy-free diet for one year
+- Magnesium and vinegar supplements
+- Immobilising the shoulder in a sling for months
+x: For pain lasting over 3-6 months, shock waves or ultrasound-guided needle lavage are considered in selected cases; diets and "calcium dissolvers" do not work.
+
+@hueso-cristales|est|enfermedades/artropatia-por-hemocromatosis/|nudillos
+Q: Un hombre de 44 años tiene dolor e hinchazón dura en los nudillos del índice y del medio de ambas manos, y le cuesta cerrar el puño. ¿Qué enfermedad hay que sospechar?
+= Artropatía por hemocromatosis
+- Artrosis de las articulaciones interfalángicas distales
+- Tenosinovitis de De Quervain
+- Síndrome del túnel carpiano
+X: La afectación de las metacarpofalángicas del 2.º y 3.º dedo antes de los 50 años es la localización típica de la artropatía por hemocromatosis y merece un análisis de hierro.
+q: A 44-year-old man has pain and firm swelling of the index and middle finger knuckles of both hands, and finds it hard to make a fist. Which disease should be suspected?
+= Haemochromatosis arthropathy
+- Osteoarthritis of the distal interphalangeal joints
+- De Quervain's tenosynovitis
+- Carpal tunnel syndrome
+x: Involvement of the 2nd and 3rd metacarpophalangeal joints before 50 is the typical site of haemochromatosis arthropathy and warrants iron studies.
+
+@autoinmunidad|est|enfermedades/fiebre-mediterranea-familiar/|12 a 72 horas
+Q: Una niña de 8 años de familia turca tiene desde hace dos años episodios de fiebre de 39 °C con dolor abdominal intenso que ceden solos en uno o dos días; entre episodios está bien. ¿Qué diagnóstico es el más probable?
+= Fiebre mediterránea familiar
+- Artritis idiopática juvenil sistémica
+- Vasculitis por IgA
+- Enfermedad de Kawasaki
+X: La FMF produce ataques bruscos de fiebre de 12 a 72 horas con peritonitis, pleuritis o artritis, que se repiten con normalidad entre ataques; es más frecuente en población turca, armenia, árabe y judía.
+q: An 8-year-old girl from a Turkish family has had episodes of 39 °C fever with severe abdominal pain for two years, settling on their own within one or two days; she is well between episodes. What is the most likely diagnosis?
+= Familial Mediterranean fever
+- Systemic juvenile idiopathic arthritis
+- IgA vasculitis
+- Kawasaki disease
+x: FMF causes sudden attacks of fever lasting 12 to 72 hours with peritonitis, pleurisy or arthritis, with normal health between attacks; it is more common in Turkish, Armenian, Arab and Jewish populations.
+
+@diagnostico|pro|enfermedades/sindrome-traps/|R92Q
+Q: A un adulto con fiebre ocasional le encuentran la variante R92Q de TNFRSF1A. ¿Cómo se interpreta?
+= Una variante frecuente y poco penetrante, insuficiente sola
+- Confirma por sí sola un TRAPS grave con riesgo de amiloidosis
+- Indica que tiene una fiebre mediterránea familiar
+- Obliga a empezar canakinumab de inmediato
+X: R92Q aparece en el 1-2 % de la población europea y la mayoría de sus portadores nunca enferma; un resultado genético no equivale a una enfermedad y debe interpretarse con la clínica.
+q: An adult with occasional fever is found to carry the R92Q variant of TNFRSF1A. How is this interpreted?
+= A common low-penetrance variant, not enough on its own
+- It confirms severe TRAPS with amyloidosis risk on its own
+- It indicates familial Mediterranean fever
+- It means canakinumab must be started immediately
+x: R92Q occurs in 1-2% of the European population and most carriers never become ill; a genetic result does not equal a disease and must be interpreted alongside clinical features.
+
+@autoinmunidad|est|enfermedades/sindromes-caps/|antihistamínicos
+Q: Una adolescente tiene desde la infancia una erupción de habones que casi no pica, empeora con el frío, se acompaña de febrícula y conjuntivitis y no responde a antihistamínicos. ¿Qué grupo de enfermedades hay que sospechar?
+= Síndromes CAPS (asociados a criopirina)
+- Urticaria alérgica por alimentos
+- Dermatitis atópica grave de inicio precoz
+- Lupus eritematoso cutáneo
+X: La erupción urticarial que no pica, desencadenada por frío y con fiebre o conjuntivitis, sin respuesta a antihistamínicos, debe hacer pensar en un CAPS; no es una alergia mediada por IgE.
+q: A teenage girl has had a weal-like rash since childhood that barely itches, worsens with cold, comes with low-grade fever and conjunctivitis and does not respond to antihistamines. Which group of diseases should be suspected?
+= CAPS (cryopyrin-associated periodic syndromes)
+- Allergic food urticaria
+- Severe early-onset atopic dermatitis
+- Cutaneous lupus erythematosus
+x: An urticarial rash that does not itch, is triggered by cold and comes with fever or conjunctivitis, without response to antihistamines, should suggest CAPS; it is not an IgE-mediated allergy.
+
+@diagnostico|est|enfermedades/deficit-de-mevalonato-cinasa/|IgD
+Q: ¿Qué valor diagnóstico tiene hoy la IgD sérica en el déficit de mevalonato cinasa?
+= Escaso: puede ser normal y subir en otras fiebres
+- Confirma el diagnóstico si supera 100 UI/mL
+- Lo descarta si es normal en un niño de 2 años
+- Es el criterio obligatorio de Eurofever/PRINTO
+X: La IgD alta es un marcador histórico; puede ser normal (sobre todo en menores de 3 años) y no sirve para confirmar ni descartar. El diagnóstico se confirma con dos variantes patogénicas de MVK.
+q: What diagnostic value does serum IgD have today in mevalonate kinase deficiency?
+= Little: it may be normal and rises in other fevers
+- It confirms the diagnosis if above 100 IU/mL
+- It excludes it if normal in a 2-year-old child
+- It is the mandatory Eurofever/PRINTO criterion
+x: High IgD is a historical marker; it may be normal (especially under 3 years) and can neither confirm nor exclude. The diagnosis is confirmed by two pathogenic MVK variants.
+
+@autoinmunidad|est|enfermedades/enfermedad-de-still-del-adulto/|activación macrofágica
+Q: Un hombre con enfermedad de Still activa pasa a tener fiebre continua, plaquetas en descenso, ferritina en ascenso brusco, transaminasas y triglicéridos altos y fibrinógeno bajo. ¿Qué complicación hay que sospechar?
+= Síndrome de activación macrofágica
+- Amiloidosis AA renal
+- Anquilosis del carpo
+- Reacción alérgica al paracetamol
+X: El síndrome de activación macrofágica aparece en el 10-15 % de los adultos con Still y es su principal causa de mortalidad; es una urgencia hospitalaria (corticoides y anakinra a dosis altas, ciclosporina, emapalumab).
+q: A man with active Still's disease develops continuous fever, falling platelets, a sharp rise in ferritin, high transaminases and triglycerides and low fibrinogen. Which complication should be suspected?
+= Macrophage activation syndrome
+- Renal AA amyloidosis
+- Carpal ankylosis
+- An allergic reaction to paracetamol
+x: Macrophage activation syndrome occurs in 10-15% of adults with Still's and is its main cause of death; it is a hospital emergency (high-dose glucocorticoids and anakinra, ciclosporin, emapalumab).
+
+@tratamiento|pro|enfermedades/sindrome-vexas/|azacitidina
+Q: Un paciente con VEXAS y síndrome mielodisplásico asociado sigue dependiendo de corticoides. ¿Qué fármaco dirigido a la médula ósea puede reducir la inflamación y esa dependencia?
+= Azacitidina, un agente hipometilante
+- Alopurinol, un inhibidor de la xantina oxidasa
+- Hidroxicloroquina, un antipalúdico
+- Sulfasalazina, un aminosalicilato
+X: La azacitidina, usada en los síndromes mielodisplásicos, reduce la inflamación y la necesidad de corticoides en parte de los pacientes, sobre todo si hay mielodisplasia.
+q: A patient with VEXAS and an associated myelodysplastic syndrome remains glucocorticoid dependent. Which bone marrow-directed drug may reduce the inflammation and that dependence?
+= Azacitidine, a hypomethylating agent
+- Allopurinol, a xanthine oxidase inhibitor
+- Hydroxychloroquine, an antimalarial
+- Sulfasalazine, an aminosalicylate
+x: Azacitidine, used in myelodysplastic syndromes, reduces inflammation and glucocorticoid requirements in some patients, especially when myelodysplasia is present.
+
+@tratamiento|est|enfermedades/policondritis-recidivante/|G6PD
+Q: Se plantea dapsona para una condritis auricular leve y recurrente. ¿Qué debe comprobarse antes de empezarla?
+= Que no haya déficit de G6PD
+- Que el HLA-B27 sea negativo
+- Que la densitometría ósea sea normal
+- Que los anticuerpos anti-ADN sean negativos
+X: En las formas leves se usan AINE, colchicina o dapsona; esta exige descartar déficit de G6PD y vigilar el hemograma por riesgo de hemólisis.
+q: Dapsone is being considered for mild recurrent auricular chondritis. What should be checked before starting it?
+= That there is no G6PD deficiency
+- That HLA-B27 is negative
+- That bone densitometry is normal
+- That anti-DNA antibodies are negative
+x: Mild forms are treated with NSAIDs, colchicine or dapsone; the latter requires excluding G6PD deficiency and monitoring the blood count because of the risk of haemolysis.

@@ -1,0 +1,43 @@
+Encargo: escribir 100 preguntas tipo test de reumatología (español + inglés británico) para los exámenes de Rheumatopedia en medpedia.net. Trabaja solo, sin preguntar.
+
+CONTEXTO
+- Web (fuente de verdad): fichas Markdown en /home/user/work/rheuma/src/es/<sección>/NN-slug.md (y su pareja inglesa en src/en/). La web ya construida está en /home/user/work/rheuma/dist/ (la ruta ES de cada ficha es dist/<sección>/<slug>/index.html).
+- Tus fichas (SOLO estas, otras personas cubren el resto): /home/user/work/rheuma/tools/exam/grupo09.txt  (formato: ruta-ES/ | título | grupo)
+- Formato y ejemplo: lee /mnt/project-files/examenes-pedias/README.md (apartado formato) y mira un ejemplo real: /mnt/project-files/examenes-pedias/microbiolopedia/q02-bacterias.txt (solo leer; no escribas nada en /mnt/project-files).
+- Bloques permitidos (campo cat), en /home/user/work/rheuma/tools/exam/cats-rheumatopedia.json: artritis, autoinmunidad, vasculitis, hueso-cristales, artrosis-dolor, infancia-organos, diagnostico, tratamiento, vivir, historia. Elige el bloque según el tema de la pregunta (una pregunta sobre un fármaco o guía → tratamiento; sobre una prueba, síntoma o escala → diagnostico; personajes → historia; vivir, preguntas frecuentes y novedades → vivir; enfermedades según su grupo).
+
+QUÉ ENTREGAR
+- 100 preguntas en total, unas 5 por ficha de tu grupo, repartidas en 5 exámenes de 20 preguntas cada uno, en estos archivos (crea las carpetas):
+  /home/user/work/rheuma/tools/exam/out/lote1/q09.txt
+  /home/user/work/rheuma/tools/exam/out/lote2/q09.txt
+  /home/user/work/rheuma/tools/exam/out/lote3/q09.txt
+  /home/user/work/rheuma/tools/exam/out/lote4/q09.txt
+  /home/user/work/rheuma/tools/exam/out/lote5/q09.txt
+  Cada archivo: exactamente 20 preguntas, que cubran fichas distintas de tu grupo (que cada ficha aparezca en los 5 exámenes, una pregunta por examen).
+- Cada bloque:
+  @bloque|nivel|ruta-ficha-ES/|palabra clave
+  Q: pregunta ES
+  = respuesta correcta ES
+  - distractor ES
+  - distractor ES
+  - distractor ES
+  X: explicación ES (1-2 frases)
+  q: pregunta EN
+  = correct answer EN
+  - distractor EN (x3, mismo orden que en ES)
+  x: explanation EN
+  (línea en blanco entre bloques; no uses otras líneas ni comentarios)
+- nivel: est (básico, unas 70 %) o pro (avanzado: criterios, dosis, monitorización, guías; unas 30 %). En lote1 pon al menos 14 est.
+- La palabra clave (una palabra o expresión corta) DEBE aparecer literalmente en el texto de esa ficha (se comprueba sin mayúsculas ni tildes). La respuesta correcta debe estar respaldada por la ficha.
+
+CALIDAD
+- Preguntas originales, clínicamente correctas y actuales (guías EULAR, ACR, SER, BSR). Nada de «todas/ninguna de las anteriores», nada de dobles negaciones. Distractores plausibles, de longitud parecida a la correcta (que la correcta no sea siempre la más larga). Varía el tipo: caso clínico breve, concepto, prueba, tratamiento, seguridad, cuándo consultar.
+- Ninguna pregunta repetida ni casi idéntica entre tus 5 exámenes: cada pregunta de una misma ficha debe evaluar un aspecto distinto.
+- Inglés británico (rheumatologist, haemoglobin, oesophagus…), con unidades iguales al español.
+- No pongas datos que la ficha no respalde ni cifras dudosas.
+
+VALIDACIÓN (obligatoria)
+- Para cada lote: mkdir -p /tmp/val09 && cp out/loteN/q09.txt /tmp/val09/ && python3 /mnt/project-files/examenes-pedias/parse.py /tmp/val09 /home/user/work/rheuma/dist   (vacía /tmp/val09 entre lotes). No debe salir NOREF, KW? ni DUP. Comprueba también que cada archivo tiene 20 bloques (grep -c '^@').
+- Comprueba también duplicados entre tus 5 archivos.
+
+INFORME FINAL (breve, en español): número de preguntas por archivo, reparto est/pro, y cualquier ficha en la que no pudiste hacer 5 preguntas.

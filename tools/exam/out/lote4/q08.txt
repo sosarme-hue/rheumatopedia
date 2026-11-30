@@ -1,0 +1,279 @@
+@tratamiento|est|guias-de-actuacion/guia-de-artritis-reumatoide/|neumonitis
+Q: Una persona que toma metotrexato nota falta de aire y tos seca nuevas. ¿Qué debe hacer?
+= Acudir a urgencias por posible neumonitis
+- Duplicar la dosis semanal de metotrexato
+- Esperar a la próxima revisión programada
+- Tomar un jarabe para la tos y seguir igual
+X: La falta de aire o la tos seca nueva con metotrexato puede indicar una neumonitis y requiere valoración urgente.
+q: A person taking methotrexate notices new breathlessness and a dry cough. What should they do?
+= Go to A&E because of possible pneumonitis
+- Double the weekly methotrexate dose
+- Wait until the next scheduled appointment
+- Take a cough syrup and carry on as usual
+x: New breathlessness or dry cough on methotrexate may indicate pneumonitis and needs urgent assessment.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-lupus-eritematoso-sistemico/|peso real
+Q: Según EULAR, ¿cuál es la dosis máxima recomendada de hidroxicloroquina en el lupus?
+= 5 mg/kg de peso real al día
+- 10 mg/kg de peso ideal al día
+- 400 mg al día con independencia del peso
+- 2 mg/kg de peso real a la semana
+X: EULAR recomienda no superar 5 mg/kg de peso real al día, ajustando al riesgo de brote y de toxicidad retiniana.
+q: According to EULAR, what is the maximum recommended dose of hydroxychloroquine in lupus?
+= 5 mg/kg of actual body weight per day
+- 10 mg/kg of ideal body weight per day
+- 400 mg per day regardless of weight
+- 2 mg/kg of actual body weight per week
+x: EULAR advises not exceeding 5 mg/kg of actual body weight per day, adjusted to the risk of flare and retinal toxicity.
+
+@diagnostico|pro|guias-de-actuacion/guia-de-artritis-psoriasica/|CASPAR
+Q: En los criterios CASPAR de artritis psoriásica, ¿cuántos puntos suma la psoriasis actual?
+= 2 puntos
+- 1 punto
+- 3 puntos
+- 4 puntos
+X: Con enfermedad articular inflamatoria, CASPAR exige 3 o más puntos: la psoriasis actual suma 2, y el antecedente personal o familiar, la distrofia ungueal, el FR negativo, la dactilitis y la neoformación ósea suman 1 cada uno.
+q: In the CASPAR criteria for psoriatic arthritis, how many points does current psoriasis score?
+= 2 points
+- 1 point
+- 3 points
+- 4 points
+x: With inflammatory articular disease, CASPAR requires 3 or more points: current psoriasis scores 2, while a personal or family history, nail dystrophy, negative RF, dactylitis and new bone formation score 1 each.
+
+@diagnostico|est|guias-de-actuacion/guia-de-espondiloartritis-axial/|dolor lumbar inflamatorio
+Q: ¿Qué rasgo es típico del dolor lumbar inflamatorio de la espondiloartritis axial?
+= Mejora con el ejercicio y no con el reposo
+- Empieza de forma brusca tras levantar peso
+- Aparece por primera vez después de los 60 años
+- Desaparece por completo en una semana
+X: El dolor lumbar inflamatorio empieza antes de los 45 años, de forma insidiosa, dura más de 3 meses, mejora con el ejercicio y despierta en la segunda mitad de la noche.
+q: Which feature is typical of the inflammatory back pain of axial spondyloarthritis?
+= It improves with exercise but not with rest
+- It starts suddenly after lifting something heavy
+- It first appears after the age of 60
+- It goes away completely within a week
+x: Inflammatory back pain starts before 45, comes on insidiously, lasts over 3 months, improves with exercise and wakes the person in the second half of the night.
+
+@tratamiento|est|guias-de-actuacion/guia-de-gota/|profilaxis
+Q: ¿Por qué se añade colchicina a dosis baja durante los primeros meses al empezar el alopurinol?
+= Para prevenir los ataques al movilizarse los cristales
+- Para que el alopurinol se absorba mejor
+- Para proteger el riñón del alopurinol
+- Para subir el urato de forma gradual
+X: Al bajar el urato los cristales se movilizan y los ataques pueden aumentar; la profilaxis con colchicina 0,5-1 mg/día se mantiene 3-6 meses.
+q: Why is low-dose colchicine added during the first months when starting allopurinol?
+= To prevent attacks as the crystals are mobilised
+- To help allopurinol be absorbed
+- To protect the kidneys from allopurinol
+- To raise urate gradually
+x: As urate falls, crystals are mobilised and attacks may increase; prophylaxis with colchicine 0.5-1 mg/day is kept for 3-6 months.
+
+@hueso-cristales|est|guias-de-actuacion/guia-de-osteoporosis/|riesgo inminente
+Q: ¿Cuándo es máximo el riesgo de una nueva fractura tras una fractura por fragilidad?
+= En los dos primeros años
+- A partir de los diez años
+- Solo después de los 90 años de edad
+- Nunca cambia tras la fractura
+X: Tras una fractura, el riesgo de otra es máximo en los dos primeros años («riesgo inminente»); por eso son tan eficaces las unidades de coordinación de fracturas.
+q: When is the risk of a new fracture highest after a fragility fracture?
+= In the first two years
+- After ten years
+- Only after the age of 90
+- It never changes after the fracture
+x: After a fracture the risk of another is highest in the first two years ("imminent risk"); this is why fracture liaison services are so effective.
+
+@vasculitis|pro|guias-de-actuacion/guia-de-polimialgia-reumatica-y-arteritis-de-celulas-gigantes/|15-25 mg/día
+Q: Según EULAR 2025, ¿con qué dosis de prednisona se empieza habitualmente en la polimialgia reumática?
+= 15-25 mg/día
+- 40-60 mg/día
+- 2,5-5 mg/día
+- 1 mg/kg/día
+X: En la polimialgia se empieza con 15-25 mg/día y se baja a 10 mg/día en 1-2 meses; las dosis de 40-60 mg/día son las de la arteritis de células gigantes.
+q: According to EULAR 2025, what prednisone dose is usually started in polymyalgia rheumatica?
+= 15-25 mg/day
+- 40-60 mg/day
+- 2.5-5 mg/day
+- 1 mg/kg/day
+x: Polymyalgia is started at 15-25 mg/day and tapered to 10 mg/day within 1-2 months; 40-60 mg/day doses are those used in giant cell arteritis.
+
+@diagnostico|est|guias-de-actuacion/guia-de-vasculitis-asociadas-a-anca/|ANCA positivo sin clínica
+Q: En una persona sin síntomas de vasculitis aparece un ANCA positivo. ¿Qué es lo indicado?
+= Repetir con inmunoensayo y buscar fármacos o infección, sin tratar
+- Empezar rituximab cuanto antes para evitar una vasculitis
+- Hacer una biopsia renal urgente
+- Iniciar corticoide a dosis alta y repetir el ANCA al mes
+X: Un ANCA positivo sin clínica no es vasculitis: se repite con inmunoensayo específico, se buscan fármacos o infección y no se trata.
+q: A person with no symptoms of vasculitis has a positive ANCA. What is appropriate?
+= Repeat it by immunoassay and look for drugs or infection, without treating
+- Start rituximab as soon as possible to prevent vasculitis
+- Perform an urgent kidney biopsy
+- Start high-dose glucocorticoid and repeat the ANCA in a month
+x: A positive ANCA without clinical features is not vasculitis: it is repeated with a specific immunoassay, drugs or infection are sought, and it is not treated.
+
+@autoinmunidad|est|guias-de-actuacion/guia-de-esclerosis-sistemica/|antitopoisomerasa
+Q: ¿Qué autoanticuerpo de la esclerosis sistémica se asocia a la forma difusa y a más riesgo de enfermedad pulmonar intersticial?
+= Antitopoisomerasa I (Scl-70)
+- Anticentrómero
+- Anti-CCP
+- Anti-PR3
+X: La antitopoisomerasa I (Scl-70) se asocia a la forma difusa y a EPI; el anticentrómero, a la forma limitada y a la hipertensión arterial pulmonar.
+q: Which systemic sclerosis autoantibody is linked to the diffuse form and a higher risk of interstitial lung disease?
+= Anti-topoisomerase I (Scl-70)
+- Anti-centromere
+- Anti-CCP
+- Anti-PR3
+x: Anti-topoisomerase I (Scl-70) is linked to the diffuse form and ILD; anti-centromere to the limited form and pulmonary arterial hypertension.
+
+@artrosis-dolor|est|guias-de-actuacion/guia-de-artrosis-de-cadera-rodilla-y-mano/|glucosamina
+Q: ¿Qué postura mantiene la guía ACR 2019 sobre la glucosamina en la artrosis de rodilla y cadera?
+= Recomendación fuerte en contra
+- Recomendación fuerte a favor
+- Recomendación condicional a favor
+- Primera línea antes del ejercicio
+X: La ACR 2019 se posiciona en contra de forma fuerte y NICE aconseja no ofrecerla; solo EULAR 2018 admite el condroitín en la mano por un beneficio modesto.
+q: What position does the ACR 2019 guideline take on glucosamine in knee and hip osteoarthritis?
+= Strong recommendation against
+- Strong recommendation in favour
+- Conditional recommendation in favour
+- First line before exercise
+x: ACR 2019 strongly recommends against it and NICE advises not offering it; only EULAR 2018 accepts chondroitin in the hand for a modest benefit.
+
+@diagnostico|est|guias-de-actuacion/guia-de-fibromialgia/|buscar otra causa
+Q: Una mujer de 68 años con diagnóstico de fibromialgia tiene una VSG y una PCR elevadas. ¿Qué debe hacerse?
+= Buscar otra causa, como una polimialgia reumática
+- Nada, porque son típicas de la fibromialgia
+- Subir la dosis de amitriptilina
+- Empezar un opioide potente
+X: La PCR y la VSG son normales en la fibromialgia; si están altas hay que buscar otra causa, por ejemplo una polimialgia reumática en mayores de 50 años.
+q: A 68-year-old woman diagnosed with fibromyalgia has raised ESR and CRP. What should be done?
+= Look for another cause, such as polymyalgia rheumatica
+- Nothing, as they are typical of fibromyalgia
+- Increase the amitriptyline dose
+- Start a strong opioid
+x: CRP and ESR are normal in fibromyalgia; if raised, another cause must be sought, for example polymyalgia rheumatica in people over 50.
+
+@autoinmunidad|est|guias-de-actuacion/guia-de-embarazo-y-lactancia-en-enfermedades-reumaticas/|bloqueo cardiaco congénito
+Q: ¿Qué complicación del bebé se asocia a los anticuerpos maternos anti-Ro/SSA?
+= El bloqueo cardiaco congénito
+- La luxación congénita de cadera
+- El labio leporino
+- La artritis idiopática juvenil
+X: Los anti-Ro/SSA se asocian a lupus neonatal y bloqueo cardiaco congénito; el riesgo sube si un hijo anterior lo tuvo y se vigila el intervalo PR fetal.
+q: Which complication in the baby is associated with maternal anti-Ro/SSA antibodies?
+= Congenital heart block
+- Developmental dysplasia of the hip
+- Cleft lip
+- Juvenile idiopathic arthritis
+x: Anti-Ro/SSA antibodies are linked to neonatal lupus and congenital heart block; the risk rises if a previous child was affected, and the fetal PR interval is monitored.
+
+@tratamiento|est|guias-de-actuacion/guia-de-embarazo-y-lactancia-en-enfermedades-reumaticas/|no suspender en el lupus
+Q: Una mujer con lupus que toma hidroxicloroquina se queda embarazada. ¿Qué debe hacer con el fármaco?
+= Mantenerlo durante todo el embarazo
+- Suspenderlo en cuanto lo sepa
+- Cambiarlo por metotrexato
+- Tomarlo solo en el tercer trimestre
+X: La hidroxicloroquina es compatible con el embarazo y no debe suspenderse en el lupus: reduce los brotes y probablemente el bloqueo cardiaco congénito.
+q: A woman with lupus taking hydroxychloroquine becomes pregnant. What should she do with the medicine?
+= Continue it throughout pregnancy
+- Stop it as soon as she finds out
+- Switch it to methotrexate
+- Take it only in the third trimester
+x: Hydroxychloroquine is compatible with pregnancy and should not be stopped in lupus: it reduces flares and probably congenital heart block.
+
+@diagnostico|pro|escalas-y-valores/das28-cdai-y-sdai/|SDAI
+Q: ¿Qué valor de SDAI define la remisión en la artritis reumatoide?
+= 3,3 o menos
+- Menos de 2,6
+- 10 o menos
+- 22 o menos
+X: La remisión es SDAI ≤ 3,3, CDAI ≤ 2,8 o DAS28-VSG < 2,6; un SDAI ≤ 3,3 equivale en la práctica a la remisión booleana.
+q: Which SDAI value defines remission in rheumatoid arthritis?
+= 3.3 or less
+- Less than 2.6
+- 10 or less
+- 22 or less
+x: Remission is SDAI ≤ 3.3, CDAI ≤ 2.8 or DAS28-ESR < 2.6; an SDAI ≤ 3.3 is practically equivalent to Boolean remission.
+
+@diagnostico|est|escalas-y-valores/asdas-y-basdai/|última semana
+Q: ¿A qué periodo deben referirse las respuestas del BASDAI?
+= A la última semana
+- Solo al día de hoy
+- Al último año
+- Al peor día del último mes
+X: El BASDAI se refiere a la última semana; conviene responder con sinceridad, sin minimizar ni exagerar.
+q: Which period should BASDAI answers refer to?
+= The last week
+- Only today
+- The last year
+- The worst day of the last month
+x: The BASDAI refers to the last week; answers should be honest, neither minimising nor exaggerating.
+
+@diagnostico|pro|escalas-y-valores/dapsa-y-mda-en-artritis-psoriasica/|DAPSA
+Q: ¿Qué valor del DAPSA corresponde a la remisión?
+= 4 o menos
+- 14 o menos
+- 28 o menos
+- Menos de 2,6
+X: DAPSA ≤ 4 es remisión; > 4 a ≤ 14, actividad baja; > 14 a ≤ 28, moderada; > 28, alta.
+q: Which DAPSA value corresponds to remission?
+= 4 or less
+- 14 or less
+- 28 or less
+- Less than 2.6
+x: DAPSA ≤ 4 is remission; > 4 to ≤ 14, low activity; > 14 to ≤ 28, moderate; > 28, high.
+
+@diagnostico|pro|escalas-y-valores/sledai-bilag-y-slicc-en-lupus/|DORIS
+Q: Según la definición DORIS 2021 de remisión en el lupus, ¿qué dosis máxima de prednisona se permite?
+= 5 mg/día
+- 7,5 mg/día
+- 10 mg/día
+- 20 mg/día
+X: La remisión DORIS exige SLEDAI clínico 0, valoración del médico < 0,5 y prednisona ≤ 5 mg/día; en LLDAS se admite hasta 7,5 mg/día.
+q: According to the DORIS 2021 definition of remission in lupus, what is the maximum prednisone dose allowed?
+= 5 mg/day
+- 7.5 mg/day
+- 10 mg/day
+- 20 mg/day
+x: DORIS remission requires clinical SLEDAI 0, physician global assessment < 0.5 and prednisone ≤ 5 mg/day; LLDAS allows up to 7.5 mg/day.
+
+@diagnostico|est|escalas-y-valores/haq-y-medidas-de-funcion/|no es específico
+Q: Una persona con artritis reumatoide en remisión tiene un HAQ alto. ¿Qué puede explicarlo?
+= Daño articular, artrosis, edad o depresión
+- Siempre una artritis activa que obliga a subir el biológico
+- Un error, porque el HAQ solo mide la PCR
+- Que el HAQ solo se usa en niños
+X: El HAQ no es específico: sube con el daño estructural, la edad, la artrosis, la obesidad o la depresión, no solo con la inflamación.
+q: A person with rheumatoid arthritis in remission has a high HAQ. What may explain it?
+= Joint damage, osteoarthritis, age or depression
+- Always active arthritis requiring the biologic to be stepped up
+- An error, because the HAQ only measures CRP
+- The fact that the HAQ is only used in children
+x: The HAQ is not specific: it rises with structural damage, age, osteoarthritis, obesity or depression, not only with inflammation.
+
+@diagnostico|est|escalas-y-valores/frax-y-t-score/|40 y 90 años
+Q: ¿En qué rango de edad se usa el FRAX?
+= Entre los 40 y los 90 años
+- Desde el nacimiento
+- Solo en menores de 30 años
+- Solo después de los 95 años
+X: El FRAX se usa entre los 40 y 90 años; no se aplica en niños ni antes de los 40.
+q: In which age range is FRAX used?
+= Between 40 and 90 years
+- From birth
+- Only under 30
+- Only after 95
+x: FRAX is used between the ages of 40 and 90; it is not applied in children or before 40.
+
+@artritis|pro|escalas-y-valores/criterios-de-clasificacion-que-son-y-que-no-son/|6 de 10
+Q: ¿Qué puntuación exigen los criterios ACR/EULAR 2010 para clasificar una artritis reumatoide?
+= 6 o más de 10 puntos
+- 3 o más de 5 puntos
+- 9 o más de 20 puntos
+- 10 o más de 10 puntos
+X: Con al menos una articulación con sinovitis sin mejor explicación, se suman articulaciones, serología, reactantes y duración hasta 6 o más de 10.
+q: What score do the ACR/EULAR 2010 criteria require to classify rheumatoid arthritis?
+= 6 or more out of 10 points
+- 3 or more out of 5 points
+- 9 or more out of 20 points
+- 10 out of 10 points
+x: With at least one joint with synovitis and no better explanation, joints, serology, acute phase reactants and duration are added up to 6 or more out of 10.

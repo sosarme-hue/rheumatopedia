@@ -1,0 +1,279 @@
+@diagnostico|est|escalas-y-valores/valores-de-referencia-en-reumatologia/|1 de cada 20
+Q: Los valores de referencia de un laboratorio suelen abarcar al 95 % central de la población sana. ¿Qué implica esto?
+= Que 1 de cada 20 personas sanas sale fuera de rango
+- Que cualquier valor fuera de rango indica una enfermedad
+- Que el rango es idéntico en todos los laboratorios
+- Que solo el 5 % de los enfermos tiene valores alterados
+X: Como el rango recoge al 95 % central de las personas sanas, 1 de cada 20 sanas queda fuera en cada prueba; un valor fuera de rango obliga a mirar el contexto, no equivale a enfermedad.
+q: Laboratory reference ranges usually cover the central 95% of the healthy population. What does this imply?
+= That 1 in 20 healthy people falls outside the range
+- That any out-of-range value indicates disease
+- That the range is identical in every laboratory
+- That only 5% of patients have abnormal values
+x: Because the range covers the central 95% of healthy people, 1 in 20 healthy people falls outside it on each test; an abnormal value must be read in context and does not equal disease.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/moverse-con-un-plan-ejercicio-en-enfermedades-reumaticas/|fracturas vertebrales
+Q: En una mujer con osteoporosis y fracturas vertebrales previas, ¿qué precaución de ejercicio es la indicada?
+= Evitar flexionar la columna cargando peso, con un programa supervisado
+- Evitar cualquier ejercicio de fuerza de por vida
+- Practicar solo abdominales con carga para proteger la columna
+- Hacer únicamente ejercicios de alto impacto y saltos
+X: La fuerza progresiva protege el hueso; si hay fracturas vertebrales se evita la flexión de columna con carga y se pide un programa supervisado.
+q: In a woman with osteoporosis and previous vertebral fractures, which exercise precaution is appropriate?
+= Avoid loaded spinal flexion, with a supervised programme
+- Avoid all strength exercise for life
+- Do only weighted sit-ups to protect the spine
+- Do only high-impact exercises and jumping
+x: Progressive strength training protects bone; with vertebral fractures, loaded spinal flexion is avoided and a supervised programme is requested.
+
+@tratamiento|est|vivir-con-una-enfermedad-reumatica/embarazo-fertilidad-y-lactancia/|colestiramina
+Q: Una mujer que toma leflunomida descubre que está embarazada sin haberlo planeado. ¿Qué medida es característica de este fármaco?
+= Un lavado con colestiramina, contactando pronto con su equipo
+- Duplicar la dosis para evitar un brote
+- Cambiarla a micofenolato de inmediato
+- Esperar a la revisión programada dentro de seis meses
+X: La leflunomida está contraindicada y requiere un lavado con colestiramina si se busca el embarazo o hay uno no previsto; hay que contactar con el equipo en unos días.
+q: A woman taking leflunomide finds she has an unplanned pregnancy. Which measure is characteristic of this drug?
+= A colestyramine washout, contacting her team promptly
+- Doubling the dose to prevent a flare
+- Switching it to mycophenolate immediately
+- Waiting for the routine review in six months
+x: Leflunomide is contraindicated and needs a colestyramine washout if pregnancy is planned or unplanned; the team should be contacted within days.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/vacunas-e-infecciones-con-tratamiento-inmunosupresor/|72 horas
+Q: Un paciente que toma un inhibidor de JAK nota una erupción dolorosa en banda en un lado del tórax. ¿Qué debe hacer?
+= Consultar en las primeras 72 horas para empezar un antiviral
+- Esperar dos semanas a ver si desaparece sola
+- Aplicar una crema de corticoide y seguir igual
+- Duplicar la dosis del inhibidor de JAK
+X: Es probable un herpes zóster, más frecuente con inhibidores de JAK; el antiviral funciona mejor cuanto antes se empiece, idealmente en las primeras 72 horas.
+q: A patient on a JAK inhibitor notices a painful band-like rash on one side of the chest. What should he do?
+= Seek advice within the first 72 hours to start an antiviral
+- Wait two weeks to see if it goes away
+- Apply a steroid cream and carry on as usual
+- Double the JAK inhibitor dose
+x: Herpes zoster is likely, and more common with JAK inhibitors; the antiviral works best the earlier it is started, ideally within 72 hours.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/trabajo-descanso-y-autonomia/|fatiga
+Q: Según las recomendaciones EULAR sobre la fatiga en enfermedades reumáticas, ¿qué medida tiene más pruebas a su favor?
+= La actividad física
+- Un fármaco estimulante específico
+- El reposo prolongado en cama
+- Los suplementos de hierro sin anemia
+X: La actividad física es la medida con más pruebas; no se recomiendan fármacos específicos para la fatiga y el reposo excesivo la empeora.
+q: According to EULAR recommendations on fatigue in rheumatic diseases, which measure has the most evidence?
+= Physical activity
+- A specific stimulant medicine
+- Prolonged bed rest
+- Iron supplements without anaemia
+x: Physical activity has the most evidence; no specific drugs for fatigue are recommended and excessive rest makes it worse.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/corazon-tabaco-y-metabolismo/|1,5 veces
+Q: Aproximadamente, ¿cuánto mayor es el riesgo cardiovascular en la artritis reumatoide respecto a la población general?
+= Alrededor de 1,5 veces
+- Igual que en la población general
+- Unas 10 veces mayor
+- La mitad que en la población general
+X: En la artritis reumatoide el riesgo cardiovascular es aproximadamente 1,5 veces el de la población general, del mismo orden que en la diabetes tipo 2 en algunos estudios.
+q: Roughly how much higher is cardiovascular risk in rheumatoid arthritis than in the general population?
+= About 1.5 times higher
+- The same as in the general population
+- About 10 times higher
+- Half that of the general population
+x: In rheumatoid arthritis cardiovascular risk is about 1.5 times that of the general population, of a similar order to type 2 diabetes in some studies.
+
+@infancia-organos|pro|vivir-con-una-enfermedad-reumatica/infancia-adolescencia-y-transicion/|hexacetonido de triamcinolona
+Q: En un niño con AIJ que afecta a pocas articulaciones, ¿qué tratamiento es de elección según la guía ACR 2026?
+= Infiltraciones articulares con hexacetónido de triamcinolona
+- Prednisona oral a dosis altas durante meses
+- Un inhibidor de la IL-1 como primera opción
+- AINE de forma indefinida sin otro tratamiento
+X: Las infiltraciones con hexacetónido de triamcinolona son de elección cuando hay pocas articulaciones afectadas; la guía resta protagonismo a AINE y corticoides orales.
+q: In a child with JIA affecting few joints, which treatment is first choice according to the ACR 2026 guideline?
+= Intra-articular injections of triamcinolone hexacetonide
+- High-dose oral prednisone for months
+- An IL-1 inhibitor as first option
+- Indefinite NSAIDs with no other treatment
+x: Triamcinolone hexacetonide injections are first choice when few joints are affected; the guideline gives less prominence to NSAIDs and oral steroids.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/alimentacion-peso-y-suplementos/|glucosamina
+Q: ¿Qué dicen las guías NICE y OARSI sobre la glucosamina y la condroitina en la artrosis?
+= No recomiendan ofrecerlas, por sus resultados contradictorios
+- Las recomiendan como primer escalón antes del ejercicio
+- Las consideran capaces de regenerar el cartílago
+- Las recomiendan solo en inyección intraarticular
+X: NICE NG226 y OARSI 2019 no recomiendan ofrecer glucosamina ni condroitina en la artrosis; no cabe esperar un beneficio claro.
+q: What do the NICE and OARSI guidelines say about glucosamine and chondroitin in osteoarthritis?
+= They advise against offering them, given conflicting results
+- They recommend them as a first step before exercise
+- They consider them able to regenerate cartilage
+- They recommend them only as intra-articular injections
+x: NICE NG226 and OARSI 2019 do not recommend offering glucosamine or chondroitin in osteoarthritis; no clear benefit should be expected.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/sueno-animo-y-dolor/|nociplastico
+Q: Una mujer con AR tiene la ecografía sin sinovitis pero persisten el dolor difuso, la fatiga y el mal sueño. ¿Qué enfoque es el adecuado?
+= Tratar el dolor nociplástico según su mecanismo
+- Cambiar el biológico por otro más potente
+- Aumentar la dosis de corticoide de forma mantenida
+- Añadir un opioide fuerte a largo plazo
+X: Con la artritis controlada puede persistir un dolor nociplástico; aumentar o cambiar el biológico no suele ayudar y hay que tratar el dolor por su mecanismo.
+q: A woman with RA has an ultrasound scan without synovitis, but diffuse pain, fatigue and poor sleep persist. Which approach is appropriate?
+= Treat the nociplastic pain by its mechanism
+- Switch the biologic to a more potent one
+- Increase the steroid dose long term
+- Add a strong opioid long term
+x: With arthritis controlled, nociplastic pain may persist; increasing or switching the biologic rarely helps and pain should be treated according to its mechanism.
+
+@tratamiento|est|vivir-con-una-enfermedad-reumatica/como-afrontar-un-brote/|una vez por semana
+Q: Durante un brote, un paciente pregunta si puede tomar el metotrexato a diario unos días. ¿Qué se le responde?
+= No: sigue siendo semanal; doblarlo es tóxico
+- Sí, durante tres días seguidos como máximo
+- Sí, si lo acompaña de ácido fólico
+- Solo si el brote dura más de una semana
+X: El metotrexato se toma una vez por semana; doblarlo o tomarlo a diario por un brote es tóxico. No se cambia el tratamiento de fondo por cuenta propia.
+q: During a flare, a patient asks whether he can take methotrexate daily for a few days. What is he told?
+= No: it stays weekly; doubling it is toxic
+- Yes, for three days in a row at most
+- Yes, if he also takes folic acid
+- Only if the flare lasts longer than a week
+x: Methotrexate is taken once a week; doubling it or taking it daily for a flare is toxic. Background treatment should not be changed on one's own.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/viajar-con-una-enfermedad-reumatica/|equipaje de mano
+Q: Una persona que se pone un biológico subcutáneo va a viajar en avión. ¿Dónde debe llevar la medicación?
+= En el equipaje de mano, con informe
+- En la maleta facturada, en bodega
+- Enviada por correo al destino
+- Congelada en una bolsa con hielo seco
+X: La bodega puede congelarse y las maletas se pierden; se lleva en el equipaje de mano, con un informe en inglés y bolsa isotérmica sin contacto directo con los acumuladores.
+q: A person using a subcutaneous biologic is travelling by plane. Where should the medication be carried?
+= In hand luggage, with a medical letter
+- In checked luggage, in the hold
+- Posted ahead to the destination
+- Frozen in a bag with dry ice
+x: The hold can freeze and suitcases get lost; it goes in hand luggage, with a letter in English and an insulated bag without direct contact with the ice packs.
+
+@vivir|pro|novedades/terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes/|sindrome de liberacion de citocinas
+Q: ¿Cuál es una complicación característica de los primeros días tras la infusión CAR-T, que en autoinmunidad suele ser leve?
+= El síndrome de liberación de citocinas
+- La fibrosis pulmonar irreversible a los pocos días
+- La osteonecrosis de cadera
+- La hipertensión pulmonar
+X: El síndrome de liberación de citocinas causa fiebre y bajada de la tensión; en autoinmunidad ha sido casi siempre leve, probablemente por haber menos células diana que en un linfoma.
+q: Which complication is typical in the first days after CAR-T infusion, and is usually mild in autoimmune disease?
+= Cytokine release syndrome
+- Irreversible pulmonary fibrosis within days
+- Osteonecrosis of the hip
+- Pulmonary hypertension
+x: Cytokine release syndrome causes fever and a fall in blood pressure; in autoimmunity it has almost always been mild, probably because there are fewer target cells than in lymphoma.
+
+@tratamiento|est|novedades/anifrolumab-y-nuevas-dianas-en-lupus/|neuropsiquiatrico grave
+Q: ¿En qué situación no está indicado el anifrolumab?
+= En la nefritis lúpica activa grave y el lupus neuropsiquiátrico grave
+- En el lupus con afectación predominante de piel y articulaciones
+- En el lupus moderado que no responde a la hidroxicloroquina
+- En el lupus que no permite bajar la prednisona de 5 mg/día
+X: La nefritis lúpica activa grave y el lupus neuropsiquiátrico grave se excluyeron de los ensayos TULIP; su mejor efecto se ve en piel y articulaciones.
+q: In which situation is anifrolumab not indicated?
+= Severe active lupus nephritis and severe neuropsychiatric lupus
+- Lupus mainly affecting the skin and joints
+- Moderate lupus not responding to hydroxychloroquine
+- Lupus in which prednisone cannot be reduced below 5 mg/day
+x: Severe active lupus nephritis and severe neuropsychiatric lupus were excluded from the TULIP trials; its best effect is seen in skin and joints.
+
+@tratamiento|est|novedades/obinutuzumab-y-voclosporina-en-nefritis-lupica/|triple terapia
+Q: ¿Qué estrategia prefiere la guía ACR 2024 en la nefritis lúpica de clase III/IV?
+= La triple terapia con un tercer fármaco añadido
+- Corticoides en monoterapia a dosis altas
+- Hidroxicloroquina sola sin inmunosupresores
+- Esperar a la insuficiencia renal para tratar
+X: La ACR 2024 prefiere la triple terapia (por ejemplo, corticoide con micofenolato más belimumab o un inhibidor de la calcineurina) y reserva la doble para cuando la triple no sea posible.
+q: Which strategy does the ACR 2024 guideline prefer in class III/IV lupus nephritis?
+= Triple therapy with an added third drug
+- High-dose steroid monotherapy
+- Hydroxychloroquine alone without immunosuppressants
+- Waiting for kidney failure before treating
+x: ACR 2024 prefers triple therapy (for example steroid with mycophenolate plus belimumab or a calcineurin inhibitor) and keeps dual therapy for when triple is not possible.
+
+@autoinmunidad|est|novedades/sindrome-vexas-una-enfermedad-descubierta-en-2020/|cromosoma X
+Q: ¿Por qué el síndrome VEXAS afecta casi solo a varones?
+= Porque UBA1 está en el cromosoma X y en ellos la mutación no queda compensada
+- Porque la testosterona activa la mutación en la vejez
+- Porque solo los varones heredan el gen alterado de la madre
+- Porque las mujeres tienen anticuerpos protectores
+X: Los varones solo tienen un cromosoma X, así que la mutación de UBA1 no se compensa; las mujeres afectadas son excepcionales.
+q: Why does VEXAS syndrome affect almost only men?
+= Because UBA1 is on the X chromosome and in men the mutation is not compensated
+- Because testosterone activates the mutation in old age
+- Because only men inherit the faulty gene from their mother
+- Because women have protective antibodies
+x: Men have only one X chromosome, so the UBA1 mutation is not compensated; affected women are exceptional.
+
+@artritis|est|novedades/prevencion-de-la-artritis-reumatoide-en-personas-en-riesgo/|no equivale
+Q: Una mujer sin síntomas tiene anticuerpos anti-CCP positivos en un análisis hecho por otro motivo. ¿Qué es correcto?
+= Tener anti-CCP no equivale a tener artritis reumatoide
+- Tiene ya una artritis reumatoide y debe empezar metotrexato
+- Debe recibir abatacept preventivo como tratamiento autorizado
+- El resultado carece de relación con la artritis reumatoide
+X: Los anti-CCP pueden aparecer años antes de la AR, pero muchas personas con anticuerpos nunca la desarrollan; el resultado se interpreta con síntomas y exploración.
+q: A woman without symptoms has positive anti-CCP antibodies on a test done for another reason. What is correct?
+= Having anti-CCP does not equal having rheumatoid arthritis
+- She already has rheumatoid arthritis and should start methotrexate
+- She should receive preventive abatacept as an approved treatment
+- The result bears no relation to rheumatoid arthritis
+x: Anti-CCP antibodies can appear years before RA, but many people with them never develop the disease; the result is interpreted alongside symptoms and examination.
+
+@diagnostico|pro|novedades/inteligencia-artificial-e-imagen-en-reumatologia/|alto riesgo
+Q: ¿Cómo clasifica el Reglamento de Inteligencia Artificial de la UE (2024/1689) la IA médica?
+= Como IA de alto riesgo
+- Como IA de riesgo mínimo, sin obligaciones
+- Como IA prohibida en toda la Unión Europea
+- Como un simple programa de ofimática
+X: La IA médica es de alto riesgo según el Reglamento (UE) 2024/1689, con obligaciones escalonadas hasta 2027; además, como producto sanitario necesita marcado CE (Reglamento 2017/745).
+q: How does the EU Artificial Intelligence Act (2024/1689) classify medical AI?
+= As high-risk AI
+- As minimal-risk AI, with no obligations
+- As AI banned throughout the European Union
+- As simple office software
+x: Medical AI is high risk under Regulation (EU) 2024/1689, with obligations phased in until 2027; as a medical device it also needs CE marking (Regulation 2017/745).
+
+@tratamiento|pro|novedades/inhibidores-de-jak-lo-que-enseno-el-estudio-oral-surveillance/|alternativas adecuadas
+Q: Según la EMA, ¿cómo deben usarse los inhibidores de JAK en una persona de 70 años con artritis reumatoide?
+= Solo si no hay alternativas adecuadas
+- Como primera opción antes del metotrexato
+- Nunca, porque están retirados del mercado
+- Sin restricciones, igual que en personas jóvenes
+X: Desde 2022-2023 la EMA restringe los JAKi en ≥ 65 años, fumadores o exfumadores de larga duración, con riesgo cardiovascular o de cáncer, a cuando no haya alternativas adecuadas.
+q: According to the EMA, how should JAK inhibitors be used in a 70-year-old with rheumatoid arthritis?
+= Only if no suitable alternatives exist
+- As first choice before methotrexate
+- Never, because they have been withdrawn
+- Without restriction, as in young people
+x: Since 2022-2023 the EMA restricts JAK inhibitors in people aged ≥ 65, current or long-term former smokers, or with cardiovascular or cancer risk, to when no suitable alternatives exist.
+
+@artrosis-dolor|est|novedades/nuevos-tratamientos-para-la-artrosis/|tanezumab
+Q: ¿Por qué se abandonó el desarrollo de los anti-NGF como el tanezumab en la artrosis?
+= Porque causaban artrosis rápidamente progresiva
+- Porque no aliviaban el dolor en absoluto
+- Porque solo podían administrarse por vía oral a diario
+- Porque eran más baratos que los AINE
+X: Los anti-NGF aliviaban el dolor más que los AINE, pero en una parte de los pacientes causaban destrucción articular; su desarrollo se abandonó en 2021.
+q: Why was development of anti-NGF drugs such as tanezumab abandoned in osteoarthritis?
+= Because they caused rapidly progressive osteoarthritis
+- Because they did not relieve pain at all
+- Because they could only be given by mouth every day
+- Because they were cheaper than NSAIDs
+x: Anti-NGF drugs relieved pain more than NSAIDs, but in some patients they caused joint destruction; their development was abandoned in 2021.
+
+@diagnostico|est|escalas-y-valores/valores-de-referencia-en-reumatologia/|12 semanas
+Q: Un análisis muestra anticardiolipina a título moderado en una mujer con un aborto previo. ¿Qué hay que hacer antes de considerarlo un resultado positivo persistente?
+= Repetirlo al menos 12 semanas después
+- Repetirlo al día siguiente
+- No repetirlo nunca, porque basta una determinación
+- Repetirlo solo si se queda embarazada de nuevo
+X: Los antifosfolípidos deben confirmarse en una segunda determinación al menos 12 semanas después.
+q: A test shows moderate-titre anticardiolipin in a woman with a previous miscarriage. What must be done before regarding it as persistently positive?
+= Repeat it at least 12 weeks later
+- Repeat it the next day
+- Never repeat it, as one result is enough
+- Repeat it only if she becomes pregnant again
+x: Antiphospholipid antibodies must be confirmed on a second test at least 12 weeks later.

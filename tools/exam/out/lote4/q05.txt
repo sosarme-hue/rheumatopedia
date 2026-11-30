@@ -1,0 +1,279 @@
+@tratamiento|pro|enfermedades/nefritis-lupica/|respuesta renal completa
+Q: Según KDIGO 2024, ¿qué define una respuesta renal completa en la nefritis lúpica?
+= Proteinuria < 0,5 g/g con filtrado glomerular estable
+- Desaparición del anti-ADN y normalización del C3
+- Proteinuria < 3 g/g con una reducción del 25 %
+- Ausencia de hematuria en una sola tira reactiva
+X: La respuesta completa se define por un cociente proteína/creatinina por debajo de 0,5 g/g con filtrado estable, habitualmente en 6-12 meses; los anticuerpos y el complemento no bastan para valorar la respuesta.
+q: According to KDIGO 2024, what defines a complete renal response in lupus nephritis?
+= Proteinuria < 0.5 g/g with stable glomerular filtration rate
+- Disappearance of anti-DNA and normalisation of C3
+- Proteinuria < 3 g/g with a 25% reduction
+- No haematuria on a single dipstick
+x: Complete response is defined by a protein/creatinine ratio below 0.5 g/g with stable filtration, usually within 6-12 months; antibodies and complement alone are not enough to judge response.
+
+@diagnostico|est|enfermedades/sindromes-reumaticos-paraneoplasicos/|marcadores tumorales
+Q: ¿Qué papel tienen los marcadores tumorales (CEA, CA-125, CA 19-9, PSA) ante la sospecha de un síndrome reumático paraneoplásico?
+= Son útiles en contextos concretos, pero un valor normal no descarta un cáncer
+- Sirven como cribado general: si son normales, se descarta el cáncer
+- Un valor elevado basta para diagnosticar el cáncer
+- Sustituyen a la TC de tórax, abdomen y pelvis
+X: Los marcadores tumorales no sirven como cribado general: uno elevado no es un diagnóstico y uno normal no descarta el tumor; la búsqueda se guía por la clínica y la imagen.
+q: What role do tumour markers (CEA, CA-125, CA 19-9, PSA) play when a paraneoplastic rheumatic syndrome is suspected?
+= They help in specific settings, but a normal value does not rule out cancer
+- They serve as general screening: if normal, cancer is ruled out
+- A raised value is enough to diagnose cancer
+- They replace CT of the chest, abdomen and pelvis
+x: Tumour markers are not useful as general screening: a raised one is not a diagnosis and a normal one does not exclude a tumour; the search is guided by the clinical picture and imaging.
+
+@diagnostico|est|sintomas/dolor-articular-como-distinguir-sus-causas/|liquido sinovial
+Q: La artrocentesis de una rodilla aguda muestra 85.000 leucocitos/µL con un 94 % de neutrófilos. ¿Cuál es la interpretación más adecuada?
+= Sospecha de infección: Gram y cultivo siempre, aunque haya cristales
+- Líquido no inflamatorio, compatible con artrosis activa
+- Inflamación típica de artritis reumatoide, sin necesidad de cultivo
+- Si aparecen cristales de urato, la infección queda descartada
+X: Más de 50.000 leucocitos/µL con más del 90 % de neutrófilos sugiere infección (o una crisis intensa por cristales); siempre se cultiva, porque la presencia de cristales no excluye una infección.
+q: Aspiration of an acutely swollen knee shows 85,000 leucocytes/µL with 94% neutrophils. What is the most appropriate interpretation?
+= Suspected infection: always Gram stain and culture, even with crystals
+- Non-inflammatory fluid, compatible with active osteoarthritis
+- Inflammation typical of rheumatoid arthritis, with no need for culture
+- If urate crystals are found, infection is ruled out
+x: More than 50,000 leucocytes/µL with over 90% neutrophils suggests infection (or an intense crystal flare); culture is always sent because the presence of crystals does not exclude infection.
+
+@diagnostico|est|sintomas/articulaciones-hinchadas/|Staphylococcus aureus
+Q: ¿Cuál es el germen más frecuente de la artritis séptica?
+= Staphylococcus aureus
+- Escherichia coli
+- Neisseria gonorrhoeae
+- Mycobacterium tuberculosis
+X: Staphylococcus aureus es la causa más frecuente; la fiebre puede faltar, sobre todo en personas mayores o inmunodeprimidas, y el cartílago puede dañarse en pocos días.
+q: What is the most common organism causing septic arthritis?
+= Staphylococcus aureus
+- Escherichia coli
+- Neisseria gonorrhoeae
+- Mycobacterium tuberculosis
+x: Staphylococcus aureus is the most common cause; fever may be absent, especially in older or immunosuppressed people, and cartilage can be damaged within days.
+
+@diagnostico|pro|sintomas/rigidez-matutina/|EULAR/ACR 2012
+Q: ¿Qué requisitos previos exigen los criterios de clasificación EULAR/ACR 2012 de la polimialgia reumática antes de puntuar?
+= Tener 50 años o más, dolor en ambos hombros y PCR o VSG elevadas
+- Tener 65 años o más, fiebre y factor reumatoide positivo
+- Rigidez de más de 2 horas, dolor de caderas y anti-CCP positivo
+- Biopsia de arteria temporal positiva y anemia
+X: Tras esos requisitos se puntúan la rigidez matutina de más de 45 minutos, la ausencia de FR y anti-CCP, el dolor de caderas y la ausencia de otras articulaciones; con 4 o más puntos (5 con ecografía) se clasifica como polimialgia.
+q: Which entry requirements do the 2012 EULAR/ACR classification criteria for polymyalgia rheumatica demand before scoring?
+= Age 50 or over, pain in both shoulders and raised CRP or ESR
+- Age 65 or over, fever and positive rheumatoid factor
+- Stiffness for more than 2 hours, hip pain and positive anti-CCP
+- Positive temporal artery biopsy and anaemia
+x: After these requirements, morning stiffness over 45 minutes, absence of RF and anti-CCP, hip pain and absence of other joint involvement are scored; 4 or more points (5 with ultrasound) classify the case as polymyalgia.
+
+@diagnostico|est|sintomas/dolor-de-espalda-inflamatorio-o-mecanico/|ejercicio
+Q: ¿Qué rasgo es típico del dolor lumbar inflamatorio, como el de la espondiloartritis axial?
+= Mejora con el ejercicio y despierta en la segunda mitad de la noche
+- Mejora con el reposo en cama y empeora al caminar
+- Empieza bruscamente tras levantar un peso del suelo
+- Baja por detrás de la pierna hasta el pie y empeora al toser
+X: El dolor inflamatorio empieza de forma insidiosa en personas jóvenes, dura más de 3 meses, empeora con el reposo, despierta de madrugada y mejora con el ejercicio.
+q: Which feature is typical of inflammatory back pain, such as that of axial spondyloarthritis?
+= It improves with exercise and wakes the person in the second half of the night
+- It improves with bed rest and worsens on walking
+- It starts suddenly after lifting a heavy object off the floor
+- It radiates down the back of the leg to the foot and worsens on coughing
+x: Inflammatory pain starts insidiously in young people, lasts more than 3 months, worsens with rest, wakes the person in the early hours and improves with exercise.
+
+@tratamiento|pro|sintomas/dolor-de-hombro/|CSAW
+Q: ¿Qué mostró el ensayo CSAW (Lancet, 2018) sobre la descompresión subacromial en el dolor subacromial?
+= No superó a una artroscopia simulada
+- Fue claramente superior a la fisioterapia a los 5 años
+- Curó la tendinopatía en la mayoría de los casos
+- Solo fue eficaz combinada con corticoides orales
+X: La descompresión subacromial no aportó más que una cirugía simulada en CSAW ni en FIMPACT; la base del tratamiento es el ejercicio progresivo, con infiltración si el dolor impide hacerlo.
+q: What did the CSAW trial (Lancet, 2018) show about subacromial decompression for subacromial pain?
+= It was no better than a placebo arthroscopy
+- It was clearly superior to physiotherapy at 5 years
+- It cured the tendinopathy in most cases
+- It was only effective combined with oral corticosteroids
+x: Subacromial decompression added nothing over sham surgery in CSAW or in FIMPACT; the mainstay of treatment is progressive exercise, with an injection if pain prevents it.
+
+@diagnostico|est|sintomas/dolor-de-hombro/|ecografia
+Q: Una ecografía de hombro en una persona de 68 años muestra una rotura parcial del manguito. ¿Cómo debe interpretarse?
+= Con cautela: a esa edad son frecuentes las roturas sin dolor
+- Como indicación automática de reparación quirúrgica
+- Como prueba de que el dolor viene en realidad del cuello
+- Como hallazgo excepcional que obliga a hacer una resonancia urgente
+X: A partir de los 60 años son frecuentes las roturas parciales o completas sin dolor; la exploración es la que manda y la resonancia se reserva si se plantea cirugía o se sospecha tumor o infección.
+q: A shoulder ultrasound scan in a 68-year-old shows a partial rotator cuff tear. How should it be interpreted?
+= With caution: at that age tears without pain are common
+- As an automatic indication for surgical repair
+- As proof that the pain really comes from the neck
+- As an exceptional finding requiring an urgent MRI scan
+x: From the age of 60, partial or full-thickness tears without pain are common; examination is what counts, and MRI is reserved for when surgery is considered or a tumour or infection is suspected.
+
+@tratamiento|est|sintomas/dolor-de-rodilla/|artroscopia
+Q: Un hombre de 64 años con dolor de rodilla tiene en la resonancia una rotura degenerativa de menisco, sin bloqueo. ¿Qué tratamiento es el adecuado?
+= Ejercicio y fisioterapia
+- Artroscopia con meniscectomía parcial
+- Lavado articular artroscópico
+- Inmovilización con férula durante un mes
+X: La artroscopia no aporta beneficio duradero en la rodilla degenerativa; NICE NG226 solo la contempla si hay un bloqueo verdadero.
+q: A 64-year-old man with knee pain has a degenerative meniscal tear on MRI, with no locking. What is the appropriate treatment?
+= Exercise and physiotherapy
+- Arthroscopy with partial meniscectomy
+- Arthroscopic joint lavage
+- Immobilisation in a splint for a month
+x: Arthroscopy offers no lasting benefit in the degenerative knee; NICE NG226 only considers it if there is true locking.
+
+@tratamiento|pro|sintomas/dolor-de-manos-y-dedos/|artrosis erosiva
+Q: Según la guía de la ACR de 2026, ¿qué fármaco puede considerarse de forma condicional en la artrosis erosiva de manos?
+= Metotrexato
+- Hidroxicloroquina
+- Un anti-TNF
+- Prednisona oral continuada
+X: La ACR admite de forma condicional el metotrexato en la artrosis erosiva y desaconseja la hidroxicloroquina; la base del tratamiento son la educación, los ejercicios, las ortesis y los AINE tópicos.
+q: According to the 2026 ACR guideline, which drug may be conditionally considered in erosive hand osteoarthritis?
+= Methotrexate
+- Hydroxychloroquine
+- A TNF inhibitor
+- Long-term oral prednisone
+x: The ACR conditionally allows methotrexate in erosive osteoarthritis and advises against hydroxychloroquine; the mainstay of treatment is education, exercises, splints and topical NSAIDs.
+
+@diagnostico|est|sintomas/dolor-generalizado-y-fatiga/|levantarse de la silla
+Q: Una persona dice estar «muy cansada». ¿Qué dato indica debilidad real y no solo fatiga?
+= No poder subir escaleras o levantarse de la silla
+- Despertarse cansada tras una noche de mal sueño
+- Tener menos ganas de salir de casa o de quedar
+- Notar sueño y pesadez después de comer
+X: No poder levantar los brazos, subir escaleras o levantarse de la silla es debilidad objetiva, una señal de alarma que obliga a estudiar una miopatía, con CK entre otras pruebas.
+q: A person says they feel "very tired". Which finding indicates true weakness rather than just fatigue?
+= Being unable to climb stairs or get up from a chair
+- Waking up tired after a night of poor sleep
+- Feeling less like going out or meeting people
+- Feeling sleepy and heavy after meals
+x: Being unable to lift the arms, climb stairs or get up from a chair is objective weakness, a red flag that calls for investigation of a myopathy, including CK among other tests.
+
+@autoinmunidad|est|sintomas/sequedad-de-ojos-y-boca/|linfoma
+Q: Una mujer con enfermedad de Sjögren nota una parótida dura que crece desde hace semanas y manchas moradas en las piernas. ¿Por qué debe consultar pronto?
+= Porque son señales de un posible linfoma, cuyo riesgo está aumentado en el Sjögren
+- Porque indican que la hidroxicloroquina le está secando más la boca
+- Porque son signos típicos de caries por falta de saliva
+- Porque sugieren que necesita más lágrimas artificiales
+X: En el Sjögren el riesgo de linfoma, sobre todo de tipo MALT, es mayor; una glándula dura que crece, ganglios, púrpura, C4 bajo o crioglobulinas identifican a quien necesita más vigilancia.
+q: A woman with Sjögren's disease notices a hard parotid gland that has been growing for weeks and purple spots on her legs. Why should she seek prompt review?
+= Because these are warning signs of possible lymphoma, whose risk is increased in Sjögren's
+- Because they show that hydroxychloroquine is drying her mouth further
+- Because they are typical signs of caries from lack of saliva
+- Because they suggest she needs more artificial tears
+x: In Sjögren's the risk of lymphoma, especially MALT lymphoma, is higher; a hard, growing gland, lymph nodes, purpura, low C4 or cryoglobulins identify those who need closer monitoring.
+
+@autoinmunidad|pro|sintomas/debilidad-muscular/|anti-HMGCR
+Q: Un hombre de 66 años que toma atorvastatina tiene debilidad proximal intensa con CK de 8.000 U/L que no mejora semanas después de retirar la estatina. ¿Qué anticuerpo hay que buscar?
+= Anti-HMGCR
+- Anti-Mi-2
+- Anti-cN1A
+- Anti-MDA5
+X: La debilidad con CK muy alta que persiste tras retirar la estatina sugiere una miopatía necrosante inmunomediada anti-HMGCR, que requiere retirar definitivamente la estatina e inmunosupresión.
+q: A 66-year-old man taking atorvastatin has severe proximal weakness with a CK of 8,000 U/L that does not improve weeks after stopping the statin. Which antibody should be looked for?
+= Anti-HMGCR
+- Anti-Mi-2
+- Anti-cN1A
+- Anti-MDA5
+x: Weakness with very high CK that persists after stopping the statin suggests anti-HMGCR immune-mediated necrotising myopathy, which requires permanent withdrawal of statins and immunosuppression.
+
+@tratamiento|est|sintomas/fiebre-recurrente-e-inflamacion-sin-causa-clara/|a ciegas
+Q: Una persona estable lleva cuatro semanas con fiebre sin diagnóstico tras un estudio inicial. ¿Qué conducta se desaconseja?
+= Dar antibióticos o corticoides «a ciegas» antes de tener un diagnóstico
+- Llevar un diario de los episodios de fiebre y de los síntomas
+- Repetir hemocultivos y serologías según la historia clínica
+- Hacer una PET-TC si la clínica y la analítica lo orientan
+X: En la fiebre de origen desconocido estable no se recomienda tratar a ciegas, porque antibióticos y corticoides ocultan la causa; se sigue estudiando de forma dirigida.
+q: A clinically stable person has had fever for four weeks without a diagnosis after initial investigations. Which approach is discouraged?
+= Giving antibiotics or corticosteroids "blindly" before a diagnosis is made
+- Keeping a diary of the fever episodes and symptoms
+- Repeating blood cultures and serology according to the clinical history
+- Performing a PET-CT scan if the clinical and laboratory picture suggests it
+x: In stable fever of unknown origin blind treatment is not recommended, because antibiotics and corticosteroids mask the cause; targeted investigation continues.
+
+@tratamiento|pro|sintomas/manchas-en-la-piel-fotosensibilidad-y-aftas/|peso real
+Q: En el lupus cutáneo extenso tratado con hidroxicloroquina, ¿qué dosis máxima y qué control se recomiendan?
+= ≤ 5 mg/kg/día de peso real, con revisión de la retina basal y anual a partir de los 5 años
+- ≤ 10 mg/kg/día de peso ideal, sin necesidad de revisiones oculares
+- 400 mg/día fijos para todos, con revisión de la retina solo si hay síntomas
+- ≤ 2 mg/kg/día, con electrocardiograma mensual
+X: La hidroxicloroquina se dosifica a ≤ 5 mg/kg/día de peso real y requiere revisión de la retina; el tabaco empeora las lesiones y reduce su eficacia, por eso dejar de fumar es parte del tratamiento.
+q: In extensive cutaneous lupus treated with hydroxychloroquine, what maximum dose and what monitoring are recommended?
+= ≤ 5 mg/kg/day of actual body weight, with baseline retinal screening and yearly checks after 5 years
+- ≤ 10 mg/kg/day of ideal body weight, with no need for eye checks
+- A fixed 400 mg/day for everyone, with retinal checks only if symptoms occur
+- ≤ 2 mg/kg/day, with a monthly electrocardiogram
+x: Hydroxychloroquine is dosed at ≤ 5 mg/kg/day of actual body weight and requires retinal screening; smoking worsens the lesions and reduces its effectiveness, so stopping smoking is part of treatment.
+
+@diagnostico|est|diagnostico/pcr-y-vsg/|inmunoglobulinas
+Q: ¿En qué enfermedad es típico encontrar una VSG alta con una PCR normal?
+= Lupus eritematoso sistémico
+- Infección bacteriana aguda en las primeras 24 horas
+- Policitemia
+- Artrosis de rodilla
+X: En el lupus y el Sjögren el exceso de inmunoglobulinas eleva la VSG mientras la PCR suele quedar normal; en las primeras 24-48 horas de una infección ocurre lo contrario.
+q: In which disease is a high ESR with a normal CRP typically found?
+= Systemic lupus erythematosus
+- Acute bacterial infection in the first 24 hours
+- Polycythaemia
+- Knee osteoarthritis
+x: In lupus and Sjögren's, excess immunoglobulins raise the ESR while CRP usually remains normal; in the first 24-48 hours of an infection the opposite occurs.
+
+@diagnostico|est|diagnostico/factor-reumatoide-y-anti-ccp/|artrosis de rodilla
+Q: Un hombre de 78 años con dolor de rodillas al caminar, sin hinchazón y con rigidez de 10 minutos, tiene un factor reumatoide de 28 UI/mL (normal < 20) y anti-CCP negativos. ¿Qué indica este resultado?
+= No indica artritis reumatoide: un FR bajo es frecuente en mayores
+- Confirma una artritis reumatoide y obliga a iniciar metotrexato
+- Indica una artritis reumatoide seronegativa de inicio tardío
+- Obliga a repetir el factor reumatoide cada mes hasta normalizarse
+X: Hasta un 10-25 % de los mayores de 65-70 años tienen FR positivo sin enfermedad; sin artritis demostrada, un anticuerpo positivo no es una enfermedad y no se trata.
+q: A 78-year-old man with knee pain on walking, no swelling and 10 minutes of stiffness has a rheumatoid factor of 28 IU/mL (normal < 20) and negative anti-CCP. What does this result indicate?
+= It does not indicate rheumatoid arthritis: low RF is common in older people
+- It confirms rheumatoid arthritis and calls for methotrexate
+- It indicates late-onset seronegative rheumatoid arthritis
+- It requires rheumatoid factor to be repeated monthly until normal
+x: Up to 10-25% of people over 65-70 have a positive RF without disease; without demonstrated arthritis, a positive antibody is not a disease and is not treated.
+
+@diagnostico|pro|diagnostico/ana-patrones-y-ena/|DFS70
+Q: Una mujer de 38 años con cansancio, sin artritis ni otros hallazgos, tiene ANA 1:160 con patrón moteado fino denso (AC-2) y ENA y anti-ADN negativos. ¿Cómo se interpreta?
+= Patrón típico de anti-DFS70, frecuente en sanos: no indica lupus
+- Es diagnóstico de lupus eritematoso sistémico incipiente
+- Indica una esclerosis sistémica limitada en fase precoz
+- Obliga a iniciar hidroxicloroquina de forma preventiva
+X: El patrón AC-2 aislado se asocia a anticuerpos anti-DFS70, frecuentes en personas sanas; aislado y sin datos clínicos hace menos probable una conectivopatía.
+q: A 38-year-old woman with tiredness, no arthritis and no other findings has ANA 1:160 with a dense fine speckled pattern (AC-2) and negative ENA and anti-DNA. How is this interpreted?
+= A typical anti-DFS70 pattern, common in healthy people: not lupus
+- It is diagnostic of early systemic lupus erythematosus
+- It indicates early limited systemic sclerosis
+- It requires preventive hydroxychloroquine to be started
+x: An isolated AC-2 pattern is associated with anti-DFS70 antibodies, which are common in healthy people; isolated and without clinical features it makes a connective tissue disease less likely.
+
+@diagnostico|est|diagnostico/anti-adn-y-complemento-c3-c4/|mismo laboratorio
+Q: Una persona con lupus quiere comparar su anti-ADN de este año con el del año pasado. ¿Qué recomendación es correcta?
+= Usar el mismo laboratorio y la misma técnica
+- Comparar cualquier laboratorio: las cifras son universales
+- Fiarse solo del resultado más alto de los dos
+- Medir únicamente el CH50 en lugar del anti-ADN
+X: Las técnicas de anti-ADN (CLIFT, Farr, ELISA o quimioluminiscencia) difieren en sensibilidad y especificidad; para seguir la evolución conviene el mismo laboratorio y la misma técnica.
+q: A person with lupus wants to compare this year's anti-DNA result with last year's. Which recommendation is correct?
+= Use the same laboratory and the same method
+- Compare any laboratory: the values are universal
+- Rely only on the higher of the two results
+- Measure only CH50 instead of anti-DNA
+x: Anti-DNA methods (CLIFT, Farr, ELISA or chemiluminescence) differ in sensitivity and specificity; to follow trends the same laboratory and method should be used.
+
+@tratamiento|pro|diagnostico/anca-pr3-y-mpo/|avacopan
+Q: En la inducción de una vasculitis asociada a ANCA que amenaza órganos, ¿qué fármaco puede añadirse a rituximab para reducir la dosis de glucocorticoides?
+= Avacopan
+- Mepolizumab
+- Hidroxicloroquina
+- Tocilizumab
+X: La inducción de elección es glucocorticoides más rituximab (o ciclofosfamida); el avacopan permite reducir los corticoides. El mepolizumab se usa en la granulomatosis eosinofílica recidivante o refractaria.
+q: In induction treatment of organ-threatening ANCA-associated vasculitis, which drug can be added to rituximab to reduce the glucocorticoid dose?
+= Avacopan
+- Mepolizumab
+- Hydroxychloroquine
+- Tocilizumab
+x: First-choice induction is glucocorticoids plus rituximab (or cyclophosphamide); avacopan allows corticosteroids to be reduced. Mepolizumab is used in relapsing or refractory eosinophilic granulomatosis.

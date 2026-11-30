@@ -1,0 +1,279 @@
+@tratamiento|pro|tratamientos/tratamiento-de-la-osteoporosis/|FRAX
+Q: En Estados Unidos, en una mujer con osteopenia (T-score entre −1 y −2,5), ¿qué riesgo FRAX a 10 años suele justificar el tratamiento farmacológico?
+= ≥ 20 % de fractura principal o ≥ 3 % de cadera
+- ≥ 5 % de fractura principal o ≥ 1 % de cadera
+- ≥ 10 % de fractura principal o ≥ 10 % de cadera
+- ≥ 40 % de fractura principal o ≥ 15 % de cadera
+X: En la osteopenia la decisión depende del riesgo calculado: en EE. UU. se usa FRAX ≥ 20 % de fractura principal o ≥ 3 % de cadera a 10 años; en el Reino Unido, umbrales que dependen de la edad.
+q: In the United States, in a woman with osteopenia (T-score between −1 and −2.5), what 10-year FRAX risk usually justifies drug treatment?
+= ≥ 20 % major fracture or ≥ 3 % hip fracture
+- ≥ 5 % major fracture or ≥ 1 % hip fracture
+- ≥ 10 % major fracture or ≥ 10 % hip fracture
+- ≥ 40 % major fracture or ≥ 15 % hip fracture
+x: In osteopenia the decision depends on calculated risk: the US uses a 10-year FRAX of ≥ 20 % for major fracture or ≥ 3 % for hip fracture; the UK uses age-dependent thresholds.
+
+@tratamiento|est|tratamientos/infiltraciones-y-artrocentesis/|tendon de Aquiles
+Q: ¿Dónde no debe inyectarse nunca un corticoide por el riesgo de rotura?
+= Dentro del tendón de Aquiles
+- En la vaina de un dedo en resorte
+- En el túnel carpiano
+- En la bolsa trocantérea
+X: Nunca se inyecta corticoide dentro de un tendón que soporta carga, como el de Aquiles, por el riesgo de rotura. El dedo en resorte, el túnel carpiano y el dolor trocantérico sí se infiltran.
+q: Where should a steroid never be injected because of the risk of rupture?
+= Into the Achilles tendon
+- Into the sheath of a trigger finger
+- Into the carpal tunnel
+- Into the trochanteric bursa
+x: Steroid is never injected into a weight-bearing tendon such as the Achilles because of the risk of rupture. Trigger finger, carpal tunnel and trochanteric pain can be injected.
+
+@vivir|est|tratamientos/dolor-sueno-y-apoyo-psicologico/|20 minutos
+Q: ¿Cuál de estas medidas ayuda a dormir mejor?
+= Levantarse de la cama si no se duerme en unos 20 minutos
+- Tomar una copa de alcohol antes de acostarse
+- Hacer una siesta larga a última hora de la tarde
+- Quedarse en la cama hasta conseguir dormirse
+X: Levantarse si no llega el sueño ayuda; el alcohol fragmenta el sueño, las siestas largas o tardías lo empeoran y pasar horas en la cama intentando dormir mantiene el insomnio.
+q: Which of these measures helps you sleep better?
+= Getting out of bed if you have not fallen asleep in about 20 minutes
+- Having an alcoholic drink before bed
+- Taking a long nap late in the afternoon
+- Staying in bed until you manage to fall asleep
+x: Getting up if sleep does not come helps; alcohol fragments sleep, long or late naps make it worse, and spending hours in bed trying to sleep perpetuates insomnia.
+
+@tratamiento|pro|tratamientos/cirugia-y-rehabilitacion/|dosis de estres
+Q: Una persona toma 5 mg diarios de prednisona desde hace un año y le van a poner una prótesis de cadera. Según la guía ACR/AAHKS 2022, ¿qué se hace con el corticoide?
+= Mantener la dosis habitual, sin dosis de estrés de rutina
+- Suspenderlo una semana antes de la cirugía para evitar infecciones
+- Triplicar la dosis los tres días previos
+- Cambiarlo por un AINE durante un mes
+X: Se mantiene la dosis habitual y no se recomiendan dosis de estrés rutinarias; suspender un corticoide tomado durante meses puede provocar una insuficiencia suprarrenal.
+q: A person has taken prednisolone 5 mg daily for a year and is due to have a hip replacement. According to the ACR/AAHKS 2022 guideline, what is done with the steroid?
+= Keep the usual dose, without routine stress dosing
+- Stop it a week before surgery to prevent infection
+- Triple the dose for the three days before
+- Switch it to an NSAID for a month
+x: The usual dose is continued and routine stress doses are not recommended; stopping a steroid taken for months can cause adrenal insufficiency.
+
+@tratamiento|est|farmacos/metotrexato/|acido folico
+Q: ¿Para qué se añade ácido fólico al metotrexato?
+= Para reducir náuseas, aftas y alteraciones hepáticas
+- Para potenciar su efecto antiinflamatorio en las articulaciones
+- Para proteger el riñón frente al fármaco
+- Para evitar el déficit de vitamina D
+X: El ácido fólico, al menos 5 mg a la semana en un día distinto, reduce los efectos adversos sin restar eficacia; no debe confundirse con el ácido folínico.
+q: Why is folic acid added to methotrexate?
+= To reduce nausea, mouth ulcers and liver upset
+- To boost its anti-inflammatory effect in the joints
+- To protect the kidneys from the drug
+- To prevent vitamin D deficiency
+x: Folic acid, at least 5 mg a week on a different day, reduces side effects without reducing efficacy; it should not be confused with folinic acid.
+
+@tratamiento|est|farmacos/hidroxicloroquina/|bloqueo cardiaco congenito
+Q: En una embarazada con anticuerpos anti-Ro, ¿qué beneficio aporta la hidroxicloroquina?
+= Reduce el riesgo de bloqueo cardiaco congénito en el bebé
+- Previene la diabetes gestacional
+- Evita la necesidad de una cesárea
+- Acelera la maduración del pulmón fetal antes del parto
+X: Es uno de los fármacos más seguros en el embarazo; en mujeres con anti-Ro reduce el riesgo de bloqueo cardiaco congénito, y en el lupus se aconseja mantenerla.
+q: In a pregnant woman with anti-Ro antibodies, what benefit does hydroxychloroquine provide?
+= It lowers the risk of congenital heart block in the baby
+- It prevents gestational diabetes
+- It avoids the need for a caesarean section
+- It speeds up fetal lung maturation before delivery
+x: It is one of the safest drugs in pregnancy; in women with anti-Ro it reduces the risk of congenital heart block, and in lupus it should be continued.
+
+@tratamiento|pro|farmacos/leflunomida/|10 mg
+Q: Una persona con leflunomida 20 mg/día tiene las transaminasas entre 2 y 3 veces el límite superior. ¿Cuál es la actuación orientativa?
+= Reducir a 10 mg al día y repetir el análisis
+- Mantener la dosis y repetir en un año
+- Subir a 40 mg al día
+- Añadir colestiramina sin cambiar la dosis
+X: Con ALT/AST entre 2 y 3 veces el límite se reduce a 10 mg y se repite, revisando alcohol y otros fármacos; si superan 3 veces de forma persistente, se suspende y se valora el lavado.
+q: A person on leflunomide 20 mg/day has transaminases between 2 and 3 times the upper limit. What is the usual action?
+= Reduce to 10 mg a day and repeat the test
+- Keep the dose and recheck in a year
+- Increase to 40 mg a day
+- Add colestyramine without changing the dose
+x: With ALT/AST 2-3 times the limit the dose is cut to 10 mg and the test repeated, reviewing alcohol and other drugs; if persistently over 3 times, it is stopped and a washout considered.
+
+@tratamiento|est|farmacos/sulfasalazina/|agranulocitosis
+Q: En el segundo mes con sulfasalazina aparecen fiebre, dolor de garganta y llagas en la boca. ¿Qué hay que hacer?
+= Dejar de tomarla y consultar ese mismo día
+- Seguir con ella y hacer gárgaras
+- Doblar la dosis para frenar la inflamación
+- Esperar a la analítica programada
+X: Pueden indicar agranulocitosis, que aparece sobre todo en los primeros 3 meses; por eso los controles son más frecuentes al principio.
+q: In the second month of sulfasalazine, fever, a sore throat and mouth ulcers appear. What should be done?
+= Stop taking it and seek advice the same day
+- Carry on and gargle
+- Double the dose to control the inflammation
+- Wait for the scheduled blood test
+x: These may indicate agranulocytosis, which occurs mainly in the first 3 months; that is why monitoring is more frequent at the start.
+
+@tratamiento|est|farmacos/farmacos-anti-tnf/|desmielinizante
+Q: ¿Qué antecedente contraindica el uso de un anti-TNF?
+= Una enfermedad desmielinizante como la esclerosis múltiple
+- Una hipertensión arterial bien controlada con fármacos
+- Una diabetes tipo 2
+- Una artrosis de rodilla
+X: Los anti-TNF pueden causar o empeorar enfermedad desmielinizante (neuritis óptica, esclerosis múltiple) y la insuficiencia cardiaca moderada-grave; con esos antecedentes se elige otra familia.
+q: Which past history contraindicates an anti-TNF drug?
+= A demyelinating disease such as multiple sclerosis
+- High blood pressure well controlled with medication
+- Type 2 diabetes
+- Knee osteoarthritis
+x: Anti-TNF drugs can cause or worsen demyelinating disease (optic neuritis, multiple sclerosis) and moderate to severe heart failure; with that history another drug class is chosen.
+
+@tratamiento|est|farmacos/anti-il-6-tocilizumab-y-sarilumab/|PCR
+Q: Una persona tratada con tocilizumab tiene fiebre y malestar, pero la PCR es normal. ¿Qué es correcto?
+= El fármaco puede normalizar la PCR aunque haya una infección grave
+- Una PCR normal descarta una infección
+- Indica que el fármaco ha dejado de funcionar y hay que cambiarlo
+- Obliga a doblar la siguiente dosis
+X: Los anti-IL-6 «apagan» la PCR y la VSG y pueden reducir la fiebre, ocultando infecciones; en urgencias conviene explicar que se toma un anti-IL-6.
+q: A person on tocilizumab has a fever and feels unwell, but the CRP is normal. Which statement is correct?
+= The drug can normalise CRP even during a serious infection
+- A normal CRP rules out infection
+- It shows the drug has stopped working and must be changed
+- The next dose must be doubled
+x: Anti-IL-6 drugs suppress CRP and ESR and can blunt fever, masking infection; in A&E it is worth explaining that you take an anti-IL-6 drug.
+
+@tratamiento|pro|farmacos/anti-il-17-y-anti-il-23/|ustekinumab
+Q: ¿Qué diana bloquea el ustekinumab?
+= La subunidad p40, compartida por la IL-12 y la IL-23
+- La subunidad p19, específica de la IL-23
+- La IL-17A y la IL-17F a la vez
+- El receptor de la IL-6
+X: Ustekinumab bloquea la p40 (IL-12 e IL-23); guselkumab y risankizumab bloquean la p19, específica de la IL-23. Ustekinumab se usa en la artritis psoriásica y tiene biosimilares desde 2024.
+q: What target does ustekinumab block?
+= The p40 subunit shared by IL-12 and IL-23
+- The p19 subunit specific to IL-23
+- IL-17A and IL-17F together
+- The IL-6 receptor
+x: Ustekinumab blocks p40 (IL-12 and IL-23); guselkumab and risankizumab block p19, which is specific to IL-23. Ustekinumab is used in psoriatic arthritis and has had biosimilars since 2024.
+
+@tratamiento|est|farmacos/rituximab-y-abatacept/|coestimulacion
+Q: ¿Cuál es el mecanismo de acción del abatacept?
+= Bloquea la segunda señal (coestimulación) que activa al linfocito T
+- Destruye las células plasmáticas de vida larga de la médula
+- Inhibe la enzima JAK1
+- Bloquea la IL-17A
+X: Abatacept imita a CTLA-4, se une a CD80/CD86 e impide la coestimulación del linfocito T; su tasa de infecciones graves es de las más bajas entre los biológicos.
+q: What is the mechanism of action of abatacept?
+= It blocks the second signal (co-stimulation) that activates T cells
+- It destroys long-lived plasma cells in the marrow
+- It inhibits the JAK1 enzyme
+- It blocks IL-17A
+x: Abatacept mimics CTLA-4, binds CD80/CD86 and prevents T-cell co-stimulation; its rate of serious infection is among the lowest of the biologics.
+
+@tratamiento|est|farmacos/belimumab-y-anifrolumab/|depresion
+Q: Antes de iniciar belimumab, ¿qué antecedente conviene preguntar por una advertencia de su ficha técnica?
+= Depresión o ideas suicidas
+- Gota
+- Glaucoma de ángulo abierto
+- Migraña
+X: La ficha técnica del belimumab advierte de depresión e ideas suicidas; por eso se pregunta por la salud mental antes de empezar y se vigila durante el tratamiento.
+q: Before starting belimumab, which past history should be asked about because of a warning in its product information?
+= Depression or suicidal thoughts
+- Gout
+- Open-angle glaucoma
+- Migraine
+x: Belimumab's product information warns about depression and suicidal thoughts, so mental health is asked about before starting and monitored during treatment.
+
+@tratamiento|pro|farmacos/anti-il-1-anakinra-y-canakinumab/|canakinumab
+Q: ¿En qué situación está aprobado el canakinumab para la gota en la Unión Europea?
+= Crisis frecuentes si no sirven AINE ni colchicina
+- Como primera opción en cualquier crisis de gota
+- Para bajar el ácido úrico en lugar del alopurinol
+- En la hiperuricemia sin crisis ni tofos
+X: Se reserva para adultos con al menos 3 crisis en el último año en quienes no sirven AINE, colchicina ni ciclos repetidos de corticoide; dosis única y no repetir antes de 12 semanas.
+q: In which situation is canakinumab licensed for gout in the European Union?
+= Frequent flares when NSAIDs and colchicine are unsuitable
+- As first choice in any gout flare
+- To lower uric acid instead of allopurinol
+- In hyperuricaemia without flares or tophi
+x: It is reserved for adults with at least 3 flares in the past year in whom NSAIDs, colchicine and repeated steroid courses are unsuitable; a single dose, not repeated within 12 weeks.
+
+@tratamiento|est|farmacos/micofenolato-azatioprina-y-ciclofosfamida/|alopurinol
+Q: Una persona que toma azatioprina tiene gota. ¿Qué combinación es muy peligrosa?
+= Azatioprina con febuxostat o alopurinol
+- Azatioprina con paracetamol
+- Azatioprina con prednisona
+- Azatioprina con vitamina D
+X: El alopurinol y el febuxostat bloquean la enzima que elimina la azatioprina y pueden causar aplasia medular; el febuxostat está contraindicado y el alopurinol solo con gran reducción de dosis.
+q: A person on azathioprine has gout. Which combination is very dangerous?
+= Azathioprine with febuxostat or allopurinol
+- Azathioprine with paracetamol
+- Azathioprine with prednisolone
+- Azathioprine with vitamin D
+x: Allopurinol and febuxostat block the enzyme that clears azathioprine and can cause bone marrow aplasia; febuxostat is contraindicated and allopurinol is used only with a large dose reduction.
+
+@tratamiento|est|farmacos/colchicina/|12 horas
+Q: ¿Cuándo es más eficaz la colchicina en una crisis de gota?
+= Si se empieza en las primeras 12 horas
+- Si se empieza al tercer día de la crisis
+- Solo cuando ya hay fiebre
+- Después de haber bajado el ácido úrico
+X: Cuanto antes se tome, más eficaz es; EULAR aconseja empezar en las primeras 12 horas y a dosis bajas, que son igual de eficaces y mejor toleradas (ensayo AGREE).
+q: When is colchicine most effective in a gout flare?
+= When started within the first 12 hours
+- When started on the third day of the flare
+- Only once a fever has developed
+- After uric acid has been lowered
+x: The sooner it is taken the better it works; EULAR advises starting within the first 12 hours and at low doses, which are as effective and better tolerated (AGREE trial).
+
+@tratamiento|est|farmacos/alopurinol-y-febuxostat/|ataque
+Q: Un hombre con gota que toma alopurinol desde hace un mes sufre un ataque. ¿Qué debe hacer con el alopurinol?
+= Seguir tomándolo y tratar el ataque aparte
+- Suspenderlo hasta que ceda el ataque
+- Doblar la dosis ese día
+- Cambiarlo por febuxostat
+X: El alopurinol no se interrumpe durante un ataque; los ataques de los primeros meses indican que los cristales se están movilizando, no que el tratamiento fracase.
+q: A man with gout who has been taking allopurinol for a month has an attack. What should he do with the allopurinol?
+= Keep taking it and treat the attack separately
+- Stop it until the attack settles
+- Double the dose that day
+- Switch it to febuxostat
+x: Allopurinol is not stopped during an attack; attacks in the first months show that crystals are being mobilised, not that treatment is failing.
+
+@tratamiento|pro|farmacos/bisfosfonatos/|aclaramiento de creatinina
+Q: ¿Por debajo de qué aclaramiento de creatinina no se recomiendan el alendronato ni el ácido zoledrónico?
+= 35 ml/min
+- 60 ml/min
+- 90 ml/min
+- 15 ml/min
+X: No se recomiendan con aclaramiento < 35 ml/min (alendronato, zoledronato) o < 30 ml/min (risedronato, ibandronato).
+q: Below what creatinine clearance are alendronate and zoledronic acid not recommended?
+= 35 ml/min
+- 60 ml/min
+- 90 ml/min
+- 15 ml/min
+x: They are not recommended with a clearance < 35 ml/min (alendronate, zoledronate) or < 30 ml/min (risedronate, ibandronate).
+
+@tratamiento|est|farmacos/denosumab/|7 meses
+Q: Una mujer recibe denosumab cada 6 meses. ¿A partir de qué retraso se reactiva ya la destrucción ósea?
+= Si pasan más de 7 meses desde la dosis anterior
+- Si pasan más de 12 meses
+- Solo si pasan más de 2 años
+- El retraso no tiene importancia
+X: Retrasar la dosis más de 4 semanas (más de 7 meses desde la anterior) ya permite que se reactive la destrucción ósea; conviene apuntar la fecha de la siguiente.
+q: A woman receives denosumab every 6 months. After what delay does bone breakdown start again?
+= If more than 7 months pass since the previous dose
+- If more than 12 months pass
+- Only if more than 2 years pass
+- The delay does not matter
+x: Delaying a dose by more than 4 weeks (over 7 months since the previous one) already allows bone breakdown to resume; it helps to note the date of the next dose.
+
+@tratamiento|est|farmacos/teriparatida-abaloparatida-y-romosozumab/|esclerostina
+Q: ¿Cómo actúa el romosozumab?
+= Bloquea la esclerostina, con doble efecto óseo
+- Imita a la hormona paratiroidea en pulsos diarios
+- Bloquea el RANKL de los osteoclastos
+- Se fija a la hidroxiapatita durante años
+X: Es un anticuerpo contra la esclerostina con doble efecto, osteoformador y antirresortivo; teriparatida y abaloparatida, en cambio, imitan a la PTH o al PTHrP.
+q: How does romosozumab work?
+= It blocks sclerostin, with a dual effect on bone
+- It mimics parathyroid hormone in daily pulses
+- It blocks osteoclast RANKL
+- It binds to hydroxyapatite for years
+x: It is an anti-sclerostin antibody with a dual bone-forming and antiresorptive effect; teriparatide and abaloparatide instead mimic PTH or PTHrP.

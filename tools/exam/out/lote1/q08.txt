@@ -1,0 +1,279 @@
+@tratamiento|pro|guias-de-actuacion/guia-de-artritis-reumatoide/|biológico
+Q: Una paciente con artritis reumatoide lleva 6 meses con metotrexato a dosis plena y un corticoide breve, y sigue con actividad moderada por CDAI. Según EULAR 2025, ¿qué es lo indicado?
+= Añadir un FAME biológico al metotrexato
+- Mantener la prednisona a 10 mg/día de forma indefinida
+- Cambiar a hidroxicloroquina en monoterapia
+- Esperar otros 6 meses sin cambios
+X: Si no hay mejoría a los 3 meses o no se alcanza el objetivo a los 6, EULAR 2025 indica añadir un biológico (o un inhibidor de JAK tras valorar riesgos), sin depender ya de los factores de mal pronóstico.
+q: A patient with rheumatoid arthritis has taken full-dose methotrexate plus a short course of glucocorticoid for 6 months and still has moderate activity by CDAI. According to EULAR 2025, what is appropriate?
+= Add a biological DMARD to methotrexate
+- Keep prednisone at 10 mg/day indefinitely
+- Switch to hydroxychloroquine monotherapy
+- Wait another 6 months without changes
+x: If there is no improvement at 3 months or the target is not reached at 6, EULAR 2025 advises adding a biologic (or a JAK inhibitor after weighing risks), no longer depending on poor prognostic factors.
+
+@autoinmunidad|est|guias-de-actuacion/guia-de-lupus-eritematoso-sistemico/|infección hasta que se demuestre lo contrario
+Q: Una persona con lupus que toma inmunosupresores tiene fiebre. ¿Cómo debe interpretarse?
+= Como infección hasta que se demuestre lo contrario
+- Como un brote leve que no necesita valoración
+- Como un efecto normal de la hidroxicloroquina
+- Como señal para suspender todo el tratamiento
+X: La fiebre con inmunosupresión requiere valoración urgente: se considera infección hasta que se demuestre lo contrario.
+q: A person with lupus taking immunosuppressants develops a fever. How should it be interpreted?
+= As infection until proven otherwise
+- As a mild flare that needs no assessment
+- As a normal effect of hydroxychloroquine
+- As a sign to stop all treatment
+x: Fever on immunosuppression needs urgent assessment: it is treated as infection until proven otherwise.
+
+@tratamiento|est|guias-de-actuacion/guia-de-artritis-psoriasica/|metotrexato
+Q: En la artritis psoriásica con varias articulaciones hinchadas y psoriasis cutánea relevante, ¿qué FAME convencional se prefiere?
+= Metotrexato semanal
+- Hidroxicloroquina diaria
+- Azatioprina diaria
+- Ciclofosfamida mensual
+X: EULAR 2023 recomienda empezar con un FAME convencional, de preferencia metotrexato semanal si hay psoriasis cutánea relevante; la hidroxicloroquina no se usa en la APs.
+q: In psoriatic arthritis with several swollen joints and significant skin psoriasis, which conventional DMARD is preferred?
+= Weekly methotrexate
+- Daily hydroxychloroquine
+- Daily azathioprine
+- Monthly cyclophosphamide
+x: EULAR 2023 recommends starting a conventional DMARD, preferably weekly methotrexate when skin psoriasis is significant; hydroxychloroquine is not used in PsA.
+
+@artritis|est|guias-de-actuacion/guia-de-espondiloartritis-axial/|anquilosada
+Q: Un hombre con espondiloartritis y columna muy rígida tiene dolor cervical intenso tras una caída leve. ¿Qué hay que hacer?
+= Acudir a urgencias: puede tener una fractura vertebral
+- Hacer estiramientos intensos en casa
+- Subir la dosis de AINE y esperar una semana
+- Pedir cita con fisioterapia para dentro de un mes
+X: La columna anquilosada se fractura con facilidad incluso con golpes leves y puede lesionar la médula; requiere valoración urgente.
+q: A man with spondyloarthritis and a very stiff spine has severe neck pain after a minor fall. What should be done?
+= Go to A&E: he may have a spinal fracture
+- Do vigorous stretching at home
+- Increase the NSAID dose and wait a week
+- Book physiotherapy for a month's time
+x: An ankylosed spine fractures easily even after minor trauma and can injure the spinal cord; it needs urgent assessment.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-gota/|claritromicina
+Q: ¿Con cuál de estos fármacos está contraindicada la colchicina por riesgo de toxicidad?
+= Claritromicina
+- Paracetamol
+- Omeprazol
+- Amoxicilina
+X: La colchicina está contraindicada con inhibidores potentes de CYP3A4 o glicoproteína P, como claritromicina, ciclosporina y algunos antifúngicos y antirretrovirales.
+q: With which of these medicines is colchicine contraindicated because of the risk of toxicity?
+= Clarithromycin
+- Paracetamol
+- Omeprazole
+- Amoxicillin
+x: Colchicine is contraindicated with potent CYP3A4 or P-glycoprotein inhibitors such as clarithromycin, ciclosporin and some antifungals and antiretrovirals.
+
+@diagnostico|est|guias-de-actuacion/guia-de-gota/|birrefringencia negativa
+Q: ¿Qué hallazgo da el diagnóstico de certeza de la gota?
+= Cristales en aguja con birrefringencia negativa en el líquido sinovial
+- Un ácido úrico en sangre de 7 mg/dL durante el ataque agudo
+- Un factor reumatoide positivo
+- Una PCR y una VSG elevadas en las primeras horas del ataque
+X: Ver cristales de urato en aguja con birrefringencia negativa al microscopio de luz polarizada confirma la gota; el urato en sangre puede ser normal en el ataque.
+q: Which finding gives a definitive diagnosis of gout?
+= Needle-shaped negatively birefringent crystals in synovial fluid
+- A serum uric acid of 7 mg/dL during the acute attack
+- A positive rheumatoid factor
+- Raised CRP and ESR in the first hours of the attack
+x: Seeing needle-shaped negatively birefringent urate crystals under polarised light microscopy confirms gout; serum urate may be normal during an attack.
+
+@hueso-cristales|est|guias-de-actuacion/guia-de-osteoporosis/|fractura por fragilidad
+Q: Una mujer de 70 años tiene una fractura vertebral por fragilidad y un T-score de −2,0. ¿Qué es lo correcto?
+= Indicar tratamiento para la osteoporosis
+- No tratar porque el T-score no llega a −2,5
+- Repetir la densitometría dentro de cinco años
+- Recomendar solo un suplemento de calcio
+X: Una fractura vertebral o de cadera por fragilidad indica tratamiento aunque el T-score no llegue a −2,5.
+q: A 70-year-old woman has a fragility vertebral fracture and a T-score of −2.0. What is correct?
+= Start treatment for osteoporosis
+- Do not treat because the T-score is not −2.5
+- Repeat the bone density scan in five years
+- Recommend a calcium supplement only
+x: A fragility vertebral or hip fracture indicates treatment even if the T-score does not reach −2.5.
+
+@vasculitis|est|guias-de-actuacion/guia-de-polimialgia-reumatica-y-arteritis-de-celulas-gigantes/|sospecha firme
+Q: Un hombre de 74 años tiene cefalea nueva, dolor al masticar y sensibilidad del cuero cabelludo. ¿Qué es lo indicado?
+= Empezar corticoide a dosis alta ese mismo día y derivar a una vía rápida
+- Esperar al resultado de la biopsia para empezar el tratamiento
+- Pautar paracetamol y revisar en un mes
+- Pedir una resonancia de cráneo programada
+X: Ante una sospecha firme de arteritis de células gigantes se empieza corticoide a dosis alta sin esperar a las pruebas, por el riesgo de ceguera.
+q: A 74-year-old man has a new headache, pain on chewing and scalp tenderness. What is appropriate?
+= Start high-dose glucocorticoid the same day and refer to a fast-track service
+- Wait for the biopsy result before starting treatment
+- Prescribe paracetamol and review in a month
+- Request a routine brain MRI
+x: With a firm suspicion of giant cell arteritis, high-dose glucocorticoid is started without waiting for tests because of the risk of blindness.
+
+@vasculitis|est|guias-de-actuacion/guia-de-vasculitis-asociadas-a-anca/|tos con sangre
+Q: Una persona con vasculitis ANCA empieza a toser sangre y le falta el aire. ¿Qué debe hacer?
+= Llamar al 112 o acudir a urgencias
+- Tomar un antitusígeno y esperar unos días
+- Adelantar la próxima analítica de rutina
+- Doblar la dosis de trimetoprim-sulfametoxazol
+X: La tos con sangre y la falta de aire pueden indicar hemorragia alveolar, una urgencia vital en las vasculitis ANCA.
+q: A person with ANCA vasculitis starts coughing up blood and becomes breathless. What should they do?
+= Call 112 or go to A&E
+- Take a cough suppressant and wait a few days
+- Bring forward the next routine blood test
+- Double the dose of trimethoprim-sulfamethoxazole
+x: Coughing up blood and breathlessness may indicate alveolar haemorrhage, a life-threatening emergency in ANCA vasculitis.
+
+@tratamiento|est|guias-de-actuacion/guia-de-esclerosis-sistemica/|antagonista del calcio
+Q: ¿Cuál es el tratamiento farmacológico de primera elección del fenómeno de Raynaud en la esclerosis sistémica?
+= Un antagonista del calcio, como el nifedipino
+- Un betabloqueante, como el propranolol
+- Un corticoide oral a dosis alta
+- Un antiinflamatorio no esteroideo
+X: EULAR 2023 recomienda un antagonista del calcio dihidropiridínico (nifedipino, amlodipino); los inhibidores de la PDE-5 y el iloprost son alternativas.
+q: What is the first-choice drug treatment for Raynaud's phenomenon in systemic sclerosis?
+= A calcium channel blocker, such as nifedipine
+- A beta-blocker, such as propranolol
+- A high-dose oral glucocorticoid
+- A non-steroidal anti-inflammatory drug
+x: EULAR 2023 recommends a dihydropyridine calcium channel blocker (nifedipine, amlodipine); PDE-5 inhibitors and iloprost are alternatives.
+
+@artrosis-dolor|est|guias-de-actuacion/guia-de-artrosis-de-cadera-rodilla-y-mano/|prótesis total
+Q: ¿Qué debe guiar la decisión de operar una artrosis de cadera con prótesis?
+= Los síntomas y la función pese al tratamiento conservador
+- Solo el grado de desgaste en la radiografía
+- Que la persona tenga menos de 60 años
+- Que el índice de masa corporal sea normal
+X: La cirugía se plantea por síntomas y función, no por la radiografía; NICE no exige umbrales de edad, peso o gravedad radiográfica para derivar.
+q: What should guide the decision to perform a hip replacement for osteoarthritis?
+= Symptoms and function despite conservative treatment
+- Only the degree of wear on the X-ray
+- The person being under 60
+- A normal body mass index
+x: Surgery is considered on the basis of symptoms and function, not the X-ray; NICE sets no age, weight or radiographic thresholds for referral.
+
+@tratamiento|est|guias-de-actuacion/guia-de-fibromialgia/|amitriptilina
+Q: ¿Qué fármaco, a dosis baja por la noche, puede usarse como segunda línea para el dolor y el sueño en la fibromialgia?
+= Amitriptilina
+- Prednisona
+- Ibuprofeno
+- Metotrexato
+X: La amitriptilina a dosis baja (10-25 mg por la noche) tiene recomendación débil a favor; los AINE no ayudan porque no hay inflamación que tratar.
+q: Which medicine, at a low night-time dose, may be used second line for pain and sleep in fibromyalgia?
+= Amitriptyline
+- Prednisone
+- Ibuprofen
+- Methotrexate
+x: Low-dose amitriptyline (10-25 mg at night) has a weak recommendation in favour; NSAIDs do not help because there is no inflammation to treat.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-embarazo-y-lactancia-en-enfermedades-reumaticas/|semana 6
+Q: Una mujer con síndrome antifosfolípido trombótico toma warfarina y busca un embarazo. ¿Qué se recomienda?
+= Pasar a heparina de bajo peso molecular antes de la semana 6
+- Cambiar a un anticoagulante oral directo
+- Mantener la warfarina todo el embarazo
+- Suspender toda anticoagulación hasta el parto
+X: La warfarina está contraindicada en el primer trimestre: se sustituye por HBPM a dosis terapéutica antes de la semana 6, con aspirina; los anticoagulantes orales directos no se usan en el embarazo.
+q: A woman with thrombotic antiphospholipid syndrome is taking warfarin and trying to conceive. What is recommended?
+= Switch to low-molecular-weight heparin before week 6
+- Switch to a direct oral anticoagulant
+- Continue warfarin throughout pregnancy
+- Stop all anticoagulation until delivery
+x: Warfarin is contraindicated in the first trimester: it is replaced by therapeutic-dose LMWH before week 6, with aspirin; direct oral anticoagulants are not used in pregnancy.
+
+@diagnostico|pro|escalas-y-valores/das28-cdai-y-sdai/|anti-IL-6
+Q: En un paciente tratado con tocilizumab (anti-IL-6), ¿qué índice se prefiere para valorar la actividad?
+= El CDAI, porque no incluye la PCR
+- El DAS28-PCR, porque es el más sensible
+- El SDAI, porque suma la PCR
+- La VSG sola, porque refleja la sinovitis
+X: Los anti-IL-6 bajan la PCR y la VSG aunque persista sinovitis, por lo que el DAS28 y el SDAI pueden mostrar una falsa remisión; se prefiere el CDAI.
+q: In a patient treated with tocilizumab (anti-IL-6), which index is preferred to assess activity?
+= The CDAI, because it does not include CRP
+- The DAS28-CRP, because it is the most sensitive
+- The SDAI, because it adds CRP
+- ESR alone, because it reflects synovitis
+x: Anti-IL-6 agents lower CRP and ESR even when synovitis persists, so DAS28 and SDAI may show false remission; the CDAI is preferred.
+
+@diagnostico|est|escalas-y-valores/asdas-y-basdai/|seis preguntas
+Q: ¿Qué es el BASDAI de la espondiloartritis axial?
+= Un cuestionario de seis preguntas que contesta la propia persona
+- Una puntuación de la resonancia de sacroilíacas
+- Un recuento de 28 articulaciones hecho por el médico
+- Un análisis de sangre que mide la PCR
+X: El BASDAI tiene seis preguntas de 0 a 10 sobre fatiga, dolor axial, dolor periférico, entesis y rigidez matutina; no incluye ningún dato objetivo.
+q: What is the BASDAI in axial spondyloarthritis?
+= A six-question questionnaire completed by the person themselves
+- A score of sacroiliac joint MRI
+- A 28-joint count performed by the doctor
+- A blood test that measures CRP
+x: The BASDAI has six 0-10 questions on fatigue, axial pain, peripheral pain, entheses and morning stiffness; it contains no objective data.
+
+@diagnostico|est|escalas-y-valores/dapsa-y-mda-en-artritis-psoriasica/|solo periférico
+Q: Un paciente con artritis psoriásica tiene un DAPSA bajo. ¿Qué limitación hay que tener en cuenta?
+= Puede tener entesitis, dactilitis o psoriasis activas
+- El DAPSA solo mide la piel
+- El DAPSA incluye la resonancia de columna
+- Un DAPSA bajo confirma que no hay psoriasis
+X: El DAPSA es solo periférico: no mide la piel, la columna ni las entesis, por lo que hay que explorar todos los dominios.
+q: A patient with psoriatic arthritis has a low DAPSA. What limitation must be borne in mind?
+= They may still have active enthesitis, dactylitis or psoriasis
+- DAPSA only measures the skin
+- DAPSA includes spinal MRI
+- A low DAPSA confirms there is no psoriasis
+x: DAPSA is peripheral only: it does not measure skin, spine or entheses, so all domains must be examined.
+
+@diagnostico|est|escalas-y-valores/sledai-bilag-y-slicc-en-lupus/|daño acumulado
+Q: En el lupus, ¿qué mide el índice SLICC/ACR (SDI)?
+= El daño acumulado e irreversible
+- La actividad de los últimos 10 días
+- El riesgo de embarazo
+- El título de anticuerpos ANA
+X: El SDI recoge lesiones permanentes presentes al menos 6 meses; la actividad se mide con SLEDAI-2K o BILAG. El SDI nunca baja.
+q: In lupus, what does the SLICC/ACR index (SDI) measure?
+= Accumulated, irreversible damage
+- Activity over the last 10 days
+- Pregnancy risk
+- The ANA antibody titre
+x: The SDI records permanent lesions present for at least 6 months; activity is measured with SLEDAI-2K or BILAG. The SDI never decreases.
+
+@diagnostico|est|escalas-y-valores/haq-y-medidas-de-funcion/|incapaz
+Q: ¿Entre qué valores puntúa el HAQ-DI?
+= De 0 (sin dificultad) a 3 (incapaz)
+- De 0 a 10, como una escala visual
+- De 0 a 100 por ciento
+- De 0 a 28 articulaciones
+X: El HAQ-DI va de 0 a 3 en saltos de 0,125; por debajo de 0,5 la función es casi normal y por encima de 2 la limitación es grave.
+q: What is the range of the HAQ-DI score?
+= From 0 (no difficulty) to 3 (unable to do)
+- From 0 to 10, like a visual analogue scale
+- From 0 to 100 per cent
+- From 0 to 28 joints
+x: The HAQ-DI ranges from 0 to 3 in steps of 0.125; below 0.5 function is almost normal and above 2 limitation is severe.
+
+@diagnostico|est|escalas-y-valores/frax-y-t-score/|10 años
+Q: ¿Qué estima la herramienta FRAX?
+= La probabilidad de fractura principal y de cadera a 10 años
+- La densidad mineral ósea en g/cm²
+- El riesgo de sufrir una caída en el próximo mes
+- La edad ósea en los niños y adolescentes
+X: FRAX combina edad, sexo, peso y factores de riesgo (con o sin densitometría) para estimar la probabilidad de fractura a 10 años.
+q: What does the FRAX tool estimate?
+= The 10-year probability of major osteoporotic and hip fracture
+- Bone mineral density in g/cm²
+- The risk of having a fall in the next month
+- Bone age in children and adolescents
+x: FRAX combines age, sex, weight and risk factors (with or without densitometry) to estimate the 10-year fracture probability.
+
+@artritis|est|escalas-y-valores/criterios-de-clasificacion-que-son-y-que-no-son/|artralgias
+Q: ¿Para qué sirven los criterios EULAR/ACR de 2025 de estratificación del riesgo en personas con artralgias?
+= Para seleccionar participantes en estudios de prevención de la artritis reumatoide
+- Para empezar metotrexato en cualquier persona con dolor articular
+- Para diagnosticar una artritis reumatoide establecida
+- Para medir la actividad de la artritis reumatoide
+X: Identifican a quién tiene más probabilidad de desarrollar artritis reumatoide; no son diagnósticos ni sirven para iniciar tratamientos fuera de ensayos.
+q: What are the 2025 EULAR/ACR risk stratification criteria for people with arthralgia used for?
+= To select participants for rheumatoid arthritis prevention studies
+- To start methotrexate in anyone with joint pain
+- To diagnose established rheumatoid arthritis
+- To measure rheumatoid arthritis activity
+x: They identify who is more likely to develop rheumatoid arthritis; they are not diagnostic and do not justify starting treatment outside trials.

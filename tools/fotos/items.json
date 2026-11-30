@@ -1,0 +1,1160 @@
+[
+[
+"advances",
+"01-car-t-therapy-in-lupus-and-other-autoimmune-diseases",
+"CAR-T therapy in lupus and other autoimmune diseases",
+"n-terapia-car-t-en-lupus-y"
+],
+[
+"advances",
+"02-anifrolumab-and-new-targets-in-lupus",
+"Anifrolumab and new targets in lupus",
+"n-anifrolumab-y-nuevas-dia"
+],
+[
+"advances",
+"03-obinutuzumab-and-voclosporin-in-lupus-nephritis",
+"Obinutuzumab and voclosporin in lupus nephritis",
+"n-obinutuzumab-y-voclospor"
+],
+[
+"advances",
+"04-vexas-syndrome-a-disease-discovered-in-2020",
+"VEXAS syndrome: a disease discovered in 2020",
+"n-sindrome-vexas-una-enfer"
+],
+[
+"advances",
+"05-preventing-rheumatoid-arthritis-in-people-at-risk",
+"Preventing rheumatoid arthritis in people at risk",
+"n-prevencion-de-la-artriti"
+],
+[
+"advances",
+"06-artificial-intelligence-and-imaging-in-rheumatology",
+"Artificial intelligence and imaging in rheumatology",
+"n-inteligencia-artificial"
+],
+[
+"advances",
+"07-jak-inhibitors-lessons-from-oral-surveillance",
+"JAK inhibitors: lessons from ORAL Surveillance",
+"n-inhibidores-de-jak-lo-qu"
+],
+[
+"advances",
+"08-new-treatments-for-osteoarthritis",
+"New treatments for osteoarthritis",
+"n-nuevos-tratamientos-para"
+],
+[
+"conditions",
+"01-rheumatoid-arthritis",
+"Rheumatoid arthritis",
+"artritis-artritis-reumatoide"
+],
+[
+"conditions",
+"02-psoriatic-arthritis",
+"Psoriatic arthritis",
+"artritis-artritis-psoriasica"
+],
+[
+"conditions",
+"03-axial-spondyloarthritis",
+"Axial spondyloarthritis",
+"artritis-espondiloartritis-axial"
+],
+[
+"conditions",
+"04-peripheral-spondyloarthritis",
+"Peripheral spondyloarthritis",
+"artritis-espondiloartritis-perife"
+],
+[
+"conditions",
+"05-reactive-arthritis",
+"Reactive arthritis",
+"artritis-artritis-reactiva"
+],
+[
+"conditions",
+"06-enteropathic-arthritis",
+"Enteropathic arthritis",
+"artritis-artritis-asociada-a-enfe"
+],
+[
+"conditions",
+"07-undifferentiated-arthritis",
+"Undifferentiated arthritis",
+"artritis-artritis-indiferenciada"
+],
+[
+"conditions",
+"08-palindromic-rheumatism",
+"Palindromic rheumatism",
+"artritis-reumatismo-palindromico"
+],
+[
+"conditions",
+"09-systemic-lupus-erythematosus",
+"Systemic lupus erythematosus",
+"sistemicas-lupus-eritematoso-sistem"
+],
+[
+"conditions",
+"10-sjogren-disease",
+"Sjögren disease",
+"sistemicas-enfermedad-de-sjogren"
+],
+[
+"conditions",
+"11-systemic-sclerosis",
+"Systemic sclerosis",
+"sistemicas-esclerosis-sistemica"
+],
+[
+"conditions",
+"12-mixed-connective-tissue-disease",
+"Mixed connective tissue disease",
+"sistemicas-enfermedad-mixta-del-tej"
+],
+[
+"conditions",
+"13-undifferentiated-connective-tissue-disease",
+"Undifferentiated connective tissue disease",
+"sistemicas-conectivopatia-indiferen"
+],
+[
+"conditions",
+"14-dermatomyositis",
+"Dermatomyositis",
+"sistemicas-dermatomiositis"
+],
+[
+"conditions",
+"15-immune-mediated-necrotising-myopathy",
+"Immune-mediated necrotising myopathy",
+"sistemicas-miopatia-necrosante-inmu"
+],
+[
+"conditions",
+"16-antisynthetase-syndrome",
+"Antisynthetase syndrome",
+"sistemicas-sindrome-antisintetasa"
+],
+[
+"conditions",
+"17-inclusion-body-myositis",
+"Inclusion body myositis",
+"sistemicas-miositis-por-cuerpos-de"
+],
+[
+"conditions",
+"18-antiphospholipid-syndrome",
+"Antiphospholipid syndrome",
+"sistemicas-sindrome-antifosfolipido"
+],
+[
+"conditions",
+"19-giant-cell-arteritis",
+"Giant cell arteritis",
+"vasculitis-arteritis-de-celulas-gig"
+],
+[
+"conditions",
+"20-takayasu-arteritis",
+"Takayasu arteritis",
+"vasculitis-arteritis-de-takayasu"
+],
+[
+"conditions",
+"21-granulomatosis-with-polyangiitis",
+"Granulomatosis with polyangiitis",
+"vasculitis-granulomatosis-con-polia"
+],
+[
+"conditions",
+"22-microscopic-polyangiitis",
+"Microscopic polyangiitis",
+"vasculitis-poliangeitis-microscopic"
+],
+[
+"conditions",
+"23-eosinophilic-granulomatosis-with-polyangiitis",
+"Eosinophilic granulomatosis with polyangiitis",
+"vasculitis-granulomatosis-eosinofil"
+],
+[
+"conditions",
+"24-polyarteritis-nodosa",
+"Polyarteritis nodosa",
+"vasculitis-poliarteritis-nudosa"
+],
+[
+"conditions",
+"25-iga-vasculitis",
+"IgA vasculitis",
+"vasculitis-vasculitis-por-iga"
+],
+[
+"conditions",
+"26-cryoglobulinaemic-vasculitis",
+"Cryoglobulinaemic vasculitis",
+"vasculitis-vasculitis-crioglobuline"
+],
+[
+"conditions",
+"27-behcet-disease",
+"Behçet disease",
+"vasculitis-enfermedad-de-behcet"
+],
+[
+"conditions",
+"28-gout",
+"Gout",
+"cristales-gota"
+],
+[
+"conditions",
+"29-calcium-pyrophosphate-deposition",
+"Calcium pyrophosphate deposition (CPPD)",
+"cristales-deposito-de-pirofosfato"
+],
+[
+"conditions",
+"30-basic-calcium-phosphate-deposition",
+"Basic calcium phosphate deposition",
+"cristales-deposito-de-fosfato-calc"
+],
+[
+"conditions",
+"31-haemochromatosis-arthropathy",
+"Haemochromatosis arthropathy",
+"cristales-artropatia-por-hemocroma"
+],
+[
+"conditions",
+"32-familial-mediterranean-fever",
+"Familial Mediterranean fever",
+"autoinflamacion-fiebre-mediterranea-fami"
+],
+[
+"conditions",
+"33-traps-syndrome",
+"TRAPS syndrome",
+"autoinflamacion-sindrome-traps"
+],
+[
+"conditions",
+"34-caps-syndromes",
+"CAPS syndromes",
+"autoinflamacion-sindromes-caps"
+],
+[
+"conditions",
+"35-mevalonate-kinase-deficiency",
+"Mevalonate kinase deficiency",
+"autoinflamacion-deficit-de-mevalonato-ci"
+],
+[
+"conditions",
+"36-adult-onset-still-disease",
+"Adult-onset Still disease",
+"autoinflamacion-enfermedad-de-still-del"
+],
+[
+"conditions",
+"37-vexas-syndrome",
+"VEXAS syndrome",
+"autoinflamacion-sindrome-vexas"
+],
+[
+"conditions",
+"38-relapsing-polychondritis",
+"Relapsing polychondritis",
+"autoinflamacion-policondritis-recidivant"
+],
+[
+"conditions",
+"39-igg4-related-disease",
+"IgG4-related disease",
+"autoinflamacion-enfermedad-relacionada-c"
+],
+[
+"conditions",
+"40-chronic-non-bacterial-osteomyelitis",
+"Chronic non-bacterial osteomyelitis",
+"autoinflamacion-osteomielitis-cronica-no"
+],
+[
+"conditions",
+"41-knee-osteoarthritis",
+"Knee osteoarthritis",
+"artrosis-artrosis-de-rodilla"
+],
+[
+"conditions",
+"42-hip-osteoarthritis",
+"Hip osteoarthritis",
+"artrosis-artrosis-de-cadera"
+],
+[
+"conditions",
+"43-hand-osteoarthritis",
+"Hand osteoarthritis",
+"artrosis-artrosis-de-manos"
+],
+[
+"conditions",
+"44-thumb-base-osteoarthritis",
+"Thumb-base osteoarthritis",
+"artrosis-artrosis-de-la-base-del"
+],
+[
+"conditions",
+"45-cervical-spondylosis",
+"Cervical spondylosis",
+"artrosis-espondilosis-cervical"
+],
+[
+"conditions",
+"46-non-specific-low-back-pain",
+"Non-specific low back pain",
+"artrosis-dolor-lumbar-inespecific"
+],
+[
+"conditions",
+"47-lumbar-spinal-stenosis",
+"Lumbar spinal stenosis",
+"artrosis-estenosis-del-canal-lumb"
+],
+[
+"conditions",
+"48-diffuse-idiopathic-skeletal-hyperostosis",
+"Diffuse idiopathic skeletal hyperostosis (DISH)",
+"artrosis-hiperostosis-esqueletica"
+],
+[
+"conditions",
+"49-postmenopausal-osteoporosis",
+"Postmenopausal osteoporosis",
+"hueso-osteoporosis-posmenopaus"
+],
+[
+"conditions",
+"50-osteoporosis-in-men",
+"Osteoporosis in men",
+"hueso-osteoporosis-en-el-varon"
+],
+[
+"conditions",
+"51-glucocorticoid-induced-osteoporosis",
+"Glucocorticoid-induced osteoporosis",
+"hueso-osteoporosis-por-glucoco"
+],
+[
+"conditions",
+"52-fragility-fractures",
+"Fragility fractures",
+"hueso-fracturas-por-fragilidad"
+],
+[
+"conditions",
+"53-osteomalacia",
+"Osteomalacia",
+"hueso-osteomalacia"
+],
+[
+"conditions",
+"54-paget-disease-of-bone",
+"Paget disease of bone",
+"hueso-enfermedad-osea-de-paget"
+],
+[
+"conditions",
+"55-osteonecrosis",
+"Osteonecrosis",
+"hueso-osteonecrosis"
+],
+[
+"conditions",
+"56-rotator-cuff-tendinopathy",
+"Rotator cuff tendinopathy",
+"blandas-tendinopatia-del-manguit"
+],
+[
+"conditions",
+"57-adhesive-capsulitis",
+"Adhesive capsulitis",
+"blandas-capsulitis-adhesiva"
+],
+[
+"conditions",
+"58-lateral-elbow-tendinopathy",
+"Lateral elbow tendinopathy",
+"blandas-epicondilalgia-lateral"
+],
+[
+"conditions",
+"59-de-quervain-tenosynovitis",
+"De Quervain tenosynovitis",
+"blandas-tenosinovitis-de-de-quer"
+],
+[
+"conditions",
+"60-trigger-finger",
+"Trigger finger",
+"blandas-dedo-en-resorte"
+],
+[
+"conditions",
+"61-carpal-tunnel-syndrome",
+"Carpal tunnel syndrome",
+"blandas-sindrome-del-tunel-carpi"
+],
+[
+"conditions",
+"62-greater-trochanteric-pain-syndrome",
+"Greater trochanteric pain syndrome",
+"blandas-sindrome-de-dolor-trocan"
+],
+[
+"conditions",
+"63-achilles-tendinopathy",
+"Achilles tendinopathy",
+"blandas-tendinopatia-aquilea"
+],
+[
+"conditions",
+"64-plantar-fasciitis",
+"Plantar fasciitis",
+"blandas-fascitis-plantar"
+],
+[
+"conditions",
+"65-fibromyalgia",
+"Fibromyalgia",
+"dolor-fibromialgia"
+],
+[
+"conditions",
+"66-complex-regional-pain-syndrome",
+"Complex regional pain syndrome",
+"dolor-sindrome-de-dolor-region"
+],
+[
+"conditions",
+"67-myofascial-pain",
+"Myofascial pain",
+"dolor-dolor-miofascial"
+],
+[
+"conditions",
+"68-polymyalgia-rheumatica",
+"Polymyalgia rheumatica",
+"interfaces-polimialgia-reumatica"
+],
+[
+"conditions",
+"69-juvenile-idiopathic-arthritis",
+"Juvenile idiopathic arthritis",
+"interfaces-artritis-idiopatica-juve"
+],
+[
+"conditions",
+"70-kawasaki-disease",
+"Kawasaki disease",
+"interfaces-enfermedad-de-kawasaki"
+],
+[
+"conditions",
+"71-septic-arthritis",
+"Septic arthritis",
+"interfaces-artritis-septica"
+],
+[
+"conditions",
+"72-lyme-arthritis",
+"Lyme arthritis",
+"interfaces-artritis-de-lyme"
+],
+[
+"conditions",
+"73-acute-rheumatic-fever",
+"Acute rheumatic fever",
+"interfaces-fiebre-reumatica-aguda"
+],
+[
+"conditions",
+"74-sarcoidosis",
+"Sarcoidosis",
+"interfaces-sarcoidosis"
+],
+[
+"conditions",
+"75-raynaud-phenomenon",
+"Raynaud phenomenon",
+"interfaces-fenomeno-de-raynaud"
+],
+[
+"conditions",
+"76-uveitis-and-scleritis",
+"Uveitis and scleritis",
+"interfaces-uveitis-y-escleritis"
+],
+[
+"conditions",
+"77-autoimmune-interstitial-lung-disease",
+"Autoimmune interstitial lung disease",
+"interfaces-enfermedad-pulmonar-inte"
+],
+[
+"conditions",
+"78-lupus-nephritis",
+"Lupus nephritis",
+"interfaces-nefritis-lupica"
+],
+[
+"conditions",
+"79-paraneoplastic-rheumatic-syndromes",
+"Paraneoplastic rheumatic syndromes",
+"interfaces-sindromes-reumaticos-par"
+],
+[
+"diagnosis",
+"01-crp-and-esr",
+"CRP and ESR",
+"d-pcr-y-vsg"
+],
+[
+"diagnosis",
+"02-rheumatoid-factor-and-anti-ccp",
+"Rheumatoid factor and anti-CCP",
+"d-factor-reumatoide-y-anti"
+],
+[
+"diagnosis",
+"03-ana-patterns-and-ena",
+"ANA, patterns and ENA",
+"d-ana-patrones-y-ena"
+],
+[
+"diagnosis",
+"04-anti-dsdna-and-c3-c4-complement",
+"Anti-dsDNA and C3/C4 complement",
+"d-anti-adn-y-complemento-c"
+],
+[
+"diagnosis",
+"05-anca-pr3-and-mpo",
+"ANCA, PR3 and MPO",
+"d-anca-pr3-y-mpo"
+],
+[
+"diagnosis",
+"06-antiphospholipid-antibodies",
+"Antiphospholipid antibodies",
+"d-antifosfolipidos"
+],
+[
+"diagnosis",
+"07-ck-and-myositis-antibodies",
+"CK and myositis antibodies",
+"d-ck-y-autoanticuerpos-de"
+],
+[
+"diagnosis",
+"08-hla-b27",
+"HLA-B27",
+"d-hla-b27"
+],
+[
+"diagnosis",
+"09-urate-and-synovial-fluid",
+"Urate and synovial fluid",
+"d-urato-y-liquido-sinovial"
+],
+[
+"diagnosis",
+"10-blood-count-kidney-liver-and-urine",
+"Blood count, kidney, liver and urine",
+"d-hemograma-rinon-higado-y"
+],
+[
+"diagnosis",
+"11-ultrasound-and-doppler",
+"Ultrasound and Doppler",
+"d-ecografia-y-doppler"
+],
+[
+"diagnosis",
+"12-x-ray-and-mri",
+"X-ray and MRI",
+"d-radiografia-y-resonancia"
+],
+[
+"diagnosis",
+"13-dxa-bone-density-scan",
+"DXA bone density scan",
+"d-densitometria-dxa"
+],
+[
+"diagnosis",
+"14-capillaroscopy",
+"Capillaroscopy",
+"d-capilaroscopia"
+],
+[
+"diagnosis",
+"15-biopsies-and-organ-tests",
+"Biopsies and organ tests",
+"d-biopsias-y-pruebas-de-or"
+],
+[
+"diagnosis",
+"16-safety-before-immunosuppression",
+"Safety before immunosuppression",
+"d-seguridad-antes-de-inmun"
+],
+[
+"faq",
+"01-does-a-positive-ana-mean-lupus",
+"Does a positive ANA mean lupus?",
+"q-un-ana-positivo-signific"
+],
+[
+"faq",
+"02-are-osteoarthritis-and-arthritis-the-same",
+"Are osteoarthritis and arthritis the same?",
+"q-artrosis-y-artritis-son"
+],
+[
+"faq",
+"03-is-fibromyalgia-a-real-condition",
+"Is fibromyalgia a real condition?",
+"q-la-fibromialgia-es-una-e"
+],
+[
+"faq",
+"04-can-steroids-be-stopped-suddenly",
+"Can steroids be stopped suddenly?",
+"q-se-pueden-dejar-los-cort"
+],
+[
+"faq",
+"05-do-cold-and-damp-weather-make-rheumatism-worse",
+"Do cold and damp weather make rheumatism worse?",
+"q-el-frio-y-la-humedad-emp"
+],
+[
+"faq",
+"06-what-should-i-do-if-i-miss-a-methotrexate-dose",
+"What should I do if I miss a methotrexate dose?",
+"q-que-hago-si-me-olvido-un"
+],
+[
+"faq",
+"07-can-i-drink-alcohol-with-my-treatment",
+"Can I drink alcohol with my treatment?",
+"q-puedo-tomar-alcohol-con"
+],
+[
+"faq",
+"08-when-should-joint-pain-send-me-to-a-e",
+"When should joint pain send me to A&E?",
+"q-cuando-ir-a-urgencias-po"
+],
+[
+"faq",
+"09-are-rheumatic-diseases-inherited",
+"Are rheumatic diseases inherited?",
+"q-las-enfermedades-reumati"
+],
+[
+"faq",
+"10-can-this-website-diagnose-me",
+"Can this website diagnose me?",
+"q-esta-web-puede-diagnosti"
+],
+[
+"living-well",
+"01-moving-with-a-plan-exercise-in-rheumatic-disease",
+"Moving with a plan: exercise in rheumatic disease",
+"c-moverse-con-un-plan-ejer"
+],
+[
+"living-well",
+"02-pregnancy-fertility-and-breastfeeding",
+"Pregnancy, fertility and breastfeeding",
+"c-embarazo-fertilidad-y-la"
+],
+[
+"living-well",
+"03-vaccines-and-infections-on-immunosuppressive-treatment",
+"Vaccines and infections on immunosuppressive treatment",
+"c-vacunas-e-infecciones-co"
+],
+[
+"living-well",
+"04-work-rest-and-independence",
+"Work, rest and independence",
+"c-trabajo-descanso-y-auton"
+],
+[
+"living-well",
+"05-heart-smoking-and-metabolism",
+"Heart, smoking and metabolism",
+"c-corazon-tabaco-y-metabol"
+],
+[
+"living-well",
+"06-childhood-adolescence-and-transition",
+"Childhood, adolescence and transition",
+"c-infancia-adolescencia-y"
+],
+[
+"living-well",
+"07-diet-weight-and-supplements",
+"Diet, weight and supplements",
+"c-alimentacion-peso-y-supl"
+],
+[
+"living-well",
+"08-sleep-mood-and-pain",
+"Sleep, mood and pain",
+"c-sueno-animo-y-dolor"
+],
+[
+"living-well",
+"09-how-to-manage-a-flare",
+"How to manage a flare",
+"c-como-afrontar-un-brote"
+],
+[
+"living-well",
+"10-travelling-with-a-rheumatic-condition",
+"Travelling with a rheumatic condition",
+"c-viajar-con-una-enfermeda"
+],
+[
+"medicines",
+"01-methotrexate",
+"Methotrexate",
+"f-metotrexato"
+],
+[
+"medicines",
+"02-hydroxychloroquine",
+"Hydroxychloroquine",
+"f-hidroxicloroquina"
+],
+[
+"medicines",
+"03-leflunomide",
+"Leflunomide",
+"f-leflunomida"
+],
+[
+"medicines",
+"04-sulfasalazine",
+"Sulfasalazine",
+"f-sulfasalazina"
+],
+[
+"medicines",
+"05-anti-tnf-medicines",
+"Anti-TNF medicines",
+"f-farmacos-anti-tnf"
+],
+[
+"medicines",
+"06-anti-il-6-tocilizumab-and-sarilumab",
+"Anti-IL-6: tocilizumab and sarilumab",
+"f-anti-il-6-tocilizumab-y"
+],
+[
+"medicines",
+"07-anti-il-17-and-anti-il-23-medicines",
+"Anti-IL-17 and anti-IL-23 medicines",
+"f-anti-il-17-y-anti-il-23"
+],
+[
+"medicines",
+"08-rituximab-and-abatacept",
+"Rituximab and abatacept",
+"f-rituximab-y-abatacept"
+],
+[
+"medicines",
+"09-belimumab-and-anifrolumab",
+"Belimumab and anifrolumab",
+"f-belimumab-y-anifrolumab"
+],
+[
+"medicines",
+"10-anti-il-1-anakinra-and-canakinumab",
+"Anti-IL-1: anakinra and canakinumab",
+"f-anti-il-1-anakinra-y-can"
+],
+[
+"medicines",
+"11-mycophenolate-azathioprine-and-cyclophosphamide",
+"Mycophenolate, azathioprine and cyclophosphamide",
+"f-micofenolato-azatioprina"
+],
+[
+"medicines",
+"12-colchicine",
+"Colchicine",
+"f-colchicina"
+],
+[
+"medicines",
+"13-allopurinol-and-febuxostat",
+"Allopurinol and febuxostat",
+"f-alopurinol-y-febuxostat"
+],
+[
+"medicines",
+"14-bisphosphonates",
+"Bisphosphonates",
+"f-bisfosfonatos"
+],
+[
+"medicines",
+"15-denosumab",
+"Denosumab",
+"f-denosumab"
+],
+[
+"medicines",
+"16-teriparatide-abaloparatide-and-romosozumab",
+"Teriparatide, abaloparatide and romosozumab",
+"f-teriparatida-abaloparati"
+],
+[
+"people",
+"01-philip-hench-and-edward-kendall-cortisone",
+"Philip Hench and Edward Kendall: cortisone",
+"p-philip-hench-y-edward-ke"
+],
+[
+"people",
+"02-alfred-baring-garrod-and-gout",
+"Alfred Baring Garrod and gout",
+"p-alfred-baring-garrod-y-l"
+],
+[
+"people",
+"03-augustin-jacob-landre-beauvais-and-rheumatoid-arthritis",
+"Augustin Jacob Landré-Beauvais and rheumatoid arthritis",
+"p-augustin-jacob-landre-be"
+],
+[
+"people",
+"04-moriz-kaposi-and-lupus",
+"Moriz Kaposi and lupus",
+"p-moriz-kaposi-y-el-lupus"
+],
+[
+"people",
+"05-malcolm-hargraves-and-the-le-cell",
+"Malcolm Hargraves and the LE cell",
+"p-malcolm-hargraves-y-la-c"
+],
+[
+"people",
+"06-henrik-sjogren",
+"Henrik Sjögren",
+"p-henrik-sjogren"
+],
+[
+"people",
+"07-hulusi-behcet",
+"Hulusi Behçet",
+"p-hulusi-behcet"
+],
+[
+"people",
+"08-tomisaku-kawasaki",
+"Tomisaku Kawasaki",
+"p-tomisaku-kawasaki"
+],
+[
+"people",
+"09-graham-hughes-and-antiphospholipid-syndrome",
+"Graham Hughes and antiphospholipid syndrome",
+"p-graham-hughes-y-el-sindr"
+],
+[
+"people",
+"10-george-frederic-still",
+"George Frederic Still",
+"p-george-frederic-still"
+],
+[
+"scores-and-values",
+"01-das28-cdai-and-sdai",
+"DAS28, CDAI and SDAI",
+"v-das28-cdai-y-sdai"
+],
+[
+"scores-and-values",
+"02-asdas-and-basdai",
+"ASDAS and BASDAI",
+"v-asdas-y-basdai"
+],
+[
+"scores-and-values",
+"03-dapsa-and-mda-in-psoriatic-arthritis",
+"DAPSA and MDA in psoriatic arthritis",
+"v-dapsa-y-mda-en-artritis"
+],
+[
+"scores-and-values",
+"04-sledai-bilag-and-slicc-in-lupus",
+"SLEDAI, BILAG and SLICC in lupus",
+"v-sledai-bilag-y-slicc-en"
+],
+[
+"scores-and-values",
+"05-haq-and-measures-of-function",
+"HAQ and measures of function",
+"v-haq-y-medidas-de-funcion"
+],
+[
+"scores-and-values",
+"06-frax-and-t-score",
+"FRAX and T-score",
+"v-frax-y-t-score"
+],
+[
+"scores-and-values",
+"07-classification-criteria-what-they-are-and-are-not",
+"Classification criteria: what they are and are not",
+"v-criterios-de-clasificaci"
+],
+[
+"scores-and-values",
+"08-reference-values-in-rheumatology",
+"Reference values in rheumatology",
+"v-valores-de-referencia-en"
+],
+[
+"symptoms",
+"01-joint-pain-telling-the-causes-apart",
+"Joint pain: telling the causes apart",
+"s-dolor-articular-como-dis"
+],
+[
+"symptoms",
+"02-swollen-joints",
+"Swollen joints",
+"s-articulaciones-hinchadas"
+],
+[
+"symptoms",
+"03-morning-stiffness",
+"Morning stiffness",
+"s-rigidez-matutina"
+],
+[
+"symptoms",
+"04-inflammatory-or-mechanical-back-pain",
+"Inflammatory or mechanical back pain",
+"s-dolor-de-espalda-inflama"
+],
+[
+"symptoms",
+"05-shoulder-pain",
+"Shoulder pain",
+"s-dolor-de-hombro"
+],
+[
+"symptoms",
+"06-knee-pain",
+"Knee pain",
+"s-dolor-de-rodilla"
+],
+[
+"symptoms",
+"07-hand-and-finger-pain",
+"Hand and finger pain",
+"s-dolor-de-manos-y-dedos"
+],
+[
+"symptoms",
+"08-widespread-pain-and-fatigue",
+"Widespread pain and fatigue",
+"s-dolor-generalizado-y-fat"
+],
+[
+"symptoms",
+"09-dry-eyes-and-dry-mouth",
+"Dry eyes and dry mouth",
+"s-sequedad-de-ojos-y-boca"
+],
+[
+"symptoms",
+"10-muscle-weakness",
+"Muscle weakness",
+"s-debilidad-muscular"
+],
+[
+"symptoms",
+"11-recurrent-fever-and-unexplained-inflammation",
+"Recurrent fever and unexplained inflammation",
+"s-fiebre-recurrente-e-infl"
+],
+[
+"symptoms",
+"12-skin-rashes-photosensitivity-and-mouth-ulcers",
+"Skin rashes, photosensitivity and mouth ulcers",
+"s-manchas-en-la-piel-fotos"
+],
+[
+"treatment-guides",
+"01-rheumatoid-arthritis-guideline",
+"Rheumatoid arthritis guideline",
+"g-guia-de-artritis-reumato"
+],
+[
+"treatment-guides",
+"02-systemic-lupus-erythematosus-guideline",
+"Systemic lupus erythematosus guideline",
+"g-guia-de-lupus-eritematos"
+],
+[
+"treatment-guides",
+"03-psoriatic-arthritis-guideline",
+"Psoriatic arthritis guideline",
+"g-guia-de-artritis-psorias"
+],
+[
+"treatment-guides",
+"04-axial-spondyloarthritis-guideline",
+"Axial spondyloarthritis guideline",
+"g-guia-de-espondiloartriti"
+],
+[
+"treatment-guides",
+"05-gout-guideline",
+"Gout guideline",
+"g-guia-de-gota"
+],
+[
+"treatment-guides",
+"06-osteoporosis-guideline",
+"Osteoporosis guideline",
+"g-guia-de-osteoporosis"
+],
+[
+"treatment-guides",
+"07-polymyalgia-rheumatica-and-giant-cell-arteritis-guideline",
+"Polymyalgia rheumatica and giant cell arteritis guideline",
+"g-guia-de-polimialgia-reum"
+],
+[
+"treatment-guides",
+"08-anca-associated-vasculitis-guideline",
+"ANCA-associated vasculitis guideline",
+"g-guia-de-vasculitis-asoci"
+],
+[
+"treatment-guides",
+"09-systemic-sclerosis-guideline",
+"Systemic sclerosis guideline",
+"g-guia-de-esclerosis-siste"
+],
+[
+"treatment-guides",
+"10-hip-knee-and-hand-osteoarthritis-guideline",
+"Hip, knee and hand osteoarthritis guideline",
+"g-guia-de-artrosis-de-cade"
+],
+[
+"treatment-guides",
+"11-fibromyalgia-guideline",
+"Fibromyalgia guideline",
+"g-guia-de-fibromialgia"
+],
+[
+"treatment-guides",
+"12-pregnancy-and-breastfeeding-in-rheumatic-disease-guideline",
+"Pregnancy and breastfeeding in rheumatic disease guideline",
+"g-guia-de-embarazo-y-lacta"
+],
+[
+"treatments",
+"01-exercise-physiotherapy-and-occupational-therapy",
+"Exercise, physiotherapy and occupational therapy",
+"t-ejercicio-fisioterapia-y"
+],
+[
+"treatments",
+"02-analgesics-and-nsaids",
+"Analgesics and NSAIDs",
+"t-analgesicos-y-aine"
+],
+[
+"treatments",
+"03-glucocorticoids",
+"Glucocorticoids",
+"t-glucocorticoides"
+],
+[
+"treatments",
+"04-conventional-dmards",
+"Conventional DMARDs",
+"t-fame-convencionales"
+],
+[
+"treatments",
+"05-biologics-and-biosimilars",
+"Biologics and biosimilars",
+"t-biologicos-y-biosimilare"
+],
+[
+"treatments",
+"06-jak-inhibitors",
+"JAK inhibitors",
+"t-inhibidores-de-jak"
+],
+[
+"treatments",
+"07-immunosuppressants-and-organ-directed-therapy",
+"Immunosuppressants and organ-directed therapy",
+"t-inmunosupresores-y-terap"
+],
+[
+"treatments",
+"08-gout-treatment",
+"Gout treatment",
+"t-tratamiento-de-la-gota"
+],
+[
+"treatments",
+"09-osteoporosis-treatment",
+"Osteoporosis treatment",
+"t-tratamiento-de-la-osteop"
+],
+[
+"treatments",
+"10-injections-and-joint-aspiration",
+"Injections and joint aspiration",
+"t-infiltraciones-y-artroce"
+],
+[
+"treatments",
+"11-pain-sleep-and-psychological-support",
+"Pain, sleep and psychological support",
+"t-dolor-sueno-y-apoyo-psic"
+],
+[
+"treatments",
+"12-surgery-and-rehabilitation",
+"Surgery and rehabilitation",
+"t-cirugia-y-rehabilitacion"
+]
+]

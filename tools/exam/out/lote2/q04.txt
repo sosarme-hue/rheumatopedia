@@ -1,0 +1,279 @@
+@diagnostico|pro|enfermedades/epicondilalgia-lateral/|tunel radial
+Q: Una persona con supuesto codo de tenista tiene el dolor máximo unos 4-5 cm por debajo del epicóndilo, en la masa muscular. ¿Qué diagnóstico alternativo hay que considerar?
+= Síndrome del túnel radial
+- Bursitis olecraniana
+- Síndrome del túnel carpiano
+- Epicondilalgia medial
+X: En el síndrome del túnel radial, por compresión del nervio interóseo posterior, el dolor es más distal que en la epicondilalgia lateral, en la masa de los extensores.
+q: A person with presumed tennis elbow has maximal pain about 4-5 cm below the lateral epicondyle, in the muscle bulk. Which alternative diagnosis should be considered?
+= Radial tunnel syndrome
+- Olecranon bursitis
+- Carpal tunnel syndrome
+- Medial epicondylalgia
+x: In radial tunnel syndrome, due to compression of the posterior interosseous nerve, pain is more distal than in lateral epicondylalgia, in the extensor muscle mass.
+
+@diagnostico|est|enfermedades/tenosinovitis-de-de-quervain/|grind test
+Q: En una persona con dolor en la zona del pulgar, ¿qué sugiere que la prueba de compresión-rotación de la base del pulgar (grind test) sea dolorosa?
+= Artrosis de la base del pulgar
+- Tenosinovitis de De Quervain
+- Neuritis del nervio radial superficial
+- Síndrome de intersección
+X: En De Quervain el grind test suele ser negativo; si duele, orienta a artrosis de la base del pulgar, que duele algo más distal y muestra pinzamiento en la radiografía.
+q: In a person with pain around the thumb, what does a painful thumb base compression-rotation test (grind test) suggest?
+= Thumb base osteoarthritis
+- De Quervain's tenosynovitis
+- Superficial radial nerve neuritis
+- Intersection syndrome
+x: In De Quervain's the grind test is usually negative; if painful, it points to thumb base osteoarthritis, which hurts slightly more distally and shows joint space narrowing on X-ray.
+
+@diagnostico|pro|enfermedades/dedo-en-resorte/|Quinnell
+Q: En la clasificación de Quinnell modificada por Green, ¿qué grado corresponde a un dedo que se engancha y que la persona tiene que estirar con la otra mano?
+= Grado III A
+- Grado I
+- Grado II
+- Grado IV
+X: En el grado II el enganche es activo pero la persona estira el dedo sola; en el III A necesita ayuda de la otra mano, y en el IV hay contractura fija en flexión.
+q: In the Green-modified Quinnell classification, which grade describes a finger that catches and has to be straightened with the other hand?
+= Grade III A
+- Grade I
+- Grade II
+- Grade IV
+x: In grade II the catching is active but the person straightens the finger unaided; in III A the other hand is needed, and in IV there is a fixed flexion contracture.
+
+@artrosis-dolor|pro|enfermedades/sindrome-del-tunel-carpiano/|transtiretina
+Q: Un hombre de 68 años tiene túnel carpiano bilateral, un dedo en resorte e insuficiencia cardiaca reciente. ¿Qué enfermedad conviene descartar?
+= Amiloidosis cardiaca por transtiretina
+- Fibromialgia
+- Tenosinovitis de De Quervain
+- Polineuropatía por déficit de vitamina B12
+X: Un túnel carpiano bilateral en una persona mayor, sobre todo con dedo en resorte, estenosis lumbar, insuficiencia cardiaca o arritmias, puede preceder en años a una amiloidosis cardiaca ATTR.
+q: A 68-year-old man has bilateral carpal tunnel syndrome, a trigger finger and recent heart failure. Which condition should be ruled out?
+= Transthyretin cardiac amyloidosis
+- Fibromyalgia
+- De Quervain's tenosynovitis
+- Polyneuropathy due to vitamin B12 deficiency
+x: Bilateral carpal tunnel syndrome in an older person, especially with trigger finger, lumbar stenosis, heart failure or arrhythmias, can precede ATTR cardiac amyloidosis by years.
+
+@artrosis-dolor|est|enfermedades/sindrome-de-dolor-trocanterico/|tendinopatia glutea
+Q: ¿Cuál es la causa habitual del síndrome de dolor trocantérico, antes llamado «bursitis trocantérea»?
+= Una tendinopatía de los glúteos medio y menor
+- Una infección de la bolsa serosa del trocánter
+- Un desgaste del cartílago de la cabeza femoral
+- Una compresión de la raíz nerviosa L5
+X: La imagen y la cirugía han mostrado que la bolsa casi nunca es el problema principal: lo habitual es una tendinopatía glútea comprimida por la cintilla iliotibial contra el trocánter.
+q: What is the usual cause of greater trochanteric pain syndrome, formerly called "trochanteric bursitis"?
+= Gluteus medius and minimus tendinopathy
+- Infection of the trochanteric bursa
+- Wear of the femoral head cartilage
+- Compression of the L5 nerve root
+x: Imaging and surgery have shown that the bursa is rarely the main problem: the usual cause is gluteal tendinopathy compressed against the trochanter by the iliotibial band.
+
+@tratamiento|est|enfermedades/tendinopatia-aquilea/|fluoroquinolonas
+Q: ¿Qué grupo de antibióticos puede causar tendinitis y rotura del tendón de Aquiles, con más riesgo en mayores de 60 años y si se toman corticoides?
+= Las fluoroquinolonas, como el ciprofloxacino
+- Las penicilinas, como la amoxicilina
+- Los macrólidos, como la azitromicina
+- Las cefalosporinas, como la cefuroxima
+X: Las fluoroquinolonas pueden dañar el Aquiles días o semanas después de tomarlas; la EMA y la AEMPS restringieron su uso en 2018-2019 por estos efectos.
+q: Which group of antibiotics can cause Achilles tendinitis and rupture, with greater risk over the age of 60 and with concurrent corticosteroids?
+= Fluoroquinolones, such as ciprofloxacin
+- Penicillins, such as amoxicillin
+- Macrolides, such as azithromycin
+- Cephalosporins, such as cefuroxime
+x: Fluoroquinolones can damage the Achilles tendon days or weeks after they are taken; the EMA and the Spanish medicines agency restricted their use in 2018-2019 because of these effects.
+
+@diagnostico|est|enfermedades/fascitis-plantar/|ambos talones
+Q: Un hombre de 32 años tiene dolor en ambos talones, rigidez matutina prolongada y dolor de espalda que mejora con el movimiento. ¿Qué hay que sospechar?
+= Una entesitis por espondiloartritis
+- Una fascitis plantar mecánica típica
+- Una atrofia de la almohadilla grasa del talón
+- Un atrapamiento del nervio de Baxter
+X: Dolor en ambos talones en una persona joven con rigidez matutina larga y dolor lumbar inflamatorio orienta a espondiloartritis, que merece valoración por reumatología.
+q: A 32-year-old man has pain in both heels, prolonged morning stiffness and back pain that improves with movement. What should be suspected?
+= Enthesitis due to spondyloarthritis
+- Typical mechanical plantar fasciitis
+- Heel fat pad atrophy
+- Baxter's nerve entrapment
+x: Pain in both heels in a young person with long morning stiffness and inflammatory back pain points to spondyloarthritis, which merits assessment by a rheumatologist.
+
+@tratamiento|est|enfermedades/fibromialgia/|fuerte a favor
+Q: Según las recomendaciones EULAR revisadas en 2016, ¿qué medida para la fibromialgia tiene una recomendación fuerte a favor?
+= El ejercicio aeróbico y de fuerza progresivo
+- La pregabalina a dosis altas
+- La homeopatía
+- Los corticoides orales en tandas cortas
+X: El ejercicio es la única medida con recomendación fuerte a favor; los fármacos tienen recomendaciones débiles, y la homeopatía y los corticoides, fuertes en contra.
+q: According to the revised 2016 EULAR recommendations, which fibromyalgia measure has a strong recommendation in favour?
+= Progressive aerobic and strengthening exercise
+- High-dose pregabalin
+- Homoeopathy
+- Short courses of oral corticosteroids
+x: Exercise is the only measure with a strong recommendation in favour; drugs have weak recommendations, and homoeopathy and corticosteroids strong recommendations against.
+
+@tratamiento|est|enfermedades/sindrome-de-dolor-regional-complejo/|terapia de espejo
+Q: ¿Cuál es el eje del tratamiento del síndrome de dolor regional complejo?
+= Rehabilitación precoz con movilización progresiva y desensibilización
+- Reposo absoluto de la extremidad con cabestrillo durante meses
+- Opioides potentes a largo plazo como tratamiento principal
+- Cirugía precoz de la zona lesionada para liberar los nervios
+X: El tratamiento debe empezar pronto, ser multidisciplinar y centrarse en recuperar la función; el movimiento no daña la extremidad y el reposo prolongado empeora la rigidez.
+q: What is the cornerstone of treatment for complex regional pain syndrome?
+= Early rehabilitation with graded movement and desensitisation
+- Complete rest of the limb in a sling for months
+- Long-term strong opioids as the main treatment
+- Early surgery on the injured area to free the nerves
+x: Treatment should start early, be multidisciplinary and focus on restoring function; movement does not harm the limb and prolonged rest worsens stiffness.
+
+@diagnostico|est|enfermedades/dolor-miofascial/|regional
+Q: ¿Qué rasgo orienta a dolor miofascial más que a fibromialgia?
+= Dolor regional en una o pocas zonas con punto gatillo y dolor irradiado
+- Dolor generalizado en ambos lados del cuerpo y en la columna
+- Fatiga intensa, sueño no reparador y niebla mental
+- Curso crónico y fluctuante durante muchos años
+X: El dolor miofascial es regional, con banda tensa y dolor referido, y suele resolverse en semanas o meses; la fibromialgia es generalizada y se acompaña de fatiga y síntomas cognitivos.
+q: Which feature points to myofascial pain rather than fibromyalgia?
+= Regional pain in one or a few areas with a trigger point and referred pain
+- Widespread pain on both sides of the body and in the spine
+- Severe fatigue, unrefreshing sleep and brain fog
+- A chronic, fluctuating course over many years
+x: Myofascial pain is regional, with a taut band and referred pain, and usually settles within weeks or months; fibromyalgia is widespread and accompanied by fatigue and cognitive symptoms.
+
+@tratamiento|pro|enfermedades/polimialgia-reumatica/|12,5-25 mg
+Q: Según las pautas EULAR/ACR de 2015, ¿qué dosis inicial de prednisona se recomienda en la polimialgia reumática?
+= 12,5-25 mg al día en una dosis por la mañana
+- 5 mg al día en días alternos
+- 1 mg/kg al día repartido en tres dosis
+- Bolos intravenosos de 1 g durante tres días
+X: Se desaconsejan dosis iniciales de 7,5 mg o menos y de más de 30 mg; después se baja hasta 10 mg al día en 4-8 semanas y, en remisión, 1 mg cada 4 semanas.
+q: According to the 2015 EULAR/ACR guidance, what starting dose of prednisone is recommended in polymyalgia rheumatica?
+= 12.5-25 mg daily as a single morning dose
+- 5 mg on alternate days
+- 1 mg/kg daily divided into three doses
+- Intravenous pulses of 1 g for three days
+x: Starting doses of 7.5 mg or less and above 30 mg are discouraged; the dose is then reduced to 10 mg daily over 4-8 weeks and, in remission, by 1 mg every 4 weeks.
+
+@infancia-organos|est|enfermedades/artritis-idiopatica-juvenil/|lampara de hendidura
+Q: Una niña de 3 años con AIJ oligoarticular y ANA positivos tiene los ojos blancos y sin molestias. ¿Qué seguimiento ocular necesita?
+= Revisiones con lámpara de hendidura cada 3 meses
+- Ninguno mientras el ojo no se ponga rojo ni duela
+- Una sola revisión oftalmológica al cumplir los 16 años
+- Revisión ocular solo si recibe tratamiento con corticoides
+X: La uveítis de la forma oligoarticular con ANA positivos suele ser crónica, anterior y sin síntomas; solo la detecta el oftalmólogo, y sin control puede causar cataratas, glaucoma y pérdida de visión.
+q: A 3-year-old girl with oligoarticular JIA and positive ANA has white, comfortable eyes. What eye follow-up does she need?
+= Slit-lamp examinations every 3 months
+- None as long as the eye does not become red or painful
+- A single eye examination at age 16
+- Eye review only if she receives corticosteroid treatment
+x: Uveitis in ANA-positive oligoarticular JIA is usually chronic, anterior and symptomless; only the ophthalmologist detects it, and without monitoring it can cause cataract, glaucoma and loss of vision.
+
+@tratamiento|pro|enfermedades/enfermedad-de-kawasaki/|2 g/kg
+Q: ¿Cuál es la pauta de inmunoglobulinas intravenosas en la enfermedad de Kawasaki?
+= 2 g/kg en una sola infusión, idealmente en los primeros 10 días de fiebre
+- 0,4 g/kg al día durante cinco días, a partir de la tercera semana
+- 1 g/kg cada mes durante un año
+- 2 g/kg solo si aparecen aneurismas gigantes
+X: La eficacia es máxima en los primeros 10 días (idealmente antes del 7.º), aunque también se administran después si persisten la fiebre, la inflamación o los aneurismas.
+q: What is the intravenous immunoglobulin regimen in Kawasaki disease?
+= 2 g/kg as a single infusion, ideally within the first 10 days of fever
+- 0.4 g/kg daily for five days, starting in the third week
+- 1 g/kg monthly for a year
+- 2 g/kg only if giant aneurysms develop
+x: Efficacy is greatest in the first 10 days (ideally before day 7), although it is also given later if fever, inflammation or aneurysms persist.
+
+@diagnostico|est|enfermedades/artritis-septica/|artrocentesis
+Q: Un hombre de 70 años con diabetes, estable, tiene la rodilla caliente, hinchada y muy dolorosa desde ayer. ¿Cuál es el paso clave antes de empezar el antibiótico?
+= Hacer una artrocentesis y enviar el líquido a analizar y cultivar
+- Esperar a que aparezca fiebre para confirmar la infección
+- Pedir una radiografía y repetirla en una semana
+- Empezar un antibiótico oral en casa y revisar en diez días
+X: Ante una monoartritis aguda en un paciente estable, la punción se hace antes del primer antibiótico (recuento, Gram, cultivo, cristales), junto con hemocultivos; la fiebre falta en un tercio o más.
+q: A stable 70-year-old man with diabetes has had a hot, swollen, very painful knee since yesterday. What is the key step before starting antibiotics?
+= Perform an arthrocentesis and send the fluid for analysis and culture
+- Wait for fever to appear to confirm infection
+- Request an X-ray and repeat it in a week
+- Start an oral antibiotic at home and review in ten days
+x: In acute monoarthritis in a stable patient, aspiration is done before the first antibiotic dose (cell count, Gram stain, culture, crystals), together with blood cultures; fever is absent in a third or more.
+
+@infancia-organos|est|enfermedades/artritis-de-lyme/|pinzas
+Q: Al volver de una excursión por el norte de España, una persona encuentra una garrapata fijada en la pierna. ¿Cómo debe retirarla?
+= Con pinzas finas, tirando de forma firme y constante
+- Quemándola con un mechero para que se suelte sola
+- Cubriéndola con aceite y esperando a que se desprenda
+- Aplastándola con los dedos antes de arrancarla
+X: Conviene retirarla cuanto antes, porque la transmisión de Borrelia es poco probable en las primeras 24 horas; el aceite, el alcohol, el calor o aplastarla pueden favorecer la transmisión.
+q: After a walk in northern Spain, a person finds a tick attached to their leg. How should it be removed?
+= With fine-tipped tweezers, pulling firmly and steadily
+- By burning it with a lighter so that it lets go
+- By covering it in oil and waiting for it to drop off
+- By squashing it with the fingers before pulling it out
+x: It should be removed as soon as possible, because Borrelia transmission is unlikely in the first 24 hours; oil, alcohol, heat or squashing it may favour transmission.
+
+@tratamiento|pro|enfermedades/fiebre-reumatica-aguda/|cada 4 semanas
+Q: ¿En qué consiste la profilaxis secundaria de la fiebre reumática y cuánto dura si no hubo carditis?
+= Penicilina benzatina cada 4 semanas, 5 años o hasta los 21 (lo más largo)
+- Amoxicilina oral solo cuando haya dolor de garganta, durante el primer año tras el episodio
+- Penicilina G benzatina una vez al año hasta los 40 años
+- Aspirina a dosis baja diaria de por vida
+X: Es la medida más importante para evitar recaídas; con carditis se prolonga 10 años o hasta los 21 (sin lesión residual) o hasta los 40 (con lesión valvular persistente).
+q: What does secondary prophylaxis of rheumatic fever consist of, and how long does it last if there was no carditis?
+= Benzathine penicillin every 4 weeks, for 5 years or until 21 (whichever is longer)
+- Oral amoxicillin only when there is a sore throat, during the first year after the episode
+- Benzathine penicillin G once a year until age 40
+- Daily low-dose aspirin for life
+x: It is the most important measure to prevent recurrences; with carditis it is extended to 10 years or until 21 (no residual lesion) or until 40 (persistent valve disease).
+
+@infancia-organos|est|enfermedades/sarcoidosis/|no necrosantes
+Q: ¿Qué lesión característica se forma en los órganos afectados por la sarcoidosis?
+= Granulomas no necrosantes
+- Granulomas con necrosis caseosa central
+- Depósitos de cristales de urato
+- Placas de ateroma calcificadas
+X: En la sarcoidosis se acumulan macrófagos, células epitelioides, células gigantes y linfocitos formando granulomas sin necrosis, a diferencia de los de la tuberculosis.
+q: What characteristic lesion forms in organs affected by sarcoidosis?
+= Non-necrotising granulomas
+- Granulomas with central caseous necrosis
+- Urate crystal deposits
+- Calcified atheromatous plaques
+x: In sarcoidosis macrophages, epithelioid cells, giant cells and lymphocytes cluster into granulomas without necrosis, unlike those of tuberculosis.
+
+@infancia-organos|est|enfermedades/fenomeno-de-raynaud/|primario
+Q: Una mujer de 19 años tiene desde la adolescencia episodios en que varios dedos de ambas manos se ponen blancos y luego azules con el frío, sin heridas y con exploración normal. ¿Qué es lo más probable?
+= Un fenómeno de Raynaud primario, benigno
+- Una esclerosis sistémica ya establecida
+- Una isquemia digital crítica
+- Un síndrome de vibración mano-brazo
+X: Más del 80 % de los casos son primarios: empiezan en jóvenes, son simétricos, no dejan heridas y las pruebas son normales.
+q: A 19-year-old woman has had episodes since adolescence in which several fingers on both hands turn white then blue in the cold, with no ulcers and a normal examination. What is most likely?
+= Benign primary Raynaud's phenomenon
+- Established systemic sclerosis
+- Critical digital ischaemia
+- Hand-arm vibration syndrome
+x: Over 80% of cases are primary: they start in young people, are symmetrical, leave no ulcers and tests are normal.
+
+@tratamiento|pro|enfermedades/uveitis-y-escleritis/|etanercept
+Q: Según ASAS-EULAR 2022, en una persona con espondiloartritis y uveítis anteriores recurrentes, ¿qué biológico se prefiere?
+= Un anticuerpo monoclonal anti-TNF, como adalimumab o infliximab
+- Etanercept semanal por vía subcutánea
+- Un anti-IL-17 como primera opción
+- Rituximab cada seis meses
+X: Los anticuerpos monoclonales anti-TNF protegen mejor del ojo que el etanercept, y los anti-IL-17 no son la primera opción cuando la uveítis recurrente es el problema principal.
+q: According to ASAS-EULAR 2022, in a person with spondyloarthritis and recurrent anterior uveitis, which biologic is preferred?
+= A monoclonal anti-TNF antibody, such as adalimumab or infliximab
+- Weekly subcutaneous etanercept
+- An anti-IL-17 agent as first choice
+- Rituximab every six months
+x: Monoclonal anti-TNF antibodies protect the eye better than etanercept, and anti-IL-17 agents are not first choice when recurrent uveitis is the main problem.
+
+@diagnostico|est|enfermedades/enfermedad-pulmonar-intersticial-autoinmune/|alta resolucion
+Q: Una mujer recién diagnosticada de esclerosis sistémica no tiene tos ni falta de aire. ¿Qué recomiendan las guías para detectar una enfermedad pulmonar intersticial?
+= TC de tórax de alta resolución y pruebas de función respiratoria con DLCO
+- Esperar a que aparezca falta de aire o tos para hacer cualquier prueba
+- Una radiografía de tórax aislada cada cinco años
+- Una broncoscopia con biopsia pulmonar de entrada
+X: La EPID puede avanzar sin síntomas; ACR/CHEST 2023 y ERS/EULAR recomiendan el cribado con TC de alta resolución y espirometría con DLCO en las enfermedades de riesgo, y desaconsejan la radiografía sola.
+q: A woman newly diagnosed with systemic sclerosis has no cough or breathlessness. What do guidelines recommend to detect interstitial lung disease?
+= High-resolution chest CT and lung function tests including DLCO
+- Waiting for breathlessness or cough before doing any tests
+- A plain chest X-ray alone every five years
+- Bronchoscopy with lung biopsy at the outset
+x: ILD can progress without symptoms; ACR/CHEST 2023 and ERS/EULAR recommend screening with high-resolution CT and spirometry with DLCO in at-risk diseases, and advise against chest X-ray alone.

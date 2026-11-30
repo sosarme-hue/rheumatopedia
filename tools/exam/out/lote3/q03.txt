@@ -1,0 +1,279 @@
+@tratamiento|pro|enfermedades/enfermedad-relacionada-con-igg4/|inebilizumab
+Q: ¿Qué fármaco, aprobado por la FDA en 2025 tras el ensayo MITIGATE, fue el primero autorizado para la enfermedad relacionada con IgG4?
+= Inebilizumab, un anticuerpo anti-CD19
+- Rituximab, un anticuerpo anti-CD20
+- Tocilizumab, un anticuerpo anti-receptor de IL-6
+- Belimumab, un anticuerpo anti-BLyS
+X: En MITIGATE, con inebilizumab tuvo brotes el 10 % frente al 60 % con placebo en 52 semanas; el rituximab se usa, pero fuera de ficha técnica en Europa.
+q: Which medicine, approved by the FDA in 2025 after the MITIGATE trial, was the first licensed for IgG4-related disease?
+= Inebilizumab, an anti-CD19 antibody
+- Rituximab, an anti-CD20 antibody
+- Tocilizumab, an anti-IL-6 receptor antibody
+- Belimumab, an anti-BLyS antibody
+x: In MITIGATE, 10% had flares with inebilizumab versus 60% with placebo over 52 weeks; rituximab is used, but off-label in Europe.
+
+@diagnostico|pro|enfermedades/osteomielitis-cronica-no-bacteriana/|55 puntos
+Q: Según los criterios de clasificación EULAR/ACR 2025 de la osteomielitis crónica no bacteriana pediátrica, ¿qué puntuación se necesita para clasificarla?
+= 55 puntos o más
+- 20 puntos o más
+- 40 puntos o más
+- 75 puntos o más
+X: Exigen como entrada dolor óseo e imagen típica, aplican exclusiones (cáncer, infección, déficit de vitamina C…) y clasifican con 55 puntos o más (sensibilidad 82 %, especificidad 98 %).
+q: According to the 2025 EULAR/ACR classification criteria for paediatric chronic non-bacterial osteomyelitis, what score is needed to classify it?
+= 55 points or more
+- 20 points or more
+- 40 points or more
+- 75 points or more
+x: Entry requires bone pain and typical imaging; exclusions (cancer, infection, vitamin C deficiency…) are applied, and 55 points or more classifies it (sensitivity 82%, specificity 98%).
+
+@diagnostico|pro|enfermedades/artrosis-de-rodilla/|Kellgren-Lawrence
+Q: Una radiografía de rodilla en carga muestra osteofitos múltiples, estrechamiento claro del espacio articular y esclerosis, sin deformidad marcada. ¿Qué grado de Kellgren-Lawrence corresponde?
+= Grado 3
+- Grado 1
+- Grado 2
+- Grado 4
+X: El grado 3 (moderado) combina osteofitos múltiples, estrechamiento claro y esclerosis; el grado 4 añade osteofitos grandes, estrechamiento marcado y deformidad. El grado se relaciona poco con el dolor.
+q: A weight-bearing knee radiograph shows multiple osteophytes, definite joint space narrowing and sclerosis, without marked deformity. Which Kellgren-Lawrence grade is this?
+= Grade 3
+- Grade 1
+- Grade 2
+- Grade 4
+x: Grade 3 (moderate) combines multiple osteophytes, definite narrowing and sclerosis; grade 4 adds large osteophytes, marked narrowing and deformity. The grade correlates poorly with pain.
+
+@tratamiento|est|enfermedades/artrosis-de-rodilla/|5-10 %
+Q: Una persona con obesidad y artrosis de rodilla pregunta cuánto peso tendría que perder para notar mejoría. ¿Qué respuesta respalda la evidencia?
+= Alrededor de un 5-10 % del peso ya mejora el dolor y la función
+- Solo mejora si llega a perder más de la mitad de su peso corporal
+- La pérdida de peso no influye en el dolor de la rodilla
+- Basta con perder un 1 % del peso durante un mes
+X: Perder un 5-10 % del peso mejora el dolor y la función, y las pérdidas mayores, más; junto con el ejercicio es la base del tratamiento.
+q: A person with obesity and knee osteoarthritis asks how much weight they would need to lose to notice an improvement. What does the evidence support?
+= Around 5-10% of body weight already improves pain and function
+- It only helps if they manage to lose more than half of their body weight
+- Weight loss has no effect on knee pain
+- Losing 1% of body weight over one month is enough
+x: Losing 5-10% of body weight improves pain and function, and larger losses more so; together with exercise it is the foundation of treatment.
+
+@diagnostico|pro|enfermedades/artrosis-de-cadera/|1991
+Q: ¿Qué combinación recogen los criterios de clasificación del ACR de 1991 para la artrosis de cadera (versión con radiografía)?
+= Dolor de cadera y 2 de 3: VSG < 20 mm/h, osteofitos y estrechamiento articular
+- Dolor de cadera y 3 de 6: edad > 50 años, crepitación, rigidez < 30 min y otros
+- Dolor de cadera, factor reumatoide negativo y rigidez matutina de más de una hora
+- Dolor de cadera, edema óseo en resonancia y PCR normal
+X: La versión clínico-radiológica exige dolor y al menos 2 de 3 (VSG < 20 mm/h, osteofitos femorales o acetabulares y estrechamiento), con sensibilidad ≈ 89 % y especificidad ≈ 91 %.
+q: What combination do the 1991 ACR classification criteria for hip osteoarthritis (radiographic version) include?
+= Hip pain plus 2 of 3: ESR < 20 mm/h, osteophytes and joint space narrowing
+- Hip pain plus 3 of 6: age > 50 years, crepitus, stiffness < 30 min and others
+- Hip pain, negative rheumatoid factor and morning stiffness over one hour
+- Hip pain, bone oedema on MRI and normal CRP
+x: The clinical-radiographic version requires pain and at least 2 of 3 (ESR < 20 mm/h, femoral or acetabular osteophytes and narrowing), with sensitivity ≈ 89% and specificity ≈ 91%.
+
+@artrosis-dolor|est|enfermedades/artrosis-de-manos/|Heberden
+Q: ¿Cómo se llaman los nódulos duros que aparecen en las interfalángicas distales en la artrosis de manos?
+= Nódulos de Heberden
+- Nódulos de Bouchard
+- Tofos gotosos
+- Nódulos reumatoides
+X: Los nódulos de Heberden asientan en las interfalángicas distales y los de Bouchard en las proximales; ambos son osteofitos.
+q: What are the hard nodules on the distal interphalangeal joints in hand osteoarthritis called?
+= Heberden's nodes
+- Bouchard's nodes
+- Gouty tophi
+- Rheumatoid nodules
+x: Heberden's nodes sit on the distal interphalangeal joints and Bouchard's nodes on the proximal ones; both are osteophytes.
+
+@diagnostico|est|enfermedades/artrosis-de-la-base-del-pulgar/|grind test
+Q: ¿En qué consiste la prueba de «molienda» (grind test) en la exploración de la base del pulgar?
+= Empujar el pulgar hacia la muñeca y rotarlo para reproducir dolor o crepitación
+- Flexionar el pulgar dentro del puño y desviar después la muñeca hacia el cúbito
+- Percutir la cara palmar de la muñeca para provocar hormigueo
+- Mantener las muñecas flexionadas un minuto para provocar parestesias
+X: La carga axial con rotación que reproduce el dolor o la crepitación apoya la artrosis trapeciometacarpiana; las demás maniobras corresponden a De Quervain (Finkelstein) y al túnel carpiano.
+q: What does the grind test of the base of the thumb involve?
+= Pushing the thumb towards the wrist and rotating it to reproduce pain or crepitus
+- Flexing the thumb inside the fist and then deviating the wrist towards the ulna
+- Tapping the palmar side of the wrist to provoke tingling
+- Holding the wrists flexed for one minute to provoke paraesthesia
+x: Axial loading with rotation that reproduces pain or crepitus supports trapeziometacarpal osteoarthritis; the other manoeuvres relate to De Quervain's (Finkelstein) and carpal tunnel syndrome.
+
+@diagnostico|est|enfermedades/espondilosis-cervical/|tricipital
+Q: Una mujer de 52 años tiene dolor que baja por el dorso del antebrazo hasta el dedo medio, debilidad para extender el codo y reflejo tricipital disminuido. ¿Qué raíz está afectada?
+= C7
+- C5
+- C6
+- C8
+X: La C7 da dolor en el dorso del antebrazo y el dedo medio, debilidad del tríceps y reflejo tricipital disminuido; es la raíz cervical que se afecta con más frecuencia.
+q: A 52-year-old woman has pain running down the back of the forearm to the middle finger, weakness extending the elbow and a reduced triceps reflex. Which root is affected?
+= C7
+- C5
+- C6
+- C8
+x: C7 causes pain over the back of the forearm and middle finger, triceps weakness and a reduced triceps reflex; it is the most commonly affected cervical root.
+
+@diagnostico|est|enfermedades/dolor-lumbar-inespecifico/|señales de alarma
+Q: Un hombre de 35 años tiene dolor lumbar desde hace cinco días tras mover muebles, sin irradiación por debajo de la rodilla ni señales de alarma. ¿Qué prueba de imagen necesita?
+= Ninguna por ahora
+- Una resonancia magnética lumbar
+- Una radiografía lumbar en dos proyecciones
+- Una TC de columna lumbar
+X: Sin señales de alarma, la lumbalgia inespecífica no necesita imagen: los hallazgos son frecuentes en personas sin dolor, no cambian el tratamiento y se asocian a más bajas y más miedo.
+q: A 35-year-old man has had low back pain for five days after moving furniture, with no radiation below the knee and no red flags. Which imaging test does he need?
+= None for now
+- A lumbar MRI scan
+- A two-view lumbar radiograph
+- A CT scan of the lumbar spine
+x: Without red flags, non-specific low back pain does not need imaging: the findings are common in people without pain, do not change treatment and are associated with more sick leave and more fear.
+
+@artrosis-dolor|est|enfermedades/estenosis-del-canal-lumbar/|claudicación neurógena
+Q: Una mujer de 74 años nota pesadez y hormigueo en ambas piernas al caminar unos cien metros; mejora al sentarse o al inclinarse sobre el carro de la compra. ¿Qué describe?
+= Una claudicación neurógena por estenosis del canal lumbar
+- Una claudicación vascular por enfermedad arterial periférica
+- Una lumbalgia inespecífica con contractura muscular
+- Una polineuropatía diabética de predominio distal
+X: En la claudicación neurógena los síntomas aparecen de pie o al caminar y se alivian al sentarse o flexionar la columna, como al apoyarse en el carro («signo del carro»).
+q: A 74-year-old woman notices heaviness and tingling in both legs after walking about a hundred metres; it improves when she sits or leans on her shopping trolley. What does this describe?
+= Neurogenic claudication due to lumbar spinal stenosis
+- Vascular claudication due to peripheral arterial disease
+- Non-specific low back pain with muscle spasm
+- A predominantly distal diabetic polyneuropathy
+x: In neurogenic claudication symptoms appear when standing or walking and ease on sitting or flexing the spine, as when leaning on a trolley (the "shopping trolley sign").
+
+@historia|est|enfermedades/hiperostosis-esqueletica-difusa/|Rotés-Querol
+Q: ¿Quiénes describieron en 1950 la hiperostosis esquelética difusa, conocida en España con sus apellidos?
+= Jacques Forestier y Jaume Rotés-Querol
+- Donald Resnick y Gen Niwayama
+- James Paget y William Heberden
+- Charles Bouchard y Jean-Martin Charcot
+X: Forestier y Rotés-Querol la llamaron «hiperostosis anquilosante senil de la columna»; en 1976 Resnick y Niwayama propusieron el nombre actual y unos criterios radiológicos.
+q: Who described diffuse skeletal hyperostosis in 1950, a condition known in Spain by their surnames?
+= Jacques Forestier and Jaume Rotés-Querol
+- Donald Resnick and Gen Niwayama
+- James Paget and William Heberden
+- Charles Bouchard and Jean-Martin Charcot
+x: Forestier and Rotés-Querol called it "senile ankylosing hyperostosis of the spine"; in 1976 Resnick and Niwayama proposed the current name and radiological criteria.
+
+@tratamiento|pro|enfermedades/osteoporosis-posmenopausica/|efecto rebote
+Q: Una mujer lleva cuatro años con denosumab cada 6 meses y quiere dejarlo. ¿Qué es lo correcto?
+= No dejarlo sin pasar a un bisfosfonato, por riesgo de fracturas vertebrales
+- Suspenderlo sin más, porque su efecto protector se mantiene varios años tras la última dosis
+- Hacer unas «vacaciones terapéuticas» de 1-3 años sin tratamiento
+- Sustituirlo solo por suplementos de calcio y vitamina D
+X: Al retirar el denosumab hay un efecto rebote con riesgo de fracturas vertebrales múltiples; por eso no admite vacaciones y debe consolidarse con un bisfosfonato.
+q: A woman has been on denosumab every 6 months for four years and wants to stop. What is correct?
+= Not to stop without switching to a bisphosphonate, given the risk of vertebral fractures
+- Simply stop it, as its protective effect persists for several years after the last dose
+- Take a 1-3 year "drug holiday" with no treatment
+- Replace it with calcium and vitamin D supplements only
+x: Stopping denosumab causes a rebound effect with a risk of multiple vertebral fractures; that is why it allows no drug holiday and must be followed by a bisphosphonate.
+
+@hueso-cristales|est|enfermedades/osteoporosis-en-el-varon/|causa identificable
+Q: ¿Qué proporción aproximada de los hombres con osteoporosis tiene una causa secundaria identificable?
+= Alrededor de la mitad
+- Menos del 5 %
+- Prácticamente todos
+- Alrededor de uno de cada veinte
+X: En el varón, cerca de la mitad de los casos se debe a hipogonadismo, alcohol, glucocorticoides, privación androgénica, enfermedades digestivas u otras causas, por eso siempre hay que buscarlas.
+q: Roughly what proportion of men with osteoporosis have an identifiable secondary cause?
+= About half
+- Less than 5%
+- Practically all of them
+- About one in twenty
+x: In men, about half of cases are due to hypogonadism, alcohol, glucocorticoids, androgen deprivation, digestive diseases or other causes, so they should always be sought.
+
+@tratamiento|est|enfermedades/osteoporosis-por-glucocorticoides/|insuficiencia suprarrenal
+Q: Un hombre que lleva un año con prednisona se entera de que daña el hueso y quiere dejarla de golpe. ¿Qué se le debe explicar?
+= Que no la deje de golpe: puede causar una insuficiencia suprarrenal
+- Que dejarla de golpe es la mejor forma de proteger el hueso
+- Que puede dejarla si toma el doble de calcio esa semana
+- Que basta con cambiarla por un corticoide inhalado a partir del día siguiente
+X: La retirada de un corticoide prolongado debe ser gradual y supervisada; los vómitos, el mareo intenso o la debilidad extrema tras dejarlo pueden indicar una insuficiencia suprarrenal, que es una urgencia.
+q: A man who has been on prednisone for a year learns that it harms bone and wants to stop it abruptly. What should he be told?
+= Not to stop it suddenly, as it may cause adrenal insufficiency
+- That stopping it abruptly is the best way to protect his bones
+- That he can stop if he doubles his calcium intake that week
+- That simply switching to an inhaled steroid from the next day onwards is enough
+x: Withdrawal of long-term glucocorticoids must be gradual and supervised; vomiting, severe dizziness or extreme weakness after stopping may indicate adrenal insufficiency, which is an emergency.
+
+@tratamiento|pro|enfermedades/fracturas-por-fragilidad/|HORIZON-RFT
+Q: ¿Qué mostró el ensayo HORIZON-RFT con ácido zoledrónico iniciado en los 90 días siguientes a la cirugía de una fractura de cadera?
+= Redujo las nuevas fracturas clínicas un 35 % y la mortalidad un 28 %
+- Retrasó la consolidación de la fractura operada
+- Redujo las caídas en el primer año, pero no las nuevas fracturas clínicas
+- Solo fue eficaz en personas menores de 65 años
+X: El zoledronato anual es una opción clave tras una fractura de cadera, sobre todo si hay dudas de adherencia; los bisfosfonatos y el denosumab no retrasan la consolidación.
+q: What did the HORIZON-RFT trial show with zoledronic acid started within 90 days of hip fracture surgery?
+= It reduced new clinical fractures by 35% and mortality by 28%
+- It delayed healing of the operated fracture
+- It reduced falls in the first year, but not new clinical fractures
+- It was effective only in people under 65
+x: Annual zoledronate is a key option after a hip fracture, particularly if adherence is a concern; bisphosphonates and denosumab do not delay fracture healing.
+
+@diagnostico|est|enfermedades/osteomalacia/|Looser
+Q: ¿Qué hallazgo radiográfico es clásico de la osteomalacia?
+= Pseudofracturas (zonas de Looser) perpendiculares a la cortical
+- Erosiones centrales «en ala de gaviota» en los dedos
+- Puentes óseos gruesos en el lado derecho de la columna dorsal
+- Engrosamiento cortical con hueso agrandado, deformado y de trabéculas groseras
+X: Las zonas de Looser son bandas radiotransparentes que suelen ser bilaterales y simétricas (ramas del pubis, cuello femoral, borde de la escápula, costillas); el hueso puede verse borroso y con poco contraste.
+q: Which radiographic finding is classic for osteomalacia?
+= Pseudofractures (Looser zones) perpendicular to the cortex
+- Central "gull-wing" erosions in the fingers
+- Thick bony bridges on the right side of the thoracic spine
+- Cortical thickening with enlarged, deformed bone and coarse trabeculae
+x: Looser zones are radiolucent bands, often bilateral and symmetrical (pubic rami, femoral neck, scapular border, ribs); bone may look blurred and low in contrast.
+
+@diagnostico|est|enfermedades/enfermedad-osea-de-paget/|gammagrafía ósea
+Q: Una vez confirmada la enfermedad de Paget con radiografías, ¿qué prueba se recomienda al diagnóstico para conocer su extensión?
+= Una gammagrafía ósea
+- Una densitometría de columna y cadera
+- Una resonancia de cuerpo entero repetida cada año
+- Una biopsia ósea de cada hueso afectado
+X: La gammagrafía muestra de una vez todas las zonas activas, que luego se confirman con radiografías; la biopsia solo se hace si hay dudas con metástasis o sospecha de sarcoma.
+q: Once Paget's disease has been confirmed on radiographs, which test is recommended at diagnosis to establish its extent?
+= A bone scintigraphy (bone scan)
+- A densitometry scan of the spine and hip
+- A whole-body MRI repeated every year
+- A bone biopsy of each affected bone
+x: Bone scintigraphy shows all active sites at once, which are then confirmed with radiographs; biopsy is only performed if metastases are a concern or sarcoma is suspected.
+
+@diagnostico|est|enfermedades/osteonecrosis/|prueba de elección
+Q: En la sospecha de osteonecrosis de cadera con radiografía normal, ¿qué prueba es la de elección?
+= La resonancia magnética
+- La densitometría ósea
+- La ecografía de cadera
+- La gammagrafía con leucocitos marcados
+X: La resonancia, con sensibilidad y especificidad superiores al 95 %, detecta la lesión antes que la radiografía, que es normal en las fases iniciales; como suele ser bilateral, puede pedirse de ambas caderas.
+q: When hip osteonecrosis is suspected and the radiograph is normal, which test is the investigation of choice?
+= Magnetic resonance imaging
+- Bone densitometry
+- Hip ultrasound
+- Labelled white cell scintigraphy
+x: MRI, with sensitivity and specificity above 95%, detects the lesion before the radiograph, which is normal in early stages; as it is often bilateral, both hips may be imaged.
+
+@artrosis-dolor|est|enfermedades/tendinopatia-del-manguito-rotador/|arco doloroso
+Q: Un pintor de 48 años tiene dolor en la cara externa del brazo al elevarlo entre 60 y 120 grados y al dormir sobre ese lado; el médico puede moverle el hombro pasivamente casi por completo. ¿Cuál es el diagnóstico más probable?
+= Tendinopatía del manguito rotador
+- Capsulitis adhesiva
+- Una artrosis glenohumeral avanzada
+- Radiculopatía cervical C8
+X: El arco doloroso, el dolor nocturno y la movilidad pasiva conservada son típicos de la tendinopatía del manguito; si la rotación externa pasiva está muy limitada hay que pensar en capsulitis o artrosis.
+q: A 48-year-old painter has pain on the outer side of the arm when raising it between 60 and 120 degrees and when sleeping on that side; the doctor can move the shoulder passively almost fully. What is the most likely diagnosis?
+= Rotator cuff tendinopathy
+- Adhesive capsulitis
+- Advanced glenohumeral osteoarthritis
+- C8 cervical radiculopathy
+x: A painful arc, night pain and preserved passive movement are typical of rotator cuff tendinopathy; if passive external rotation is markedly limited, capsulitis or osteoarthritis should be considered.
+
+@artrosis-dolor|est|enfermedades/capsulitis-adhesiva/|rotación externa
+Q: ¿Qué hallazgo de la exploración es clave para diagnosticar una capsulitis adhesiva?
+= La pérdida de rotación externa pasiva, con un tope firme y doloroso
+- El arco doloroso con movilidad pasiva conservada
+- La debilidad marcada al elevar el brazo con signo del brazo caído positivo
+- La prueba de Spurling positiva al girar el cuello
+X: En la capsulitis el hombro está rígido también de forma pasiva, sobre todo en rotación externa (pérdida ≥ 50 % respecto al lado sano), con fuerza conservada y radiografía normal.
+q: Which examination finding is key to diagnosing adhesive capsulitis?
+= Loss of passive external rotation, with a firm, painful end point
+- A painful arc with preserved passive movement
+- Marked weakness on raising the arm with a positive drop arm sign
+- A positive Spurling's test on turning the neck
+x: In capsulitis the shoulder is stiff passively as well, especially in external rotation (loss ≥ 50% compared with the healthy side), with preserved strength and a normal radiograph.

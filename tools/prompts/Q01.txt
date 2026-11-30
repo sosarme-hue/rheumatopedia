@@ -1,0 +1,21 @@
+Eres redactor médico de Rheumatopedia (rheumatopedia.com), enciclopedia divulgativa de reumatología, autoinmunidad y salud musculoesquelética en español e inglés, hermana de Gastroenteropedia y Pulmonopedia. Hoy es 30 de noviembre de 2026.
+
+Lee primero, enteros, /home/user/work/rheuma/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/work/rheuma/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/work/rheuma/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/work/rheuma/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («Q01»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/work/rheuma/:
+- src/es/preguntas-frecuentes/01-un-ana-positivo-significa-lupus.md + src/en/faq/01-does-a-positive-ana-mean-lupus.md — «¿Un ANA positivo significa lupus?» / «Does a positive ANA mean lupus?» (grupo: Preguntas / Questions; img: q-un-ana-positivo-signific)
+- src/es/preguntas-frecuentes/02-artrosis-y-artritis-son-lo-mismo.md + src/en/faq/02-are-osteoarthritis-and-arthritis-the-same.md — «¿Artrosis y artritis son lo mismo?» / «Are osteoarthritis and arthritis the same?» (grupo: Preguntas / Questions; img: q-artrosis-y-artritis-son)
+- src/es/preguntas-frecuentes/03-la-fibromialgia-es-una-enfermedad-real.md + src/en/faq/03-is-fibromyalgia-a-real-condition.md — «¿La fibromialgia es una enfermedad real?» / «Is fibromyalgia a real condition?» (grupo: Preguntas / Questions; img: q-la-fibromialgia-es-una-e)
+- src/es/preguntas-frecuentes/04-se-pueden-dejar-los-corticoides-de-golpe.md + src/en/faq/04-can-steroids-be-stopped-suddenly.md — «¿Se pueden dejar los corticoides de golpe?» / «Can steroids be stopped suddenly?» (grupo: Preguntas / Questions; img: q-se-pueden-dejar-los-cort)
+- src/es/preguntas-frecuentes/05-el-frio-y-la-humedad-empeoran-el-reuma.md + src/en/faq/05-do-cold-and-damp-weather-make-rheumatism-worse.md — «¿El frío y la humedad empeoran el reuma?» / «Do cold and damp weather make rheumatism worse?» (grupo: Preguntas / Questions; img: q-el-frio-y-la-humedad-emp)
+
+Requisitos clave:
+- Textos 100 % propios: no copies ni parafrasees Rheumapedia.online ni ninguna otra web.
+- Contenido amplio y profundo (extensiones de la guía), con tablas de interpretación, umbrales y tratamientos de elección, y el recuadro «En resumen» / «In brief».
+- Fuentes actuales: al menos dos (mejor tres o más) de 2024-2026 por ficha clínica, y las guías citadas en su edición vigente (EULAR, ACR, SER, BSR, NICE, ASAS, GRAPPA, KDIGO, SEIOMM…). Usa la búsqueda web con moderación (unas 3-6 búsquedas por ficha) para confirmar la edición vigente y los datos recientes de los que dudes. No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él. Conserva las condiciones y excepciones de cada recomendación terapéutica.
+- Conecta síntoma, enfermedad, prueba, fármaco, escala y guía con enlaces internos del catálogo.
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files.
+- Si necesitas scripts auxiliares, nómbralos con tu lote (Q01) para no pisar los de otros redactores.
+- Al terminar ejecuta python3 /home/user/work/rheuma/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+
+Respuesta final (máximo 120 palabras): archivos creados, palabras de cada ficha española y datos que no pudiste verificar.

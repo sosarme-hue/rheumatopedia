@@ -1,0 +1,279 @@
+@tratamiento|est|enfermedades/artritis-reumatoide/|tratar por objetivos
+Q: En la estrategia «tratar por objetivos» de la AR, ¿cuándo se debe cambiar el tratamiento?
+= Si no mejora a los 3 meses o no alcanza el objetivo a los 6 meses
+- Solo cuando aparecen erosiones en la radiografía
+- Si persiste el dolor tras la primera semana
+- Únicamente cuando el factor reumatoide sigue positivo al cabo de un año
+X: Se fija como meta la remisión o la actividad baja, se mide la actividad cada 1-3 meses y se cambia el tratamiento si no hay mejoría a los 3 meses o no se alcanza el objetivo a los 6.
+q: In the treat-to-target strategy for RA, when should treatment be changed?
+= If there is no improvement at 3 months or the target is not reached at 6 months
+- Only when erosions appear on the X-ray
+- If pain persists after the first week
+- Only when rheumatoid factor remains positive after a year
+x: The target is remission or low disease activity; activity is measured every 1-3 months and treatment is changed if there is no improvement at 3 months or the target is not reached at 6.
+
+@tratamiento|est|enfermedades/artritis-psoriasica/|preferido si hay psoriasis
+Q: En la artritis psoriásica periférica con factores de mal pronóstico y psoriasis cutánea relevante, ¿qué FAME convencional se prefiere?
+= Metotrexato
+- Hidroxicloroquina
+- Alopurinol
+- Colchicina
+X: El metotrexato es el FAME convencional preferido si hay psoriasis cutánea relevante; la hidroxicloroquina apenas se usa porque es poco eficaz en la APs.
+q: In peripheral psoriatic arthritis with poor prognostic factors and significant skin psoriasis, which conventional DMARD is preferred?
+= Methotrexate
+- Hydroxychloroquine
+- Allopurinol
+- Colchicine
+x: Methotrexate is the preferred conventional DMARD when there is significant skin psoriasis; hydroxychloroquine is rarely used because it is of little benefit in PsA.
+
+@artritis|est|enfermedades/artritis-psoriasica/|dactilitis
+Q: Hombre con psoriasis en los codos que consulta por un dedo del pie hinchado en toda su longitud, «en salchicha». ¿Cómo se llama este hallazgo?
+= Dactilitis
+- Tenosinovitis estenosante
+- Tofo gotoso
+- Nódulo de Heberden
+X: La dactilitis, un dedo entero hinchado «en salchicha», es muy característica de la artritis psoriásica y del resto de espondiloartritis. Puede afectar a manos o pies.
+q: A man with psoriasis on his elbows presents with a toe swollen along its whole length, like a sausage. What is this finding called?
+= Dactylitis
+- Stenosing tenosynovitis
+- Gouty tophus
+- Heberden's node
+x: Dactylitis, a whole digit swollen like a sausage, is very characteristic of psoriatic arthritis and the other spondyloarthritides. It can affect the hands or feet.
+
+@artritis|est|enfermedades/espondiloartritis-axial/|fractura
+Q: Una persona con espondiloartritis axial de larga evolución y columna rígida nota dolor brusco e intenso de cuello tras una caída leve. ¿Qué debe hacer?
+= Acudir a urgencias: puede tener una fractura vertebral
+- Reposo en casa y un AINE durante una semana
+- Pedir cita ordinaria con su reumatólogo
+- Empezar fisioterapia intensiva al día siguiente
+X: Una columna rígida y con osteoporosis se fractura con facilidad incluso con golpes leves, y la fractura puede lesionar la médula; es motivo de urgencia.
+q: A person with long-standing axial spondyloarthritis and a rigid spine develops sudden severe neck pain after a minor fall. What should they do?
+= Go to A&E: they may have a vertebral fracture
+- Rest at home and take an NSAID for a week
+- Book a routine appointment with their rheumatologist
+- Start intensive physiotherapy the next day
+x: A rigid, osteoporotic spine fractures easily even with minor trauma, and the fracture can damage the spinal cord; it is an emergency.
+
+@tratamiento|pro|enfermedades/espondiloartritis-periferica/|ABILITY-2
+Q: ¿Qué fármaco fue más eficaz que el placebo en el ensayo ABILITY-2 en espondiloartritis periférica no psoriásica?
+= Adalimumab
+- Secukinumab
+- Apremilast
+- Ustekinumab
+X: En EspA periférica no psoriásica, el adalimumab (ABILITY-2) y el golimumab (CRESPA) superaron al placebo, aunque no todos los biológicos tienen indicación específica en esta forma.
+q: Which drug was more effective than placebo in the ABILITY-2 trial in non-psoriatic peripheral spondyloarthritis?
+= Adalimumab
+- Secukinumab
+- Apremilast
+- Ustekinumab
+x: In non-psoriatic peripheral SpA, adalimumab (ABILITY-2) and golimumab (CRESPA) outperformed placebo, although not every biologic is licensed specifically for this form.
+
+@historia|est|enfermedades/artritis-reactiva/|Reiter
+Q: ¿Por qué se abandonó el nombre «síndrome de Reiter» para la artritis reactiva?
+= Porque Reiter participó en experimentos en campos de concentración nazis
+- Porque Reiter había descrito en realidad otra enfermedad, la gota
+- Porque la tríada se consideró una infección contagiosa
+- Porque el nombre solo se usaba en niños
+X: El epónimo se abandonó porque la tríada artritis-uretritis-conjuntivitis aparece solo en una minoría y porque Hans Reiter participó en experimentos médicos en campos de concentración nazis.
+q: Why was the name "Reiter's syndrome" dropped for reactive arthritis?
+= Because Reiter took part in experiments in Nazi concentration camps
+- Because Reiter had actually described a different disease, gout
+- Because the triad was considered a contagious infection
+- Because the name was used only in children
+x: The eponym was dropped because the arthritis-urethritis-conjunctivitis triad occurs in only a minority and because Hans Reiter took part in medical experiments in Nazi concentration camps.
+
+@diagnostico|pro|enfermedades/artritis-asociada-a-enfermedad-intestinal/|Whipple
+Q: Hombre de 55 años con artritis migratoria etiquetada de «espondiloartritis seronegativa» que empeora claramente al empezar un anti-TNF y después presenta diarrea y pérdida de peso. ¿Qué diagnóstico hay que sospechar?
+= Enfermedad de Whipple
+- Enfermedad celíaca
+- Colitis microscópica
+- Artritis reactiva por Salmonella
+X: La enfermedad de Whipple (Tropheryma whipplei) puede dar artritis migratoria años antes de la diarrea, empeora con inmunosupresores, sobre todo anti-TNF, y se trata con antibióticos.
+q: A 55-year-old man with migratory arthritis labelled as "seronegative spondyloarthritis" clearly worsens on starting an anti-TNF and then develops diarrhoea and weight loss. Which diagnosis should be suspected?
+= Whipple's disease
+- Coeliac disease
+- Microscopic colitis
+- Salmonella reactive arthritis
+x: Whipple's disease (Tropheryma whipplei) can cause migratory arthritis years before diarrhoea, worsens with immunosuppressants, especially anti-TNF, and is treated with antibiotics.
+
+@artritis|est|enfermedades/artritis-indiferenciada/|sinovitis demostrada
+Q: ¿Qué distingue la artritis indiferenciada de una simple artralgia?
+= Hay sinovitis demostrada, aunque sin un diagnóstico concreto
+- Hay dolor articular sin hinchazón objetiva
+- Hay crisis de horas que desaparecen sin dejar rastro
+- Cumple ya 6 o más puntos de los criterios ACR/EULAR 2010
+X: En la artralgia hay dolor sin hinchazón objetiva; en la artritis indiferenciada hay inflamación articular real que todavía no encaja en ningún diagnóstico. Es un diagnóstico provisional y de exclusión.
+q: What distinguishes undifferentiated arthritis from simple arthralgia?
+= There is proven synovitis, although without a specific diagnosis
+- There is joint pain without objective swelling
+- There are attacks lasting hours that resolve without trace
+- It already scores 6 or more points on the 2010 ACR/EULAR criteria
+x: In arthralgia there is pain without objective swelling; in undifferentiated arthritis there is real joint inflammation that does not yet fit any diagnosis. It is a provisional diagnosis of exclusion.
+
+@tratamiento|est|enfermedades/reumatismo-palindromico/|2-3 meses
+Q: Una persona con reumatismo palindrómico empezó hidroxicloroquina hace un mes y sigue teniendo crisis. ¿Qué hay que explicarle?
+= Es esperable: tarda 2-3 meses en hacer efecto
+- Debe cambiarse ya a un biológico
+- Demuestra que el diagnóstico era erróneo
+- Debe duplicar la dosis por su cuenta
+X: La hidroxicloroquina es el tratamiento preventivo de primera elección, pero tarda 2-3 meses en hacer efecto; requiere revisiones periódicas de la retina.
+q: A person with palindromic rheumatism started hydroxychloroquine a month ago and is still having attacks. What should they be told?
+= This is expected: it takes 2-3 months to work
+- They should switch to a biologic straight away
+- It proves the diagnosis was wrong
+- They should double the dose themselves
+x: Hydroxychloroquine is the first-choice preventive treatment, but it takes 2-3 months to work; it requires periodic retinal checks.
+
+@autoinmunidad|est|enfermedades/lupus-eritematoso-sistemico/|alas de mariposa
+Q: ¿Qué lesión cutánea es típica del lupus eritematoso sistémico?
+= Eritema malar «en alas de mariposa» que respeta los surcos nasogenianos
+- Placas rojas descamativas bien delimitadas en codos y rodillas
+- Pápulas violáceas sobre los nudillos de ambas manos
+- Engrosamiento de la piel de los dedos
+X: El eritema malar en alas de mariposa, que respeta los surcos nasogenianos, es típico del lupus, junto con la fotosensibilidad, el lupus discoide, las úlceras orales y la caída de pelo.
+q: Which skin lesion is typical of systemic lupus erythematosus?
+= A butterfly malar rash that spares the nasolabial folds
+- Well-defined red scaly plaques on the elbows and knees
+- Violaceous papules over the knuckles of both hands
+- Thickening of the skin of the fingers
+x: The butterfly malar rash, sparing the nasolabial folds, is typical of lupus, along with photosensitivity, discoid lupus, mouth ulcers and hair loss.
+
+@diagnostico|pro|enfermedades/enfermedad-de-sjogren/|4 puntos
+Q: Mujer con sequedad oral, anti-Ro/SSA positivo y test de Schirmer de 3 mm en 5 minutos, sin biopsia. ¿Qué resultado da en los criterios ACR/EULAR 2016?
+= 4 puntos: se clasifica
+- 3 puntos: no se clasifica todavía
+- 2 puntos: no se clasifica
+- 5 puntos: se clasifica con criterios completos
+X: El anti-Ro/SSA suma 3 puntos y el Schirmer ≤ 5 mm/5 min suma 1; con 4 puntos o más se clasifica como enfermedad de Sjögren.
+q: A woman with dry mouth, positive anti-Ro/SSA and a Schirmer's test of 3 mm in 5 minutes, without a biopsy. What result does she get on the 2016 ACR/EULAR criteria?
+= 4 points: classified
+- 3 points: not yet classified
+- 2 points: not classified
+- 5 points: classified with full criteria
+x: Anti-Ro/SSA scores 3 points and Schirmer ≤ 5 mm/5 min scores 1; 4 or more points classify as Sjögren's disease.
+
+@diagnostico|pro|enfermedades/esclerosis-sistemica/|por encima de las articulaciones metacarpofalangicas
+Q: En los criterios de clasificación ACR/EULAR 2013 de esclerosis sistémica, ¿qué hallazgo basta por sí solo para clasificarla?
+= Piel engrosada en los dedos de ambas manos, por encima de las metacarpofalángicas
+- Fenómeno de Raynaud con capilaroscopia anormal y telangiectasias
+- Anticuerpo anti-Scl-70 positivo con enfermedad pulmonar intersticial
+- Úlceras digitales con cicatrices puntiformes en las yemas de los dedos
+X: Ese engrosamiento cutáneo suma 9 puntos y basta; si no, se suman los ítems de mayor peso y se clasifica con 9 puntos o más.
+q: In the 2013 ACR/EULAR classification criteria for systemic sclerosis, which finding is sufficient on its own for classification?
+= Skin thickening of the fingers of both hands, proximal to the MCP joints
+- Raynaud's phenomenon with abnormal capillaroscopy and telangiectasia
+- Positive anti-Scl-70 antibody with interstitial lung disease
+- Digital ulcers with pitting scars on the tips of the fingers
+x: That skin thickening scores 9 points and is sufficient; otherwise the highest-weighted items are added and the disease is classified with 9 or more points.
+
+@tratamiento|pro|enfermedades/enfermedad-mixta-del-tejido-conectivo/|a diferencia de la esclerosis sistemica
+Q: ¿Qué particularidad tiene la hipertensión arterial pulmonar de la EMTC frente a la de la esclerosis sistémica?
+= Puede responder en parte a la inmunosupresión en fases precoces
+- No responde a los vasodilatadores pulmonares específicos
+- Se trata de entrada con inhibidores de la ECA
+- Mejora con anti-TNF en monoterapia
+X: Además del tratamiento vasodilatador específico, en la EMTC y el lupus, a diferencia de la esclerosis sistémica, la HAP puede responder en parte a corticoides y ciclofosfamida o micofenolato en fases precoces.
+q: What is distinctive about pulmonary arterial hypertension in MCTD compared with systemic sclerosis?
+= It may partly respond to immunosuppression in early stages
+- It does not respond to specific pulmonary vasodilators
+- It is treated first-line with ACE inhibitors
+- It improves with anti-TNF monotherapy
+x: As well as specific vasodilator treatment, in MCTD and lupus, unlike systemic sclerosis, PAH may partly respond to steroids and cyclophosphamide or mycophenolate in early stages.
+
+@diagnostico|est|enfermedades/conectivopatia-indiferenciada/|repetir los ANA
+Q: En el seguimiento de una conectivopatía indiferenciada estable, ¿hace falta repetir los ANA en cada revisión?
+= No: una vez positivos, su título no sirve para seguir la enfermedad
+- Sí: su título indica en cada momento la actividad de la enfermedad
+- Sí: si se negativizan, se puede retirar el seguimiento
+- Solo si se toma hidroxicloroquina
+X: No hace falta repetir los ANA; en cada revisión se pregunta por síntomas nuevos y se piden hemograma, creatinina, orina y, si procede, anti-ADN y complemento.
+q: When following up stable undifferentiated connective tissue disease, is it necessary to repeat ANA at every review?
+= No: once positive, the titre is not useful for monitoring the disease
+- Yes: the titre shows disease activity at each point in time
+- Yes: if it becomes negative, follow-up can stop
+- Only if hydroxychloroquine is being taken
+x: There is no need to repeat ANA; at each review new symptoms are asked about and a blood count, creatinine, urine and, if appropriate, anti-dsDNA and complement are requested.
+
+@autoinmunidad|est|enfermedades/dermatomiositis/|heliotropo
+Q: Mujer de 50 años con debilidad para peinarse y una coloración violácea con hinchazón en ambos párpados superiores. ¿Cómo se llama esta lesión?
+= Eritema en heliotropo
+- Eritema malar en alas de mariposa
+- Signo del chal
+- Livedo reticularis
+X: El heliotropo, coloración violácea con hinchazón de los párpados superiores, es típico de la dermatomiositis, junto con las pápulas y el signo de Gottron.
+q: A 50-year-old woman has difficulty brushing her hair and a violaceous discolouration with swelling of both upper eyelids. What is this lesion called?
+= Heliotrope rash
+- Butterfly malar rash
+- Shawl sign
+- Livedo reticularis
+x: The heliotrope rash, a violaceous discolouration with swelling of the upper eyelids, is typical of dermatomyositis, along with Gottron's papules and Gottron's sign.
+
+@diagnostico|est|enfermedades/miopatia-necrosante-inmunomediada/|10 veces el limite
+Q: ¿Qué hallazgo analítico es característico de la miopatía necrosante inmunomediada?
+= CK muy alta, a menudo más de 10 veces el límite
+- CK normal con VSG muy elevada
+- Factor reumatoide a título alto
+- Anti-ADN de doble cadena positivo a título alto
+X: Es la miopatía inflamatoria con la CK más alta, a menudo varios miles de U/L; AST, ALT, LDH y aldolasa también suben por origen muscular.
+q: Which laboratory finding is characteristic of immune-mediated necrotising myopathy?
+= Very high CK, often more than 10 times the upper limit
+- Normal CK with a very high ESR
+- High-titre rheumatoid factor
+- Positive anti-double-stranded DNA
+x: It is the inflammatory myopathy with the highest CK, often several thousand U/L; AST, ALT, LDH and aldolase also rise because of their muscle origin.
+
+@autoinmunidad|pro|enfermedades/sindrome-antisintetasa/|PL-12
+Q: ¿Qué perfil clínico es típico del síndrome antisintetasa con anticuerpos anti-PL-12?
+= Predomina el pulmón, a menudo sin miositis
+- Miositis grave con CK muy alta y sin pulmón
+- Lesiones cutáneas extensas con alto riesgo de cáncer
+- Artritis erosiva aislada sin afectación de órganos
+X: Con anti-PL-12 predomina la afectación pulmonar, a menudo sin miositis; las formas no Jo-1 se diagnostican más tarde y, con anti-Ro52, tienen peor pronóstico pulmonar.
+q: What clinical profile is typical of antisynthetase syndrome with anti-PL-12 antibodies?
+= Lung disease predominates, often without myositis
+- Severe myositis with very high CK and no lung disease
+- Extensive skin lesions with a high cancer risk
+- Isolated erosive arthritis without organ involvement
+x: With anti-PL-12 lung involvement predominates, often without myositis; non-Jo-1 forms are diagnosed later and, with anti-Ro52, have a worse lung prognosis.
+
+@autoinmunidad|est|enfermedades/miositis-por-cuerpos-de-inclusion/|cuadriceps
+Q: Hombre de 68 años con varios años de caídas porque «le fallan las rodillas» y dificultad creciente para abrir botes, más en la mano derecha. ¿Qué diagnóstico encaja mejor?
+= Miositis por cuerpos de inclusión
+- Dermatomiositis
+- Polimialgia reumática de inicio tardío
+- Artrosis bilateral de rodillas
+X: La miositis por cuerpos de inclusión empieza después de los 45-50 años, de forma muy lenta, con debilidad a menudo asimétrica de cuádriceps y flexores profundos de los dedos.
+q: A 68-year-old man has had several years of falls because his knees give way, and increasing difficulty opening jars, worse in the right hand. Which diagnosis fits best?
+= Inclusion body myositis
+- Dermatomyositis
+- Late-onset polymyalgia rheumatica
+- Bilateral knee osteoarthritis
+x: Inclusion body myositis starts after age 45-50, very slowly, with often asymmetrical weakness of the quadriceps and deep finger flexors.
+
+@autoinmunidad|pro|enfermedades/sindrome-antifosfolipido/|semana 6
+Q: Mujer con síndrome antifosfolípido trombótico, anticoagulada con acenocumarol, que se queda embarazada. ¿Qué se debe hacer?
+= Pasar a heparina antes de la semana 6, con aspirina
+- Mantener el acenocumarol durante todo el embarazo
+- Cambiar a rivaroxabán desde ahora hasta el parto
+- Suspender la anticoagulación hasta el posparto
+X: Los antivitamina K pueden causar malformaciones, por lo que se cambian a heparina a dosis terapéutica antes de la semana 6, junto con aspirina; tras el parto se mantiene la heparina al menos 6 semanas.
+q: A woman with thrombotic antiphospholipid syndrome, anticoagulated with acenocoumarol, becomes pregnant. What should be done?
+= Switch to heparin before week 6, with aspirin
+- Continue acenocoumarol throughout pregnancy
+- Switch to rivaroxaban from now until delivery
+- Stop anticoagulation until after delivery
+x: Vitamin K antagonists can cause malformations, so they are switched to therapeutic-dose heparin before week 6, together with aspirin; after delivery heparin is continued for at least 6 weeks.
+
+@vasculitis|est|enfermedades/arteritis-de-celulas-gigantes/|claudicacion mandibular
+Q: ¿Cuál de estos síntomas es uno de los más específicos de la arteritis de células gigantes?
+= Claudicación mandibular
+- Cansancio intenso
+- Febrícula vespertina
+- Rigidez de hombros
+X: La claudicación mandibular, dolor o cansancio de la mandíbula al masticar que obliga a parar, es uno de los síntomas más específicos; el cansancio, la fiebre o la rigidez de hombros son frecuentes pero menos específicos.
+q: Which of these symptoms is one of the most specific for giant cell arteritis?
+= Jaw claudication
+- Severe tiredness
+- Low-grade evening fever
+- Shoulder stiffness
+x: Jaw claudication, pain or fatigue in the jaw on chewing that forces the person to stop, is one of the most specific symptoms; tiredness, fever or shoulder stiffness are common but less specific.

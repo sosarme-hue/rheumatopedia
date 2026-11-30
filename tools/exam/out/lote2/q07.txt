@@ -1,0 +1,279 @@
+@tratamiento|est|tratamientos/tratamiento-de-la-osteoporosis/|evitar fracturas
+Q: ¿Cuál es el objetivo principal del tratamiento de la osteoporosis?
+= Evitar fracturas, sobre todo de cadera y vértebras
+- Normalizar el T-score de la densitometría
+- Quitar el dolor óseo del día a día
+- Mantener el calcio en sangre en el límite alto
+X: La osteoporosis no duele hasta que el hueso se rompe; el objetivo que importa es evitar fracturas. Mejorar la densitometría orienta, pero no es la meta en sí.
+q: What is the main goal of treating osteoporosis?
+= Preventing fractures, especially of the hip and spine
+- Normalising the T-score on the bone density scan
+- Relieving day-to-day bone pain
+- Keeping blood calcium at the upper limit
+x: Osteoporosis does not hurt until the bone breaks; the goal that matters is preventing fractures. An improved bone density scan is a useful guide but not the aim in itself.
+
+@diagnostico|pro|tratamientos/infiltraciones-y-artrocentesis/|liquido sinovial
+Q: En el análisis del líquido sinovial, ¿qué resultado orienta más a una artritis séptica?
+= Purulento, con más de 50.000 leucocitos/µL y más del 90 % de neutrófilos
+- Claro y amarillento, con 200-2.000 leucocitos/µL
+- Transparente y viscoso, con menos de 200 leucocitos/µL
+- Turbio, con 5.000 leucocitos/µL, menos viscoso y con cristales de urato
+X: Un líquido purulento con más de 50.000 leucocitos/µL y predominio de neutrófilos sugiere infección, aunque los rangos se solapan; por eso se cultiva siempre y los cristales no excluyen una infección.
+q: On synovial fluid analysis, which result most suggests septic arthritis?
+= Purulent, with more than 50,000 white cells/µL and over 90 % neutrophils
+- Clear and yellowish, with 200-2,000 white cells/µL
+- Transparent and viscous, with fewer than 200 white cells/µL
+- Cloudy and less viscous, with 5,000 white cells/µL and urate crystals
+x: Purulent fluid with more than 50,000 white cells/µL and mostly neutrophils suggests infection, although ranges overlap; that is why fluid is always cultured, and crystals do not exclude infection.
+
+@tratamiento|est|tratamientos/dolor-sueno-y-apoyo-psicologico/|TCC-I
+Q: ¿Cuál es el tratamiento de primera elección del insomnio crónico según la guía europea del insomnio de 2023?
+= La TCC para el insomnio
+- Una benzodiacepina cada noche
+- Melatonina a dosis altas
+- Un hipnótico «Z» durante meses
+X: La TCC-I (restricción del tiempo en cama, control de estímulos, reestructuración de creencias) es la primera elección y también funciona en personas con dolor crónico; los hipnóticos solo sirven unos días.
+q: What is the first-choice treatment for chronic insomnia according to the 2023 European insomnia guideline?
+= CBT for insomnia
+- A benzodiazepine every night
+- High-dose melatonin
+- A "Z" hypnotic for months
+x: CBT-I (sleep restriction, stimulus control, restructuring beliefs about sleep) is first choice and also works in people with chronic pain; hypnotics only help for a few days.
+
+@tratamiento|est|tratamientos/cirugia-y-rehabilitacion/|tratamiento conservador
+Q: ¿En qué se basa sobre todo la indicación de operar una artrosis de cadera o rodilla?
+= En la limitación que causa pese a un buen tratamiento conservador
+- En que la radiografía muestre un gran pinzamiento del espacio articular
+- En la edad, a partir de los 65 años
+- En el número de infiltraciones recibidas
+X: La indicación depende del dolor y la función (dolor nocturno, distancia que se camina, autonomía) y del fracaso del tratamiento conservador; una radiografía muy alterada en alguien que camina bien no basta.
+q: What mainly determines whether hip or knee osteoarthritis should be operated on?
+= How limiting it is despite good conservative treatment
+- Marked narrowing of the joint space on the X-ray
+- Age, from 65 onwards
+- The number of injections received
+x: The decision depends on pain and function (night pain, walking distance, independence) and on failure of conservative treatment; a very abnormal X-ray in someone who walks well is not enough.
+
+@tratamiento|pro|farmacos/metotrexato/|cotrimoxazol
+Q: Una paciente que toma metotrexato tiene una infección de orina. ¿Qué antibiótico conviene evitar por el riesgo de toxicidad medular?
+= Cotrimoxazol (trimetoprim-sulfametoxazol)
+- Fosfomicina
+- Nitrofurantoína oral
+- Cefuroxima
+X: El trimetoprim y el cotrimoxazol, frecuentes en infecciones de orina, forman una combinación peligrosa con el metotrexato por toxicidad medular y deben evitarse salvo indicación especializada.
+q: A patient taking methotrexate has a urinary tract infection. Which antibiotic should be avoided because of the risk of bone marrow toxicity?
+= Co-trimoxazole (trimethoprim-sulfamethoxazole)
+- Fosfomycin
+- Nitrofurantoin
+- Cefuroxime
+x: Trimethoprim and co-trimoxazole, often used for urinary infections, are a dangerous combination with methotrexate because of marrow toxicity and should be avoided unless a specialist advises otherwise.
+
+@tratamiento|est|farmacos/hidroxicloroquina/|todas las personas con lupus
+Q: Según las recomendaciones EULAR 2023, ¿a quién con lupus eritematoso sistémico se recomienda la hidroxicloroquina?
+= A todas las personas con lupus, salvo contraindicación
+- Solo a quienes tienen lupus cutáneo
+- Solo durante los brotes graves, retirándola después
+- Solo si hay nefritis lúpica
+X: Se recomienda a todas las personas con lupus porque reduce brotes, daño orgánico, trombosis y mortalidad; se mantiene de por vida incluso en remisión.
+q: According to the EULAR 2023 recommendations, which people with systemic lupus erythematosus should take hydroxychloroquine?
+= Everyone with lupus, unless contraindicated
+- Only those with cutaneous lupus
+- Only during severe flares, stopping it afterwards
+- Only if there is lupus nephritis
+x: It is recommended for everyone with lupus because it reduces flares, organ damage, thrombosis and mortality; it is continued for life, even in remission.
+
+@tratamiento|est|farmacos/leflunomida/|tension arterial
+Q: Además del hemograma y la función hepática, ¿qué hay que vigilar de forma periódica con la leflunomida?
+= La tensión arterial
+- La agudeza visual
+- La densidad ósea
+- La función tiroidea
+X: La leflunomida puede provocar hipertensión o empeorar la previa; por eso se mide la tensión antes de empezar y en los controles.
+q: Apart from the blood count and liver function, what must be monitored regularly with leflunomide?
+= Blood pressure
+- Visual acuity
+- Bone density
+- Thyroid function
+x: Leflunomide can cause hypertension or worsen existing hypertension, so blood pressure is measured before starting and at follow-up.
+
+@tratamiento|pro|farmacos/sulfasalazina/|subida progresiva
+Q: ¿Cómo se suele iniciar la sulfasalazina para mejorar su tolerancia?
+= Con 500 mg al día, subiendo cada semana hasta 2 g al día
+- Con 3 g al día desde el primer día
+- Con 3 g al día y bajando poco a poco hasta 500 mg
+- Con 1 g a la semana en una sola toma
+X: La subida progresiva (500 mg la primera semana, hasta 1 g dos veces al día en la cuarta) reduce mucho las náuseas y la cefalea; puede llegarse a 3 g si hace falta.
+q: How is sulfasalazine usually started to improve tolerability?
+= At 500 mg a day, increasing weekly up to 2 g a day
+- At 3 g a day from day one
+- At 3 g a day, tapering gradually to 500 mg
+- At 1 g once a week
+x: Gradual titration (500 mg in the first week, up to 1 g twice daily by the fourth) greatly reduces nausea and headache; up to 3 g can be used if needed.
+
+@tratamiento|est|farmacos/farmacos-anti-tnf/|etanercept
+Q: Un paciente con espondiloartritis tiene además enfermedad de Crohn. ¿Qué anti-TNF no conviene elegir por no ser eficaz en el intestino?
+= Etanercept
+- Adalimumab
+- Infliximab
+- Certolizumab pegol
+X: Los anticuerpos monoclonales anti-TNF tratan a la vez intestino y articulaciones; etanercept, una proteína de fusión, no es eficaz en la enfermedad inflamatoria intestinal.
+q: A patient with spondyloarthritis also has Crohn's disease. Which anti-TNF should not be chosen because it does not work in the bowel?
+= Etanercept
+- Adalimumab
+- Infliximab
+- Certolizumab pegol
+x: Monoclonal anti-TNF antibodies treat the bowel and joints together; etanercept, a fusion protein, is not effective in inflammatory bowel disease.
+
+@tratamiento|pro|farmacos/anti-il-6-tocilizumab-y-sarilumab/|CYP450
+Q: Un paciente que toma warfarina empieza tocilizumab. ¿Qué puede ocurrir?
+= Pueden bajar los niveles de warfarina al recuperarse las enzimas CYP450
+- Se multiplica el efecto de la warfarina por un fallo renal agudo
+- No existe ninguna interacción posible
+- La warfarina anula el efecto del tocilizumab
+X: La IL-6 frena enzimas hepáticas CYP450; al bloquearla «despiertan» y pueden bajar los niveles de warfarina, ciclosporina, algunos antiepilépticos o simvastatina.
+q: A patient on warfarin starts tocilizumab. What may happen?
+= Warfarin levels may fall as CYP450 enzymes recover
+- The effect of warfarin is multiplied through acute kidney failure
+- No interaction is possible
+- Warfarin cancels out the effect of tocilizumab
+x: IL-6 suppresses hepatic CYP450 enzymes; blocking it "wakes them up" and can lower levels of warfarin, ciclosporin, some antiepileptics or simvastatin.
+
+@tratamiento|est|farmacos/anti-il-17-y-anti-il-23/|candidiasis
+Q: ¿Qué efecto adverso es característico de los anti-IL-17?
+= La candidiasis oral o de mucosas
+- La hipertensión arterial
+- La retinopatía
+- La subida del ácido úrico
+X: La IL-17 defiende frente a los hongos; por eso las candidiasis son más frecuentes, sobre todo con bimekizumab, aunque rara vez obligan a suspender.
+q: Which adverse effect is typical of anti-IL-17 drugs?
+= Oral or mucosal candidiasis
+- High blood pressure
+- Retinopathy
+- Raised uric acid
+x: IL-17 protects against fungi, so candidiasis is more common, especially with bimekizumab, although it rarely requires stopping treatment.
+
+@tratamiento|est|farmacos/rituximab-y-abatacept/|CD20
+Q: ¿Cómo actúa el rituximab?
+= Elimina los linfocitos B al unirse a la molécula CD20
+- Bloquea la coestimulación de los linfocitos T
+- Neutraliza el factor de necrosis tumoral
+- Bloquea el receptor de la interleucina 6
+X: Es un anticuerpo anti-CD20 que deja la sangre casi sin linfocitos B durante 6-9 meses; no afecta a las células plasmáticas de vida larga.
+q: How does rituximab work?
+= It depletes B cells by binding to the CD20 molecule
+- It blocks T-cell co-stimulation
+- It neutralises tumour necrosis factor
+- It blocks the interleukin 6 receptor
+x: It is an anti-CD20 antibody that leaves the blood almost free of B cells for 6-9 months; it does not affect long-lived plasma cells.
+
+@tratamiento|pro|farmacos/belimumab-y-anifrolumab/|5 mg/dia
+Q: Según EULAR 2023 para el lupus, ¿cuándo se plantea añadir belimumab o anifrolumab a la hidroxicloroquina?
+= Si la enfermedad no se controla o la prednisona no baja de 5 mg/día
+- Desde el diagnóstico, en lugar de la hidroxicloroquina
+- Solo si hay lupus neuropsiquiátrico grave
+- Cuando el anti-ADN es negativo
+X: Ambos se añaden cuando el lupus no se controla con hidroxicloroquina y corticoides o no se puede bajar a una dosis de mantenimiento de 5 mg/día de prednisona o menos.
+q: According to EULAR 2023 for lupus, when should adding belimumab or anifrolumab to hydroxychloroquine be considered?
+= If the disease is not controlled or prednisolone cannot be reduced to 5 mg/day
+- From diagnosis, instead of hydroxychloroquine
+- Only in severe neuropsychiatric lupus
+- When anti-DNA is negative
+x: Both are added when lupus is not controlled with hydroxychloroquine and steroids, or the dose cannot be reduced to a maintenance dose of prednisolone 5 mg/day or less.
+
+@tratamiento|est|farmacos/anti-il-1-anakinra-y-canakinumab/|anakinra
+Q: ¿Qué característica diferencia al anakinra del canakinumab?
+= Su vida media es de horas y se inyecta a diario
+- Es un anticuerpo que solo bloquea la IL-1β
+- Se administra una vez cada 8 semanas
+- Se toma por vía oral
+X: El anakinra, copia del antagonista natural del receptor de la IL-1, dura 4-6 horas y se pone a diario; el canakinumab, anticuerpo anti-IL-1β, dura semanas.
+q: Which feature distinguishes anakinra from canakinumab?
+= Its half-life is hours and it is injected daily
+- It is an antibody that blocks only IL-1β
+- It is given once every 8 weeks
+- It is taken by mouth
+x: Anakinra, a copy of the natural IL-1 receptor antagonist, lasts 4-6 hours and is given daily; canakinumab, an anti-IL-1β antibody, lasts for weeks.
+
+@tratamiento|est|farmacos/micofenolato-azatioprina-y-ciclofosfamida/|cistitis hemorragica
+Q: ¿Qué se aconseja el día de una infusión de ciclofosfamida para proteger la vejiga?
+= Beber mucho líquido y orinar con frecuencia
+- Beber poco para no diluir el fármaco
+- Tomar un diurético antes de dormir
+- Aguantar la orina el mayor tiempo posible
+X: La ciclofosfamida puede causar cistitis hemorrágica y cáncer de vejiga; beber y orinar a menudo (a veces con mesna) protege la vejiga.
+q: What is advised on the day of a cyclophosphamide infusion to protect the bladder?
+= Drink plenty of fluid and pass urine often
+- Drink little so as not to dilute the drug
+- Take a diuretic before bed
+- Hold urine for as long as possible
+x: Cyclophosphamide can cause haemorrhagic cystitis and bladder cancer; drinking and passing urine often (sometimes with mesna) protects the bladder.
+
+@tratamiento|est|farmacos/colchicina/|no baja el acido urico
+Q: ¿Qué afirmación sobre la colchicina es correcta?
+= Apaga la inflamación por cristales, pero no baja el ácido úrico
+- Disuelve los cristales de urato de las articulaciones
+- Es un buen analgésico para la artrosis
+- Tiene un amplio margen entre dosis útil y tóxica
+X: La colchicina frena a los neutrófilos y al inflamasoma, pero no baja el ácido úrico (para eso están el alopurinol y el febuxostat) y tiene un margen estrecho entre dosis útil y tóxica.
+q: Which statement about colchicine is correct?
+= It damps down crystal inflammation but does not lower uric acid
+- It dissolves urate crystals in the joints
+- It is a good painkiller for osteoarthritis
+- It has a wide margin between useful and toxic doses
+x: Colchicine restrains neutrophils and the inflammasome but does not lower uric acid (allopurinol and febuxostat do that), and it has a narrow margin between useful and toxic doses.
+
+@tratamiento|pro|farmacos/alopurinol-y-febuxostat/|HLA-B
+Q: Según la ACR 2020, ¿qué prueba se recomienda antes de iniciar alopurinol en personas del sudeste asiático o afroamericanas?
+= El gen HLA-B*58:01
+- La actividad de la TPMT
+- La actividad de la G6PD
+- El HLA-B27
+X: El HLA-B*58:01 aumenta mucho el riesgo de hipersensibilidad grave al alopurinol y es más frecuente en esas poblaciones; en población europea no se analiza de rutina.
+q: According to ACR 2020, which test is recommended before starting allopurinol in people of South-East Asian or African American ancestry?
+= The HLA-B*58:01 gene
+- TPMT activity
+- G6PD activity
+- HLA-B27
+x: HLA-B*58:01 greatly increases the risk of severe allopurinol hypersensitivity and is more common in those populations; it is not routinely tested in people of European ancestry.
+
+@tratamiento|est|farmacos/bisfosfonatos/|pausas terapeuticas
+Q: ¿Por qué con los bisfosfonatos se pueden hacer pausas terapéuticas y con el denosumab no?
+= Porque los bisfosfonatos se quedan en el hueso durante años
+- Porque los bisfosfonatos son más potentes
+- Porque el denosumab se elimina por el riñón
+- Porque los bisfosfonatos estimulan a los osteoblastos
+X: Los bisfosfonatos se fijan a la hidroxiapatita y se liberan muy despacio, así que su efecto persiste al suspenderlos; el denosumab no se acumula en el hueso.
+q: Why can bisphosphonates be given drug holidays whereas denosumab cannot?
+= Because bisphosphonates stay in the bone for years
+- Because bisphosphonates are more potent
+- Because denosumab is cleared by the kidneys
+- Because bisphosphonates stimulate osteoblasts
+x: Bisphosphonates bind to hydroxyapatite and are released very slowly, so their effect persists after stopping; denosumab does not accumulate in bone.
+
+@tratamiento|est|farmacos/denosumab/|RANKL
+Q: ¿Sobre qué molécula actúa el denosumab?
+= El RANKL
+- La esclerostina
+- El receptor de la PTH
+- La farnesil pirofosfato sintasa
+X: Es un anticuerpo monoclonal humano que atrapa el RANKL, como la osteoprotegerina natural, y deja a los osteoclastos sin estímulo.
+q: Which molecule does denosumab act on?
+= RANKL
+- Sclerostin
+- The PTH receptor
+- Farnesyl pyrophosphate synthase
+x: It is a human monoclonal antibody that captures RANKL, like natural osteoprotegerin, depriving osteoclasts of their stimulus.
+
+@tratamiento|pro|farmacos/teriparatida-abaloparatida-y-romosozumab/|24 meses
+Q: Según la ficha técnica europea, ¿cuál es la duración máxima de la teriparatida en la vida de un paciente?
+= 24 meses
+- 12 meses
+- 18 meses
+- 5 años
+X: La teriparatida se limita a 24 meses en la vida (abaloparatida 18, romosozumab 12); repetir un ciclo no está autorizado en Europa y después hay que seguir con un antirresortivo.
+q: According to the European product information, what is the maximum lifetime duration of teriparatide?
+= 24 months
+- 12 months
+- 18 months
+- 5 years
+x: Teriparatide is limited to 24 months in a lifetime (abaloparatide 18, romosozumab 12); repeating a course is not licensed in Europe, and an antiresorptive must follow.

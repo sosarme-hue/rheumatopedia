@@ -1,0 +1,279 @@
+@tratamiento|pro|enfermedades/artritis-reumatoide/|ORAL Surveillance
+Q: Hombre de 68 años, exfumador de larga duración, con AR activa pese a metotrexato. ¿Qué dice la revisión de la EMA tras el estudio ORAL Surveillance sobre los inhibidores de JAK en su caso?
+= Solo deben usarse si no hay alternativas adecuadas
+- Son la opción preferida por ser orales
+- Están indicados sin restricciones desde los 65 años
+- Solo pueden usarse junto con un anti-TNF
+X: Por ORAL Surveillance y la revisión de la EMA, en personas de 65 años o más, fumadoras o exfumadoras de larga duración o con riesgo cardiovascular o de cáncer elevado, los inhibidores de JAK solo se usan si no hay alternativas adecuadas.
+q: A 68-year-old man, a long-term former smoker, has active RA despite methotrexate. What does the EMA review following the ORAL Surveillance study say about JAK inhibitors in his case?
+= They should be used only if there are no suitable alternatives
+- They are the preferred option because they are oral
+- They are indicated without restriction from age 65
+- They may be used only together with an anti-TNF
+x: Following ORAL Surveillance and the EMA review, in people aged 65 or over, current or long-term former smokers, or those at high cardiovascular or cancer risk, JAK inhibitors are used only if there are no suitable alternatives.
+
+@tratamiento|pro|enfermedades/artritis-psoriasica/|evitar IL-17
+Q: Paciente con artritis psoriásica que no ha respondido a metotrexato y que además tiene enfermedad de Crohn. ¿Qué familia de biológicos conviene evitar?
+= Anti-IL-17
+- Anti-TNF monoclonales
+- Anti-IL-23
+- Anti-IL-12/23
+X: Según EULAR 2023, con enfermedad inflamatoria intestinal se prefiere un anti-TNF monoclonal o un anti-IL-23 y se evitan los anti-IL-17, que pueden empeorarla.
+q: A patient with psoriatic arthritis who has not responded to methotrexate also has Crohn's disease. Which biologic class should be avoided?
+= Anti-IL-17
+- Monoclonal anti-TNF
+- Anti-IL-23
+- Anti-IL-12/23
+x: According to EULAR 2023, with inflammatory bowel disease a monoclonal anti-TNF or an anti-IL-23 is preferred and anti-IL-17 agents, which can worsen it, are avoided.
+
+@tratamiento|est|enfermedades/espondiloartritis-axial/|no funcionan en la afectacion axial
+Q: ¿Qué tratamiento no se recomienda para la afectación de la columna en la espondiloartritis axial?
+= Metotrexato
+- Anti-TNF
+- Anti-IL-17
+- Ejercicio diario supervisado
+X: Los FAME convencionales como el metotrexato no funcionan en la afectación axial; la sulfasalazina solo se usa si hay artritis periférica.
+q: Which treatment is not recommended for spinal involvement in axial spondyloarthritis?
+= Methotrexate
+- Anti-TNF
+- Anti-IL-17
+- Supervised daily exercise
+x: Conventional DMARDs such as methotrexate do not work for axial disease; sulfasalazine is used only when there is peripheral arthritis.
+
+@tratamiento|est|enfermedades/espondiloartritis-periferica/|rotura
+Q: En una entesitis persistente del talón en la espondiloartritis periférica, ¿qué hay que evitar al infiltrar corticoide?
+= Infiltrar directamente el tendón de Aquiles
+- Analizar antes el líquido si hay derrame
+- Usar ecografía para guiar la aguja
+- Combinarlo con estiramientos de la cadena posterior
+X: Se evita infiltrar directamente el tendón de Aquiles por el riesgo de rotura, y antes de cualquier infiltración hay que descartar la infección.
+q: In persistent heel enthesitis in peripheral spondyloarthritis, what must be avoided when giving a steroid injection?
+= Injecting directly into the Achilles tendon
+- Analysing any joint fluid beforehand
+- Using ultrasound to guide the needle
+- Combining it with posterior chain stretches
+x: Injecting directly into the Achilles tendon is avoided because of the risk of rupture, and infection must be ruled out before any injection.
+
+@tratamiento|pro|enfermedades/artritis-reactiva/|doxiciclina
+Q: Hombre con artritis reactiva y NAAT de clamidia positiva en primera orina. Según la guía europea de 2025, ¿qué tratamiento antibiótico corresponde?
+= Doxiciclina 100 mg cada 12 horas 7 días, tratando también a la pareja
+- Ciprofloxacino durante 3 meses seguidos, solo al paciente
+- Amoxicilina 500 mg cada 8 horas 7 días, solo al paciente
+- Rifampicina en monoterapia durante 6 meses, con la pareja
+X: La clamidiasis activa se trata con doxiciclina 100 mg cada 12 horas durante 7 días y debe tratarse también a la pareja; cura la infección, aunque no se ha demostrado que acorte la artritis ya establecida.
+q: A man with reactive arthritis has a positive chlamydia NAAT on first-void urine. According to the 2025 European guideline, what antibiotic treatment is appropriate?
+= Doxycycline 100 mg every 12 hours for 7 days, also treating the partner
+- Ciprofloxacin for 3 months in a row, for the patient only
+- Amoxicillin 500 mg every 8 hours for 7 days, for the patient only
+- Rifampicin monotherapy for 6 months, with the partner
+x: Active chlamydia is treated with doxycycline 100 mg every 12 hours for 7 days and the partner must be treated too; this cures the infection, although it has not been shown to shorten established arthritis.
+
+@artritis|est|enfermedades/artritis-asociada-a-enfermedad-intestinal/|brote
+Q: ¿Qué precaución principal hay que tener con los AINE en una persona con artritis asociada a enfermedad inflamatoria intestinal?
+= Pueden desencadenar o empeorar un brote intestinal
+- Suelen provocar uveítis anterior
+- Anulan por completo el efecto de los biológicos
+- Causan sacroileítis si se toman durante meses
+X: Los AINE alivian el dolor articular pero pueden desencadenar o empeorar un brote de EII; si se usan, en tandas cortas, a la menor dosis eficaz y con supervisión.
+q: What is the main precaution with NSAIDs in a person with arthritis associated with inflammatory bowel disease?
+= They can trigger or worsen a bowel flare
+- They often cause anterior uveitis
+- They cancel out the effect of biologics
+- They cause sacroiliitis if taken for months
+x: NSAIDs relieve joint pain but can trigger or worsen an IBD flare; if used, it should be in short courses, at the lowest effective dose and under supervision.
+
+@diagnostico|pro|enfermedades/artritis-indiferenciada/|Leiden
+Q: En la cohorte de Leiden, ¿qué proporción de personas con artritis indiferenciada y anti-CCP positivos desarrolló artritis reumatoide en 3 años?
+= El 93 %
+- El 25 %
+- El 50 %
+- El 10 %
+X: El 93 % de las personas con artritis indiferenciada y anti-CCP positivos evolucionaron a AR en 3 años, frente al 25 % de las que tenían anti-CCP negativos (Van Gaalen, 2004).
+q: In the Leiden cohort, what proportion of people with undifferentiated arthritis and positive anti-CCP developed rheumatoid arthritis within 3 years?
+= 93%
+- 25%
+- 50%
+- 10%
+x: 93% of people with undifferentiated arthritis and positive anti-CCP progressed to RA within 3 years, compared with 25% of those who were anti-CCP negative (van Gaalen, 2004).
+
+@artritis|est|enfermedades/reumatismo-palindromico/|completamente normal
+Q: Mujer de 40 años con crisis bruscas de dolor, hinchazón y enrojecimiento de un nudillo que duran un día y desaparecen, dejando la articulación normal; entre crisis está bien. ¿Qué diagnóstico es más probable?
+= Reumatismo palindrómico
+- Artritis reumatoide establecida
+- Gota tofácea crónica
+- Artrosis erosiva de manos
+X: El reumatismo palindrómico cursa con crisis de inicio brusco que duran de horas a 2-3 días y dejan la articulación completamente normal y sin daño en la radiografía.
+q: A 40-year-old woman has sudden attacks of pain, swelling and redness in one knuckle that last a day and then resolve, leaving the joint normal; she is well between attacks. What is the most likely diagnosis?
+= Palindromic rheumatism
+- Established rheumatoid arthritis
+- Chronic tophaceous gout
+- Erosive hand osteoarthritis
+x: Palindromic rheumatism causes sudden-onset attacks lasting from hours to 2-3 days that leave the joint completely normal and undamaged on X-ray.
+
+@tratamiento|est|enfermedades/lupus-eritematoso-sistemico/|todas las personas con lupus
+Q: ¿Qué fármaco se recomienda a todas las personas con lupus, salvo contraindicación?
+= Hidroxicloroquina
+- Metotrexato
+- Belimumab
+- Ciclofosfamida
+X: La hidroxicloroquina reduce brotes, daño, trombosis y mortalidad, por lo que se indica en todas las personas con lupus; abandonarla duplica el riesgo de brote.
+q: Which drug is recommended for everyone with lupus unless contraindicated?
+= Hydroxychloroquine
+- Methotrexate
+- Belimumab
+- Cyclophosphamide
+x: Hydroxychloroquine reduces flares, damage, thrombosis and mortality, so it is indicated for everyone with lupus; stopping it doubles the risk of a flare.
+
+@diagnostico|pro|enfermedades/lupus-eritematoso-sistemico/|10 puntos
+Q: ¿Qué exigen los criterios de clasificación EULAR/ACR 2019 del lupus eritematoso sistémico?
+= ANA ≥ 1:80 de entrada y 10 o más puntos con al menos un criterio clínico
+- Anti-ADN positivo de entrada y 6 o más puntos
+- ANA ≥ 1:160 de entrada y 8 o más puntos en dominios inmunológicos
+- Al menos 4 criterios clínicos, sin necesidad de ANA positivos
+X: El ANA ≥ 1:80 es el criterio de entrada; se suman los dominios (contando solo el de mayor peso en cada uno) y se clasifica como LES con 10 puntos o más y al menos un criterio clínico.
+q: What do the 2019 EULAR/ACR classification criteria for systemic lupus erythematosus require?
+= ANA ≥ 1:80 as entry criterion and 10 or more points with at least one clinical criterion
+- Positive anti-dsDNA as entry criterion and 6 or more points
+- ANA ≥ 1:160 as entry criterion and 8 or more points in immunological domains
+- At least 4 clinical criteria with no need for ANA
+x: ANA ≥ 1:80 is the entry criterion; domains are added up (counting only the highest-weighted item in each) and SLE is classified with 10 or more points and at least one clinical criterion.
+
+@tratamiento|pro|enfermedades/enfermedad-de-sjogren/|crioglobulinemica
+Q: En la enfermedad de Sjögren con vasculitis crioglobulinémica o afectación orgánica grave y refractaria, ¿qué fármaco se utiliza habitualmente?
+= Rituximab
+- Adalimumab
+- Etanercept
+- Pilocarpina
+X: El rituximab se usa en las formas graves o refractarias y en la vasculitis crioglobulinémica; los anti-TNF no son eficaces en el Sjögren.
+q: In Sjögren's disease with cryoglobulinaemic vasculitis or severe refractory organ involvement, which drug is usually used?
+= Rituximab
+- Adalimumab
+- Etanercept
+- Pilocarpine
+x: Rituximab is used in severe or refractory forms and in cryoglobulinaemic vasculitis; anti-TNF drugs are not effective in Sjögren's.
+
+@diagnostico|est|enfermedades/esclerosis-sistemica/|alta resolucion
+Q: ¿Qué prueba se recomienda en todas las personas con esclerosis sistémica al diagnóstico para buscar enfermedad pulmonar intersticial?
+= TC de tórax de alta resolución
+- Radiografía de tórax simple
+- Broncoscopia con lavado broncoalveolar
+- Gammagrafía pulmonar de ventilación
+X: La TC de tórax de alta resolución se recomienda en todas las personas al diagnóstico; se completa con pruebas de función respiratoria con DLCO de forma periódica.
+q: Which test is recommended for everyone with systemic sclerosis at diagnosis to look for interstitial lung disease?
+= High-resolution chest CT
+- Plain chest X-ray
+- Bronchoscopy with bronchoalveolar lavage
+- Ventilation lung scintigraphy
+x: High-resolution chest CT is recommended for everyone at diagnosis; it is complemented by regular lung function tests with DLCO.
+
+@autoinmunidad|est|enfermedades/enfermedad-mixta-del-tejido-conectivo/|principal causa de muerte
+Q: ¿Cuál es la principal causa de muerte relacionada con la enfermedad mixta del tejido conectivo?
+= Hipertensión arterial pulmonar
+- Nefritis lúpica grave
+- Linfoma no Hodgkin de tipo MALT
+- Ictus isquémico precoz
+X: La hipertensión arterial pulmonar es la principal causa de muerte relacionada con la EMTC, seguida de la enfermedad pulmonar intersticial; por eso se criban pulmón y corazón.
+q: What is the main disease-related cause of death in mixed connective tissue disease?
+= Pulmonary arterial hypertension
+- Severe lupus nephritis
+- MALT-type non-Hodgkin lymphoma
+- Early ischaemic stroke
+x: Pulmonary arterial hypertension is the main disease-related cause of death in MCTD, followed by interstitial lung disease; this is why the lungs and heart are screened.
+
+@diagnostico|pro|enfermedades/conectivopatia-indiferenciada/|DFS70
+Q: En la inmunofluorescencia de ANA, ¿qué significa un patrón DFS70 aislado?
+= Se asocia sobre todo a personas sin enfermedad autoinmune
+- Es el patrón típico de la esclerosis sistémica
+- Predice la evolución a lupus en pocos meses
+- Indica un síndrome antifosfolípido asociado que hay que tratar
+X: El patrón DFS70 aislado se asocia sobre todo a personas sin enfermedad autoinmune; un título ≥ 1/160 y el patrón ayudan a interpretar los ANA.
+q: On ANA immunofluorescence, what does an isolated DFS70 pattern mean?
+= It is mainly associated with people without autoimmune disease
+- It is the typical pattern of systemic sclerosis
+- It predicts progression to lupus within months
+- It indicates an associated antiphospholipid syndrome needing treatment
+x: An isolated DFS70 pattern is mainly associated with people without autoimmune disease; a titre of ≥ 1/160 and the pattern help interpret ANA.
+
+@autoinmunidad|est|enfermedades/dermatomiositis/|proximal y simetrica
+Q: ¿Qué tipo de debilidad muscular es típica de la dermatomiositis?
+= Proximal y simétrica: cuesta subir escaleras o levantar los brazos
+- Distal y asimétrica: cuesta abrochar botones con una mano
+- Fluctuante a lo largo del día, con caída de párpados
+- Limitada a la cara, con dificultad para sonreír
+X: La debilidad es proximal y simétrica y se instaura en semanas o meses; al principio no suele haber dolor intenso.
+q: What type of muscle weakness is typical of dermatomyositis?
+= Proximal and symmetrical: climbing stairs or raising the arms is difficult
+- Distal and asymmetrical: buttoning with one hand is difficult
+- Fluctuating through the day, with drooping eyelids
+- Limited to the face, with difficulty smiling
+x: Weakness is proximal and symmetrical and develops over weeks or months; there is usually no severe pain at first.
+
+@autoinmunidad|est|enfermedades/miopatia-necrosante-inmunomediada/|HMGCR
+Q: Hombre de 65 años que toma una estatina, con debilidad proximal progresiva y CK de 8.000 U/L que sigue empeorando dos meses después de suspender la estatina. ¿Qué se debe sospechar?
+= Miopatía necrosante inmunomediada anti-HMGCR
+- Mialgias tóxicas habituales por estatinas
+- Polimialgia reumática
+- Fibromialgia
+X: Las mialgias tóxicas por estatinas mejoran en semanas al suspenderlas; la miopatía anti-HMGCR sigue empeorando aunque se retire la estatina y necesita inmunosupresión.
+q: A 65-year-old man on a statin has progressive proximal weakness and a CK of 8,000 U/L that keeps worsening two months after stopping the statin. What should be suspected?
+= Anti-HMGCR immune-mediated necrotising myopathy
+- The usual toxic statin myalgia
+- Polymyalgia rheumatica
+- Fibromyalgia
+x: Toxic statin myalgia improves within weeks of stopping the drug; anti-HMGCR myopathy keeps worsening despite stopping the statin and needs immunosuppression.
+
+@autoinmunidad|est|enfermedades/sindrome-antisintetasa/|manos de mecanico
+Q: Persona con tos seca y falta de aire al esfuerzo que tiene la piel engrosada, agrietada y descamada en el borde de los dedos índice y pulgar. ¿Cómo se llama este hallazgo?
+= Manos de mecánico
+- Esclerodactilia
+- Pápulas de Gottron
+- Dactilitis
+X: Las manos de mecánico son muy características del síndrome antisintetasa, que combina enfermedad pulmonar intersticial, miositis y artritis.
+q: A person with a dry cough and breathlessness on exertion has thickened, cracked, scaly skin along the edges of the index finger and thumb. What is this finding called?
+= Mechanic's hands
+- Sclerodactyly
+- Gottron's papules
+- Dactylitis
+x: Mechanic's hands are very characteristic of antisynthetase syndrome, which combines interstitial lung disease, myositis and arthritis.
+
+@autoinmunidad|est|enfermedades/miositis-por-cuerpos-de-inclusion/|disfagia
+Q: ¿Qué complicación llega a presentar hasta un 40-60 % de las personas con miositis por cuerpos de inclusión?
+= Disfagia
+- Uveítis anterior
+- Nefritis
+- Fenómeno de Raynaud
+X: La disfagia es frecuente y puede causar neumonía por aspiración; se maneja con logopedia, cambios de textura y postura y, en casos seleccionados, dilatación o miotomía cricofaríngea.
+q: Which complication affects up to 40-60% of people with inclusion body myositis?
+= Dysphagia
+- Anterior uveitis
+- Nephritis
+- Raynaud's phenomenon
+x: Dysphagia is common and can cause aspiration pneumonia; it is managed with speech and language therapy, texture and posture changes and, in selected cases, cricopharyngeal dilatation or myotomy.
+
+@diagnostico|est|enfermedades/sindrome-antifosfolipido/|12 semanas
+Q: A una persona con una trombosis le sale positiva la anticardiolipina. ¿Qué hay que hacer para confirmar que el anticuerpo es relevante?
+= Repetirlo al menos 12 semanas después para comprobar que persiste
+- Nada más: un solo positivo basta para el diagnóstico
+- Repetirlo a las 48 horas
+- Repetirlo cada semana durante el primer mes tras la trombosis
+X: Los antifosfolípidos pueden aparecer de forma pasajera en infecciones, con fármacos o en personas sanas; por eso es imprescindible confirmar su persistencia al menos 12 semanas después.
+q: A person with thrombosis tests positive for anticardiolipin antibodies. What must be done to confirm the antibody is relevant?
+= Repeat it at least 12 weeks later to check that it persists
+- Nothing more: a single positive is enough for diagnosis
+- Repeat it after 48 hours
+- Repeat it weekly during the first month after the thrombosis
+x: Antiphospholipid antibodies can appear transiently with infections, drugs or in healthy people; so it is essential to confirm persistence at least 12 weeks later.
+
+@vasculitis|est|enfermedades/arteritis-de-celulas-gigantes/|sin esperar
+Q: Mujer de 76 años con dolor de cabeza nuevo en las sienes, dolor al masticar y VSG elevada, sin alteraciones visuales. ¿Qué es lo correcto?
+= Empezar corticoides de inmediato y derivar a una consulta de diagnóstico rápido
+- Esperar al resultado de la biopsia para empezar el tratamiento
+- Pautar paracetamol y revisarla en la consulta dentro de un mes
+- Pedir una resonancia cerebral programada y esperar a su resultado
+X: Ante una sospecha razonable de arteritis de células gigantes se empiezan los corticoides sin esperar a las pruebas, por el riesgo de pérdida de visión irreversible; la biopsia sigue siendo útil unos días.
+q: A 76-year-old woman has a new headache in the temples, pain on chewing and a raised ESR, with no visual symptoms. What is the right course of action?
+= Start steroids immediately and refer to a fast-track clinic
+- Wait for the biopsy result before starting treatment
+- Prescribe paracetamol and review her in clinic in a month
+- Request a routine brain MRI and await the result
+x: When giant cell arteritis is reasonably suspected, steroids are started without waiting for tests because of the risk of irreversible sight loss; the biopsy remains useful for a few days.

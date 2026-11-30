@@ -1,0 +1,279 @@
+@tratamiento|pro|enfermedades/epicondilalgia-lateral/|Coombes
+Q: ¿Qué mostraron ensayos como el de Coombes (JAMA, 2013) sobre la infiltración de corticoide en la epicondilalgia lateral?
+= Alivia en semanas, pero al año hay más recaídas que con placebo
+- Cura de forma definitiva la mayoría de los casos con una sola dosis
+- No alivia el dolor en ningún momento, ni a corto ni a largo plazo
+- Es superior al ejercicio a los 12 meses si se repite cada tres semanas
+X: La infiltración ofrece alivio rápido, pero al año los resultados son peores (recuperación cerca del 83 % frente al 96 % con placebo) y las recaídas mucho más frecuentes, por eso no se recomienda de rutina.
+q: What did trials such as Coombes et al. (JAMA, 2013) show about corticosteroid injection for lateral elbow tendinopathy?
+= It relieves pain within weeks, but at one year recurrence is higher than with placebo
+- It permanently cures most cases with a single dose
+- It gives no pain relief at any point, either short or long term
+- It is superior to exercise at 12 months if repeated every three weeks
+x: Injection gives rapid relief, but at one year outcomes are worse (recovery about 83% versus 96% with placebo) and recurrences far more common, so it is not recommended routinely.
+
+@diagnostico|est|enfermedades/tenosinovitis-de-de-quervain/|Finkelstein
+Q: Una mujer a los tres meses del parto tiene dolor en el borde de la muñeca del lado del pulgar, que se dispara al meter el pulgar en el puño y desviar la muñeca hacia el meñique. ¿Cuál es el diagnóstico más probable?
+= Tenosinovitis de De Quervain
+- Síndrome del túnel carpiano
+- Dedo en resorte del pulgar
+- Artrosis de la base del pulgar
+X: La maniobra de Finkelstein (Eichhoff) positiva en el borde radial de la muñeca, en una madre en el primer año tras el parto, es típica de De Quervain («muñeca de mamá»).
+q: A woman three months after giving birth has pain on the thumb side of the wrist, triggered by tucking the thumb into the fist and bending the wrist towards the little finger. What is the most likely diagnosis?
+= De Quervain's tenosynovitis
+- Carpal tunnel syndrome
+- Trigger thumb
+- Thumb base osteoarthritis
+x: A positive Finkelstein (Eichhoff) manoeuvre on the radial side of the wrist in a mother within the first year after childbirth is typical of De Quervain's ("mummy's wrist").
+
+@artrosis-dolor|est|enfermedades/dedo-en-resorte/|tenosinovitis infecciosa
+Q: Tras clavarse una espina, un hombre tiene un dedo rojo, hinchado en toda su longitud, en ligera flexión y muy doloroso al intentar estirarlo. ¿Qué hay que hacer?
+= Acudir con urgencia por posible infección de la vaina
+- Ponerse una férula nocturna y esperar seis semanas
+- Infiltrar corticoide junto a la polea A1 en la consulta
+- Hacer ejercicios de estiramiento del dedo con agua tibia
+X: Un dedo rojo, hinchado, en flexión y muy doloroso a la extensión tras una herida sugiere una infección de la vaina, que necesita antibióticos y a menudo cirugía urgente.
+q: After getting a thorn in his finger, a man has a red finger, swollen along its whole length, held slightly flexed and very painful when he tries to straighten it. What should be done?
+= Seek urgent care for possible tendon sheath infection
+- Wear a night splint and wait six weeks
+- Have a corticosteroid injection next to the A1 pulley in clinic
+- Do finger stretching exercises in warm water
+x: A red, swollen, flexed finger that is very painful on extension after a wound suggests infection of the sheath, which needs antibiotics and often urgent surgery.
+
+@tratamiento|est|enfermedades/sindrome-del-tunel-carpiano/|posicion neutra
+Q: Una administrativa de 45 años se despierta varias noches con la mano dormida y tiene que sacudirla. La exploración es normal. ¿Cuál es una buena medida inicial?
+= Férula de muñeca en posición neutra por la noche durante 4-6 semanas
+- Vitamina B6 a dosis altas durante tres meses
+- Cirugía de liberación del túnel carpiano en la primera consulta
+- Diuréticos para reducir la retención de líquidos
+X: En casos leves la férula nocturna en posición neutra y la modificación de actividades son la primera opción; la vitamina B6, los AINE y los diuréticos no han demostrado eficacia.
+q: A 45-year-old office worker wakes several nights with a numb hand that she has to shake. Examination is normal. What is a good initial measure?
+= A wrist splint in a neutral position at night for 4-6 weeks
+- High-dose vitamin B6 for three months
+- Carpal tunnel release surgery at the first visit
+- Diuretics to reduce fluid retention
+x: In mild cases a neutral night splint and activity modification are first-line; vitamin B6, NSAIDs and diuretics have not been shown to work.
+
+@diagnostico|est|enfermedades/sindrome-de-dolor-trocanterico/|rotacion interna
+Q: Una persona consulta por dolor de cadera. ¿Qué hallazgo orienta más a artrosis de cadera que a síndrome de dolor trocantérico?
+= Dolor en la ingle con rotación interna limitada
+- Dolor a la presión del trocánter mayor
+- Dolor al tumbarse sobre el lado afectado
+- Dolor lateral al mantenerse 30 segundos sobre esa pierna
+X: El dolor trocantérico es lateral, a la presión y en pruebas de carga del tendón; el dolor en la ingle con pérdida de rotación interna y rigidez sugiere afectación de la articulación.
+q: A person presents with hip pain. Which finding points more towards hip osteoarthritis than greater trochanteric pain syndrome?
+= Groin pain with limited internal rotation
+- Tenderness over the greater trochanter
+- Pain when lying on the affected side
+- Lateral pain when standing on that leg for 30 seconds
+x: Trochanteric pain is lateral, on pressure and on tendon loading tests; groin pain with loss of internal rotation and stiffness suggests joint involvement.
+
+@tratamiento|pro|enfermedades/tendinopatia-aquilea/|Alfredson
+Q: ¿En qué consiste el programa excéntrico de Alfredson para la tendinopatía aquílea?
+= Bajar el talón desde un escalón, 3 series de 15 con rodilla recta y doblada, 2 veces al día
+- Correr cuesta arriba a diario hasta que el dolor desaparezca durante el ejercicio
+- Estirar la pantorrilla 10 segundos una vez a la semana durante un mes
+- Inmovilizar el tobillo con una bota de descarga durante 6 semanas y después caminar sin carga
+X: Es el programa más estudiado; en la forma insercional no se baja el talón por debajo del nivel del escalón. La fuerza lenta y pesada (HSR) es igual de eficaz.
+q: What does the Alfredson eccentric programme for Achilles tendinopathy involve?
+= Lowering the heel off a step, 3 sets of 15 with knee straight and bent, twice daily
+- Running uphill daily until the pain disappears during exercise
+- Stretching the calf for 10 seconds once a week for a month
+- Immobilising the ankle in an offloading boot for 6 weeks and then walking without load
+x: It is the most studied programme; in the insertional form the heel is not lowered below the level of the step. Heavy slow resistance (HSR) is equally effective.
+
+@diagnostico|pro|enfermedades/fascitis-plantar/|4 mm
+Q: En la ecografía, ¿qué grosor de la fascia plantar en su inserción apoya el diagnóstico de fascitis plantar?
+= Más de 4 mm
+- Más de 1 mm
+- Más de 10 mm
+- Más de 20 mm
+X: Lo normal suele ser 2-4 mm; un grosor superior a 4 mm con zona hipoecoica apoya el diagnóstico. La ecografía se reserva para casos dudosos o que no mejoran.
+q: On ultrasound, what plantar fascia thickness at its insertion supports a diagnosis of plantar fasciitis?
+= More than 4 mm
+- More than 1 mm
+- More than 10 mm
+- More than 20 mm
+x: Normal is usually 2-4 mm; thickness over 4 mm with a hypoechoic area supports the diagnosis. Ultrasound is reserved for unclear cases or those that do not improve.
+
+@tratamiento|pro|enfermedades/fibromialgia/|NG193
+Q: Para el dolor crónico primario, como la fibromialgia, ¿qué grupo de fármacos permite valorar la guía NICE NG193?
+= Antidepresivos como amitriptilina, duloxetina o algunos ISRS
+- Gabapentinoides como la pregabalina
+- Opioides como el tramadol o la morfina
+- Antiinflamatorios no esteroideos como el ibuprofeno
+X: La NICE NG193 es más restrictiva que EULAR: considera antidepresivos y aconseja no iniciar gabapentinoides, opioides, AINE, paracetamol, benzodiacepinas ni corticoides. Si ya se toman, la retirada debe ser gradual y pactada.
+q: For chronic primary pain such as fibromyalgia, which drug group does the NICE NG193 guideline allow to be considered?
+= Antidepressants such as amitriptyline, duloxetine or some SSRIs
+- Gabapentinoids such as pregabalin
+- Opioids such as tramadol or morphine
+- Non-steroidal anti-inflammatory drugs such as ibuprofen
+x: NICE NG193 is more restrictive than EULAR: it considers antidepressants and advises not starting gabapentinoids, opioids, NSAIDs, paracetamol, benzodiazepines or corticosteroids. If already taken, withdrawal should be gradual and agreed.
+
+@artrosis-dolor|est|enfermedades/sindrome-de-dolor-regional-complejo/|radio distal
+Q: Seis semanas después de una fractura de muñeca, una mujer de 62 años tiene la mano hinchada, roja, sudorosa y tan dolorosa que no tolera el roce de la ropa. ¿Qué diagnóstico hay que considerar?
+= Síndrome de dolor regional complejo
+- Fibromialgia
+- Tenosinovitis de De Quervain
+- Dedo en resorte múltiple
+X: El SDRC aparece en las semanas siguientes a una lesión, sobre todo una fractura de radio distal, con dolor desproporcionado, alodinia y cambios de color, temperatura, sudoración y edema.
+q: Six weeks after a wrist fracture, a 62-year-old woman has a swollen, red, sweaty hand so painful she cannot bear the touch of clothing. Which diagnosis should be considered?
+= Complex regional pain syndrome
+- Fibromyalgia
+- De Quervain's tenosynovitis
+- Multiple trigger fingers
+x: CRPS appears in the weeks after an injury, especially a distal radius fracture, with disproportionate pain, allodynia and changes in colour, temperature, sweating and oedema.
+
+@artrosis-dolor|est|enfermedades/dolor-miofascial/|banda tensa
+Q: ¿Qué es un punto gatillo miofascial?
+= Un punto hipersensible en una banda tensa del músculo
+- Una calcificación del tendón visible en la radiografía
+- Una inflamación de la articulación con derrame y calor
+- Una zona de piel sin sensibilidad en el territorio de un nervio
+X: Al presionar el punto gatillo la persona reconoce «su» dolor, que a menudo se irradia a distancia; los análisis, incluida la CK, son normales.
+q: What is a myofascial trigger point?
+= A hypersensitive spot within a taut band of muscle
+- A tendon calcification visible on X-ray
+- Joint inflammation with effusion and warmth
+- An area of numb skin in the territory of a nerve
+x: Pressing the trigger point reproduces the person's familiar pain, which often refers to a distant area; blood tests, including CK, are normal.
+
+@diagnostico|est|enfermedades/polimialgia-reumatica/|CK
+Q: En la polimialgia reumática, ¿qué resultado analítico es el esperable?
+= CK normal, porque los músculos no están inflamados
+- CK muy elevada por inflamación de los músculos de las cinturas
+- Anti-CCP positivos a título alto
+- VSG y PCR siempre normales
+X: Pese a su nombre, la inflamación está en bursas, vainas tendinosas y sinovial de hombros y caderas; la CK es normal y no hay debilidad real. Una CK alta orienta a miopatía y unos anti-CCP positivos, a artritis reumatoide.
+q: In polymyalgia rheumatica, which laboratory result is expected?
+= A normal CK, because the muscles are not inflamed
+- A very high CK due to inflammation of the girdle muscles
+- Strongly positive anti-CCP antibodies
+- ESR and CRP that are always normal
+x: Despite its name, inflammation lies in the bursae, tendon sheaths and synovium of the shoulders and hips; CK is normal and there is no true weakness. A high CK suggests myopathy and positive anti-CCP suggests rheumatoid arthritis.
+
+@diagnostico|pro|enfermedades/artritis-idiopatica-juvenil/|684
+Q: Según los criterios EULAR/ACR/PRINTO de 2016, ¿qué hallazgo, junto con otros dos, sugiere síndrome de activación macrofágica en un niño febril con AIJ sistémica?
+= Ferritina > 684 ng/mL
+- Plaquetas > 400.000/µL
+- Fibrinógeno > 600 mg/dL
+- Factor reumatoide positivo
+X: Se exige ferritina > 684 ng/mL y al menos dos de: plaquetas ≤ 181.000/µL, AST > 48 U/L, triglicéridos > 156 mg/dL o fibrinógeno ≤ 360 mg/dL; importa sobre todo la tendencia.
+q: According to the 2016 EULAR/ACR/PRINTO criteria, which finding, together with two others, suggests macrophage activation syndrome in a febrile child with systemic JIA?
+= Ferritin > 684 ng/mL
+- Platelets > 400,000/µL
+- Fibrinogen > 600 mg/dL
+- Positive rheumatoid factor
+x: Ferritin > 684 ng/mL is required plus at least two of: platelets ≤ 181,000/µL, AST > 48 U/L, triglycerides > 156 mg/dL or fibrinogen ≤ 360 mg/dL; the trend matters most.
+
+@tratamiento|est|enfermedades/enfermedad-de-kawasaki/|sindrome de Reye
+Q: Un niño toma aspirina a dosis baja tras una enfermedad de Kawasaki. ¿Qué precaución es adecuada?
+= Vacunarle de la gripe y evitar el ibuprofeno
+- Suspender la aspirina si tiene un catarro leve
+- Darle ibuprofeno para la fiebre junto con la aspirina
+- Duplicar la aspirina si contrae la varicela
+X: Durante el tratamiento con aspirina conviene vacunar de la gripe y comprobar la varicela por el riesgo de síndrome de Reye, y evitar el ibuprofeno, que interfiere con su efecto antiagregante.
+q: A child is taking low-dose aspirin after Kawasaki disease. Which precaution is appropriate?
+= Give the flu vaccine and avoid ibuprofen
+- Stop the aspirin if he has a mild cold
+- Give ibuprofen for fever alongside the aspirin
+- Double the aspirin if he catches chickenpox
+x: During aspirin treatment the child should have the flu vaccine and varicella status checked because of the risk of Reye's syndrome, and ibuprofen should be avoided as it interferes with the antiplatelet effect.
+
+@infancia-organos|est|enfermedades/artritis-septica/|Staphylococcus aureus
+Q: ¿Cuál es el germen más frecuente de la artritis séptica en adultos?
+= Staphylococcus aureus
+- Neisseria gonorrhoeae
+- Salmonella
+- Kingella kingae
+X: S. aureus causa en torno a la mitad o más de los casos en adultos; el gonococo predomina en adultos jóvenes sexualmente activos, Kingella en niños pequeños y Salmonella en la anemia falciforme.
+q: What is the commonest organism causing septic arthritis in adults?
+= Staphylococcus aureus
+- Neisseria gonorrhoeae
+- Salmonella
+- Kingella kingae
+x: S. aureus causes around half or more of adult cases; gonococcus predominates in sexually active young adults, Kingella in young children and Salmonella in sickle cell disease.
+
+@tratamiento|pro|enfermedades/artritis-de-lyme/|28 dias
+Q: Según la guía IDSA/AAN/ACR de 2020, ¿cuál es el tratamiento de elección del primer episodio de artritis de Lyme?
+= Doxiciclina oral durante 28 días
+- Ceftriaxona intravenosa durante 6 meses
+- Una dosis única de doxiciclina
+- Azitromicina oral durante 3 días
+X: Alternativas son amoxicilina o cefuroxima axetilo orales 28 días; si la mejoría es parcial se da un segundo ciclo oral, y si no hay respuesta, ceftriaxona intravenosa 2-4 semanas.
+q: According to the 2020 IDSA/AAN/ACR guideline, what is the treatment of choice for a first episode of Lyme arthritis?
+= Oral doxycycline for 28 days
+- Intravenous ceftriaxone for 6 months
+- A single dose of doxycycline
+- Oral azithromycin for 3 days
+x: Alternatives are oral amoxicillin or cefuroxime axetil for 28 days; if improvement is partial a second oral course is given, and if there is no response, intravenous ceftriaxone for 2-4 weeks.
+
+@diagnostico|est|enfermedades/fiebre-reumatica-aguda/|ASLO
+Q: A un niño sano sin síntomas le sale un ASLO elevado en un análisis. ¿Qué significa?
+= Solo indica contacto reciente con el estreptococo
+- Que tiene fiebre reumática y necesita profilaxis con penicilina
+- Que tiene una cardiopatía reumática aunque el corazón esté sano
+- Que debe recibir antibiótico hasta que el ASLO se normalice
+X: Muchos niños sanos tienen el ASLO elevado; sin manifestaciones clínicas no hay fiebre reumática ni hay que «tratar el ASLO».
+q: A healthy child with no symptoms has a raised ASO titre on a blood test. What does it mean?
+= It only indicates recent contact with streptococcus
+- That he has rheumatic fever and needs penicillin prophylaxis
+- That he has rheumatic heart disease even though his heart is healthy
+- That he should take antibiotics until the ASO titre normalises
+x: Many healthy children have a raised ASO titre; without clinical features there is no rheumatic fever and the ASO should not be "treated".
+
+@diagnostico|est|enfermedades/sarcoidosis/|enzima convertidora de angiotensina
+Q: ¿Qué valor tiene la enzima convertidora de angiotensina (ECA) en sangre en la sarcoidosis?
+= No sirve para diagnosticar ni para descartar la enfermedad
+- Confirma el diagnóstico si supera el valor normal
+- Descarta la enfermedad si es normal
+- Es la única prueba necesaria para iniciar corticoides
+X: La ECA está elevada en un 40-60 % y depende de la genética y de los IECA; el diagnóstico exige un cuadro compatible, granulomas no necrosantes en una biopsia y excluir otras causas.
+q: What is the value of serum angiotensin-converting enzyme (ACE) in sarcoidosis?
+= It can neither diagnose nor rule out the disease
+- It confirms the diagnosis if above the normal range
+- It rules out the disease if normal
+- It is the only test needed before starting corticosteroids
+x: ACE is raised in 40-60% and is influenced by genetics and ACE inhibitors; diagnosis requires a compatible picture, non-necrotising granulomas on biopsy and exclusion of other causes.
+
+@tratamiento|est|enfermedades/fenomeno-de-raynaud/|betabloqueantes
+Q: ¿Qué fármaco puede empeorar el fenómeno de Raynaud y conviene revisar con el médico?
+= Un betabloqueante
+- Un antagonista del calcio como el amlodipino
+- Un inhibidor de la fosfodiesterasa 5
+- La nitroglicerina tópica
+X: Los betabloqueantes, los ergóticos, los estimulantes y los descongestionantes nasales favorecen la vasoconstricción; no deben suspenderse por cuenta propia sino revisarse con el médico.
+q: Which medicine can worsen Raynaud's phenomenon and should be reviewed with the doctor?
+= A beta-blocker
+- A calcium channel blocker such as amlodipine
+- A phosphodiesterase-5 inhibitor
+- Topical glyceryl trinitrate
+x: Beta-blockers, ergot derivatives, stimulants and nasal decongestants promote vasoconstriction; they should not be stopped on one's own but reviewed with the doctor.
+
+@infancia-organos|est|enfermedades/uveitis-y-escleritis/|HLA-B27
+Q: Un hombre de 30 años con espondiloartritis nota desde ayer un ojo rojo alrededor de la córnea, doloroso y con mucha molestia a la luz. ¿Qué es lo más probable y qué debe hacer?
+= Una uveítis anterior aguda; acudir a oftalmología el mismo día
+- Una conjuntivitis vírica; lavar el ojo y esperar una semana
+- Una epiescleritis benigna; no necesita valoración
+- Un ojo seco; usar lágrimas artificiales un mes
+X: La uveítis anterior aguda, a menudo asociada al HLA-B27, da un ojo rojo, doloroso y con fotofobia que suele alternar de ojo; tratada pronto suele curar sin secuelas.
+q: A 30-year-old man with spondyloarthritis has had a red eye around the cornea since yesterday, painful and very sensitive to light. What is most likely and what should he do?
+= Acute anterior uveitis; see an ophthalmologist the same day
+- Viral conjunctivitis; bathe the eye and wait a week
+- Benign episcleritis; no assessment needed
+- Dry eye; use artificial tears for a month
+x: Acute anterior uveitis, often HLA-B27 associated, causes a red, painful, photophobic eye that tends to alternate between eyes; treated promptly it usually heals without sequelae.
+
+@infancia-organos|est|enfermedades/enfermedad-pulmonar-intersticial-autoinmune/|Scl-70
+Q: En la esclerosis sistémica, ¿qué anticuerpo se asocia a mayor riesgo de enfermedad pulmonar intersticial?
+= Anti-topoisomerasa I (Scl-70)
+- Anticentrómero
+- Anti-CCP
+- Anti-ADN de doble cadena
+X: La forma cutánea difusa, los anti-Scl-70, los primeros años de enfermedad y el sexo masculino aumentan el riesgo; los anticentrómero se asocian a menos EPID.
+q: In systemic sclerosis, which antibody is associated with a higher risk of interstitial lung disease?
+= Anti-topoisomerase I (Scl-70)
+- Anticentromere
+- Anti-CCP
+- Anti-double-stranded DNA
+x: Diffuse cutaneous disease, anti-Scl-70, the early years of disease and male sex increase the risk; anticentromere antibodies are linked to less ILD.

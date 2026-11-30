@@ -1,0 +1,279 @@
+@tratamiento|est|enfermedades/epicondilalgia-lateral/|isometricos
+Q: Un carpintero de 45 años tiene dolor en la cara externa del codo al agarrar desde hace un mes. ¿Cuál es la base del tratamiento con mejores resultados a medio plazo?
+= Gestión de la carga y ejercicios progresivos de fuerza de los extensores
+- Reposo absoluto del brazo con inmovilización en yeso durante un mes
+- Infiltraciones de corticoide repetidas cada mes hasta que ceda el dolor
+- Cirugía de liberación del tendón en cuanto se confirma el diagnóstico
+X: Educación, ajuste de la carga y un programa de ejercicio de 8-12 semanas (isométricos y luego fuerza lenta con carga) son la base; el reposo total debilita el tendón.
+q: A 45-year-old carpenter has had pain on the outer elbow when gripping for a month. What is the basis of the treatment with the best medium-term results?
+= Load management and progressive strengthening exercises for the extensors
+- Complete rest of the arm in a plaster cast for a month
+- Monthly repeated corticosteroid injections until the pain settles
+- Surgical tendon release as soon as the diagnosis is confirmed
+x: Education, load adjustment and an 8-12-week exercise programme (isometrics then slow loaded strengthening) are the basis; complete rest weakens the tendon.
+
+@tratamiento|pro|enfermedades/tenosinovitis-de-de-quervain/|Challoumas
+Q: Según el metaanálisis en red de Challoumas y colaboradores (2023), ¿cuál es el tratamiento de primera línea más eficaz en la tenosinovitis de De Quervain?
+= Infiltración de corticoide combinada con férula de pulgar durante 3-4 semanas
+- Férula de pulgar sola durante tres meses sin otro tratamiento
+- Plasma rico en plaquetas inyectado en la vaina tendinosa
+- Ondas de choque semanales durante seis semanas
+X: La infiltración local de corticoide con férula fue la opción más eficaz, y la infiltración guiada por ecografía redujo más el dolor que la realizada a ciegas.
+q: According to the network meta-analysis by Challoumas et al. (2023), what is the most effective first-line treatment for De Quervain's tenosynovitis?
+= Corticosteroid injection combined with a thumb splint for 3-4 weeks
+- A thumb splint alone for three months with no other treatment
+- Platelet-rich plasma injected into the tendon sheath
+- Weekly shockwave therapy for six weeks
+x: Local corticosteroid injection with a splint was the most effective option, and ultrasound-guided injection reduced pain more than blind injection.
+
+@artrosis-dolor|est|enfermedades/dedo-en-resorte/|diabetes
+Q: ¿Cuál es el factor de riesgo más importante del dedo en resorte, asociado además a más dedos afectados y peor respuesta a la infiltración?
+= La diabetes
+- La hipertensión arterial
+- El asma
+- La osteoporosis
+X: El dedo en resorte es mucho más frecuente en personas con diabetes, que tienen más dedos afectados y responden peor a la infiltración; si hay varios dedos afectados conviene valorar glucemia o HbA1c.
+q: What is the most important risk factor for trigger finger, also linked to more fingers affected and a poorer response to injection?
+= Diabetes
+- High blood pressure
+- Asthma
+- Osteoporosis
+x: Trigger finger is much more common in people with diabetes, who have more fingers affected and respond less well to injection; if several fingers are involved, blood glucose or HbA1c should be checked.
+
+@artrosis-dolor|est|enfermedades/sindrome-del-tunel-carpiano/|meñique
+Q: En el síndrome del túnel carpiano, ¿qué dedo no suele presentar hormigueo?
+= El meñique
+- El pulgar
+- El índice
+- El medio
+X: El nervio mediano da la sensibilidad al pulgar, índice, medio y mitad del anular; el meñique depende del nervio cubital, y si se duerme hay que pensar en otra causa.
+q: In carpal tunnel syndrome, which finger does not usually tingle?
+= The little finger
+- The thumb
+- The index finger
+- The middle finger
+x: The median nerve supplies sensation to the thumb, index, middle and half the ring finger; the little finger is supplied by the ulnar nerve, so numbness there suggests another cause.
+
+@tratamiento|est|enfermedades/sindrome-de-dolor-trocanterico/|cintilla iliotibial
+Q: En el programa de ejercicio para el dolor trocantérico, ¿qué conviene evitar porque aumenta la compresión del tendón?
+= Estirar la cintilla iliotibial llevando la pierna hacia dentro
+- Contracciones isométricas de los glúteos
+- Puentes de glúteo y subir escalones de forma progresiva
+- Apoyo sobre una pierna con progresión gradual
+X: Los estiramientos de la cintilla en aducción comprimen los tendones glúteos contra el trocánter; el programa empieza con isométricos y progresa a fuerza en carga durante al menos 8-12 semanas.
+q: In an exercise programme for trochanteric pain, what should be avoided because it increases tendon compression?
+= Stretching the iliotibial band by bringing the leg inwards
+- Isometric gluteal contractions
+- Gluteal bridges and progressive step-ups
+- Single-leg standing with gradual progression
+x: Iliotibial band stretches in adduction compress the gluteal tendons against the trochanter; the programme starts with isometrics and progresses to loaded strengthening for at least 8-12 weeks.
+
+@tratamiento|pro|enfermedades/tendinopatia-aquilea/|5 sobre 10
+Q: Según el modelo de control del dolor en la tendinopatía aquílea, ¿cuándo puede una corredora seguir con su actividad?
+= Si el dolor no supera 5 sobre 10, se calma tras la sesión y no empeora a la mañana siguiente
+- Solo cuando el dolor haya desaparecido por completo durante al menos un mes
+- Siempre que tome un antiinflamatorio antes de cada entrenamiento
+- Si el dolor aparece solo al día siguiente, aunque sea cada vez más intenso
+X: El tendón necesita carga para recuperarse; si el dolor empeora al día siguiente se reduce la carga, sin abandonar la actividad.
+q: Under the pain-monitoring model for Achilles tendinopathy, when can a runner continue her activity?
+= If pain stays at or below 5 out of 10, settles after the session and is no worse the next morning
+- Only once the pain has completely gone for at least a month
+- As long as she takes an anti-inflammatory before every training session
+- If the pain only appears the next day, even if it is increasingly severe
+x: The tendon needs load to recover; if pain is worse the next day the load is reduced, without stopping activity.
+
+@diagnostico|est|enfermedades/fascitis-plantar/|espolon calcaneo
+Q: Una radiografía de una persona con fascitis plantar muestra un espolón calcáneo. ¿Qué significa?
+= Es un hallazgo frecuente que no causa el dolor ni hay que quitar
+- Es la causa del dolor y debe extirparse con cirugía cuanto antes
+- Indica una fractura de estrés del calcáneo que requiere yeso
+- Confirma una espondiloartritis y obliga a iniciar un anti-TNF
+X: El espolón aparece en muchas personas con y sin fascitis; no es la causa del dolor y no se extirpa: el problema está en la fascia.
+q: An X-ray of a person with plantar fasciitis shows a calcaneal spur. What does it mean?
+= A common finding that does not cause the pain or need removal
+- It is the cause of the pain and should be removed surgically as soon as possible
+- It indicates a calcaneal stress fracture requiring a cast
+- It confirms spondyloarthritis and requires starting an anti-TNF
+x: Spurs are found in many people with and without fasciitis; they do not cause the pain and are not removed: the problem lies in the fascia.
+
+@diagnostico|est|enfermedades/fibromialgia/|perdida de peso
+Q: Una mujer con fibromialgia conocida empieza con fiebre, pérdida de peso inexplicada y una rodilla hinchada y caliente. ¿Qué conviene hacer?
+= Buscar otra causa, porque la fibromialgia no produce estos signos
+- Atribuirlo a un brote de fibromialgia y aumentar el ejercicio
+- Añadir pregabalina y revisar en seis meses
+- Pedir una resonancia de cuerpo entero para confirmar la fibromialgia
+X: La fibromialgia no causa fiebre, pérdida de peso, articulaciones hinchadas ni alteraciones analíticas; los síntomas nuevos merecen valoración porque no protege de otras enfermedades.
+q: A woman with known fibromyalgia develops fever, unexplained weight loss and a swollen, hot knee. What should be done?
+= Look for another cause, as fibromyalgia does not produce these signs
+- Attribute it to a fibromyalgia flare and increase exercise
+- Add pregabalin and review in six months
+- Request whole-body MRI to confirm the fibromyalgia
+x: Fibromyalgia does not cause fever, weight loss, swollen joints or abnormal blood tests; new symptoms deserve assessment because it does not protect against other diseases.
+
+@artrosis-dolor|est|enfermedades/sindrome-de-dolor-regional-complejo/|causalgia
+Q: ¿Qué distingue el síndrome de dolor regional complejo tipo II del tipo I?
+= La presencia de una lesión demostrada de un nervio periférico
+- La afectación del miembro inferior en lugar del superior
+- La aparición en niños en lugar de en adultos
+- La ausencia de cambios de color y temperatura
+X: El tipo II (antigua causalgia) tiene una lesión nerviosa demostrada; el tipo I, cerca del 90 % de los casos, no la tiene (antigua distrofia simpática refleja o atrofia de Sudeck).
+q: What distinguishes type II complex regional pain syndrome from type I?
+= A demonstrated injury to a peripheral nerve
+- Involvement of the lower rather than the upper limb
+- Onset in children rather than adults
+- Absence of colour and temperature changes
+x: Type II (formerly causalgia) has a demonstrated nerve injury; type I, about 90% of cases, does not (formerly reflex sympathetic dystrophy or Sudeck's atrophy).
+
+@diagnostico|est|enfermedades/dolor-miofascial/|trapecio superior
+Q: Una persona que trabaja muchas horas ante el ordenador tiene dolor en la sien y detrás de la oreja que reproduce al presionarle la parte alta del hombro. ¿Qué músculo es el origen más probable?
+= El trapecio superior
+- El glúteo medio
+- El cuadrado lumbar
+- El gemelo interno
+X: Los puntos gatillo del trapecio superior dan típicamente dolor referido a la sien y detrás de la oreja; los del glúteo medio, a la nalga y el lateral del muslo.
+q: A person who spends many hours at a computer has pain in the temple and behind the ear that is reproduced by pressing on the top of the shoulder. Which muscle is the most likely source?
+= Upper trapezius
+- Gluteus medius
+- Quadratus lumborum
+- Medial gastrocnemius
+x: Upper trapezius trigger points typically refer pain to the temple and behind the ear; gluteus medius points refer to the buttock and lateral thigh.
+
+@diagnostico|est|enfermedades/polimialgia-reumatica/|replantear el diagnostico
+Q: Un hombre con sospecha de polimialgia reumática apenas mejora tras dos semanas de prednisona a dosis adecuada. ¿Qué es lo correcto?
+= Replantear el diagnóstico y buscar otras causas
+- Triplicar la dosis de prednisona sin más estudios
+- Añadir un anti-TNF de inmediato
+- Suspender el corticoide de golpe
+X: La respuesta a los corticoides en la polimialgia es rápida y llamativa; si no ocurre hay que pensar en otras enfermedades (cáncer, infección, artritis reumatoide del anciano, miopatías), no subir la dosis sin más.
+q: A man with suspected polymyalgia rheumatica barely improves after two weeks of an adequate prednisone dose. What is the right approach?
+= Reconsider the diagnosis and look for other causes
+- Triple the prednisone dose without further investigation
+- Add an anti-TNF drug immediately
+- Stop the corticosteroid abruptly
+x: The response to corticosteroids in polymyalgia is rapid and striking; if it does not occur other diseases (cancer, infection, late-onset rheumatoid arthritis, myopathies) should be considered rather than simply raising the dose.
+
+@infancia-organos|est|enfermedades/artritis-idiopatica-juvenil/|seis semanas
+Q: Según la clasificación ILAR, ¿qué define la artritis idiopática juvenil?
+= Artritis que empieza antes de los 16 años, dura al menos seis semanas y no tiene otra causa
+- Dolor articular sin hinchazón que aparece pocas semanas después de una infección de garganta
+- Artritis que empieza antes de los 5 años y dura al menos seis meses
+- Cualquier artritis infantil con factor reumatoide positivo
+X: La AIJ es una familia de artritis crónicas de causa desconocida; antes de diagnosticarla hay que descartar infecciones, traumatismos, leucemia y otras causas.
+q: According to the ILAR classification, what defines juvenile idiopathic arthritis?
+= Arthritis starting before age 16, lasting at least six weeks, with no other cause
+- Joint pain without swelling appearing a few weeks after a throat infection
+- Arthritis starting before age 5 and lasting at least six months
+- Any childhood arthritis with a positive rheumatoid factor
+x: JIA is a family of chronic arthritides of unknown cause; before diagnosing it, infection, trauma, leukaemia and other causes must be excluded.
+
+@tratamiento|pro|enfermedades/enfermedad-de-kawasaki/|11 meses
+Q: Tras recibir inmunoglobulinas intravenosas por enfermedad de Kawasaki, ¿qué ocurre con las vacunas de virus vivos como la triple vírica y la varicela?
+= Se retrasan 11 meses, porque los anticuerpos administrados pueden anularlas
+- Se adelantan unas semanas para reforzar cuanto antes la inmunidad del niño
+- Quedan contraindicadas de por vida
+- Se ponen a la vez que la infusión para ahorrar visitas
+X: Las vacunas de virus vivos se retrasan 11 meses tras las IGIV; el resto del calendario vacunal se sigue con normalidad.
+q: After intravenous immunoglobulin for Kawasaki disease, what happens with live virus vaccines such as MMR and varicella?
+= They are delayed for 11 months, as the infused antibodies can neutralise them
+- They are brought forward by a few weeks to boost the child's immunity sooner
+- They are contraindicated for life
+- They are given during the infusion to save visits
+x: Live virus vaccines are delayed for 11 months after IVIG; the rest of the immunisation schedule continues as normal.
+
+@diagnostico|pro|enfermedades/artritis-septica/|Kocher
+Q: ¿Qué cuatro factores suman los criterios de Kocher para distinguir la artritis séptica de cadera de la sinovitis transitoria en niños?
+= No apoyar la pierna, fiebre > 38,5 °C, VSG > 40 mm/h y leucocitos > 12.000/µL
+- Erupción cutánea, ojos rojos, labios agrietados y adenopatía cervical
+- Dolor nocturno, palidez, hematomas y plaquetas bajas
+- Antecedente de faringitis, nódulos, corea y carditis
+X: Con 3 o 4 factores la probabilidad de artritis séptica superaba el 90 % en la serie original; una PCR > 2 mg/dL añade información, aunque su rendimiento es menor en otras poblaciones.
+q: Which four factors make up the Kocher criteria for distinguishing septic arthritis of the hip from transient synovitis in children?
+= Non-weight-bearing, fever > 38.5 °C, ESR > 40 mm/h and white cell count > 12,000/µL
+- Rash, red eyes, cracked lips and cervical lymphadenopathy
+- Night pain, pallor, bruising and low platelets
+- Previous sore throat, nodules, chorea and carditis
+x: With 3 or 4 factors the probability of septic arthritis exceeded 90% in the original series; a CRP > 2 mg/dL adds information, although performance is lower in other populations.
+
+@diagnostico|est|enfermedades/artritis-de-lyme/|no indica tratamiento
+Q: Un guarda forestal sin síntomas tiene una serología de Borrelia positiva en un análisis de rutina. ¿Qué significa?
+= Probablemente una exposición o infección pasada, y no indica tratamiento
+- Una artritis de Lyme activa que requiere ceftriaxona intravenosa
+- Un «Lyme crónico» que precisa meses de antibióticos
+- Una prueba que hay que repetir cada mes hasta que se negativice
+X: Los anticuerpos pueden persistir años tras una infección curada y son frecuentes en trabajadores forestales y cazadores; la serología debe interpretarse con la clínica.
+q: An asymptomatic forest ranger has a positive Borrelia serology on a routine blood test. What does it mean?
+= Probably past exposure or infection, and it does not call for treatment
+- Active Lyme arthritis requiring intravenous ceftriaxone
+- "Chronic Lyme" needing months of antibiotics
+- A test to repeat monthly until it becomes negative
+x: Antibodies can persist for years after a cured infection and are common in forestry workers and hunters; serology must be interpreted alongside the clinical picture.
+
+@infancia-organos|est|enfermedades/fiebre-reumatica-aguda/|migratoria
+Q: Tres semanas después de una faringitis no tratada, un niño de 10 años tiene fiebre y artritis muy dolorosa que pasa de una rodilla a un tobillo y luego a un codo. ¿Qué diagnóstico se sospecha?
+= Fiebre reumática aguda
+- Artritis séptica
+- Enfermedad de Kawasaki
+- Artritis de Lyme
+X: La artritis de la fiebre reumática afecta a grandes articulaciones, es migratoria, responde de forma espectacular a los AINE y no deja secuelas; aparece 1-5 semanas tras una faringitis estreptocócica.
+q: Three weeks after an untreated sore throat, a 10-year-old boy has fever and very painful arthritis moving from one knee to an ankle and then an elbow. Which diagnosis is suspected?
+= Acute rheumatic fever
+- Septic arthritis
+- Kawasaki disease
+- Lyme arthritis
+x: Rheumatic fever arthritis affects large joints, is migratory, responds dramatically to NSAIDs and leaves no damage; it appears 1-5 weeks after a streptococcal sore throat.
+
+@tratamiento|pro|enfermedades/sarcoidosis/|ahorrador de corticoides
+Q: Según la guía ERS de 2021, ¿qué fármaco es la segunda línea más estudiada como ahorrador de corticoides en la sarcoidosis?
+= Metotrexato semanal
+- Infliximab intravenoso
+- Colchicina diaria
+- Ciclofosfamida mensual
+X: Los glucocorticoides son la primera línea; el metotrexato semanal, la segunda; y el infliximab (o adalimumab) se reserva como tercera línea para enfermedad resistente.
+q: According to the 2021 ERS guideline, which drug is the most studied second-line corticosteroid-sparing agent in sarcoidosis?
+= Weekly methotrexate
+- Intravenous infliximab
+- Daily colchicine
+- Monthly cyclophosphamide
+x: Glucocorticoids are first line; weekly methotrexate second line; and infliximab (or adalimumab) is kept as third line for resistant disease.
+
+@infancia-organos|est|enfermedades/fenomeno-de-raynaud/|isquemia digital critica
+Q: Una persona con Raynaud tiene un dedo morado, frío y muy doloroso desde hace varias horas, que no se recupera al calentarlo. ¿Qué debe hacer?
+= Acudir a urgencias por posible isquemia digital crítica
+- Esperar a la revisión anual en atención primaria
+- Ponerlo en agua muy caliente hasta que cambie de color
+- Fumar menos durante la semana siguiente
+X: Un dedo blanco, morado o negro y frío durante horas, con dolor intenso, puede requerir tratamiento intravenoso urgente (como iloprost) para salvarlo.
+q: A person with Raynaud's has a purple, cold, very painful finger that has not recovered with warming for several hours. What should they do?
+= Go to A&E for possible critical digital ischaemia
+- Wait for the annual review in primary care
+- Put it in very hot water until the colour changes
+- Smoke less over the following week
+x: A white, purple or black finger that stays cold for hours with severe pain may need urgent intravenous treatment (such as iloprost) to save it.
+
+@diagnostico|est|enfermedades/uveitis-y-escleritis/|sifilis
+Q: En el estudio de la causa de una uveítis, ¿qué prueba se recomienda en todos los casos?
+= La serología de sífilis
+- La biopsia vítrea
+- La resonancia cerebral
+- Los ANCA
+X: La sífilis puede imitar cualquier forma de uveítis; el resto del estudio se dirige según el tipo, la edad y los síntomas, y siempre hay que descartar una infección antes de inmunosuprimir.
+q: When investigating the cause of uveitis, which test is recommended in every case?
+= Syphilis serology
+- Vitreous biopsy
+- Brain MRI
+- ANCA
+x: Syphilis can mimic any form of uveitis; the rest of the work-up is targeted by type, age and symptoms, and infection must always be excluded before immunosuppression.
+
+@tratamiento|est|enfermedades/enfermedad-pulmonar-intersticial-autoinmune/|neumonitis
+Q: Una persona con artritis reumatoide y afectación intersticial leve teme que el metotrexato le haya causado la enfermedad pulmonar. ¿Qué dice la evidencia actual?
+= No hay pruebas de que lo cause; la neumonitis por metotrexato es rara
+- Que el metotrexato es la causa principal y debe suspenderlo por su cuenta
+- Que toda persona con AR que toma metotrexato acaba con fibrosis
+- Que el metotrexato solo daña el pulmón si se toma una vez por semana
+X: Las cohortes recientes no muestran que el metotrexato cause la EPID de la AR; cada caso se valora individualmente y no debe suspenderse por iniciativa propia.
+q: A person with rheumatoid arthritis and mild interstitial involvement fears methotrexate caused the lung disease. What does current evidence say?
+= There is no evidence it causes it; methotrexate pneumonitis is rare
+- That methotrexate is the main cause and should be stopped on one's own
+- That everyone with RA on methotrexate ends up with fibrosis
+- That methotrexate only harms the lung if taken once a week
+x: Recent cohorts do not show that methotrexate causes RA-associated ILD; each case is assessed individually and it should not be stopped on one's own initiative.

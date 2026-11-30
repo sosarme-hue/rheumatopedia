@@ -1,0 +1,19 @@
+enfermedades/artritis-reumatoide/ | Artritis reumatoide | Artritis inflamatorias
+enfermedades/artritis-psoriasica/ | Artritis psoriásica | Artritis inflamatorias
+enfermedades/espondiloartritis-axial/ | Espondiloartritis axial | Artritis inflamatorias
+enfermedades/espondiloartritis-periferica/ | Espondiloartritis periférica | Artritis inflamatorias
+enfermedades/artritis-reactiva/ | Artritis reactiva | Artritis inflamatorias
+enfermedades/artritis-asociada-a-enfermedad-intestinal/ | Artritis asociada a enfermedad intestinal | Artritis inflamatorias
+enfermedades/artritis-indiferenciada/ | Artritis indiferenciada | Artritis inflamatorias
+enfermedades/reumatismo-palindromico/ | Reumatismo palindrómico | Artritis inflamatorias
+enfermedades/lupus-eritematoso-sistemico/ | Lupus eritematoso sistémico | Autoinmunidad sistémica
+enfermedades/enfermedad-de-sjogren/ | Enfermedad de Sjögren | Autoinmunidad sistémica
+enfermedades/esclerosis-sistemica/ | Esclerosis sistémica | Autoinmunidad sistémica
+enfermedades/enfermedad-mixta-del-tejido-conectivo/ | Enfermedad mixta del tejido conectivo | Autoinmunidad sistémica
+enfermedades/conectivopatia-indiferenciada/ | Conectivopatía indiferenciada | Autoinmunidad sistémica
+enfermedades/dermatomiositis/ | Dermatomiositis | Autoinmunidad sistémica
+enfermedades/miopatia-necrosante-inmunomediada/ | Miopatía necrosante inmunomediada | Autoinmunidad sistémica
+enfermedades/sindrome-antisintetasa/ | Síndrome antisintetasa | Autoinmunidad sistémica
+enfermedades/miositis-por-cuerpos-de-inclusion/ | Miositis por cuerpos de inclusión | Autoinmunidad sistémica
+enfermedades/sindrome-antifosfolipido/ | Síndrome antifosfolípido | Autoinmunidad sistémica
+enfermedades/arteritis-de-celulas-gigantes/ | Arteritis de células gigantes | Vasculitis

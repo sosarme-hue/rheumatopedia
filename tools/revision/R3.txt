@@ -1,0 +1,76 @@
+Encargo: revisión de referencias y datos recientes de fichas de Rheumatopedia (web divulgativa de reumatología, ES + EN). Trabaja solo, sin preguntar. Fecha de hoy: 30-11-2026.
+
+Alex (médico, responsable de la web) pide: «revísalo y recurre a guías de sociedades científicas de reumatología de Europa y USA». Las fichas las escribieron redactores que no podían abrir PubMed; dejaron anotados datos que no verificaron (abajo).
+
+CÓMO TRABAJAR
+- Fichas: /home/user/work/rheuma/src/es/<sección>/NN-slug.md y su pareja inglesa con el mismo número en src/en/<section>/. Toda corrección se hace en LAS DOS versiones.
+- Fuentes de autoridad, por este orden: recomendaciones EULAR (Ann Rheum Dis, eular.org), guías ACR (rheumatology.org, Arthritis Rheumatol / Arthritis Care Res), SER (ser.es), BSR (Rheumatology, rheumatology.org.uk), NICE; agencias (EMA, FDA, AEMPS/CIMA) para aprobaciones; PubMed/Europe PMC/DOI para las citas. Usa WebSearch (prueba también mode "extended" cuando haga falta) y WebFetch si lo tienes. curl desde la terminal no tiene red salvo Wikipedia.
+- Para cada dato dudoso:
+  a) Si lo confirmas en una fuente de autoridad: deja el dato y completa la cita (autores «Apellido AB, et al.», título exacto, revista, año;volumen:páginas, doi:10.xxx). Si el enlace es una búsqueda de PubMed y encuentras el DOI, sustituye el enlace [PubMed](…?term=…) por doi:[10.xxx](https://doi.org/10.xxx).
+  b) Si es incorrecto: corrígelo según la fuente.
+  c) Si no logras confirmarlo de ninguna forma: suavízalo («se ha propuesto», sin cifra exacta ni fecha) o quítalo, y en Fuentes deja solo citas verificables. Nunca inventes autores, páginas ni DOI.
+- Repasa también en esas fichas cualquier otra afirmación de 2025-2026 (aprobaciones, guías nuevas) con el mismo criterio; si una guía «2026» no existe, cita la vigente.
+- Formato de cita en «## Fuentes» (ES) / «## Sources» (EN): lista numerada, «Apellido AB, et al. Título. *Revista*. Año;Vol:Págs. doi:[10.x](https://doi.org/10.x).» Las webs, con enlace Markdown.
+- No cambies el front matter salvo para corregir un dato en desc. No cambies estructura, títulos de sección ni el recuadro «En resumen».
+- Al acabar ejecuta: cd /home/user/work/rheuma && python3 tools/check.py <cada archivo tocado>  (debe dar «ok» o solo avisos de longitud).
+- Otras personas revisan otros temas a la vez: toca SOLO las fichas de tu lista (si un dato de tu tema aparece en otra ficha, anótalo en el informe en vez de editarla).
+
+INFORME FINAL (en español, breve): por cada dato, «confirmado / corregido / suavizado-quitado» con la fuente usada (URL o DOI). Lista de fichas tocadas.
+
+TU TEMA Y TUS FICHAS:
+Lupus, conectivopatías, miositis, antifosfolípido, EPI, sarcoidosis, uveítis, paraneoplásicos. Clave: EULAR 2023 LES, ACR 2025 LES/nefritis, KDIGO 2024, obinutuzumab (REGENCY, aprobaciones FDA/EMA), anifrolumab SC (TULIP-SC), voclosporina, CAR-T, EULAR 2023 ES, ACR/CHEST 2023 EPI, ¿guía ERS/EULAR 2026 EPI existe?, brepocitinib DM, EULAR/ACR SAF 2023.
+
+Fichas (ruta ES; la EN tiene el mismo número en la sección inglesa):
+src/es/enfermedades/09-lupus-eritematoso-sistemico.md
+src/es/enfermedades/10-enfermedad-de-sjogren.md
+src/es/enfermedades/11-esclerosis-sistemica.md
+src/es/enfermedades/12-enfermedad-mixta-del-tejido-conectivo.md
+src/es/enfermedades/13-conectivopatia-indiferenciada.md
+src/es/enfermedades/14-dermatomiositis.md
+src/es/enfermedades/15-miopatia-necrosante-inmunomediada.md
+src/es/enfermedades/16-sindrome-antisintetasa.md
+src/es/enfermedades/17-miositis-por-cuerpos-de-inclusion.md
+src/es/enfermedades/18-sindrome-antifosfolipido.md
+src/es/enfermedades/74-sarcoidosis.md
+src/es/enfermedades/75-fenomeno-de-raynaud.md
+src/es/enfermedades/76-uveitis-y-escleritis.md
+src/es/enfermedades/77-enfermedad-pulmonar-intersticial-autoinmune.md
+src/es/enfermedades/78-nefritis-lupica.md
+src/es/enfermedades/79-sindromes-reumaticos-paraneoplasicos.md
+src/es/guias-de-actuacion/02-guia-de-lupus-eritematoso-sistemico.md
+src/es/guias-de-actuacion/09-guia-de-esclerosis-sistemica.md
+src/es/novedades/01-terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes.md
+src/es/novedades/02-anifrolumab-y-nuevas-dianas-en-lupus.md
+src/es/novedades/03-obinutuzumab-y-voclosporina-en-nefritis-lupica.md
+src/es/farmacos/09-belimumab-y-anifrolumab.md
+src/es/farmacos/11-micofenolato-azatioprina-y-ciclofosfamida.md
+src/es/escalas-y-valores/04-sledai-bilag-y-slicc-en-lupus.md
+src/es/tratamientos/07-inmunosupresores-y-terapias-de-organo.md
+
+DATOS ANOTADOS COMO DUDOSOS (atiende los que afecten a tus fichas; el código es el lote que lo escribió):
+E05: SELECT-TAK (Lancet Rheumatol nov 2026) de fuente secundaria; autores Curr Opin Rheumatol 2025 y Circulation 2026; BSH 2025 sin autores.
+S01: EPISER AR 0,82%; HLA-B27 6-8%; EULAR 2025 PMR/GCA Mukhtyar 2026 sin DOI.
+G01: EULAR 2025 AR sin DOI; obinutuzumab UE solo CHMP oct 2025.
+F01: BSR 2025 título/DOI; AAO 2025 sin DOI.
+D01: ERS/EULAR 2026 título; ACR/CHEST 2023 ILD años; CAP 2025 sin enlace.
+E10: inebilizumab UE solo CHMP; ACR 2025 VEXAS autores; MITIGATE páginas.
+E01: ACR 2026 EspA axial cita completa.
+E04: NEJM 2026 Allenbach/Benveniste genérica; brepocitinib UE; criterios CLASS.
+E06: ficha 19 (ACG) quizá cita mal la guía EULAR de vasos grandes; benralizumab UE fecha.
+E11: ACR 2026 artrosis (Kolasinski) revista y recomendaciones de fuentes secundarias.
+E15: fuentes 2024-26 citadas como descripción entre corchetes en 57-60: revisar.
+E17: secukinumab PMR FDA nov 2026 de una sola noticia; sarilumab CE fecha; EULAR 2025 PMR/LVV.
+E18: ACR 2026 AIJ texto; ensayo danés (artritis séptica?) resultado.
+F03: postura EULAR 2024 embarazo belimumab/anti-IL-1; indicación CV colchicina en UE; páginas TULIP-SC.
+G03: texto completo EULAR 2025 PMR/LVV (doi 10.1016/j.ard.2026.06.009); guía BSR PMR publicada?; incidencias; páginas ACR/CHEST 2023 EPI; financiación CIMA sarilumab/upadacitinib/benralizumab.
+V01: Konzett 2026, Georgiadis 2025, revisión ASDAS 2025, GRAPPA 2025, J Rheumatol 2025 sin DOI; umbrales PASDAS/cDAPSA.
+C02: guía ACR 2026 AIJ genérica; Costenbader 2024 y Marzo-Ortega 2025 sin páginas/DOI; páginas Drosos 2022, Constantin 2018; AIJ activa en adulto ~mitad.
+G04: EULAR 2024 embarazo plazos de resúmenes; 2 revisiones 2025 sin autores/páginas; EPISER y STEP 9 de memoria.
+C01: EULAR actividad física 2025 sin DOI; plazo MTX embarazo; VNC20, VRS, EULAR 2026 vacunas; Dures 2024 sin páginas; GBD 2021.
+V02: umbrales FRAX España (SEIOMM 2022, consenso AP 2026); autores EULAR AR 2025, criterios EULAR/ACR 2025, metaanálisis FRAX 2025; ACR 2022 muy alto riesgo.
+P01: muerte Hargraves 1982; nacimiento Landré-Beauvais 1772; EULAR 2025 AR sin autor; páginas Garrod 1848, Hench 1944, Haserick 1949, Snorrason 1952.
+N01: anifrolumab SC UE dic 2025; FDA obinutuzumab fecha; TULIP-SC, PHOENYCS GO, VEXAS UK Lancet Rheumatol 2025, FRENVEX Blood 2025 sin autores; Hadjadj 2024 sin vol/pág; NICE anifrolumab.
+Q01: cohorte Camargo 2024 y metaanálisis Ann Med 2023 sin autores; Ferreira 2024 iniciales; revisión fibromialgia 2026 sin autores; cifras Versus Arthritis; ciclobenzaprina FDA 2025 (Tonmya, ago 2025).
+P02: Hughes (vivo?, premio ILAR año, revista Lupus, MBE); Still 22 vs 19 niños; Adamantiades 1930/31; incidencia Kawasaki Japón.
+Q02: pauta dosis olvidada MTX; mortalidad artritis séptica 10%; HLA-B27 6-9%; Thomsen 2020, APIPPRA sin páginas; URL MedlinePlus ficha 10.
+N02: StopRA 2025 revista; ACR artrosis 2026 y PRP; upadacitinib ACG 2025; lorecivivint FDA; PROMOTE/METHODS.

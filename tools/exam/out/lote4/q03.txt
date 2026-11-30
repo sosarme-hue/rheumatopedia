@@ -1,0 +1,279 @@
+@diagnostico|est|enfermedades/enfermedad-relacionada-con-igg4/|estoriforme
+Q: ¿Qué combinación histológica es característica de la enfermedad relacionada con IgG4?
+= Infiltrado linfoplasmocitario, fibrosis estoriforme y flebitis obliterante
+- Granulomas necrotizantes con vasculitis de pequeño vaso y eosinófilos
+- Depósitos de amiloide con birrefringencia verde manzana con luz polarizada
+- Infiltrado de neutrófilos con microabscesos y bacterias en la tinción
+X: La biopsia muestra células plasmáticas IgG4+ abundantes, fibrosis en remolino (estoriforme) y flebitis obliterante; un infiltrado neutrofílico es, de hecho, criterio de exclusión.
+q: Which histological combination is characteristic of IgG4-related disease?
+= Lymphoplasmacytic infiltrate, storiform fibrosis and obliterative phlebitis
+- Necrotising granulomas with small-vessel vasculitis and eosinophils
+- Amyloid deposits with apple-green birefringence under polarised light
+- Neutrophilic infiltrate with microabscesses and bacteria on staining
+x: Biopsy shows abundant IgG4+ plasma cells, whorled (storiform) fibrosis and obliterative phlebitis; a neutrophilic infiltrate is in fact an exclusion criterion.
+
+@tratamiento|est|enfermedades/osteomielitis-cronica-no-bacteriana/|naproxeno
+Q: ¿Cuál es el primer escalón de tratamiento en casi todos los niños con osteomielitis crónica no bacteriana?
+= AINE a dosis antiinflamatorias de forma continuada
+- Antibióticos intravenosos durante al menos seis semanas
+- Glucocorticoides orales diarios durante un año
+- Legrado quirúrgico de cada lesión ósea
+X: Los AINE (naproxeno, ibuprofeno, indometacina) son la primera línea, aunque alrededor de la mitad necesita otro escalón; los antibióticos no están indicados una vez descartada la infección.
+q: What is the first treatment step in almost all children with chronic non-bacterial osteomyelitis?
+= NSAIDs at anti-inflammatory doses, taken continuously
+- Intravenous antibiotics for at least six weeks
+- Daily oral glucocorticoids for one year
+- Surgical curettage of each bone lesion
+x: NSAIDs (naproxen, ibuprofen, indometacin) are first line, although about half need another step; antibiotics are not indicated once infection has been excluded.
+
+@tratamiento|pro|enfermedades/artrosis-de-rodilla/|plasma rico en plaquetas
+Q: ¿Qué postura adopta la guía ACR 2026 sobre las infiltraciones de plasma rico en plaquetas en la artrosis de rodilla?
+= Las desaconseja de forma fuerte por falta de pruebas sólidas
+- Las recomienda de forma fuerte como primera línea
+- Las recomienda solo en el grado 1 de Kellgren-Lawrence, como prevención
+- Las considera equivalentes a la prótesis de rodilla
+X: La ACR 2026 desaconseja de forma fuerte el plasma rico en plaquetas y las «células madre» en rodilla y cadera; en cambio recomienda de forma fuerte el corticoide intraarticular.
+q: What position does the ACR 2026 guideline take on platelet-rich plasma injections in knee osteoarthritis?
+= It strongly recommends against them owing to a lack of robust evidence
+- It strongly recommends them as first-line treatment
+- It recommends them only for Kellgren-Lawrence grade 1, as prevention
+- It considers them equivalent to knee replacement
+x: ACR 2026 strongly recommends against platelet-rich plasma and "stem cells" in the knee and hip; by contrast, it strongly recommends intra-articular corticosteroid.
+
+@artrosis-dolor|est|enfermedades/artrosis-de-cadera/|trocantérico
+Q: Una mujer de 55 años refiere dolor en la cara externa de la cadera al tumbarse sobre ese lado, con rotación interna de la cadera indolora. ¿Cuál es la causa más probable?
+= Un síndrome de dolor trocantérico
+- Una artrosis de cadera ya muy avanzada
+- Una polimialgia reumática
+- Una fractura de cuello femoral
+X: El dolor lateral de la cadera casi nunca es artrosis; suele ser un síndrome de dolor trocantérico. La artrosis duele en la ingle y limita la rotación interna.
+q: A 55-year-old woman reports pain on the outer side of her hip when lying on that side, with painless hip internal rotation. What is the most likely cause?
+= Greater trochanteric pain syndrome
+- Very advanced hip osteoarthritis
+- Polymyalgia rheumatica
+- A femoral neck fracture
+x: Lateral hip pain is rarely osteoarthritis; it is usually greater trochanteric pain syndrome. Osteoarthritis causes groin pain and limits internal rotation.
+
+@diagnostico|est|enfermedades/artrosis-de-manos/|hemocromatosis
+Q: Un hombre de 52 años tiene artrosis en los nudillos 2.º y 3.º de ambas manos con osteofitos «en gancho». ¿Qué análisis conviene pedir?
+= Ferritina y saturación de transferrina
+- Anticuerpos antinucleares y anti-ADN nativo
+- Ácido úrico en orina de 24 horas
+- Calcio y hormona paratiroidea
+X: La afectación de las metacarpofalángicas 2.ª y 3.ª con osteofitos en gancho sugiere una artropatía por hemocromatosis, que se estudia con ferritina y saturación de transferrina.
+q: A 52-year-old man has osteoarthritis of the 2nd and 3rd knuckles of both hands with "hook-like" osteophytes. Which blood tests should be requested?
+= Ferritin and transferrin saturation
+- Antinuclear and anti-double-stranded DNA antibodies
+- 24-hour urine uric acid
+- Calcium and parathyroid hormone
+x: Involvement of the 2nd and 3rd metacarpophalangeal joints with hook-like osteophytes suggests haemochromatosis arthropathy, which is investigated with ferritin and transferrin saturation.
+
+@diagnostico|est|enfermedades/artrosis-de-la-base-del-pulgar/|Finkelstein
+Q: Una mujer de 32 años que cuida de su bebé tiene dolor en el borde radial de la muñeca, algo por encima de la base del pulgar, con prueba de Finkelstein positiva. ¿Cuál es el diagnóstico más probable?
+= Tenosinovitis de De Quervain
+- Artrosis trapeciometacarpiana avanzada
+- Síndrome del túnel carpiano
+- Dedo en resorte del pulgar
+X: La tenosinovitis de De Quervain duele un poco más arriba que la rizartrosis, da Finkelstein positivo y es frecuente tras el parto o en cuidadores de bebés.
+q: A 32-year-old woman caring for her baby has pain on the radial edge of the wrist, slightly above the base of the thumb, with a positive Finkelstein test. What is the most likely diagnosis?
+= De Quervain's tenosynovitis
+- Advanced trapeziometacarpal osteoarthritis
+- Carpal tunnel syndrome
+- Trigger thumb
+x: De Quervain's tenosynovitis hurts slightly higher than rhizarthrosis, gives a positive Finkelstein test and is common after childbirth or in carers of babies.
+
+@tratamiento|est|enfermedades/espondilosis-cervical/|collarín
+Q: Una persona con dolor cervical por espondilosis, sin síntomas neurológicos, pregunta por el collarín. ¿Qué es lo recomendable?
+= Mantenerse activo; el collarín, como mucho, unos pocos días
+- Llevar collarín rígido de forma continuada durante tres meses
+- Usar collarín blando todas las noches de forma indefinida
+- Hacer reposo en cama con collarín hasta que ceda el dolor
+X: El reposo prolongado y el collarín mantenido debilitan la musculatura; el ejercicio terapéutico es la medida con mejores pruebas y el collarín blando solo tiene sentido unos días en una crisis.
+q: A person with neck pain from spondylosis, without neurological symptoms, asks about a neck collar. What is advisable?
+= Stay active; a collar for a few days at most
+- Wear a rigid collar continuously for three months
+- Wear a soft collar every night indefinitely
+- Stay in bed wearing a collar until the pain settles
+x: Prolonged rest and continuous collar use weaken the muscles; therapeutic exercise has the best evidence, and a soft collar only makes sense for a few days during a flare.
+
+@diagnostico|est|enfermedades/dolor-lumbar-inespecifico/|espondiloartritis axial
+Q: Un hombre de 27 años tiene dolor lumbar desde hace cuatro meses que le despierta de madrugada, mejora con el ejercicio y no con el reposo, con rigidez matutina de una hora. ¿En qué hay que pensar?
+= En una espondiloartritis axial
+- En una lumbalgia inespecífica mecánica
+- En una estenosis del canal lumbar
+- En una hernia discal con ciática
+X: Un dolor de más de 3 meses que empieza antes de los 45 años, mejora con el ejercicio, despierta de noche y da rigidez prolongada es de tipo inflamatorio y orienta a espondiloartritis axial.
+q: A 27-year-old man has had low back pain for four months that wakes him in the early hours, improves with exercise but not with rest, and causes an hour of morning stiffness. What should be considered?
+= Axial spondyloarthritis
+- Non-specific mechanical low back pain
+- Lumbar spinal stenosis
+- A disc herniation with sciatica
+x: Pain lasting more than 3 months that starts before age 45, improves with exercise, wakes the person at night and causes prolonged stiffness is inflammatory and points to axial spondyloarthritis.
+
+@tratamiento|pro|enfermedades/estenosis-del-canal-lumbar/|NORDSTEN-DS
+Q: En la estenosis lumbar con espondilolistesis degenerativa estable que requiere cirugía, ¿qué han mostrado los ensayos de Försth (2016) y NORDSTEN-DS (2021)?
+= Que añadir artrodesis a la descompresión no mejoró los resultados a 2 años
+- Que la artrodesis duplicó la mejoría del dolor de piernas y lumbar a 2 años
+- Que los espaciadores interespinosos redujeron las reintervenciones
+- Que la fisioterapia fue inferior a cualquier técnica quirúrgica
+X: En muchos casos basta la descompresión sola; la artrodesis se reserva para la inestabilidad franca o la deformidad importante. Los espaciadores interespinosos tienen más reintervenciones.
+q: In lumbar stenosis with stable degenerative spondylolisthesis requiring surgery, what did the Försth (2016) and NORDSTEN-DS (2021) trials show?
+= That adding fusion to decompression did not improve outcomes at 2 years
+- That fusion doubled the improvement in leg and back pain at 2 years
+- That interspinous spacers reduced reoperations
+- That physiotherapy was inferior to every surgical technique
+x: In many cases decompression alone is enough; fusion is reserved for frank instability or significant deformity. Interspinous spacers have more reoperations.
+
+@artrosis-dolor|est|enfermedades/hiperostosis-esqueletica-difusa/|síndrome metabólico
+Q: ¿A qué situaciones se asocia con más frecuencia la hiperostosis esquelética difusa idiopática (DISH)?
+= A obesidad, diabetes tipo 2 y síndrome metabólico
+- A psoriasis, uveítis y enfermedad inflamatoria intestinal
+- A HLA-B27 positivo e inicio antes de los 30 años
+- A lupus, anticuerpos antifosfolípido y trombosis
+X: La DISH se considera un trastorno metabólico y de la formación de hueso: se asocia a edad > 50 años, sexo masculino, obesidad, diabetes tipo 2, hipertensión, dislipemia e hiperuricemia.
+q: Which conditions are most often associated with diffuse idiopathic skeletal hyperostosis (DISH)?
+= Obesity, type 2 diabetes and metabolic syndrome
+- Psoriasis, uveitis and inflammatory bowel disease
+- Positive HLA-B27 and onset before the age of 30
+- Lupus, antiphospholipid antibodies and thrombosis
+x: DISH is regarded as a metabolic and bone-formation disorder: it is associated with age > 50, male sex, obesity, type 2 diabetes, hypertension, dyslipidaemia and hyperuricaemia.
+
+@tratamiento|pro|enfermedades/osteoporosis-posmenopausica/|osteoformador
+Q: Una mujer de 70 años tiene dos fracturas vertebrales en el último año y un T-score de −3,4. ¿Qué estrategia recomiendan SEIOMM, ESCEO-IOF y NOGG 2024?
+= Considerar empezar por un osteoformador y después pasar a un antirresortivo
+- Empezar por raloxifeno y valorar la respuesta a los 5 años
+- Iniciar un antirresortivo y añadir un osteoformador solo si hay otra fractura
+- Pautar solo calcio, vitamina D y ejercicio durante dos años
+X: En el riesgo muy alto se aconseja empezar por un osteoformador (teriparatida, abaloparatida o romosozumab) y consolidar después con un antirresortivo, porque la secuencia inversa da menos ganancia de densidad.
+q: A 70-year-old woman has had two vertebral fractures in the past year and a T-score of −3.4. Which strategy do SEIOMM, ESCEO-IOF and NOGG 2024 recommend?
+= Consider starting with a bone-forming agent and then switching to an antiresorptive
+- Start raloxifene and assess the response at 5 years
+- Start an antiresorptive and add a bone-forming agent only if another fracture occurs
+- Prescribe only calcium, vitamin D and exercise for two years
+x: At very high risk, starting with a bone-forming agent (teriparatide, abaloparatide or romosozumab) and then consolidating with an antiresorptive is advised, because the reverse sequence gives less density gain.
+
+@tratamiento|est|enfermedades/osteoporosis-posmenopausica/|alendronato
+Q: ¿Cómo debe tomarse el alendronato semanal para que se absorba y no irrite el esófago?
+= En ayunas, con un vaso de agua, permaneciendo de pie 30 minutos
+- Con el desayuno y un vaso de leche, para proteger el estómago
+- Por la noche, justo antes de acostarse, con un suplemento de calcio
+- Disuelto en zumo de naranja, tumbada tras la toma
+X: Los bisfosfonatos orales se toman en ayunas, solo con agua, y sin tumbarse durante 30 minutos; la comida, la leche y el calcio impiden su absorción.
+q: How should weekly alendronate be taken so that it is absorbed and does not irritate the oesophagus?
+= On an empty stomach, with a glass of water, staying upright for 30 minutes
+- With breakfast and a glass of milk, to protect the stomach
+- At night, just before going to bed, with a calcium supplement
+- Dissolved in orange juice, lying down after taking it
+x: Oral bisphosphonates are taken on an empty stomach, with water only, without lying down for 30 minutes; food, milk and calcium prevent their absorption.
+
+@tratamiento|pro|enfermedades/osteoporosis-en-el-varon/|HALT
+Q: Un hombre de 71 años con cáncer de próstata inicia privación androgénica y tiene riesgo alto de fractura. ¿Qué fármaco es especialmente adecuado según el ensayo HALT?
+= Denosumab, que redujo las fracturas vertebrales en ese contexto
+- Testosterona, para compensar los efectos de la privación androgénica
+- Romosozumab, autorizado en Europa para varones
+- Calcitonina nasal, que evita la pérdida ósea del primer año
+X: En HALT (2009) el denosumab redujo las fracturas vertebrales en hombres con privación androgénica; no debe suspenderse sin pasar a un bisfosfonato. En Europa el romosozumab solo está autorizado en mujeres posmenopáusicas.
+q: A 71-year-old man with prostate cancer is starting androgen deprivation and has a high fracture risk. Which medicine is particularly suitable according to the HALT trial?
+= Denosumab, which reduced vertebral fractures in this setting
+- Testosterone, to offset the effects of androgen deprivation
+- Romosozumab, licensed in Europe for men
+- Nasal calcitonin, which prevents first-year bone loss
+x: In HALT (2009) denosumab reduced vertebral fractures in men on androgen deprivation; it should not be stopped without switching to a bisphosphonate. In Europe romosozumab is licensed only for postmenopausal women.
+
+@hueso-cristales|est|enfermedades/osteoporosis-por-glucocorticoides/|6 primeros meses
+Q: Una mujer de 66 años va a empezar prednisona para una polimialgia reumática y la tomará al menos un año. ¿Cuándo debe valorarse su riesgo de fractura?
+= Al empezar el corticoide o, como mucho, en los primeros 6 meses
+- Solo si llega a sufrir una fractura por fragilidad durante el tratamiento
+- Cuando lleve 5 años con corticoides
+- Al suspender definitivamente el corticoide
+X: Las guías aconsejan valorar el hueso lo antes posible en toda persona que vaya a recibir glucocorticoides orales 3 meses o más, porque la pérdida ósea es rápida en los primeros 3-6 meses.
+q: A 66-year-old woman is about to start prednisone for polymyalgia rheumatica and will take it for at least a year. When should her fracture risk be assessed?
+= When the glucocorticoid is started or, at the latest, within the first 6 months
+- Only if she has a fragility fracture during treatment
+- Once she has been on glucocorticoids for 5 years
+- When the glucocorticoid is finally stopped
+x: Guidelines advise assessing bone health as early as possible in anyone due to receive oral glucocorticoids for 3 months or more, because bone loss is rapid in the first 3-6 months.
+
+@hueso-cristales|est|enfermedades/fracturas-por-fragilidad/|propia altura
+Q: ¿Cuál de estas fracturas se considera por fragilidad?
+= Fractura de muñeca de una mujer de 63 años al caer desde su propia altura
+- Fractura de fémur de un hombre de 70 años en un accidente de tráfico
+- Fractura de un dedo del pie de una mujer de 80 años al golpearse con un mueble
+- Fractura de cráneo de una mujer de 75 años al caer por una escalera
+X: Es la producida por un traumatismo de baja energía, como una caída desde la propia altura; los accidentes de alta energía no cuentan, y por convención se excluyen cráneo, cara y dedos.
+q: Which of these fractures is considered a fragility fracture?
+= A wrist fracture in a 63-year-old woman falling from standing height
+- A femoral fracture in a 70-year-old man in a road traffic accident
+- A toe fracture in an 80-year-old woman who knocked it on furniture
+- A skull fracture in a 75-year-old woman who fell down the stairs
+x: It is one caused by low-energy trauma, such as a fall from standing height; high-energy accidents do not count, and by convention skull, face and finger or toe fractures are excluded.
+
+@hueso-cristales|est|enfermedades/osteomalacia/|no se mineraliza
+Q: ¿Qué diferencia fundamental hay entre la osteomalacia y la osteoporosis?
+= En la osteomalacia la matriz ósea no se mineraliza; en la osteoporosis hay menos hueso, pero bien mineralizado
+- En la osteomalacia hay más hueso, pero muy poroso; en la osteoporosis el hueso se calcifica claramente en exceso
+- La osteomalacia solo afecta a niños y la osteoporosis solo a adultos
+- La densitometría muestra un T-score normal en la osteomalacia y bajo en la osteoporosis
+X: En la osteomalacia se acumula osteoide sin mineralizar, el hueso duele y se deforma; la DXA da T-score bajo en ambas y no las distingue.
+q: What is the fundamental difference between osteomalacia and osteoporosis?
+= In osteomalacia the bone matrix is not mineralised; in osteoporosis there is less bone, but it is well mineralised
+- In osteomalacia there is more bone, but very porous; in osteoporosis bone is clearly and markedly over-calcified
+- Osteomalacia affects only children and osteoporosis only adults
+- Densitometry shows a normal T-score in osteomalacia and a low one in osteoporosis
+x: In osteomalacia unmineralised osteoid accumulates, and bone becomes painful and deformed; DXA gives a low T-score in both and cannot tell them apart.
+
+@tratamiento|pro|enfermedades/enfermedad-osea-de-paget/|PRISM
+Q: ¿Qué recomienda la guía internacional de 2019 en una persona con enfermedad de Paget sin síntomas cuyo único hallazgo es una fosfatasa alcalina alta?
+= No tratar solo para normalizar la fosfatasa alcalina
+- Tratar siempre con bisfosfonatos hasta normalizar la fosfatasa alcalina
+- Administrar calcitonina para reducir el riesgo de sordera
+- Hacer estudio genético de SQSTM1 a toda la familia
+X: Según los ensayos PRISM y PRISM-EZ, tratar para conseguir analíticas normales no previene complicaciones; se trata sobre todo el dolor óseo. La Endocrine Society 2014 sí sugiere tratar lesiones en sitios de riesgo.
+q: What does the 2019 international guideline recommend for a person with asymptomatic Paget's disease whose only finding is a raised alkaline phosphatase?
+= Not to treat simply to normalise alkaline phosphatase
+- Always treat with bisphosphonates until alkaline phosphatase normalises
+- Give calcitonin to reduce the risk of deafness
+- Offer SQSTM1 genetic testing to the whole family
+x: According to the PRISM and PRISM-EZ trials, treating to achieve normal blood tests does not prevent complications; bone pain is the main reason to treat. The Endocrine Society 2014 does suggest treating lesions at high-risk sites.
+
+@tratamiento|pro|enfermedades/osteonecrosis/|Lee y colaboradores
+Q: ¿Qué se sabe del uso de bisfosfonatos para evitar el hundimiento en la osteonecrosis de la cabeza femoral?
+= Los resultados son contradictorios; un ensayo con zoledrónico no evitó el hundimiento
+- Un ensayo con ácido zoledrónico demostró que evita el hundimiento en todos los estadios
+- Están indicados de rutina en cuanto se diagnostica la lesión
+- Están contraindicados porque causan osteonecrosis de la cadera
+X: El ensayo de Lee y colaboradores (2015) no mostró que el zoledrónico evitara el colapso, por lo que no se recomiendan de rutina; la osteonecrosis por antirresortivos afecta a los maxilares, no a la cadera.
+q: What is known about using bisphosphonates to prevent collapse in osteonecrosis of the femoral head?
+= Results are conflicting; a zoledronic acid trial did not prevent collapse
+- A trial of zoledronic acid showed it prevents collapse at all stages
+- They are routinely indicated as soon as the lesion is diagnosed
+- They are contraindicated because they cause hip osteonecrosis
+x: The trial by Lee and colleagues (2015) did not show that zoledronic acid prevented collapse, so they are not recommended routinely; antiresorptive-related osteonecrosis affects the jaws, not the hip.
+
+@artrosis-dolor|est|enfermedades/tendinopatia-del-manguito-rotador/|rotura completa traumática
+Q: Un hombre de 55 años, activo, cae sobre el hombro y desde entonces no puede levantar el brazo, aunque el dolor es moderado. ¿Qué actitud es la adecuada?
+= Valoración por traumatología en pocas semanas por posible rotura
+- Ejercicio en casa durante un año antes de pedir cualquier prueba de imagen
+- Una infiltración de corticoide y revisión a los seis meses
+- Reposo con cabestrillo durante tres meses sin más estudio
+X: Tras un traumatismo con pérdida súbita de fuerza, la reparación precoz de una rotura completa da mejores resultados antes de que el tendón se retraiga y el músculo se atrofie.
+q: An active 55-year-old man falls onto his shoulder and has been unable to raise his arm since, although the pain is moderate. What is the appropriate approach?
+= Orthopaedic assessment within weeks for a possible full-thickness tear
+- Home exercise for a year before requesting any imaging
+- A corticosteroid injection and review in six months
+- Rest in a sling for three months without further investigation
+x: After trauma with sudden loss of strength, early repair of a full-thickness tear gives better results before the tendon retracts and the muscle atrophies.
+
+@diagnostico|est|enfermedades/capsulitis-adhesiva/|luxación posterior
+Q: Ante un hombro rígido y doloroso, ¿para qué es imprescindible la radiografía antes de diagnosticar una capsulitis adhesiva?
+= Para descartar artrosis, una luxación posterior o calcificaciones
+- Para confirmar la capsulitis, que muestra adherencias visibles dentro de la articulación
+- Para medir el grosor de la cápsula en el receso axilar
+- Para ver la rotura del manguito, que siempre la acompaña
+X: Ninguna prueba demuestra la capsulitis; la radiografía es normal en ella y sirve para descartar otras causas de rigidez. El manguito suele estar sano.
+q: For a stiff, painful shoulder, why is a radiograph essential before diagnosing adhesive capsulitis?
+= To exclude osteoarthritis, a posterior dislocation or calcification
+- To confirm capsulitis, which shows visible adhesions inside the joint
+- To measure capsular thickness in the axillary recess
+- To show the rotator cuff tear that always accompanies it
+x: No test proves capsulitis; the radiograph is normal in it and serves to exclude other causes of stiffness. The rotator cuff is usually healthy.

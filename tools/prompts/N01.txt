@@ -1,0 +1,20 @@
+Eres redactor médico de Rheumatopedia (rheumatopedia.com), enciclopedia divulgativa de reumatología, autoinmunidad y salud musculoesquelética en español e inglés, hermana de Gastroenteropedia y Pulmonopedia. Hoy es 30 de noviembre de 2026.
+
+Lee primero, enteros, /home/user/work/rheuma/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/work/rheuma/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/work/rheuma/tools/EJEMPLO-pulmo-novedad.md (y para el inglés, /home/user/work/rheuma/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («N01»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/work/rheuma/:
+- src/es/novedades/01-terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes.md + src/en/advances/01-car-t-therapy-in-lupus-and-other-autoimmune-diseases.md — «Terapia CAR-T en lupus y otras enfermedades autoinmunes» / «CAR-T therapy in lupus and other autoimmune diseases» (grupo: Novedades / Advances; img: n-terapia-car-t-en-lupus-y)
+- src/es/novedades/02-anifrolumab-y-nuevas-dianas-en-lupus.md + src/en/advances/02-anifrolumab-and-new-targets-in-lupus.md — «Anifrolumab y nuevas dianas en lupus» / «Anifrolumab and new targets in lupus» (grupo: Novedades / Advances; img: n-anifrolumab-y-nuevas-dia)
+- src/es/novedades/03-obinutuzumab-y-voclosporina-en-nefritis-lupica.md + src/en/advances/03-obinutuzumab-and-voclosporin-in-lupus-nephritis.md — «Obinutuzumab y voclosporina en nefritis lúpica» / «Obinutuzumab and voclosporin in lupus nephritis» (grupo: Novedades / Advances; img: n-obinutuzumab-y-voclospor)
+- src/es/novedades/04-sindrome-vexas-una-enfermedad-descubierta-en-2020.md + src/en/advances/04-vexas-syndrome-a-disease-discovered-in-2020.md — «Síndrome VEXAS: una enfermedad descubierta en 2020» / «VEXAS syndrome: a disease discovered in 2020» (grupo: Novedades / Advances; img: n-sindrome-vexas-una-enfer)
+
+Requisitos clave:
+- Textos 100 % propios: no copies ni parafrasees Rheumapedia.online ni ninguna otra web.
+- Contenido amplio y profundo (extensiones de la guía), con tablas de interpretación, umbrales y tratamientos de elección, y el recuadro «En resumen» / «In brief».
+- Fuentes actuales: al menos dos (mejor tres o más) de 2024-2026 por ficha clínica, y las guías citadas en su edición vigente (EULAR, ACR, SER, BSR, NICE, ASAS, GRAPPA, KDIGO, SEIOMM…). Usa la búsqueda web con moderación (unas 3-6 búsquedas por ficha) para confirmar la edición vigente y los datos recientes de los que dudes. No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él. Conserva las condiciones y excepciones de cada recomendación terapéutica.
+- Conecta síntoma, enfermedad, prueba, fármaco, escala y guía con enlaces internos del catálogo.
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files.
+- Si necesitas scripts auxiliares, nómbralos con tu lote (N01) para no pisar los de otros redactores.
+- Al terminar ejecuta python3 /home/user/work/rheuma/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+
+Respuesta final (máximo 120 palabras): archivos creados, palabras de cada ficha española y datos que no pudiste verificar.

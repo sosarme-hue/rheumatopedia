@@ -1,0 +1,279 @@
+@hueso-cristales|est|escalas-y-valores/valores-de-referencia-en-reumatologia/|tofos
+Q: En una persona con gota tratada que tiene tofos, ¿qué objetivo de ácido úrico recomienda la EULAR?
+= Menos de 5 mg/dL (300 µmol/L)
+- Menos de 8 mg/dL (480 µmol/L)
+- Menos de 7 mg/dL (420 µmol/L)
+- Menos de 2 mg/dL (120 µmol/L)
+X: El objetivo general es < 6 mg/dL, y < 5 mg/dL si hay tofos o ataques frecuentes; no se recomienda mantenerlo por debajo de 3 mg/dL durante años.
+q: In a person with treated gout who has tophi, what serum urate target does EULAR recommend?
+= Below 5 mg/dL (300 µmol/L)
+- Below 8 mg/dL (480 µmol/L)
+- Below 7 mg/dL (420 µmol/L)
+- Below 2 mg/dL (120 µmol/L)
+x: The general target is < 6 mg/dL, and < 5 mg/dL if there are tophi or frequent attacks; keeping it below 3 mg/dL for years is not recommended.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/moverse-con-un-plan-ejercicio-en-enfermedades-reumaticas/|150
+Q: ¿Qué cantidad semanal de actividad aeróbica moderada se propone como meta en las personas con enfermedades reumáticas?
+= 150-300 minutos a la semana
+- 30-60 minutos a la semana
+- 60-90 minutos a la semana
+- 500-600 minutos a la semana
+X: La EULAR adopta las recomendaciones de la OMS (2020): 150-300 minutos semanales de actividad moderada (o 75-150 vigorosa), más fuerza al menos dos días por semana.
+q: What weekly amount of moderate aerobic activity is proposed as a goal for people with rheumatic diseases?
+= 150-300 minutes per week
+- 30-60 minutes per week
+- 60-90 minutes per week
+- 500-600 minutes per week
+x: EULAR adopts the 2020 WHO recommendations: 150-300 minutes a week of moderate activity (or 75-150 vigorous), plus strength work at least two days a week.
+
+@tratamiento|pro|vivir-con-una-enfermedad-reumatica/embarazo-fertilidad-y-lactancia/|metotrexato
+Q: Según la EULAR 2024, ¿qué se recomienda a un hombre que toma metotrexato y quiere tener un hijo?
+= Puede mantenerlo, porque se considera compatible en hombres
+- Debe suspenderlo tres meses antes de la concepción
+- Debe cambiarlo a leflunomida
+- Debe suspender también el ácido fólico
+X: La EULAR 2024 considera compatibles en hombres el metotrexato, la leflunomida, el micofenolato, la azatioprina, la sulfasalazina y los biológicos; ya no se aconseja suspender el metotrexato tres meses antes.
+q: According to EULAR 2024, what is recommended for a man taking methotrexate who wants to father a child?
+= He can continue it, as it is considered compatible in men
+- He must stop it three months before conception
+- He must switch to leflunomide
+- He must also stop folic acid
+x: EULAR 2024 considers methotrexate, leflunomide, mycophenolate, azathioprine, sulfasalazine and biologics compatible in men; stopping methotrexate three months beforehand is no longer advised.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/vacunas-e-infecciones-con-tratamiento-inmunosupresor/|rituximab
+Q: Un paciente va a empezar rituximab. ¿Cuándo es ideal administrarle las vacunas inactivadas pendientes?
+= Al menos 2 semanas antes de la primera infusión
+- El mismo día de la primera infusión
+- Una semana después de cada infusión
+- No importa el momento con este fármaco
+X: El rituximab es el fármaco que más reduce la respuesta vacunal; se vacuna al menos 2 semanas antes de empezar o, si ya se recibe, unos 6 meses tras la última dosis y unas 4 semanas antes de la siguiente.
+q: A patient is about to start rituximab. When is it ideal to give any outstanding inactivated vaccines?
+= At least 2 weeks before the first infusion
+- On the same day as the first infusion
+- One week after each infusion
+- Timing does not matter with this drug
+x: Rituximab reduces vaccine response more than any other drug; vaccinate at least 2 weeks before starting or, if already on it, about 6 months after the last dose and about 4 weeks before the next.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/trabajo-descanso-y-autonomia/|confidencialidad
+Q: Un trabajador con espondiloartritis no quiere que su empresa conozca el diagnóstico pero necesita adaptar su puesto. ¿Qué puede hacer en España?
+= Acudir al servicio de prevención, que propone adaptaciones con confidencialidad
+- Está obligado a comunicar el diagnóstico a su responsable
+- Solo puede pedir adaptaciones si tiene una incapacidad permanente
+- Debe presentar su historia clínica completa a recursos humanos
+X: No es obligatorio comunicar el diagnóstico; medicina del trabajo está sujeta a confidencialidad y solo informa de la aptitud y las limitaciones.
+q: A worker with spondyloarthritis does not want his employer to know his diagnosis but needs workplace adjustments. What can he do in Spain?
+= Go to the occupational health service, which proposes adjustments confidentially
+- He is obliged to disclose the diagnosis to his manager
+- He can only request adjustments with a permanent disability ruling
+- He must hand his full medical record to human resources
+x: Disclosing the diagnosis is not compulsory; occupational health is bound by confidentiality and only reports fitness for work and limitations.
+
+@artritis|est|vivir-con-una-enfermedad-reumatica/corazon-tabaco-y-metabolismo/|anti-CCP
+Q: ¿Cuál es el principal factor ambiental conocido de la artritis reumatoide con anticuerpos anti-CCP positivos?
+= El tabaco
+- El café
+- El frío y la humedad
+- El ejercicio intenso
+X: Fumar es el principal factor ambiental conocido de la AR anti-CCP positiva, sobre todo con determinados genes HLA, y además empeora la respuesta al metotrexato y a los anti-TNF.
+q: What is the main known environmental risk factor for anti-CCP-positive rheumatoid arthritis?
+= Smoking
+- Coffee
+- Cold and damp weather
+- Intense exercise
+x: Smoking is the main known environmental factor for anti-CCP-positive RA, particularly with certain HLA genes, and it also worsens the response to methotrexate and anti-TNF drugs.
+
+@infancia-organos|est|vivir-con-una-enfermedad-reumatica/infancia-adolescencia-y-transicion/|dolores de crecimiento
+Q: Un niño de 6 años tiene dolor en ambos muslos por la noche que cede con masaje, sin cojera y con exploración normal por la mañana. ¿Qué es lo más probable?
+= Dolores de crecimiento, que son benignos
+- Artritis idiopática juvenil oligoarticular
+- Artritis séptica de cadera
+- Leucemia aguda con afectación ósea
+X: Los dolores de crecimiento son frecuentes entre los 3 y los 12 años: bilaterales, al final del día, sin cojera ni hinchazón y con exploración normal; no requieren análisis.
+q: A 6-year-old boy has pain in both thighs at night that eases with massage, with no limp and a normal examination in the morning. What is most likely?
+= Growing pains, which are benign
+- Oligoarticular juvenile idiopathic arthritis
+- Septic arthritis of the hip
+- Acute leukaemia with bone involvement
+x: Growing pains are common between 3 and 12 years: bilateral, at the end of the day, with no limp or swelling and a normal examination; no tests are needed.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/alimentacion-peso-y-suplementos/|VITAL
+Q: En el ensayo VITAL, ¿qué efecto tuvieron 2.000 UI/día de vitamina D durante unos 5 años?
+= Un 22 % menos de enfermedades autoinmunes nuevas
+- La curación de la artritis reumatoide ya establecida
+- El doble de casos nuevos de lupus
+- Ningún efecto sobre la autoinmunidad
+X: En VITAL la vitamina D redujo un 22 % las enfermedades autoinmunes nuevas, efecto que se desvaneció 2 años después de suspenderla; no trata una enfermedad ya establecida.
+q: In the VITAL trial, what was the effect of 2,000 IU/day of vitamin D for about 5 years?
+= 22% fewer new autoimmune diseases
+- A cure for established rheumatoid arthritis
+- Twice as many new cases of lupus
+- No effect at all on autoimmunity
+x: In VITAL vitamin D reduced new autoimmune diseases by 22%, an effect that faded 2 years after stopping; it does not treat established disease.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/sueno-animo-y-dolor/|PHQ-9
+Q: ¿Qué puntuación del cuestionario PHQ-9 se toma como punto de corte orientativo de depresión moderada probable?
+= 10 o más
+- 3 o más
+- 25 o más
+- Exactamente 5
+X: Un PHQ-9 ≥ 10 sugiere depresión moderada probable; es una herramienta de cribado y el resultado debe valorarlo un profesional.
+q: Which PHQ-9 score is taken as the guide cut-off for probable moderate depression?
+= 10 or more
+- 3 or more
+- 25 or more
+- Exactly 5
+x: A PHQ-9 score ≥ 10 suggests probable moderate depression; it is a screening tool and the result should be assessed by a professional.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/como-afrontar-un-brote/|frio local
+Q: ¿Qué medida local se aconseja para una articulación caliente e hinchada en un brote?
+= Frío local durante 15-20 minutos, con un paño
+- Calor intenso durante varias horas seguidas
+- Masaje enérgico de la articulación
+- Inmovilización completa con escayola
+X: El frío local (15-20 minutos, con un paño) alivia la articulación caliente e hinchada; el calor suave se reserva para la rigidez y la contractura muscular.
+q: Which local measure is advised for a hot, swollen joint during a flare?
+= Local cold for 15-20 minutes, wrapped in a cloth
+- Intense heat for several hours in a row
+- Vigorous massage of the joint
+- Complete immobilisation in a plaster cast
+x: Local cold (15-20 minutes, wrapped in a cloth) soothes a hot swollen joint; gentle heat is kept for stiffness and muscle spasm.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/viajar-con-una-enfermedad-reumatica/|malaria
+Q: Una paciente con lupus que toma hidroxicloroquina viaja a una zona con malaria. ¿Qué es correcto?
+= Necesita la profilaxis indicada, porque la hidroxicloroquina no protege
+- No necesita profilaxis porque la hidroxicloroquina ya protege
+- Debe duplicar la dosis de hidroxicloroquina durante el viaje
+- Debe suspender la hidroxicloroquina para tomar mefloquina
+X: En casi todas las zonas el parásito es resistente a la cloroquina; hace falta profilaxis específica y medidas frente a mosquitos.
+q: A lupus patient taking hydroxychloroquine is travelling to a malaria area. What is correct?
+= She needs the prescribed prophylaxis, as hydroxychloroquine does not protect
+- She needs no prophylaxis as hydroxychloroquine already protects
+- She should double her hydroxychloroquine dose while travelling
+- She should stop hydroxychloroquine to take mefloquine
+x: In almost all areas the parasite is resistant to chloroquine; specific prophylaxis and anti-mosquito measures are needed.
+
+@vivir|est|novedades/terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes/|CD19
+Q: En la terapia CAR-T usada en el lupus, ¿qué proteína reconocen casi siempre los linfocitos T modificados?
+= CD19, presente en los linfocitos B
+- CD4, presente en los linfocitos T colaboradores
+- El receptor del interferón tipo I
+- La interleucina 6
+X: Los linfocitos T se modifican para reconocer casi siempre CD19 (a veces BCMA) y destruyen de forma profunda los linfocitos B, también en los tejidos.
+q: In CAR-T therapy used in lupus, which protein do the modified T cells almost always recognise?
+= CD19, found on B cells
+- CD4, found on helper T cells
+- The type I interferon receptor
+- Interleukin 6
+x: T cells are engineered to recognise CD19 almost always (sometimes BCMA) and deeply deplete B cells, including those in tissues.
+
+@tratamiento|pro|novedades/anifrolumab-y-nuevas-dianas-en-lupus/|120 mg
+Q: ¿Cómo se administra el anifrolumab subcutáneo aprobado en la UE en diciembre de 2025?
+= 120 mg con pluma precargada una vez por semana
+- 300 mg intravenosos cada 4 semanas
+- 120 mg intravenosos cada 6 meses
+- 300 mg subcutáneos una vez al día
+X: La forma subcutánea es una pluma de 120 mg semanal (ensayo TULIP-SC); la intravenosa es de 300 mg cada 4 semanas en hospital de día.
+q: How is subcutaneous anifrolumab, approved in the EU in December 2025, given?
+= 120 mg by prefilled pen once a week
+- 300 mg intravenously every 4 weeks
+- 120 mg intravenously every 6 months
+- 300 mg subcutaneously once a day
+x: The subcutaneous form is a 120 mg weekly pen (TULIP-SC trial); the intravenous form is 300 mg every 4 weeks in a day unit.
+
+@tratamiento|pro|novedades/obinutuzumab-y-voclosporina-en-nefritis-lupica/|45 mL/min
+Q: Un paciente con nefritis lúpica tiene un filtrado glomerular de 38 mL/min e hipertensión mal controlada. ¿Qué tercer fármaco conviene evitar?
+= La voclosporina
+- El belimumab
+- El obinutuzumab
+- La hidroxicloroquina
+X: Con filtrado ≤ 45 mL/min o hipertensión mal controlada se evita la voclosporina, porque los inhibidores de la calcineurina pueden empeorar la función renal y la tensión.
+q: A patient with lupus nephritis has a glomerular filtration rate of 38 mL/min and poorly controlled hypertension. Which third drug should be avoided?
+= Voclosporin
+- Belimumab
+- Obinutuzumab
+- Hydroxychloroquine
+x: With a filtration rate ≤ 45 mL/min or poorly controlled hypertension voclosporin is avoided, since calcineurin inhibitors can worsen renal function and blood pressure.
+
+@autoinmunidad|est|novedades/sindrome-vexas-una-enfermedad-descubierta-en-2020/|anemia macrocitica
+Q: Un varón de 68 años tiene fiebre recurrente, condritis de orejas, lesiones tipo Sweet y dependencia de prednisona. ¿Qué hallazgo analítico apoya un VEXAS?
+= Anemia macrocítica sin déficit de B12 ni folato
+- Anticuerpos anti-CCP muy elevados
+- Microcitosis con ferritina baja
+- ANA positivos a título alto con anti-Sm
+X: La anemia macrocítica (VCM > 100 fL) y las plaquetas bajas son casi constantes; los autoanticuerpos suelen ser negativos.
+q: A 68-year-old man has recurrent fever, ear chondritis, Sweet-like skin lesions and prednisone dependence. Which laboratory finding supports VEXAS?
+= Macrocytic anaemia without B12 or folate deficiency
+- Very high anti-CCP antibodies
+- Microcytosis with low ferritin
+- High-titre ANA with anti-Sm
+x: Macrocytic anaemia (MCV > 100 fL) and low platelets are almost constant; autoantibodies are usually negative.
+
+@artritis|est|novedades/prevencion-de-la-artritis-reumatoide-en-personas-en-riesgo/|encias
+Q: ¿Qué pueden hacer las personas con riesgo de artritis reumatoide para reducirlo, fuera de los ensayos clínicos?
+= Dejar de fumar y cuidar la salud de las encías
+- Tomar hidroxicloroquina de forma preventiva
+- Ponerse dos inyecciones de dexametasona al año
+- Tomar atorvastatina aunque tengan el colesterol normal
+X: El tabaco es el factor ambiental más claro y la periodontitis se asocia a la producción de ACPA; hidroxicloroquina, atorvastatina y dexametasona no previnieron la AR.
+q: What can people at risk of rheumatoid arthritis do to reduce it, outside clinical trials?
+= Stop smoking and look after their gum health
+- Take hydroxychloroquine as prevention
+- Have two dexamethasone injections a year
+- Take atorvastatin even with normal cholesterol
+x: Smoking is the clearest environmental factor and periodontitis is linked to ACPA production; hydroxychloroquine, atorvastatin and dexamethasone did not prevent RA.
+
+@diagnostico|est|novedades/inteligencia-artificial-e-imagen-en-reumatologia/|aprenden de ejemplos
+Q: ¿Cómo funcionan las redes neuronales convolucionales aplicadas a la imagen médica?
+= Aprenden de ejemplos: miles de imágenes etiquetadas por expertos
+- Aplican reglas fijas escritas una a una por un programador
+- Comparan cada imagen con un único atlas anatómico
+- Leen el informe del radiólogo y lo resumen
+X: En lugar de reglas escritas, estos programas aprenden de miles de imágenes etiquetadas por expertos y ajustan millones de parámetros; luego se prueban en imágenes nuevas.
+q: How do convolutional neural networks applied to medical imaging work?
+= They learn from examples: thousands of images labelled by experts
+- They apply fixed rules written one by one by a programmer
+- They compare each image with a single anatomical atlas
+- They read the radiologist's report and summarise it
+x: Instead of written rules, these programs learn from thousands of expert-labelled images and tune millions of parameters; they are then tested on new images.
+
+@tratamiento|pro|novedades/inhibidores-de-jak-lo-que-enseno-el-estudio-oral-surveillance/|10 mg
+Q: En ORAL Surveillance, ¿con qué dosis de tofacitinib fue más frecuente el tromboembolismo venoso?
+= 10 mg dos veces al día
+- 5 mg dos veces al día, la dosis autorizada
+- 5 mg una vez por semana
+- 1 mg al día
+X: La trombosis venosa y la mortalidad global fueron más altas con 10 mg dos veces al día, que no es la dosis autorizada en la AR; durante el ensayo ese grupo pasó a 5 mg.
+q: In ORAL Surveillance, with which tofacitinib dose was venous thromboembolism more frequent?
+= 10 mg twice daily
+- 5 mg twice daily, the licensed dose
+- 5 mg once a week
+- 1 mg daily
+x: Venous thrombosis and overall mortality were higher with 10 mg twice daily, which is not the licensed RA dose; during the trial that group was switched to 5 mg.
+
+@artrosis-dolor|pro|novedades/nuevos-tratamientos-para-la-artrosis/|artrosis erosiva
+Q: Según la guía ACR 2026, ¿en qué tipo de artrosis se recomienda de forma condicional el metotrexato?
+= En la artrosis erosiva de manos
+- En la artrosis de cadera avanzada
+- En la artrosis de rodilla sin sinovitis
+- En cualquier artrosis, como primer escalón
+X: Tras los ensayos METHODS y PROMOTE, el ACR 2026 lo recomienda de forma condicional en la artrosis erosiva de manos, no en rodilla ni cadera; se toma una vez por semana.
+q: According to the ACR 2026 guideline, in which type of osteoarthritis is methotrexate conditionally recommended?
+= Erosive hand osteoarthritis
+- Advanced hip osteoarthritis
+- Knee osteoarthritis without synovitis
+- Any osteoarthritis, as a first step
+x: After the METHODS and PROMOTE trials, ACR 2026 conditionally recommends it in erosive hand osteoarthritis, not in knee or hip; it is taken once a week.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/vacunas-e-infecciones-con-tratamiento-inmunosupresor/|convivientes
+Q: Una paciente en tratamiento con un biológico pregunta si su hijo pequeño puede recibir la triple vírica. ¿Qué se le responde?
+= Sí, con buena higiene de manos en casa
+- No: nadie en casa puede recibir vacunas vivas
+- Solo si ella suspende el biológico durante seis meses
+- Solo si el niño se va a vivir fuera durante un mes
+X: Los niños de la casa pueden recibir sus vacunas vivas; basta extremar la higiene de manos al cambiar pañales y evitar el contacto con lesiones de varicela si aparecen.
+q: A patient on a biologic asks whether her young son can have the MMR vaccine. What is she told?
+= Yes, with good hand hygiene at home
+- No: nobody at home can have live vaccines
+- Only if she stops the biologic for six months
+- Only if the child moves out for a month
+x: Children in the household can have their live vaccines; careful hand hygiene when changing nappies and avoiding contact with any varicella lesions is enough.

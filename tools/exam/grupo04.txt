@@ -1,0 +1,20 @@
+enfermedades/epicondilalgia-lateral/ | Epicondilalgia lateral | Tendones y partes blandas
+enfermedades/tenosinovitis-de-de-quervain/ | Tenosinovitis de De Quervain | Tendones y partes blandas
+enfermedades/dedo-en-resorte/ | Dedo en resorte | Tendones y partes blandas
+enfermedades/sindrome-del-tunel-carpiano/ | Síndrome del túnel carpiano | Tendones y partes blandas
+enfermedades/sindrome-de-dolor-trocanterico/ | Síndrome de dolor trocantérico | Tendones y partes blandas
+enfermedades/tendinopatia-aquilea/ | Tendinopatía aquílea | Tendones y partes blandas
+enfermedades/fascitis-plantar/ | Fascitis plantar | Tendones y partes blandas
+enfermedades/fibromialgia/ | Fibromialgia | Dolor persistente
+enfermedades/sindrome-de-dolor-regional-complejo/ | Síndrome de dolor regional complejo | Dolor persistente
+enfermedades/dolor-miofascial/ | Dolor miofascial | Dolor persistente
+enfermedades/polimialgia-reumatica/ | Polimialgia reumática | Infancia y órganos conectados
+enfermedades/artritis-idiopatica-juvenil/ | Artritis idiopática juvenil | Infancia y órganos conectados
+enfermedades/enfermedad-de-kawasaki/ | Enfermedad de Kawasaki | Infancia y órganos conectados
+enfermedades/artritis-septica/ | Artritis séptica | Infancia y órganos conectados
+enfermedades/artritis-de-lyme/ | Artritis de Lyme | Infancia y órganos conectados
+enfermedades/fiebre-reumatica-aguda/ | Fiebre reumática aguda | Infancia y órganos conectados
+enfermedades/sarcoidosis/ | Sarcoidosis | Infancia y órganos conectados
+enfermedades/fenomeno-de-raynaud/ | Fenómeno de Raynaud | Infancia y órganos conectados
+enfermedades/uveitis-y-escleritis/ | Uveítis y escleritis | Infancia y órganos conectados
+enfermedades/enfermedad-pulmonar-intersticial-autoinmune/ | Enfermedad pulmonar intersticial autoinmune | Infancia y órganos conectados

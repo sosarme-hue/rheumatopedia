@@ -1,0 +1,988 @@
+{
+ "aparato": [
+  "Blausen 0316 DigestiveSystem.png",
+  "Digestive system diagram en.svg",
+  "Digestive system without labels.svg"
+ ],
+ "esofago": [
+  "Illu esophagus.jpg"
+ ],
+ "estomago": [
+  "Stomach diagram.svg",
+  "Illu stomach2.jpg"
+ ],
+ "delgado": [
+  "Blausen 0817 SmallIntestine Anatomy.png",
+  "Small intestine low mag.jpg"
+ ],
+ "colon": [
+  "Blausen 0604 LargeIntestine2.png",
+  "Blausen 0603 LargeIntestine Anatomy.png",
+  "Stomach colon rectum diagram-en.svg"
+ ],
+ "higado": [
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png",
+  "Liver.svg"
+ ],
+ "vesicula": [
+  "Gallstones.png",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "pancreas": [
+  "Blausen 0699 PancreasAnatomy2.png",
+  "Blausen 0698 PancreasAnatomy.png",
+  "Illu pancrease.svg"
+ ],
+ "microbiota": [
+  "EscherichiaColi NIAID.jpg",
+  "E coli at 10000x, original.jpg",
+  "Bifidobacterium adolescentis Gram.jpg"
+ ],
+ "eje": [
+  "Gray793.png",
+  "Blausen 0811 VagusNerve.png"
+ ],
+ "inmune": [
+  "Peyer's patch.jpg",
+  "Small intestine low mag.jpg"
+ ],
+ "digestion": [
+  "Blausen 0316 DigestiveSystem.png",
+  "Digestive system diagram en.svg"
+ ],
+ "c-fibra": [
+  "Mediterranean diet.jpg",
+  "Legumes.jpg",
+  "Whole grain bread.jpg"
+ ],
+ "c-alcohol": [
+  "Wine glass.jpg",
+  "Alcoholic beverages.jpg"
+ ],
+ "c-tabaco": [
+  "Cigarette smoking.jpg"
+ ],
+ "c-prevenir": [
+  "Healthy food.jpg",
+  "Fruits and vegetables.jpg"
+ ],
+ "c-seguridad": [
+  "SalmonellaNIAID.jpg"
+ ],
+ "c-mitos": [
+  "Orange juice 1.jpg"
+ ],
+ "c-habitos": [
+  "Bristol stool chart.svg",
+  "BristolStoolChart.png",
+  "Kiwi aka.jpg"
+ ],
+ "c-estres": [
+  "Blausen 0811 VagusNerve.png"
+ ],
+ "c-suplementos": [
+  "Curcuma longa roots.jpg",
+  "Pills.jpg"
+ ],
+ "gastroscopia": [
+  "Endoscopy nci-vol-1952-300.jpg",
+  "Gastroscope.jpg"
+ ],
+ "colonoscopia": [
+  "Blausen 0255 Colonoscopy.png",
+  "Diagram showing a colonoscopy CRUK 053.svg"
+ ],
+ "sedacion": [
+  "Propofol bottle.jpg"
+ ],
+ "capsula": [
+  "CapsuleEndoscope.jpg",
+  "Capsule endoscopy.jpg"
+ ],
+ "ecoendoscopia": [
+  "Mid esophageal mass.jpg",
+  "Lul mass radial eus.jpg",
+  "Endosonographiegerät.jpg"
+ ],
+ "cpre": [
+  "Endoscopic retrograde cholangiopancreatography (ERCP).png",
+  "Papilla vateri nach erfolgter endoskopischer Papillotomie.jpg",
+  "Dormiakoerbchen im Gallengang ERCP 34W - RF - 001.jpg"
+ ],
+ "biopsia": [
+  "Barrett's mucosa, H&E.jpg",
+  "Barrett's mucosa, high-grade dysplasia, H&E.jpg",
+  "Barrett's mucosa, high-grade dysplasia, high-power magnification, H&E.jpg"
+ ],
+ "test-hp": [
+  "EMpylori.jpg"
+ ],
+ "phmetria": [
+  "PH-gramm with GERD.jpg",
+  "Bravo tracing.jpg",
+  "PH-zond for gastroenterology.jpg"
+ ],
+ "manometria": [
+  "Esophageal manometry achalasia.png",
+  "Blausen 0349 DigestiveSystem.png"
+ ],
+ "aliento": [
+  "Beta-D-Lactose.svg",
+  "Lactose Haworth.svg"
+ ],
+ "fit": [
+  "Fecal immunochemical test kit.jpg",
+  "Blausen 0246 Colon Cancer.png"
+ ],
+ "calprotectina": [
+  "Neutrophil with anthrax copy.jpg",
+  "Calprotectin.png"
+ ],
+ "heces": [
+  "BristolStoolChart.png",
+  "Giardia lamblia SEM 8698 lores.jpg",
+  "Clostridium difficile 01.png"
+ ],
+ "perfil": [
+  "Blood test.jpg",
+  "Vacutainer tubes.jpg",
+  "Blood samples in tubes.jpg"
+ ],
+ "serologia": [
+  "Coeliac path.jpg",
+  "Celiac disease - very high mag.jpg",
+  "Celiac disease - intermed mag.jpg"
+ ],
+ "ecografia": [
+  "Gallstones ultrasound.jpg",
+  "Cholelithiasis ultrasound.jpg",
+  "Ultrasound machine.jpg"
+ ],
+ "elastografia": [
+  "Fibroscan.jpg",
+  "FibroScan 502 Touch.jpg"
+ ],
+ "tc": [
+  "UPMCEast CTscan.jpg",
+  "CT colonography.jpg",
+  "Virtual colonoscopy.jpg"
+ ],
+ "rm": [
+  "Modern 3T MRI.JPG",
+  "MRI-Philips.JPG"
+ ],
+ "bario": [
+  "Achalasie im Roentgenbild 59W - CR pa - 001.jpg",
+  "Barium imaging for Achalasia - Flickr - brewbooks.jpg"
+ ],
+ "genetica": [
+  "DNA Overview.png",
+  "DNA double helix horizontal.png"
+ ],
+ "erge": [
+  "GERD.png",
+  "Hiatal Hernia.png"
+ ],
+ "barrett": [
+  "Seattle Protocol Biopsies.jpg",
+  "Barretts esophagus.jpg"
+ ],
+ "eoe": [
+  "Ringe und Furchen bei Eosinophiler Ösophagitis.jpg",
+  "Eosinophilic oesophagitis.jpg",
+  "Eosinophilic esophagitis - high mag.jpg"
+ ],
+ "acalasia": [
+  "Achalasie im Roentgenbild 59W - CR pa - 001.jpg",
+  "Achalasie in Thoraxübersicht.jpg",
+  "Barium imaging for Achalasia - Flickr - brewbooks.jpg"
+ ],
+ "hiato": [
+  "Hiatal Hernia.png",
+  "Giant hiatal hernia, X-ray F.jpg",
+  "Hiatal hernia (రంధ్ర గళనము).jpg"
+ ],
+ "hpylori": [
+  "Ulcer-causing Bacterium (H.Pylori) Crossing Mucus Layer of Stomach.jpg",
+  "EMpylori.jpg"
+ ],
+ "ulcera": [
+  "Erosive gastric ulcer.jpg",
+  "Peptic ulcer.jpg",
+  "Duodenal ulcer, Forrest III, healing phase.jpg"
+ ],
+ "gastroparesia": [
+  "Stomach diagram.svg",
+  "Illu stomach2.jpg"
+ ],
+ "cancer-gastrico": [
+  "Stomach cancer endoscopy 2.jpg",
+  "Intestinal type gastric adenocarcinoma 2.jpg",
+  "Illu stomach2.jpg"
+ ],
+ "hda": [
+  "Duodenal ulcer with visible vessel.jpg",
+  "Gastric ulcer.jpg"
+ ],
+ "celiaca": [
+  "Coeliac path.jpg",
+  "Blausen 0817 SmallIntestine Anatomy.png",
+  "Celiac disease - Marsh 3c.jpg"
+ ],
+ "gluten": [
+  "Wheat close-up.JPG",
+  "Bread and wheat.jpg",
+  "Gluten-free bread.jpg"
+ ],
+ "lactosa": [
+  "Milk glass.jpg",
+  "Lactose.svg"
+ ],
+ "sibo": [
+  "Blausen 0817 SmallIntestine Anatomy.png",
+  "EscherichiaColi NIAID.jpg"
+ ],
+ "malabsorcion": [
+  "Coeliac path.jpg",
+  "Blausen 0817 SmallIntestine Anatomy.png"
+ ],
+ "gastroenteritis": [
+  "Multiple rotavirus particles.jpg",
+  "EscherichiaColi NIAID.jpg"
+ ],
+ "intoxicacion": [
+  "SalmonellaNIAID.jpg",
+  "Amanita phalloides 1.JPG"
+ ],
+ "cdiff": [
+  "Clostridium difficile 01.png",
+  "Pseudomembranous colitis 2.jpg",
+  "Pseudomembranous colitis.jpg"
+ ],
+ "parasitos": [
+  "Giardia lamblia SEM 8698 lores.jpg",
+  "Ascaris lumbricoides.jpeg",
+  "Enterobius vermicularis.JPG"
+ ],
+ "crohn": [
+  "Blausen 0286 CrohnsDisease.png",
+  "Crohn's disease.png"
+ ],
+ "cu": [
+  "Ulcerative colitis.png",
+  "Ulcerative colitis (1).jpg"
+ ],
+ "microscopica": [
+  "Collagenous colitis - intermed mag.jpg",
+  "Lymphocytic colitis - intermed mag.jpg",
+  "Collagenous colitis - very high mag.jpg"
+ ],
+ "eii-extra": [
+  "Episcleritis.jpg"
+ ],
+ "sii": [
+  "Blausen 0604 LargeIntestine2.png"
+ ],
+ "estrenimiento": [
+  "Kiwifruit cross section.jpg",
+  "Blausen 0604 LargeIntestine2.png"
+ ],
+ "polipos": [
+  "Polyp of sigmoid colon as revealed by colonoscopy. Approximately 1 cm in diameter. The polyp was removed by snare cautery.jpg",
+  "Tubular adenoma 2 intermed mag.jpg"
+ ],
+ "ccr": [
+  "Colorectal cancer endo 2.jpg",
+  "Diagram showing a colonoscopy CRUK 044.svg"
+ ],
+ "lynch": [
+  "Autosomal dominant - en.svg",
+  "Autosomal recessive - en.svg"
+ ],
+ "isquemica": [
+  "Gray532.png",
+  "Gray533.png"
+ ],
+ "hemorroides": [
+  "Blausen 0480 Hemorrhoids.png",
+  "Hemorrhoids.png"
+ ],
+ "fisura": [
+  "Anal fissure.jpg",
+  "Anal fistula.png",
+  "Blausen 0604 LargeIntestine2.png"
+ ],
+ "incontinencia": [
+  "Blausen 0604 LargeIntestine2.png",
+  "Gray1081.png"
+ ],
+ "hdb": [
+  "Diverticulosis.jpg",
+  "Colonic angiodysplasia.jpg",
+  "Blausen 0603 LargeIntestine Anatomy.png"
+ ],
+ "apendicitis": [
+  "Appendicitis.jpg",
+  "Acute appendicitis.jpg",
+  "Blausen 0040 Appendicitis.png"
+ ],
+ "masld": [
+  "Non-alcoholic fatty liver disease1.jpg",
+  "Fatty liver disease.jpg",
+  "Fatty liver, alcoholic 2.jpg"
+ ],
+ "alcohol": [
+  "Mallory body intermed mag.jpg",
+  "Mallory body high mag.jpg"
+ ],
+ "hepatitis": [
+  "Hepatitis A virus 01.jpg",
+  "Hepatitis B virus 01.jpg",
+  "Hepatitis E virus.tif"
+ ],
+ "vhb": [
+  "Hepatitis B virus 01.jpg",
+  "Hepatitis B Virus (52443792486).jpg",
+  "Hepatitis B Virus (52444068124).jpg"
+ ],
+ "vhc": [
+  "Hegasy Hep C Virus EN-01.jpg",
+  "HCV EM picture 2.png"
+ ],
+ "cirrosis": [
+  "Cirrhosis high mag.jpg"
+ ],
+ "ascitis": [
+  "Ascites in alcoholic liver disease.jpg",
+  "Large volume paracentesis.jpg",
+  "Ascites ultrasound.jpg"
+ ],
+ "varices": [
+  "Esophageal varices - wale sign.jpg",
+  "Esophageal varices.jpg",
+  "Esophageal varices with banding.jpg"
+ ],
+ "encefalopatia": [
+  "Asterixis.jpg",
+  "Cirrhosis high mag.jpg"
+ ],
+ "hai": [
+  "Autoimmune hepatitis - high mag.jpg",
+  "Autoimmune hepatitis - very high mag.jpg",
+  "Autoimmune hepatitis - intermed mag.jpg"
+ ],
+ "cbp": [
+  "Primary biliary cirrhosis intermed mag.jpg",
+  "Primary biliary cirrhosis - very high mag.jpg",
+  "Primary biliary cirrhosis - high mag.jpg"
+ ],
+ "cep": [
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "hemocromatosis": [
+  "Hemochromatosis liver iron prussian blue.jpg",
+  "Hemosiderosis high mag.jpg",
+  "Hemochromatosis Liver 40x.jpg"
+ ],
+ "dili": [
+  "Pills.jpg"
+ ],
+ "iha": [
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "chc": [
+  "Hepatocellular carcinoma 1.jpg",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "gilbert": [
+  "Jaundice08.jpg",
+  "Bilirubin ZZ.png",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "calculos": [
+  "Human gallstones 2015 G1.jpg",
+  "Types of Gallstones.jpg",
+  "Big Gallstone.JPG"
+ ],
+ "colecistitis": [
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png",
+  "ERCP stone.jpg",
+  "Ultrasonography of cholecystitis.jpg"
+ ],
+ "pancreatitis": [
+  "3D Medical Animation Acute Pancreatitis.jpg",
+  "Akute exsudative Pankreatitis - CT axial.jpg",
+  "Blausen 0699 PancreasAnatomy2.png"
+ ],
+ "pc": [
+  "Chronische Pankreatitis mit Verkalkungen - CT axial.jpg",
+  "CalcifiedPanDucStoneandSomefluid.png",
+  "Blausen 0699 PancreasAnatomy2.png"
+ ],
+ "quistes": [
+  "Blausen 0699 PancreasAnatomy2.png",
+  "Intraductal papillary mucinous neoplasm - very high mag.jpg",
+  "MBq cystic-carcinoma-pancreas.jpg"
+ ],
+ "cancer-pancreas": [
+  "Pancreatic Cancer.jpg",
+  "Blausen 0699 PancreasAnatomy2.png"
+ ],
+ "colangio": [
+  "Cholangiocarcinoma - high mag.jpg",
+  "ERCP cholangioca.jpg",
+  "Diagram showing type 4 perihilar bile duct cancer CRUK 425.svg"
+ ],
+ "embarazo": [
+  "Pregnancy 26 weeks 1.jpg",
+  "Blausen 0453 Female Reproductive System 02.png",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "net": [
+  "Small intestine neuroendocrine tumour - intermed mag.jpg",
+  "Gastrointestinal stromal tumor - high mag.jpg",
+  "Carcinoid tumour of the terminal ileum.jpg"
+ ],
+ "obstruccion": [
+  "Small bowel obstruction.jpg",
+  "Sigmoid volvulus.png",
+  "Dilated small bowel loops CT.jpg"
+ ],
+ "cuerpos": [
+  "CR2032 battery.jpg",
+  "Button cells.jpg",
+  "Coin in esophagus.jpg"
+ ],
+ "zenker": [
+  "Zenkerpouch Grad 2 nach Brombart 80W - RF - 001.jpg",
+  "Zenker-Pouch Grad 1 nach Brombart 65M - RF - 001.jpg",
+  "Pharyngoesophageal diverticulum -- low mag.jpg"
+ ],
+ "atrofia": [
+  "Gastric intestinal metaplasia, low mag.jpg",
+  "Stomach with intestinal metaplasia -- intermed mag.jpg",
+  "Intestinal metaplasia of the stomach (PAS), low mag.1.jpg"
+ ],
+ "polipos-gastricos": [
+  "Gastric hyperplastic polyp, very low mag.jpg",
+  "Gastric hyperplastic polyp, low mag.1.jpg",
+  "Histopathology of a gastric hyperplastic polyp.jpg"
+ ],
+ "dumping": [
+  "Blausen 0776 Roux-En-Y 01.png",
+  "Roux-En-Y Part 2.png"
+ ],
+ "intestino-corto": [
+  "Blausen 0817 SmallIntestine Anatomy.png",
+  "Blausen 0817 SmallIntestine Anatomy est.png"
+ ],
+ "acidos-biliares": [
+  "Blausen 0817 SmallIntestine Anatomy.png",
+  "Cholic acid.svg"
+ ],
+ "whipple": [
+  "Whipple disease - high mag.jpg",
+  "Whipple disease - very high mag.jpg"
+ ],
+ "rumiacion": [
+  "Digestive system diagram en.svg"
+ ],
+ "coledocolitiasis": [
+  "ERCP stone.jpg",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "polipos-vesicula": [
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png",
+  "Gallbladder polyp.jpg",
+  "Cholesterolosis of gallbladder.jpg"
+ ],
+ "igg4": [
+  "Autoimmune pancreatitis - high mag.jpg",
+  "Blausen 0699 PancreasAnatomy2.png",
+  "Autoimmune pancreatitis - intermed mag.jpg"
+ ],
+ "necrosis": [
+  "Akute exsudative Pankreatitis - CT axial.jpg",
+  "3D Medical Animation Acute Pancreatitis.jpg",
+  "Blausen 0699 PancreasAnatomy2.png"
+ ],
+ "diabetes": [
+  "Glucose meter.jpg",
+  "Blood Glucose Testing.JPG"
+ ],
+ "post-bariatrica": [
+  "Roux-En-Y.svg",
+  "Sleeve gastrectomy.png",
+  "Stomach diagram.svg"
+ ],
+ "inmunodeprimidos": [
+  "Cytomegalovirus 01.jpg",
+  "Candida esophagitis.jpg",
+  "Digestive system diagram en.svg"
+ ],
+ "ibp": [
+  "Omeprazole 20mg.jpg",
+  "Omeprazole 10mg UK.jpg",
+  "Omeprazole 40mg vial white background.jpg"
+ ],
+ "antiacidos": [
+  "Antacid-L478.jpg"
+ ],
+ "antiemeticos": [
+  "Ondansetron 3.jpg",
+  "Ondansetron (1).JPG",
+  "Ondansetron vial crop.JPG"
+ ],
+ "laxantes": [
+  "Psyllium seed husks.JPG",
+  "Psyllium Husk.jpg",
+  "2016-02-04 Flohsamenschalen (Plantago ovata) Psyllium Seed Husks anagoria.jpg"
+ ],
+ "neuromoduladores": [
+  "Amitriptyline Nycomed.JPG",
+  "Tryptanol-25.jpg"
+ ],
+ "mesalazina": [
+  "Mesalamine 1.2 g tablets from Zydus.jpg",
+  "Salofalk.jpg",
+  "Mesalazine 3D.png"
+ ],
+ "tiopurinas": [
+  "000040lg Azathioprine 50 MG Oral Tablet.jpg"
+ ],
+ "vedolizumab": [
+  "Chemotherapy bags.jpg",
+  "Monoclonal antibody.svg"
+ ],
+ "jak": [
+  "Tofacitinib.svg",
+  "Upadacitinib.svg"
+ ],
+ "antivirales": [
+  "Hepatitis B virus 01.jpg",
+  "HCV EM picture 2.png",
+  "Sofosbuvir.svg"
+ ],
+ "urso": [
+  "Ursodeoxycholic acid.svg",
+  "Gallstones.jpg",
+  "Primary biliary cirrhosis intermed mag.jpg"
+ ],
+ "cirrosis-farmacos": [
+  "Cirrhosis high mag.jpg",
+  "Esophageal varices with banding.jpg",
+  "Lactulose.svg"
+ ],
+ "enzimas": [
+  "Blausen 0699 PancreasAnatomy2.png"
+ ],
+ "antibioticos": [
+  "Antibiotics.jpg",
+  "Clostridium difficile 01.png"
+ ],
+ "probioticos": [
+  "Kefir in a glass.JPG",
+  "Lactobacillus sp 01.png"
+ ],
+ "aine": [
+  "Deep gastric ulcer.png"
+ ],
+ "g-erge": [
+  "GERD.png",
+  "Hiatal Hernia.png"
+ ],
+ "g-hp": [
+  "Ulcer-causing Bacterium (H.Pylori) Crossing Mucus Layer of Stomach.jpg",
+  "EMpylori.jpg",
+  "Peptic ulcer.jpg"
+ ],
+ "g-dispepsia": [
+  "Peptic ulcer.jpg",
+  "Stomach diagram.svg"
+ ],
+ "g-hda": [
+  "Erosive gastric ulcer.jpg",
+  "OTSC bei blutungsgefaehrdetem Ulcus duodeni 63M - CR ap - 001.jpg"
+ ],
+ "g-crohn": [
+  "Blausen 0817 SmallIntestine Anatomy.png",
+  "Blausen 0604 LargeIntestine2.png",
+  "CD colitis.jpg"
+ ],
+ "g-cu": [
+  "Blausen 0604 LargeIntestine2.png",
+  "Ulcerative colitis.jpg"
+ ],
+ "g-celiaca": [
+  "Inflammed mucous layer of the intestinal villi depicting Celiac disease.jpg",
+  "Wheat close-up.JPG"
+ ],
+ "g-sii": [
+  "Blausen 0604 LargeIntestine2.png",
+  "Blausen 0817 SmallIntestine Anatomy.png"
+ ],
+ "g-estrenimiento": [
+  "Bristol stool chart.svg",
+  "BristolStoolChart.png"
+ ],
+ "g-diverticulitis": [
+  "Diverticulitis.png",
+  "Diverticulosis of colon.jpg"
+ ],
+ "g-cribado": [
+  "Colon polyp.jpg",
+  "Tubular adenoma 2 intermed mag.jpg"
+ ],
+ "g-masld": [
+  "Non-alcoholic fatty liver disease1.jpg"
+ ],
+ "g-cirrosis": [
+  "Cirrhosis high mag.jpg",
+  "Liver Cirrhosis.png",
+  "Cirrhosis of the liver Wellcome L0061301.jpg"
+ ],
+ "g-pancreatitis": [
+  "Blausen 0699 PancreasAnatomy2.png",
+  "Gray1100.png"
+ ],
+ "g-hepatitis": [
+  "Hepatitis B virus 01.jpg",
+  "Hepatitis C virus EM.jpg"
+ ],
+ "g-cdiff": [
+  "Clostridium difficile 01.jpg",
+  "Clostridioides (pseudomembranous) colitis.jpg",
+  "Clostridium difficile CDC.jpg"
+ ],
+ "g-diarrea": [
+  "Oral Rehydration Salts BP-UNICEF.jpg",
+  "Oral rehydration salts - Packet.jpg",
+  "Multiple rotavirus particles.jpg"
+ ],
+ "g-litiasis": [
+  "Human gallstones 2015 G1.jpg",
+  "Gallstones.png",
+  "Big Gallstone.JPG"
+ ],
+ "n-mash": [
+  "Non-alcoholic fatty liver disease1.jpg",
+  "Fatty liver disease.jpg",
+  "Fatty liver.jpg"
+ ],
+ "n-glp1": [
+  "Insulin pen.jpg",
+  "Antibody IgG2.png"
+ ],
+ "n-eii": [
+  "Antibody.svg",
+  "Antibody IgG2.png",
+  "Ulcerative colitis (1).jpg"
+ ],
+ "n-vonoprazan": [
+  "Pills.jpg",
+  "GERD.png"
+ ],
+ "n-dupilumab": [
+  "Ringe und Furchen bei Eosinophiler Ösophagitis.jpg",
+  "Eosinophilic esophagitis - high mag.jpg",
+  "Antibody IgG2.png"
+ ],
+ "n-ia": [
+  "Polyp of sigmoid colon as revealed by colonoscopy. Approximately 1 cm in diameter. The polyp was removed by snare cautery.jpg",
+  "Blausen 0246 Colonoscopy.png"
+ ],
+ "n-sangre": [
+  "Blood sample tubes.jpg",
+  "Venipuncture.JPG"
+ ],
+ "n-cbp": [
+  "Primary biliary cirrhosis - intermed mag.jpg",
+  "Primary biliary cirrhosis - very high mag.jpg"
+ ],
+ "n-bulevirtida": [
+  "Hepatiidi D viiruse struktuur.png",
+  "Hepatitis-d-virion-Pathogens-04-00046-g001-1024.png",
+  "Hepatitis delta virus diagrammatic structure.svg"
+ ],
+ "n-microbiota": [
+  "E. coli Bacteria (7316101966).jpg",
+  "Clostridium difficile 01.png"
+ ],
+ "p-beaumont": [
+  "William Beaumont.jpg"
+ ],
+ "p-pavlov": [
+  "Ivan Pavlov 1934.jpg",
+  "Ivan Pavlov NLM.jpg"
+ ],
+ "p-kussmaul": [
+  "Adolf Kussmaul. Photogravure. Wellcome V0026661.jpg",
+  "Adolf Kussmaul.jpg"
+ ],
+ "p-billroth": [
+  "Christian Albert Theodor Billroth (1829-1894).jpg",
+  "Christian Albert Theodor Billroth. Photogravure. Wellcome V0000550.jpg"
+ ],
+ "p-schindler": [
+  "Rudolf and Gabriele Schindler with Mourão.jpg",
+  "Milton Machado Mourão com Rudolf Schindler.jpg"
+ ],
+ "p-blumberg": [
+  "Baruch Samuel Blumberg 1976.jpg",
+  "Baruch Samuel Blumberg by Tom Trower (NASA) (cropped).jpg"
+ ],
+ "p-starzl": [
+  "Thomas starzl transplant surgeon by bill cramer.jpg"
+ ],
+ "p-marshall": [
+  "Robin Warren.jpg"
+ ],
+ "p-houghton": [
+  "Harvey J Alter 2020.jpg",
+  "Dr. Harvey J. Alter (1935- (28926785543).jpg"
+ ],
+ "f-urgencias": [
+  "Abdominal pain hariadhi.svg",
+  "Blausen 0316 DigestiveSystem.png"
+ ],
+ "f-omeprazol": [
+  "Omeprazol Activis capsules.jpg",
+  "Omeprazol 2012-10-14-0779.jpg",
+  "Omeprazole 20mg.jpg"
+ ],
+ "f-bano": [
+  "BristolStoolChart.png",
+  "Kiwifruit cross section.jpg",
+  "Prunes.jpg"
+ ],
+ "f-cribado": [
+  "Fecal immunochemical test kit.jpg",
+  "Colon polyp.jpg",
+  "Diagram showing a colonoscopy CRUK 044.svg"
+ ],
+ "f-gluten": [
+  "Wheat close-up.JPG",
+  "Bread and wheat.jpg",
+  "Gluten-free bread.jpg"
+ ],
+ "f-higado": [
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png",
+  "Non-alcoholic fatty liver disease1.jpg",
+  "Fatty liver disease.jpg"
+ ],
+ "f-cafe": [
+  "A small cup of coffee.JPG",
+  "Roasted coffee beans.jpg",
+  "Capsicum annuum fruits IMGP0049.jpg"
+ ],
+ "f-diarrea": [
+  "Bananas.jpg"
+ ],
+ "f-test": [
+  "Blood collection tubes.jpg"
+ ],
+ "f-hp": [
+  "EMpylori.jpg",
+  "HelicobacterPylori2.jpg",
+  "Hpylori.jpg"
+ ],
+ "f-analgesicos": [
+  "Paracetamol-3D-balls.png",
+  "Ibuprofen-3D-balls.png"
+ ],
+ "f-hemorroides": [
+  "Blausen 0408 Hemorrhoids.png",
+  "Hemorrhoids.png"
+ ],
+ "dolor": [
+  "Abdominal pain hariadhi.svg",
+  "Blausen 0604 LargeIntestine2.png",
+  "Blausen 0316 DigestiveSystem.png"
+ ],
+ "ardor": [
+  "GERD.png",
+  "Hiatal Hernia.png"
+ ],
+ "disfagia": [
+  "Ringe und Furchen bei Eosinophiler Ösophagitis.jpg",
+  "Achalasie im Roentgenbild 59W - CR pa - 001.jpg",
+  "Barium imaging for Achalasia - Flickr - brewbooks.jpg"
+ ],
+ "nauseas": [
+  "Multiple rotavirus particles.jpg"
+ ],
+ "diarrea": [
+  "Multiple rotavirus particles.jpg",
+  "EscherichiaColi NIAID.jpg",
+  "SalmonellaNIAID.jpg"
+ ],
+ "estrenido": [
+  "Kiwifruit cross section.jpg",
+  "Prunes.jpg",
+  "Kiwi aka.jpg"
+ ],
+ "gases": [
+  "Blausen 0603 LargeIntestine Anatomy.png",
+  "Blausen 0817 SmallIntestine Anatomy.png"
+ ],
+ "sangre": [
+  "Hemorrhoids.png",
+  "Colon polyp.jpg",
+  "Blausen 0603 LargeIntestine Anatomy.png"
+ ],
+ "melena": [
+  "Duodenal ulcer.jpg",
+  "DU 2.jpg"
+ ],
+ "ictericia": [
+  "Jaundice08.jpg",
+  "Jaundice eye.jpg"
+ ],
+ "peso": [
+  "Weighing scale.jpg",
+  "Djerba Weighing scale 01.JPG"
+ ],
+ "anemia": [
+  "Iron deficiency anemia blood film.jpg",
+  "Venipuncture.JPG"
+ ],
+ "transaminasas": [
+  "Venipuncture.JPG",
+  "Laboratory Test Tubes; from a medical laboratory in Abuja, Nigeria.jpg",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "eructos": [
+  "Tongue.jpg",
+  "Diaphragm.png"
+ ],
+ "picor": [
+  "Internal and external hemorrhoids.png",
+  "Adult Enterobius vermicularis.jpg"
+ ],
+ "polipectomia": [
+  "Polyp with stalk.jpg",
+  "Endoscopy snare.jpg",
+  "Polyp of sigmoid colon as revealed by colonoscopy. Approximately 1 cm in diameter. The polyp was removed by snare cautery.jpg"
+ ],
+ "hemostasia": [
+  "Esophageal varices with banding.jpg",
+  "Duodenal ulcer with visible vessel.jpg",
+  "Endoscopy snare.jpg"
+ ],
+ "protesis": [
+  "Esophageal stent.jpg",
+  "Achalasie im Roentgenbild 59W - CR pa - 001.jpg",
+  "Endoscopic retrograde cholangiopancreatography (ERCP).png"
+ ],
+ "ablacion": [
+  "Barretts esophagus.jpg",
+  "Barrett's mucosa, H&E.jpg",
+  "Seattle Protocol Biopsies.jpg"
+ ],
+ "colecistectomia": [
+  "Laparoscopic cholecystectomy.jpg",
+  "Human gallstones 2015 G1.jpg",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "funduplicatura": [
+  "Nissen fundoplication.png",
+  "Fundoplicatio nach Nissen Zeichnung.jpg",
+  "Watercolour of the Nissen-method.jpg"
+ ],
+ "ostomia": [
+  "Bowel Ostomies.jpg"
+ ],
+ "tips": [
+  "Tips schematic.JPG",
+  "Fluoroscopic image of transjugular intrahepatic portosystemic shunt (TIPS) in progress.jpg"
+ ],
+ "trasplante": [
+  "Left Liver Transplant.jpg",
+  "20251019 Transport box liver transplant.jpg"
+ ],
+ "tmf": [
+  "Clostridium difficile 01.jpg",
+  "Pseudomembranous colitis 1.jpg"
+ ],
+ "fodmap": [
+  "Onion on White.JPG",
+  "Garlic.jpg",
+  "Red Apple.jpg"
+ ],
+ "singluten": [
+  "Gluten Free Rice Flour.jpg",
+  "Gluten free pogaca.jpg",
+  "Wheat close-up.JPG"
+ ],
+ "rehidratacion": [
+  "Oral rehydration salts - Packet.jpg",
+  "Oral Rehydration Salts BP-UNICEF.jpg",
+  "ORT saches.JPG"
+ ],
+ "hipnosis": [
+  "Richard Bergh - Hypnotic seance - Google Art Project.jpg",
+  "Une leçon clinique à la Salpêtrière.jpg"
+ ],
+ "biofeedback": [
+  "Gray404.png",
+  "Blausen 0400 Female Pelvic Floor.png"
+ ],
+ "oncologia": [
+  "Colon cancer 2.jpg",
+  "Chemotherapy bags.jpg"
+ ],
+ "v-transaminasas": [
+  "Vacutainer tubes.jpg",
+  "Blood test.jpg",
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png"
+ ],
+ "v-bilirrubina": [
+  "Jaundice08.jpg",
+  "Jaundice eye.jpg"
+ ],
+ "v-ggt": [
+  "Blausen 0428 Gallbladder-Liver-Pancreas Location.png",
+  "Biliary system multilingual.svg"
+ ],
+ "v-albumina": [
+  "Blood test.jpg",
+  "Vacutainer tubes.jpg"
+ ],
+ "v-lipasa": [
+  "Blausen 0699 PancreasAnatomy2.png",
+  "Illu pancrease.svg"
+ ],
+ "v-ferritina": [
+  "Iron deficiency anemia blood film.jpg",
+  "Red White Blood cells.jpg",
+  "Hypersegmented neutrophil.jpg"
+ ],
+ "v-meld": [
+  "Cirrhosis liver.jpg",
+  "Cirrhosis of Alcoholic Liver Disease (5517625779).jpg",
+  "Cirrhosis Liver 4x.jpg"
+ ],
+ "v-bristol": [
+  "BristolStoolChart.png",
+  "Bristol stool chart.svg"
+ ],
+ "v-blatchford": [
+  "Duodenal ulcer with visible vessel.jpg",
+  "Gastric ulcer.jpg",
+  "Erosive gastric ulcer.jpg"
+ ],
+ "v-mayo": [
+  "Ulcerative colitis (1).jpg",
+  "Ulcerative colitis.png"
+ ],
+ "v-bisap": [
+  "Akute exsudative Pankreatitis - CT axial.jpg",
+  "3D Medical Animation Acute Pancreatitis.jpg",
+  "Blausen 0699 PancreasAnatomy2.png"
+ ],
+ "v-marcadores": [
+  "Vacutainer tubes.jpg",
+  "Blood samples in tubes.jpg",
+  "Blood test.jpg"
+ ]
+}

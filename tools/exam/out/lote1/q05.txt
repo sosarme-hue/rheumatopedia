@@ -1,0 +1,279 @@
+@infancia-organos|est|enfermedades/nefritis-lupica/|no duele
+Q: Una mujer de 26 años con lupus se encuentra bien y no tiene molestias. ¿Cómo se detecta habitualmente una nefritis lúpica en sus inicios?
+= Con análisis de orina periódicos (proteínas y sedimento)
+- Por la aparición de dolor lumbar intenso con fiebre
+- Por cólicos renales repetidos con expulsión de cálculos
+- Con una radiografía simple de abdomen anual
+X: La nefritis lúpica no duele y al principio casi nunca da síntomas; se descubre en la orina, por eso las guías recomiendan cribado periódico con cociente proteína/creatinina.
+q: A 26-year-old woman with lupus feels well and has no complaints. How is early lupus nephritis usually detected?
+= With regular urine tests (protein and sediment)
+- By the onset of severe low back pain with fever
+- By recurrent renal colic with passage of stones
+- With an annual plain abdominal X-ray
+x: Lupus nephritis is painless and rarely causes symptoms at first; it is found in the urine, which is why guidelines recommend regular screening with the protein/creatinine ratio.
+
+@infancia-organos|est|enfermedades/sindromes-reumaticos-paraneoplasicos/|palillo de tambor
+Q: Un fumador de 64 años presenta dedos en palillo de tambor de aparición reciente y dolor profundo en ambas tibias. ¿Qué tumor debe buscarse en primer lugar?
+= Cáncer de pulmón
+- Cáncer de próstata
+- Melanoma cutáneo
+- Cáncer de tiroides
+X: Es una osteoartropatía hipertrófica, que en adultos se asocia sobre todo a tumores intratorácicos, en especial el cáncer de pulmón no microcítico y el mesotelioma.
+q: A 64-year-old smoker has new finger clubbing and deep pain in both shins. Which tumour should be looked for first?
+= Lung cancer
+- Prostate cancer
+- Cutaneous melanoma
+- Thyroid cancer
+x: This is hypertrophic osteoarthropathy, which in adults is mainly associated with intrathoracic tumours, especially non-small cell lung cancer and mesothelioma.
+
+@diagnostico|est|sintomas/dolor-articular-como-distinguir-sus-causas/|inflamatorio
+Q: Un hombre de 40 años tiene dolor en las manos que empeora tras el reposo y de madrugada, rigidez matutina de 90 minutos y mejora al moverse. ¿Qué tipo de dolor sugiere?
+= Dolor inflamatorio, propio de una artritis
+- Dolor mecánico, propio de la artrosis
+- Dolor periarticular por una bursitis
+- Dolor neuropático por compresión nerviosa
+X: El dolor inflamatorio empeora con el reposo y por la mañana, mejora con el movimiento y se acompaña de rigidez de más de 30-60 minutos; el mecánico empeora con el uso y la rigidez dura menos de 30 minutos.
+q: A 40-year-old man has hand pain that worsens after rest and in the early hours, 90 minutes of morning stiffness and improves with movement. What type of pain does this suggest?
+= Inflammatory pain, typical of arthritis
+- Mechanical pain, typical of osteoarthritis
+- Periarticular pain from bursitis
+- Neuropathic pain from nerve compression
+x: Inflammatory pain worsens with rest and in the morning, improves with movement and comes with stiffness lasting more than 30-60 minutes; mechanical pain worsens with use and stiffness lasts under 30 minutes.
+
+@diagnostico|est|sintomas/articulaciones-hinchadas/|Heberden
+Q: Una mujer de 62 años tiene engrosamientos duros, sin calor, que no se desplazan, en las articulaciones de las puntas de los dedos. ¿Qué son probablemente?
+= Nódulos de Heberden por artrosis de manos
+- Sinovitis por artritis reumatoide
+- Tofos por gota
+- Edema de partes blandas por insuficiencia venosa
+X: La hinchazón ósea, dura y sin calor de las interfalángicas distales corresponde a los nódulos de Heberden de la artrosis; la sinovitis es blanda, esponjosa y dolorosa a la presión.
+q: A 62-year-old woman has hard, non-warm swellings that do not move over the joints at the tips of her fingers. What are they most likely to be?
+= Heberden's nodes due to hand osteoarthritis
+- Synovitis due to rheumatoid arthritis
+- Tophi due to gout
+- Soft-tissue oedema due to venous insufficiency
+x: Hard, bony, non-warm swelling of the distal interphalangeal joints corresponds to the Heberden's nodes of osteoarthritis; synovitis is soft, boggy and tender to pressure.
+
+@tratamiento|pro|sintomas/articulaciones-hinchadas/|colchicina
+Q: Según EULAR 2016, ¿cuál es la pauta de colchicina a dosis bajas recomendada el primer día de una crisis de gota?
+= 1 mg y 0,5 mg una hora después, idealmente en las primeras 12 horas
+- 0,5 mg cada hora hasta que aparezca diarrea
+- 2 mg en dosis única y luego 1 mg cada 6 horas
+- 0,5 mg al día empezando a partir del tercer día de crisis
+X: La pauta a dosis bajas (1 mg y 0,5 mg una hora después) es tan eficaz como las antiguas pautas altas y se tolera mucho mejor; hay que tener cuidado en la insuficiencia renal y con inhibidores potentes del CYP3A4.
+q: According to EULAR 2016, what is the recommended low-dose colchicine regimen on the first day of a gout flare?
+= 1 mg followed by 0.5 mg one hour later, ideally within the first 12 hours
+- 0.5 mg every hour until diarrhoea appears
+- 2 mg as a single dose, then 1 mg every 6 hours
+- 0.5 mg daily starting from the third day of the flare
+x: The low-dose regimen (1 mg and 0.5 mg one hour later) is as effective as the old high-dose regimens and is much better tolerated; care is needed in renal impairment and with strong CYP3A4 inhibitors.
+
+@diagnostico|est|sintomas/rigidez-matutina/|menos de 30 minutos
+Q: ¿Cuánto suele durar la rigidez al levantarse en una persona con artrosis?
+= Menos de 30 minutos
+- Más de una hora
+- Entre dos y cuatro horas
+- Todo el día, sin mejorar con el movimiento
+X: En la artrosis la rigidez tras el reposo es breve, de menos de 30 minutos; una rigidez de más de una hora sugiere una enfermedad inflamatoria como la artritis reumatoide.
+q: How long does stiffness on getting up usually last in a person with osteoarthritis?
+= Less than 30 minutes
+- More than one hour
+- Between two and four hours
+- All day, without improving with movement
+x: In osteoarthritis stiffness after rest is brief, under 30 minutes; stiffness lasting more than an hour suggests an inflammatory disease such as rheumatoid arthritis.
+
+@diagnostico|est|sintomas/dolor-de-espalda-inflamatorio-o-mecanico/|cola de caballo
+Q: Un hombre de 45 años con lumbalgia nota adormecimiento en la zona genital y el periné y dificultad para orinar. ¿Qué hay que hacer?
+= Ir a urgencias de inmediato: puede ser un síndrome de cola de caballo
+- Mantenerse activo, aplicar calor local y reevaluar en 4-6 semanas
+- Tomar un AINE pautado y pedir cita con fisioterapia en un mes
+- Pedir un HLA-B27 y una radiografía en atención primaria
+X: La anestesia «en silla de montar» y las alteraciones del control de la orina o las heces sugieren un síndrome de cola de caballo, que requiere resonancia y, a menudo, cirugía en horas.
+q: A 45-year-old man with low back pain notices numbness in the genital area and perineum and difficulty passing urine. What should be done?
+= Go to A&E now: it may be cauda equina syndrome
+- Stay active, apply local heat and reassess in 4-6 weeks
+- Take a regular NSAID and book physiotherapy in a month
+- Request HLA-B27 and an X-ray in primary care
+x: Saddle anaesthesia and disturbed bladder or bowel control suggest cauda equina syndrome, which needs an MRI scan and often surgery within hours.
+
+@artrosis-dolor|est|sintomas/dolor-de-hombro/|arco doloroso
+Q: Una mujer de 50 años tiene dolor en la cara externa del brazo al elevarlo de lado entre 60° y 120° y le duele de noche al apoyarse; la movilidad pasiva es normal. ¿Cuál es el diagnóstico más probable?
+= Dolor subacromial por tendinopatía del manguito rotador
+- Capsulitis adhesiva (hombro congelado) en fase dolorosa
+- Artrosis glenohumeral avanzada del hombro dominante
+- Dolor referido desde la columna cervical por artrosis
+X: El arco doloroso de 60-120°, el dolor contra resistencia y una movilidad pasiva conservada orientan a dolor subacromial; en la capsulitis se pierde la rotación externa incluso cuando mueve el brazo otra persona.
+q: A 50-year-old woman has pain on the outer arm when raising it sideways between 60° and 120°, and pain at night when lying on it; passive movement is normal. What is the most likely diagnosis?
+= Subacromial pain from rotator cuff tendinopathy
+- Adhesive capsulitis (frozen shoulder) in its painful phase
+- Advanced glenohumeral osteoarthritis of the dominant shoulder
+- Pain referred from the cervical spine due to spondylosis
+x: A painful arc of 60-120°, pain against resistance and preserved passive movement point to subacromial pain; in capsulitis external rotation is lost even when someone else moves the arm.
+
+@artrosis-dolor|est|sintomas/dolor-de-rodilla/|cojea
+Q: Un niño de 11 años cojea y se queja de dolor en la rodilla sin haber sufrido ningún golpe. ¿Qué es imprescindible explorar además de la rodilla?
+= La cadera, porque su dolor se proyecta a la rodilla
+- El tobillo contrario, por la marcha de compensación
+- La columna cervical, por posible dolor irradiado
+- La columna lumbar, por posible hernia discal
+X: El dolor de cadera se refiere al muslo y la rodilla; en niños pueden ser enfermedades como el Perthes o la epifisiolisis, por eso un niño que cojea debe valorarse en 24-72 horas explorando la cadera.
+q: An 11-year-old boy is limping and complains of knee pain without any injury. What must be examined in addition to the knee?
+= The hip, because its pain is referred to the knee
+- The opposite ankle, because of the compensatory gait
+- The cervical spine, for possible radiating pain
+- The lumbar spine, for a possible disc herniation
+x: Hip pain is referred to the thigh and knee; in children it may be due to conditions such as Perthes disease or slipped epiphysis, so a limping child should be seen within 24-72 hours with the hip examined.
+
+@artrosis-dolor|est|sintomas/dolor-de-manos-y-dedos/|tunel carpiano
+Q: Una embarazada de 32 años se despierta por la noche con hormigueo en el pulgar, el índice y el dedo medio, que se alivia al sacudir la mano. ¿Qué sospechar?
+= Síndrome del túnel carpiano
+- Tenosinovitis de De Quervain
+- Artrosis de la base del pulgar
+- Fenómeno de Raynaud
+X: El hormigueo nocturno en el territorio del nervio mediano, que mejora al sacudir la mano, es típico del túnel carpiano, más frecuente en el embarazo, la diabetes y el hipotiroidismo; suele mejorar con férula nocturna.
+q: A 32-year-old pregnant woman wakes at night with tingling in her thumb, index and middle fingers, which is relieved by shaking her hand. What should be suspected?
+= Carpal tunnel syndrome
+- De Quervain's tenosynovitis
+- Thumb base osteoarthritis
+- Raynaud's phenomenon
+x: Night-time tingling in the median nerve territory that improves on shaking the hand is typical of carpal tunnel syndrome, which is more common in pregnancy, diabetes and hypothyroidism; it often improves with a night splint.
+
+@tratamiento|est|sintomas/dolor-generalizado-y-fatiga/|recomendacion
+Q: En las recomendaciones EULAR 2016 sobre fibromialgia, ¿qué medida, junto con la explicación del diagnóstico, es la única con recomendación «fuerte»?
+= El ejercicio aeróbico y de fuerza progresivo
+- La pregabalina
+- Los opioides potentes a dosis bajas
+- Los corticoides orales en ciclos cortos
+X: El ejercicio es la única recomendación fuerte; las terapias psicológicas, el taichí o el yoga y fármacos como amitriptilina o duloxetina tienen recomendaciones débiles, y EULAR se posiciona en contra de los opioides potentes y los corticoides.
+q: In the EULAR 2016 recommendations on fibromyalgia, which measure, alongside explaining the diagnosis, is the only one with a "strong" recommendation?
+= Progressive aerobic and strengthening exercise
+- Pregabalin
+- Strong opioids at low doses
+- Short courses of oral corticosteroids
+x: Exercise is the only strong recommendation; psychological therapies, tai chi or yoga and drugs such as amitriptyline or duloxetine have weak recommendations, and EULAR advises against strong opioids and corticosteroids.
+
+@diagnostico|est|sintomas/sequedad-de-ojos-y-boca/|oxibutinina
+Q: Un hombre de 74 años nota la boca seca desde que empezó a tomar oxibutinina para la vejiga hiperactiva. ¿Cuál es la explicación más probable?
+= Un efecto adverso del fármaco
+- Una enfermedad de Sjögren de reciente comienzo
+- Una sarcoidosis con afectación de las parótidas
+- Una enfermedad relacionada con IgG4
+X: Muchos fármacos habituales (antidepresivos, antihistamínicos, diuréticos, fármacos para la vejiga) reducen la saliva; si la sequedad empieza con un fármaco nuevo, lo primero es revisar la medicación.
+q: A 74-year-old man has had a dry mouth since starting oxybutynin for an overactive bladder. What is the most likely explanation?
+= An adverse effect of the drug
+- Recent-onset Sjögren's disease
+- Sarcoidosis affecting the parotid glands
+- IgG4-related disease
+x: Many common drugs (antidepressants, antihistamines, diuretics, bladder medicines) reduce saliva; if dryness starts with a new drug, the first step is to review the medication.
+
+@diagnostico|est|sintomas/debilidad-muscular/|simetrica
+Q: Una mujer de 52 años tiene desde hace dos meses dificultad para subir escaleras, levantarse de una silla y peinarse. ¿Qué patrón de debilidad describe y qué sugiere?
+= Proximal y simétrico, típico de las miopatías inflamatorias
+- Distal y simétrico, típico de una neuropatía periférica
+- Ocular y fluctuante, típico de la miastenia gravis
+- Brusco y de un solo lado, típico de un ictus cerebral
+X: La debilidad de hombros, caderas y cuello a ambos lados es el patrón de las miopatías inflamatorias, de la miopatía por corticoides y de las causas hormonales; la distal orienta a nervio.
+q: A 52-year-old woman has had difficulty climbing stairs, getting up from a chair and combing her hair for two months. What pattern of weakness is this and what does it suggest?
+= Proximal and symmetrical, typical of inflammatory myopathies
+- Distal and symmetrical, typical of a peripheral neuropathy
+- Ocular and fluctuating, typical of myasthenia gravis
+- Sudden and one-sided, typical of an acute stroke
+x: Weakness of the shoulders, hips and neck on both sides is the pattern of inflammatory myopathies, steroid myopathy and hormonal causes; distal weakness points to the nerves.
+
+@infancia-organos|est|sintomas/fiebre-recurrente-e-inflamacion-sin-causa-clara/|PFAPA
+Q: Un niño de 3 años tiene cada 4 semanas, «como un reloj», fiebre con faringitis, aftas y ganglios en el cuello, y está sano entre los episodios. ¿Qué diagnóstico es el más probable?
+= Síndrome PFAPA
+- Síndrome TRAPS
+- Enfermedad de Still
+- Inmunodeficiencia con infecciones de repetición
+X: El PFAPA es la causa autoinflamatoria más frecuente en la infancia; no es un problema de defensas bajas, una dosis única de corticoide al inicio suele cortar el episodio y tiende a desaparecer en la adolescencia.
+q: A 3-year-old boy has fever with pharyngitis, mouth ulcers and neck lymph nodes every 4 weeks "like clockwork", and is well between episodes. What is the most likely diagnosis?
+= PFAPA syndrome
+- TRAPS
+- Still's disease
+- Immunodeficiency with recurrent infections
+x: PFAPA is the most common autoinflammatory cause in childhood; it is not a weakened immune system, a single dose of corticosteroid at onset usually stops the episode, and it tends to resolve in adolescence.
+
+@diagnostico|est|sintomas/manchas-en-la-piel-fotosensibilidad-y-aftas/|surcos nasolabiales
+Q: ¿Qué rasgo caracteriza el eritema malar «en alas de mariposa» del lupus?
+= Rojez de mejillas y dorso de la nariz que respeta los surcos nasolabiales
+- Placas con escama blanca en codos y rodillas
+- Color violáceo en los párpados superiores
+- Nódulos rojos y dolorosos en la cara anterior de las piernas
+X: El eritema malar respeta los surcos nasolabiales y empeora con el sol; el color violáceo de los párpados (heliotropo) es de la dermatomiositis y los nódulos de las piernas, del eritema nudoso.
+q: Which feature characterises the "butterfly" malar rash of lupus?
+= Red cheeks and nasal bridge, sparing the nasolabial folds
+- Plaques with white scale on the elbows and knees
+- Violaceous discoloration of the upper eyelids
+- Red, painful nodules on the front of the legs
+x: The malar rash spares the nasolabial folds and worsens with sun exposure; violaceous eyelids (heliotrope) belong to dermatomyositis and leg nodules to erythema nodosum.
+
+@diagnostico|est|diagnostico/pcr-y-vsg/|vida media
+Q: ¿En qué se diferencia la PCR de la VSG en cuanto a su evolución en el tiempo?
+= La PCR sube y baja en horas o días; la VSG cambia más despacio
+- La PCR tarda semanas en subir y la VSG sube en pocas horas
+- Ambas suben y bajan exactamente al mismo ritmo y a la vez
+- La VSG solo se eleva en infecciones y la PCR solo en artritis
+X: La PCR sube a las 6-8 horas del estímulo, tiene una vida media de unas 19 horas y baja rápido; la VSG, que depende del fibrinógeno y las inmunoglobulinas, sube y baja despacio.
+q: How does CRP differ from ESR in its behaviour over time?
+= CRP rises and falls within hours or days; ESR changes more slowly
+- CRP takes weeks to rise and ESR rises within a few hours
+- Both rise and fall at exactly the same rate and time
+- ESR only rises in infections and CRP only in arthritis
+x: CRP rises 6-8 hours after the stimulus, has a half-life of about 19 hours and falls quickly; ESR, which depends on fibrinogen and immunoglobulins, rises and falls slowly.
+
+@diagnostico|est|diagnostico/factor-reumatoide-y-anti-ccp/|muy especificos
+Q: En una persona con artritis, ¿qué anticuerpo es más específico de artritis reumatoide?
+= Anti-CCP (anticuerpos antipéptidos citrulinados)
+- Factor reumatoide de tipo IgM a título bajo
+- Anticuerpos antinucleares (ANA) por HEp-2
+- Antígeno HLA-B27 (estudio genético)
+X: Los anti-CCP tienen una especificidad del 95-98 %, mientras que el factor reumatoide aparece también en otras enfermedades, en infecciones y en personas sanas, sobre todo mayores.
+q: In a person with arthritis, which antibody is most specific for rheumatoid arthritis?
+= Anti-CCP (anti-citrullinated peptide antibodies)
+- Low-titre IgM rheumatoid factor
+- Antinuclear antibodies (ANA) on HEp-2 cells
+- HLA-B27 antigen (genetic test)
+x: Anti-CCP antibodies have a specificity of 95-98%, whereas rheumatoid factor also appears in other diseases, in infections and in healthy people, especially older ones.
+
+@diagnostico|est|diagnostico/ana-patrones-y-ena/|muy improbable
+Q: ¿Qué significa un ANA negativo por inmunofluorescencia en HEp-2 en una persona con sospecha de lupus?
+= Que el lupus es muy improbable
+- Que el lupus queda confirmado
+- Que hay que repetirlo cada mes hasta que sea positivo
+- Que la enfermedad está en remisión
+X: En el lupus el ANA es positivo a título ≥ 1:80 en alrededor del 98 % de los casos, por eso un ANA negativo lo hace muy improbable, aunque no descarta todas las conectivopatías.
+q: What does a negative ANA by HEp-2 immunofluorescence mean in a person with suspected lupus?
+= That lupus is very unlikely
+- That lupus is confirmed
+- That it should be repeated monthly until it becomes positive
+- That the disease is in remission
+x: In lupus the ANA is positive at a titre of ≥ 1:80 in about 98% of cases, so a negative ANA makes it very unlikely, although it does not rule out every connective tissue disease.
+
+@diagnostico|est|diagnostico/anti-adn-y-complemento-c3-c4/|en ascenso
+Q: En una persona con lupus sin síntomas nuevos, el anti-ADN va subiendo y el C3 y el C4 van bajando en controles sucesivos. ¿Qué indica este patrón?
+= Más riesgo de brote: conviene vigilar más de cerca
+- Que el lupus está entrando en remisión
+- Un error de laboratorio sin importancia clínica
+- Que hay que suspender ya la hidroxicloroquina
+X: Un anti-ADN en ascenso con complemento en descenso puede anunciar un brote, en especial renal; se vigilan más de cerca la orina, la tensión y el hemograma.
+q: In a person with lupus and no new symptoms, anti-DNA is rising and C3 and C4 are falling on successive tests. What does this pattern indicate?
+= A higher risk of a flare: closer monitoring is advisable
+- That the lupus is going into remission
+- A laboratory error of no clinical importance
+- That hydroxychloroquine should be stopped now
+x: Rising anti-DNA with falling complement may herald a flare, especially a renal one; urine, blood pressure and blood count are monitored more closely.
+
+@vasculitis|est|diagnostico/anca-pr3-y-mpo/|c-ANCA
+Q: Un hombre de 52 años tiene sinusitis con costras y sangre desde hace 3 meses, tos y nódulos pulmonares cavitados. ¿Qué resultado de ANCA apoyaría más una granulomatosis con poliangeítis?
+= c-ANCA con anti-PR3 positivo
+- p-ANCA atípico con anti-MPO negativo
+- ANCA negativos con ANA positivos
+- Anti-MBG positivo aislado
+X: El c-ANCA corresponde casi siempre a anti-PR3, que es positivo en la mayoría de las granulomatosis con poliangeítis generalizadas; la poliangeítis microscópica se asocia más a anti-MPO.
+q: A 52-year-old man has had crusting, bloody sinusitis for 3 months, a cough and cavitating lung nodules. Which ANCA result would most support granulomatosis with polyangiitis?
+= c-ANCA with positive anti-PR3
+- Atypical p-ANCA with negative anti-MPO
+- Negative ANCA with positive ANA
+- Isolated positive anti-GBM
+x: c-ANCA almost always corresponds to anti-PR3, which is positive in most cases of generalised granulomatosis with polyangiitis; microscopic polyangiitis is more often associated with anti-MPO.

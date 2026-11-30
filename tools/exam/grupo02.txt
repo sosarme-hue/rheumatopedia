@@ -1,0 +1,19 @@
+enfermedades/arteritis-de-takayasu/ | Arteritis de Takayasu | Vasculitis
+enfermedades/granulomatosis-con-poliangeitis/ | Granulomatosis con poliangeítis | Vasculitis
+enfermedades/poliangeitis-microscopica/ | Poliangeítis microscópica | Vasculitis
+enfermedades/granulomatosis-eosinofilica-con-poliangeitis/ | Granulomatosis eosinofílica con poliangeítis | Vasculitis
+enfermedades/poliarteritis-nudosa/ | Poliarteritis nudosa | Vasculitis
+enfermedades/vasculitis-por-iga/ | Vasculitis por IgA | Vasculitis
+enfermedades/vasculitis-crioglobulinemica/ | Vasculitis crioglobulinémica | Vasculitis
+enfermedades/enfermedad-de-behcet/ | Enfermedad de Behçet | Vasculitis
+enfermedades/gota/ | Gota | Cristales y metabolismo
+enfermedades/deposito-de-pirofosfato-calcico/ | Depósito de pirofosfato cálcico (CPPD) | Cristales y metabolismo
+enfermedades/deposito-de-fosfato-calcico-basico/ | Depósito de fosfato cálcico básico | Cristales y metabolismo
+enfermedades/artropatia-por-hemocromatosis/ | Artropatía por hemocromatosis | Cristales y metabolismo
+enfermedades/fiebre-mediterranea-familiar/ | Fiebre mediterránea familiar | Autoinflamación y enfermedades raras
+enfermedades/sindrome-traps/ | Síndrome TRAPS | Autoinflamación y enfermedades raras
+enfermedades/sindromes-caps/ | Síndromes CAPS | Autoinflamación y enfermedades raras
+enfermedades/deficit-de-mevalonato-cinasa/ | Déficit de mevalonato cinasa | Autoinflamación y enfermedades raras
+enfermedades/enfermedad-de-still-del-adulto/ | Enfermedad de Still del adulto | Autoinflamación y enfermedades raras
+enfermedades/sindrome-vexas/ | Síndrome VEXAS | Autoinflamación y enfermedades raras
+enfermedades/policondritis-recidivante/ | Policondritis recidivante | Autoinflamación y enfermedades raras

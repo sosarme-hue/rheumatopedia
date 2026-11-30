@@ -1,0 +1,204 @@
+n-terapia-car-t-en-lupus-y|Chimeric antigen receptor T cell;CAR T cell
+n-anifrolumab-y-nuevas-dia|Interferon type I;Plasmacytoid dendritic cell
+n-obinutuzumab-y-voclospor|Lupus nephritis;Glomerulus (kidney)
+n-sindrome-vexas-una-enfer|Ubiquitin;Bone marrow examination
+n-prevencion-de-la-artriti|Abatacept;Hand
+n-inteligencia-artificial|Magnetic resonance imaging;Medical imaging
+n-inhibidores-de-jak-lo-qu|Janus kinase;JAK-STAT signaling pathway
+n-nuevos-tratamientos-para|Articular cartilage;Hyaline cartilage
+artritis-artritis-reumatoide|Rheumatoid arthritis
+artritis-artritis-psoriasica|Psoriatic arthritis;Dactylitis
+artritis-espondiloartritis-axial|Ankylosing spondylitis;Axial spondyloarthritis
+artritis-espondiloartritis-perife|Enthesitis;Spondyloarthropathy
+artritis-artritis-reactiva|Reactive arthritis;Keratoderma blennorrhagicum
+artritis-artritis-asociada-a-enfe|Enteropathic arthropathy;Inflammatory bowel disease
+artritis-artritis-indiferenciada|Arthritis;Synovitis
+artritis-reumatismo-palindromico|Palindromic rheumatism;Synovial joint
+sistemicas-lupus-eritematoso-sistem|Systemic lupus erythematosus;Malar rash
+sistemicas-enfermedad-de-sjogren|Sjögren's disease;Sjögren syndrome;Salivary gland
+sistemicas-esclerosis-sistemica|Systemic scleroderma;Sclerodactyly
+sistemicas-enfermedad-mixta-del-tej|Mixed connective tissue disease;Connective tissue
+sistemicas-conectivopatia-indiferen|Undifferentiated connective tissue disease;Connective tissue disease
+sistemicas-dermatomiositis|Dermatomyositis;Gottron's papules
+sistemicas-miopatia-necrosante-inmu|Necrotizing myopathy;Skeletal muscle
+sistemicas-miositis-por-cuerpos-de|Inclusion body myositis
+sistemicas-sindrome-antisintetasa|Antisynthetase syndrome;Mechanic's hands
+sistemicas-sindrome-antifosfolipido|Antiphospholipid syndrome;Livedo reticularis
+vasculitis-arteritis-de-celulas-gig|Giant cell arteritis;Superficial temporal artery
+vasculitis-arteritis-de-takayasu|Takayasu's arteritis;Aortic arch
+vasculitis-granulomatosis-con-polia|Granulomatosis with polyangiitis;Saddle nose
+vasculitis-poliangeitis-microscopic|Microscopic polyangiitis;Vasculitis
+vasculitis-granulomatosis-eosinofil|Eosinophilic granulomatosis with polyangiitis;Eosinophil
+vasculitis-poliarteritis-nudosa|Polyarteritis nodosa
+vasculitis-vasculitis-por-iga|IgA vasculitis;Purpura
+vasculitis-vasculitis-crioglobuline|Cryoglobulinemia;Cryoglobulinemic vasculitis
+vasculitis-enfermedad-de-behcet|Behçet's disease;Aphthous stomatitis
+cristales-gota|Gout;Tophus;Monosodium urate
+cristales-deposito-de-pirofosfato|Calcium pyrophosphate deposition disease;Chondrocalcinosis
+cristales-deposito-de-fosfato-calc|Calcific tendinitis;Hydroxyapatite
+cristales-artropatia-por-hemocroma|Hereditary haemochromatosis;Haemochromatosis
+autoinflamacion-fiebre-mediterranea-fami|Familial Mediterranean fever;Pyrin (protein)
+autoinflamacion-sindrome-traps|TNF receptor associated periodic syndrome
+autoinflamacion-sindromes-caps|Cryopyrin-associated periodic syndrome;Muckle–Wells syndrome;Urticaria
+autoinflamacion-deficit-de-mevalonato-ci|Mevalonate kinase deficiency;Mevalonate kinase
+autoinflamacion-enfermedad-de-still-del|Adult-onset Still's disease;Still's disease
+autoinflamacion-sindrome-vexas|VEXAS syndrome;Macrocytosis
+autoinflamacion-policondritis-recidivant|Relapsing polychondritis;Auricle (anatomy)
+autoinflamacion-enfermedad-relacionada-c|IgG4-related disease;Immunoglobulin G
+autoinflamacion-osteomielitis-cronica-no|Chronic recurrent multifocal osteomyelitis;SAPHO syndrome
+artrosis-artrosis-de-rodilla|Knee osteoarthritis;Knee
+artrosis-artrosis-de-cadera|Hip osteoarthritis;Hip
+artrosis-artrosis-de-manos|Heberden's node;Bouchard's nodes
+artrosis-artrosis-de-la-base-del|Thumb osteoarthritis;Carpometacarpal joint
+artrosis-espondilosis-cervical|Cervical spondylosis;Spondylosis
+artrosis-dolor-lumbar-inespecific|Low back pain;Lumbar vertebrae
+artrosis-estenosis-del-canal-lumb|Lumbar spinal stenosis;Spinal stenosis
+artrosis-hiperostosis-esqueletica|Diffuse idiopathic skeletal hyperostosis
+hueso-osteoporosis-posmenopaus|Osteoporosis;Bone density
+hueso-osteoporosis-en-el-varon|Kyphosis;Vertebral compression fracture
+hueso-osteoporosis-por-glucoco|Glucocorticoid-induced osteoporosis;Trabecula
+hueso-fracturas-por-fragilidad|Hip fracture;Fragility fracture
+hueso-osteomalacia|Osteomalacia;Rickets
+hueso-enfermedad-osea-de-paget|Paget's disease of bone
+hueso-osteonecrosis|Avascular necrosis;Osteonecrosis
+blandas-tendinopatia-del-manguit|Rotator cuff tendinopathy;Rotator cuff
+blandas-capsulitis-adhesiva|Adhesive capsulitis of the shoulder;Shoulder joint
+blandas-epicondilalgia-lateral|Tennis elbow;Lateral epicondyle of the humerus
+blandas-tenosinovitis-de-de-quer|De Quervain syndrome;Finkelstein's test
+blandas-dedo-en-resorte|Trigger finger
+blandas-sindrome-del-tunel-carpi|Carpal tunnel syndrome;Carpal tunnel
+blandas-sindrome-de-dolor-trocan|Greater trochanteric pain syndrome;Greater trochanter
+blandas-tendinopatia-aquilea|Achilles tendinitis;Achilles tendon
+blandas-fascitis-plantar|Plantar fasciitis;Plantar fascia
+dolor-fibromialgia|Fibromyalgia
+dolor-sindrome-de-dolor-region|Complex regional pain syndrome
+dolor-dolor-miofascial|Myofascial pain syndrome;Myofascial trigger point
+interfaces-polimialgia-reumatica|Polymyalgia rheumatica
+interfaces-artritis-idiopatica-juve|Juvenile idiopathic arthritis
+interfaces-enfermedad-de-kawasaki|Kawasaki disease
+interfaces-artritis-septica|Septic arthritis
+interfaces-artritis-de-lyme|Lyme disease;Erythema migrans;Ixodes scapularis
+interfaces-fiebre-reumatica-aguda|Rheumatic fever;Rheumatic heart disease
+interfaces-sarcoidosis|Sarcoidosis;Löfgren syndrome
+interfaces-fenomeno-de-raynaud|Raynaud syndrome
+interfaces-uveitis-y-escleritis|Uveitis;Scleritis
+interfaces-enfermedad-pulmonar-inte|Interstitial lung disease;Usual interstitial pneumonia
+interfaces-nefritis-lupica|Lupus nephritis
+interfaces-sindromes-reumaticos-par|Paraneoplastic syndrome;Hypertrophic osteoarthropathy
+d-pcr-y-vsg|Erythrocyte sedimentation rate;C-reactive protein
+d-factor-reumatoide-y-anti|Rheumatoid factor;Anti-citrullinated protein antibody
+d-ana-patrones-y-ena|Antinuclear antibody;Indirect immunofluorescence
+d-anti-adn-y-complemento-c|Anti-dsDNA antibodies;Complement system
+d-anca-pr3-y-mpo|Anti-neutrophil cytoplasmic antibody
+d-antifosfolipidos|Antiphospholipid antibodies;Lupus anticoagulant
+d-ck-y-autoanticuerpos-de|Creatine kinase;Myositis
+d-hla-b27|HLA-B27;Human leukocyte antigen
+d-urato-y-liquido-sinovial|Synovial fluid;Arthrocentesis
+d-hemograma-rinon-higado-y|Complete blood count;Blood test
+d-ecografia-y-doppler|Medical ultrasound;Musculoskeletal ultrasound
+d-radiografia-y-resonancia|Radiography;Magnetic resonance imaging
+d-densitometria-dxa|Dual-energy X-ray absorptiometry
+d-capilaroscopia|Nailfold capillaroscopy;Capillary
+d-biopsias-y-pruebas-de-or|Biopsy;Temporal artery biopsy
+d-seguridad-antes-de-inmun|Tuberculin skin test;Mantoux test
+q-un-ana-positivo-signific|Anti-nuclear antibody;HEp-2
+q-artrosis-y-artritis-son|Osteoarthritis
+q-la-fibromialgia-es-una-e|Tender points;Chronic pain
+q-se-pueden-dejar-los-cort|Prednisone;Adrenal gland
+q-el-frio-y-la-humedad-emp|Rain;Weather
+q-que-hago-si-me-olvido-un|Methotrexate;Pill organizer
+q-puedo-tomar-alcohol-con|Alcoholic drink;Wine glass
+q-cuando-ir-a-urgencias-po|Emergency department;Hospital
+q-las-enfermedades-reumati|Twin;Heredity
+q-esta-web-puede-diagnosti|Physician;Medical diagnosis
+c-moverse-con-un-plan-ejer|Walking;Aquatic therapy
+c-embarazo-fertilidad-y-la|Breastfeeding;Pregnancy
+c-vacunas-e-infecciones-co|Vaccination;Vaccine
+c-trabajo-descanso-y-auton|Occupational therapy;Ergonomics
+c-corazon-tabaco-y-metabol|Atherosclerosis;Tobacco smoking
+c-infancia-adolescencia-y|Adolescence;Pediatrics
+c-alimentacion-peso-y-supl|Mediterranean diet;Vegetable
+c-sueno-animo-y-dolor|Sleep;Insomnia
+c-como-afrontar-un-brote|Ice pack;Cryotherapy
+c-viajar-con-una-enfermeda|Air travel;Airport
+f-metotrexato|Methotrexate
+f-hidroxicloroquina|Hydroxychloroquine
+f-leflunomida|Leflunomide
+f-sulfasalazina|Sulfasalazine
+f-farmacos-anti-tnf|Tumor necrosis factor;Adalimumab;Infliximab
+f-anti-il-6-tocilizumab-y|Tocilizumab;Interleukin 6
+f-anti-il-17-y-anti-il-23|Interleukin 17;Secukinumab;Interleukin-23
+f-rituximab-y-abatacept|Rituximab;Abatacept;B cell
+f-belimumab-y-anifrolumab|Belimumab;B-cell activating factor
+f-anti-il-1-anakinra-y-can|Anakinra;Interleukin-1 family
+f-micofenolato-azatioprina|Mycophenolic acid;Azathioprine;Cyclophosphamide
+f-colchicina|Colchicine;Colchicum autumnale
+f-alopurinol-y-febuxostat|Allopurinol;Febuxostat;Xanthine oxidase
+f-bisfosfonatos|Bisphosphonate;Alendronic acid
+f-denosumab|Denosumab;RANKL;Osteoclast
+f-teriparatida-abaloparati|Teriparatide;Parathyroid hormone;Osteoblast
+p-philip-hench-y-edward-ke|Edward Calvin Kendall;Philip Showalter Hench;Cortisone
+p-alfred-baring-garrod-y-l|Alfred Baring Garrod
+p-augustin-jacob-landre-be|Augustin Jacob Landré-Beauvais;Salpêtrière
+p-moriz-kaposi-y-el-lupus|Moritz Kaposi
+p-malcolm-hargraves-y-la-c|LE cell;Mayo Clinic
+p-henrik-sjogren|Henrik Sjögren
+p-hulusi-behcet|Hulusi Behçet
+p-tomisaku-kawasaki|Tomisaku Kawasaki
+p-graham-hughes-y-el-sindr|Graham R. V. Hughes;St Thomas' Hospital
+p-george-frederic-still|George Frederic Still;Great Ormond Street Hospital
+v-das28-cdai-y-sdai|Disease Activity Score;Metacarpophalangeal joint
+v-asdas-y-basdai|Bath Ankylosing Spondylitis Disease Activity Index;Sacroiliac joint
+v-dapsa-y-mda-en-artritis|Psoriasis;Nail psoriasis
+v-sledai-bilag-y-slicc-en|SLEDAI;Discoid lupus erythematosus
+v-haq-y-medidas-de-funcion|Health Assessment Questionnaire;Activities of daily living
+v-frax-y-t-score|FRAX;T-score
+v-criterios-de-clasificaci|Medical classification;Clinical trial
+v-valores-de-referencia-en|Reference range;Blood test
+s-dolor-articular-como-dis|Arthralgia;Joint
+s-articulaciones-hinchadas|Joint effusion;Knee effusion
+s-rigidez-matutina|Morning stiffness;Stiffness
+s-dolor-de-espalda-inflama|Back pain;Sacroiliitis
+s-dolor-de-hombro|Shoulder problem;Shoulder
+s-dolor-de-rodilla|Knee pain;Patella
+s-dolor-de-manos-y-dedos|Hand;Swan neck deformity
+s-dolor-generalizado-y-fat|Fatigue;Fatigue (medical)
+s-sequedad-de-ojos-y-boca|Dry eye syndrome;Xerostomia
+s-debilidad-muscular|Muscle weakness;Gowers's sign
+s-fiebre-recurrente-e-infl|Periodic fever syndrome;Fever
+s-manchas-en-la-piel-fotos|Photosensitivity;Cutaneous lupus erythematosus
+g-guia-de-artritis-reumato|Rheumatoid nodule;Ulnar deviation
+g-guia-de-lupus-eritematos|Lupus erythematosus;Hydroxychloroquine
+g-guia-de-artritis-psorias|Psoriasis;Psoriatic arthritis
+g-guia-de-espondiloartriti|Bamboo spine;Sacroiliitis
+g-guia-de-gota|Tophus;Uric acid
+g-guia-de-osteoporosis|Bone density;Trabecular bone
+g-guia-de-polimialgia-reum|Temporal arteritis;Superficial temporal artery
+g-guia-de-vasculitis-asoci|ANCA-associated vasculitis;Glomerulonephritis
+g-guia-de-esclerosis-siste|Scleroderma;Digital ulcer
+g-guia-de-artrosis-de-cade|Osteoarthritis;Hip replacement
+g-guia-de-fibromialgia|Tai chi;Aerobic exercise
+g-guia-de-embarazo-y-lacta|Pregnancy;Prenatal care
+t-ejercicio-fisioterapia-y|Physical therapy;Occupational therapy
+t-analgesicos-y-aine|Nonsteroidal anti-inflammatory drug;Ibuprofen
+t-glucocorticoides|Glucocorticoid;Cortisol
+t-fame-convencionales|Disease-modifying antirheumatic drug
+t-biologicos-y-biosimilare|Monoclonal antibody;Biosimilar
+t-inhibidores-de-jak|Tofacitinib;Baricitinib
+t-inmunosupresores-y-terap|Immunosuppressive drug;Cyclosporine
+t-tratamiento-de-la-gota|Uric acid;Allopurinol
+t-tratamiento-de-la-osteop|Zoledronic acid;Alendronic acid
+t-infiltraciones-y-artroce|Joint injection;Arthrocentesis
+t-dolor-sueno-y-apoyo-psic|Cognitive behavioral therapy;Mindfulness
+t-cirugia-y-rehabilitacion|Knee replacement;Hip replacement
+e|Rheumatology;Joint
+s|Arthralgia;Pain
+d|Medical laboratory;Radiography
+t|Physical therapy;Medication
+f|Medication;Tablet (pharmacy)
+g|Medical guideline;Rheumatology
+v|Rating scale;Medical test
+c|Exercise;Healthy diet
+n|Clinical trial;Laboratory
+p|History of medicine;Mayo Clinic
+q|Patient;Physician

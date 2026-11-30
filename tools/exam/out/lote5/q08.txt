@@ -1,0 +1,279 @@
+@artritis|est|guias-de-actuacion/guia-de-artritis-reumatoide/|sinovitis persistente
+Q: Una mujer de 45 años tiene dos muñecas hinchadas desde hace dos meses, con factor reumatoide negativo. ¿Qué es lo indicado?
+= Derivarla de forma preferente a reumatología
+- Esperar a que el factor reumatoide se positivice
+- Tratarla solo con antiinflamatorios y revisar en un año
+- Pedir una nueva analítica dentro de seis meses
+X: La sinovitis persistente sin causa clara es motivo de derivación preferente aunque la analítica sea normal; hasta un tercio de las artritis reumatoides son seronegativas.
+q: A 45-year-old woman has had two swollen wrists for two months, with negative rheumatoid factor. What is appropriate?
+= Refer her promptly to rheumatology
+- Wait until the rheumatoid factor turns positive
+- Treat her with anti-inflammatories only and review in a year
+- Repeat the blood tests in six months
+x: Persistent synovitis without a clear cause warrants prompt referral even if blood tests are normal; up to a third of rheumatoid arthritis cases are seronegative.
+
+@tratamiento|est|guias-de-actuacion/guia-de-lupus-eritematoso-sistemico/|hidroxicloroquina
+Q: ¿Qué fármaco recomiendan las guías para todas las personas con lupus, salvo contraindicación?
+= Hidroxicloroquina
+- Ciclofosfamida
+- Rituximab
+- Colchicina
+X: La hidroxicloroquina reduce brotes, daño orgánico, trombosis y mortalidad, y es la base del tratamiento del lupus.
+q: Which medicine do guidelines recommend for everyone with lupus, unless contraindicated?
+= Hydroxychloroquine
+- Cyclophosphamide
+- Rituximab
+- Colchicine
+x: Hydroxychloroquine reduces flares, organ damage, thrombosis and mortality, and is the cornerstone of lupus treatment.
+
+@artritis|est|guias-de-actuacion/guia-de-artritis-psoriasica/|dactilitis
+Q: Una persona con psoriasis tiene un dedo del pie entero hinchado «en salchicha». ¿Cómo se llama este hallazgo?
+= Dactilitis
+- Tofo
+- Nódulo de Heberden
+- Esclerodactilia
+X: La dactilitis (inflamación de un dedo entero) es un rasgo característico de la artritis psoriásica y suma un punto en los criterios CASPAR.
+q: A person with psoriasis has a whole toe swollen like a "sausage". What is this finding called?
+= Dactylitis
+- Tophus
+- Heberden's node
+- Sclerodactyly
+x: Dactylitis (inflammation of a whole digit) is a hallmark of psoriatic arthritis and scores one point in the CASPAR criteria.
+
+@diagnostico|est|guias-de-actuacion/guia-de-espondiloartritis-axial/|HLA-B27
+Q: ¿Por qué un HLA-B27 positivo no basta para diagnosticar una espondiloartritis axial?
+= Porque lo tiene alrededor del 8 % de la población sana
+- Porque solo aparece en mujeres mayores de 60 años
+- Porque es negativo en la mayoría de los pacientes
+- Porque solo se detecta durante un brote
+X: El HLA-B27 es positivo en la mayoría de los pacientes de origen europeo, pero también en alrededor del 8 % de la población sana; por sí solo no diagnostica.
+q: Why is a positive HLA-B27 not enough to diagnose axial spondyloarthritis?
+= Because around 8% of healthy people carry it
+- Because it only occurs in women over 60
+- Because it is negative in most patients
+- Because it can only be detected during a flare
+x: HLA-B27 is positive in most patients of European origin, but also in around 8% of healthy people; on its own it is not diagnostic.
+
+@tratamiento|est|guias-de-actuacion/guia-de-gota/|no debe suspenderlo
+Q: Una persona que toma alopurinol desde hace meses sufre un ataque de gota. ¿Qué debe hacer con el alopurinol?
+= Seguir tomándolo y tratar el ataque
+- Suspenderlo hasta que pase el ataque
+- Duplicar la dosis ese mismo día
+- Cambiarlo por aspirina
+X: Si la persona ya toma alopurinol o febuxostat no debe suspenderlo durante el ataque; el ataque se trata aparte con colchicina, AINE o corticoide.
+q: A person who has been taking allopurinol for months has a gout attack. What should they do with the allopurinol?
+= Keep taking it and treat the attack
+- Stop it until the attack settles
+- Double the dose that same day
+- Replace it with aspirin
+x: If the person already takes allopurinol or febuxostat they should not stop it during an attack; the attack is treated separately with colchicine, an NSAID or a glucocorticoid.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-osteoporosis/|efecto rebote
+Q: Una paciente lleva tres años con denosumab y quiere dejarlo. ¿Qué recomiendan las guías?
+= Pasar a un bisfosfonato para evitar el efecto rebote
+- Suspenderlo sin más, porque su efecto dura años
+- Espaciar las dosis a una al año
+- Cambiar a calcio y vitamina D solos
+X: Al suspender el denosumab hay un efecto rebote con riesgo de fracturas vertebrales múltiples; por eso se sigue de un bisfosfonato o se mantiene de forma indefinida.
+q: A patient has been on denosumab for three years and wants to stop. What do the guidelines recommend?
+= Move on to a bisphosphonate to avoid the rebound effect
+- Simply stop it, as its effect lasts for years
+- Space the doses out to once a year
+- Switch to calcium and vitamin D alone
+x: Stopping denosumab causes a rebound effect with a risk of multiple vertebral fractures; it is therefore followed by a bisphosphonate or continued indefinitely.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-polimialgia-reumatica-y-arteritis-de-celulas-gigantes/|upadacitinib
+Q: ¿Qué fármaco oral se autorizó en 2025 como ahorrador de corticoide en la arteritis de células gigantes?
+= Upadacitinib
+- Apremilast
+- Hidroxicloroquina
+- Colchicina
+X: El upadacitinib 15 mg/día (ensayo SELECT-GCA) se autorizó en abril de 2025 para la ACG; como todo JAKi, exige valorar el riesgo cardiovascular, trombótico y oncológico.
+q: Which oral medicine was authorised in 2025 as a glucocorticoid-sparing agent in giant cell arteritis?
+= Upadacitinib
+- Apremilast
+- Hydroxychloroquine
+- Colchicine
+x: Upadacitinib 15 mg/day (SELECT-GCA trial) was authorised for GCA in April 2025; like any JAK inhibitor, it requires weighing cardiovascular, thrombotic and cancer risk.
+
+@tratamiento|pro|guias-de-actuacion/guia-de-vasculitis-asociadas-a-anca/|avacopán
+Q: ¿Cuál es el mecanismo del avacopán, usado para reducir el corticoide en las vasculitis ANCA?
+= Inhibe el receptor del C5a del complemento
+- Bloquea la interleucina 5
+- Destruye los linfocitos B CD20
+- Inhibe la xantina oxidasa
+X: El avacopán es un inhibidor del receptor C5a (30 mg cada 12 horas) que, junto con rituximab o ciclofosfamida, permite reducir el corticoide (ensayo ADVOCATE).
+q: What is the mechanism of avacopan, used to reduce glucocorticoid in ANCA vasculitis?
+= It inhibits the complement C5a receptor
+- It blocks interleukin 5
+- It depletes CD20 B lymphocytes
+- It inhibits xanthine oxidase
+x: Avacopan is a C5a receptor inhibitor (30 mg every 12 hours) that, with rituximab or cyclophosphamide, allows glucocorticoid reduction (ADVOCATE trial).
+
+@tratamiento|pro|guias-de-actuacion/guia-de-esclerosis-sistemica/|micofenolato
+Q: Según ACR/CHEST 2023, ¿cuál es la primera línea preferente en la enfermedad pulmonar intersticial de la esclerosis sistémica?
+= Micofenolato
+- Prednisona a dosis alta
+- Hidroxicloroquina
+- Bosentán
+X: ACR/CHEST 2023 prefiere el micofenolato como primera línea y recomienda firmemente no usar corticoides como tratamiento inicial de la EPI de la ES.
+q: According to ACR/CHEST 2023, what is the preferred first-line treatment for interstitial lung disease in systemic sclerosis?
+= Mycophenolate
+- High-dose prednisone
+- Hydroxychloroquine
+- Bosentan
+x: ACR/CHEST 2023 prefers mycophenolate as first line and strongly advises against glucocorticoids as initial treatment of SSc-ILD.
+
+@diagnostico|est|guias-de-actuacion/guia-de-artrosis-de-cadera-rodilla-y-mano/|NG226
+Q: Según NICE NG226, ¿cuándo puede diagnosticarse la artrosis sin radiografía?
+= Con 45 años o más, dolor con la actividad y rigidez matutina de 30 minutos como máximo
+- A cualquier edad, si el factor reumatoide y la PCR son normales
+- Con dolor nocturno intenso y rigidez matutina de más de una hora
+- Solo tras una resonancia magnética normal
+X: NICE propone el diagnóstico clínico con 45 años o más, dolor articular relacionado con la actividad y rigidez matutina ausente o de 30 minutos como máximo.
+q: According to NICE NG226, when can osteoarthritis be diagnosed without an X-ray?
+= Aged 45 or over, activity-related pain and morning stiffness of 30 minutes at most
+- At any age, if rheumatoid factor and CRP are normal
+- With severe night pain and morning stiffness lasting over an hour
+- Only after a normal MRI scan
+x: NICE proposes a clinical diagnosis at 45 or over, with activity-related joint pain and no morning stiffness or stiffness lasting 30 minutes at most.
+
+@tratamiento|est|guias-de-actuacion/guia-de-fibromialgia/|opioides potentes
+Q: ¿Qué tratamientos desaconseja EULAR de forma fuerte en la fibromialgia?
+= Opioides potentes y corticoides
+- Amitriptilina y duloxetina
+- Taichí y yoga
+- Terapia cognitivo-conductual e hidroterapia
+X: EULAR se posiciona fuertemente en contra de los opioides potentes, los corticoides, la hormona del crecimiento y el oxibato sódico por sus riesgos sin beneficio demostrado.
+q: Which treatments does EULAR strongly advise against in fibromyalgia?
+= Strong opioids and glucocorticoids
+- Amitriptyline and duloxetine
+- Tai chi and yoga
+- Cognitive behavioural therapy and hydrotherapy
+x: EULAR strongly recommends against strong opioids, glucocorticoids, growth hormone and sodium oxybate because of their risks without proven benefit.
+
+@autoinmunidad|est|guias-de-actuacion/guia-de-embarazo-y-lactancia-en-enfermedades-reumaticas/|preeclampsia
+Q: ¿Para qué se añade aspirina a dosis baja en el embarazo de una mujer con lupus?
+= Para prevenir la preeclampsia
+- Para bajar los anti-ADN
+- Para tratar la artritis
+- Para acelerar la maduración pulmonar fetal
+X: La aspirina a dosis baja, desde antes de la semana 16, reduce el riesgo de preeclampsia, sobre todo si hay nefritis previa o antifosfolípidos.
+q: Why is low-dose aspirin added in the pregnancy of a woman with lupus?
+= To prevent pre-eclampsia
+- To lower anti-DNA levels
+- To treat arthritis
+- To speed up fetal lung maturation
+x: Low-dose aspirin, started before week 16, reduces the risk of pre-eclampsia, especially with previous nephritis or antiphospholipid antibodies.
+
+@diagnostico|est|escalas-y-valores/das28-cdai-y-sdai/|curado
+Q: Una paciente con artritis reumatoide tiene un DAS28 de 2,5. ¿Qué significa?
+= Que está en remisión con su tratamiento actual
+- Que está curada y puede dejar los fármacos
+- Que tiene actividad alta y debe cambiar de fármaco
+- Que el diagnóstico de artritis era erróneo
+X: Un DAS28 < 2,6 indica remisión, es decir, actividad mínima con el tratamiento actual; no significa curación ni que se pueda retirar el tratamiento sin riesgo.
+q: A patient with rheumatoid arthritis has a DAS28 of 2.5. What does it mean?
+= She is in remission on her current treatment
+- She is cured and can stop her medicines
+- She has high activity and must switch drugs
+- The diagnosis of arthritis was wrong
+x: A DAS28 < 2.6 indicates remission, meaning minimal activity on current treatment; it does not mean cure or that treatment can be withdrawn without risk.
+
+@diagnostico|pro|escalas-y-valores/asdas-y-basdai/|0,9
+Q: Según la definición de brote propuesta por ASAS, ¿qué cambio del ASDAS indica un empeoramiento relevante?
+= Un aumento de 0,9 o más
+- Un descenso de 1,1 o más
+- Un descenso de 2,0 o más
+- Un aumento de 0,1 o más
+X: Un aumento ≥ 0,9 es empeoramiento relevante; un descenso ≥ 1,1 es mejoría clínicamente importante y ≥ 2,0, mejoría mayor.
+q: According to the flare definition proposed by ASAS, which change in ASDAS indicates a relevant worsening?
+= An increase of 0.9 or more
+- A decrease of 1.1 or more
+- A decrease of 2.0 or more
+- An increase of 0.1 or more
+x: An increase ≥ 0.9 is a relevant worsening; a decrease ≥ 1.1 is a clinically important improvement and ≥ 2.0 a major improvement.
+
+@diagnostico|est|escalas-y-valores/dapsa-y-mda-en-artritis-psoriasica/|5 de estos 7
+Q: ¿Cuántos criterios hay que cumplir para alcanzar la actividad mínima de la enfermedad (MDA) en la artritis psoriásica?
+= Al menos 5 de 7
+- Al menos 2 de 7
+- Los 10 criterios
+- Solo el de articulaciones tumefactas
+X: La MDA se cumple con al menos 5 de los 7 criterios (articulaciones, piel, dolor, valoración global, HAQ y entesis).
+q: How many criteria must be met to achieve minimal disease activity (MDA) in psoriatic arthritis?
+= At least 5 of 7
+- At least 2 of 7
+- All 10 criteria
+- Only the swollen joint criterion
+x: MDA is met with at least 5 of the 7 criteria (joints, skin, pain, global assessment, HAQ and entheses).
+
+@diagnostico|pro|escalas-y-valores/sledai-bilag-y-slicc-en-lupus/|10 días
+Q: ¿A qué periodo se refieren las manifestaciones que puntúa el SLEDAI-2K?
+= A los últimos 10 días
+- A los últimos 6 meses
+- Al último año
+- A toda la evolución desde el diagnóstico
+X: El SLEDAI-2K puntúa 24 manifestaciones presentes en los últimos 10 días, cada una con un peso fijo.
+q: To which period do the manifestations scored by SLEDAI-2K refer?
+= The last 10 days
+- The last 6 months
+- The last year
+- The whole course since diagnosis
+x: SLEDAI-2K scores 24 manifestations present in the last 10 days, each with a fixed weight.
+
+@artrosis-dolor|est|escalas-y-valores/haq-y-medidas-de-funcion/|WOMAC
+Q: ¿Qué escala de función se usa en la artrosis de rodilla y de cadera?
+= WOMAC
+- BASFI
+- SLEDAI
+- DAPSA
+X: El WOMAC (dolor, rigidez y función) se usa en artrosis de rodilla y cadera; el BASFI es de la espondiloartritis axial.
+q: Which function scale is used in knee and hip osteoarthritis?
+= WOMAC
+- BASFI
+- SLEDAI
+- DAPSA
+x: WOMAC (pain, stiffness and function) is used in knee and hip osteoarthritis; BASFI is for axial spondyloarthritis.
+
+@diagnostico|pro|escalas-y-valores/frax-y-t-score/|Z-score
+Q: En una mujer de 35 años antes de la menopausia, ¿qué valor de la densitometría se usa y cuál obliga a buscar causas?
+= El Z-score; −2,0 o menos
+- El T-score; −2,5 o menos
+- El T-score; −1,0 o menos
+- El FRAX; más del 20 %
+X: Antes de la menopausia, en varones menores de 50 y en niños se usa el Z-score; ≤ −2,0 se informa «por debajo de lo esperado para la edad» y obliga a buscar causas secundarias.
+q: In a 35-year-old premenopausal woman, which densitometry value is used, and which result requires a search for causes?
+= The Z-score; −2.0 or lower
+- The T-score; −2.5 or lower
+- The T-score; −1.0 or lower
+- FRAX; more than 20%
+x: Before the menopause, in men under 50 and in children, the Z-score is used; ≤ −2.0 is reported as "below the expected range for age" and requires a search for secondary causes.
+
+@diagnostico|est|escalas-y-valores/criterios-de-clasificacion-que-son-y-que-no-son/|artritis indiferenciada
+Q: Una persona con artritis de pocas semanas no cumple todavía los criterios ACR/EULAR 2010 de artritis reumatoide. ¿Qué es correcto?
+= Puede tener la enfermedad y el tratamiento no debe esperar a sumar puntos
+- Se descarta la artritis reumatoide para siempre
+- No debe recibir ningún tratamiento
+- Debe esperar a cumplir los criterios para ser derivada
+X: No cumplir criterios no excluye la enfermedad, sobre todo al inicio; mientras tanto se habla de artritis indiferenciada y se trata según el juicio clínico.
+q: A person with arthritis of a few weeks' duration does not yet meet the ACR/EULAR 2010 rheumatoid arthritis criteria. What is correct?
+= They may have the disease, and treatment should not wait for points to add up
+- Rheumatoid arthritis is ruled out for good
+- They should receive no treatment
+- They must meet the criteria before being referred
+x: Not meeting criteria does not exclude the disease, especially early on; meanwhile it is called undifferentiated arthritis and treated on clinical judgement.
+
+@diagnostico|est|escalas-y-valores/criterios-de-clasificacion-que-son-y-que-no-son/|homogéneos
+Q: ¿Para qué se diseñan los criterios de clasificación en reumatología?
+= Para que los estudios incluyan grupos de pacientes homogéneos
+- Para diagnosticar a cada paciente en la consulta
+- Para decidir qué fármaco recetar
+- Para medir la actividad en cada visita
+X: Son una herramienta de investigación que prioriza la especificidad; el diagnóstico lo hace el médico integrando toda la información.
+q: What are classification criteria in rheumatology designed for?
+= To ensure studies include homogeneous groups of patients
+- To diagnose each patient in clinic
+- To decide which medicine to prescribe
+- To measure activity at each visit
+x: They are a research tool that prioritises specificity; diagnosis is made by the doctor integrating all the information.

@@ -1,0 +1,279 @@
+@diagnostico|est|enfermedades/nefritis-lupica/|biopsia renal
+Q: En una persona con lupus, ¿a partir de qué cociente proteína/creatinina en orina se considera la proteinuria significativa y se indica biopsia renal?
+= 0,5 g/g o más
+- 3,5 g/g o más
+- 0,05 g/g o más
+- 2 g/g o más
+X: Un cociente proteína/creatinina ≥ 0,5 g/g (o ≥ 0,5 g/día), o un sedimento activo, indica biopsia renal, que define la clase y el tratamiento; 3,5 g/día es ya rango nefrótico.
+q: In a person with lupus, from what urine protein/creatinine ratio is proteinuria considered significant and a kidney biopsy indicated?
+= 0.5 g/g or more
+- 3.5 g/g or more
+- 0.05 g/g or more
+- 2 g/g or more
+x: A protein/creatinine ratio ≥ 0.5 g/g (or ≥ 0.5 g/day), or an active sediment, is an indication for kidney biopsy, which defines the class and treatment; 3.5 g/day is already the nephrotic range.
+
+@diagnostico|pro|enfermedades/sindromes-reumaticos-paraneoplasicos/|anti-TIF1
+Q: En un adulto de 58 años con dermatomiositis, ¿qué anticuerpo indica el mayor riesgo de cáncer asociado y obliga a una búsqueda extensa?
+= Anti-TIF1γ
+- Anti-Jo-1 (antisintetasa)
+- Anti-MDA5
+- Anti-ARN U1
+X: El anti-TIF1γ (y en menor medida el anti-NXP2) marca un riesgo alto de cáncer; los anticuerpos antisintetasa se asocian a un riesgo más bajo que otras miositis.
+q: In a 58-year-old adult with dermatomyositis, which antibody indicates the highest risk of associated cancer and calls for an extensive search?
+= Anti-TIF1γ
+- Anti-Jo-1 (antisynthetase)
+- Anti-MDA5
+- Anti-U1 RNP
+x: Anti-TIF1γ (and to a lesser degree anti-NXP2) marks a high cancer risk; antisynthetase antibodies are associated with a lower risk than other myositis types.
+
+@diagnostico|est|sintomas/dolor-articular-como-distinguir-sus-causas/|artritis septica
+Q: Un hombre de 70 años con prótesis de rodilla tiene esa rodilla caliente, hinchada y muy dolorosa desde ayer, con fiebre de 38,5 °C. ¿Qué debe hacer?
+= Acudir a urgencias el mismo día
+- Pedir cita con el médico de familia para la semana próxima
+- Aplicar calor local y tomar un antiinflamatorio unos días
+- Tomar corticoides que le sobraron y esperar a ver si cede
+X: Una articulación caliente, hinchada y muy dolorosa con fiebre, sobre todo en una prótesis, puede ser una artritis séptica, que destruye el cartílago en pocos días y requiere drenaje y antibióticos urgentes.
+q: A 70-year-old man with a knee replacement has had a hot, swollen and very painful knee since yesterday, with a fever of 38.5 °C. What should he do?
+= Go to the emergency department the same day
+- Book an appointment with his GP for next week
+- Apply local heat and take an anti-inflammatory for a few days
+- Take leftover corticosteroids and wait to see if it settles
+x: A hot, swollen and very painful joint with fever, especially a prosthetic one, may be septic arthritis, which destroys cartilage within days and needs urgent drainage and antibiotics.
+
+@tratamiento|est|sintomas/articulaciones-hinchadas/|infiltrar
+Q: Una rodilla está hinchada y caliente y no se ha descartado una infección. ¿Qué tratamiento debe evitarse hasta tener resultados?
+= Infiltrar un corticoide en la articulación
+- Extraer líquido para analizarlo
+- Aplicar frío local durante 15-20 minutos
+- Mantener la articulación en reposo relativo
+X: No se debe infiltrar corticoide en una articulación con sospecha de infección hasta descartarla; la punción diagnóstica, en cambio, es la prueba clave.
+q: A knee is swollen and warm and infection has not been excluded. Which treatment should be avoided until results are available?
+= Injecting a corticosteroid into the joint
+- Aspirating fluid for analysis
+- Applying a cold pack for 15-20 minutes
+- Keeping the joint relatively rested
+x: A corticosteroid should not be injected into a joint with suspected infection until infection is ruled out; diagnostic aspiration, by contrast, is the key test.
+
+@tratamiento|pro|sintomas/rigidez-matutina/|liberacion modificada
+Q: ¿Qué ventaja teórica tiene la prednisona de liberación modificada en la artritis reumatoide?
+= Se toma de noche y actúa de madrugada, cuando sube la inflamación
+- Se administra una vez al mes por vía intramuscular profunda
+- No produce ningún efecto adverso de los corticoides
+- Permite suspender el metotrexato de forma definitiva
+X: En el ensayo CAPRA-1 redujo algo más la duración de la rigidez matutina que la prednisona convencional, al coincidir su liberación con el pico nocturno de interleucina 6.
+q: What is the theoretical advantage of modified-release prednisone in rheumatoid arthritis?
+= It is taken at night and acts in the early hours, when inflammation rises
+- It is given monthly by deep intramuscular injection
+- It causes none of the adverse effects of corticosteroids
+- It allows methotrexate to be stopped permanently
+x: In the CAPRA-1 trial it reduced the duration of morning stiffness slightly more than conventional prednisone, as its release coincides with the night-time peak of interleukin 6.
+
+@diagnostico|est|sintomas/dolor-de-espalda-inflamatorio-o-mecanico/|NG59
+Q: Una mujer de 38 años tiene lumbalgia mecánica desde hace dos semanas, sin señales de alarma. Según NICE NG59, ¿qué prueba de imagen conviene pedir?
+= Ninguna de rutina en atención primaria
+- Resonancia lumbar urgente
+- Radiografía de columna completa
+- Gammagrafía ósea
+X: En el dolor mecánico sin señales de alarma no se recomienda imagen de rutina: los hallazgos degenerativos son muy frecuentes en personas sin dolor y pueden generar preocupación y tratamientos innecesarios.
+q: A 38-year-old woman has had mechanical low back pain for two weeks, with no red flags. According to NICE NG59, which imaging test should be requested?
+= No routine imaging in primary care
+- An urgent lumbar MRI scan
+- A whole-spine X-ray
+- A bone scan
+x: In mechanical pain without red flags routine imaging is not recommended: degenerative findings are very common in people without pain and can cause worry and unnecessary treatment.
+
+@tratamiento|est|sintomas/dolor-de-hombro/|ejercicio progresivo
+Q: ¿Cuál es el tratamiento de primera elección de una tendinopatía del manguito rotador sin señales de alarma?
+= Adaptar la actividad y hacer ejercicio progresivo 6-12 semanas
+- Inmovilizar el hombro con un cabestrillo durante tres semanas
+- Cirugía de descompresión subacromial precoz por artroscopia
+- Infiltraciones de corticoide cada mes como tratamiento único
+X: La base es la explicación, adaptar (no abandonar) la actividad y el ejercicio progresivo de fortalecimiento; la infiltración alivia a corto plazo si el dolor impide el ejercicio.
+q: What is the first-line treatment for rotator cuff tendinopathy without red flags?
+= Modifying activity and progressive exercise for 6-12 weeks
+- Immobilising the shoulder in a sling for three weeks
+- Early arthroscopic subacromial decompression surgery
+- Monthly corticosteroid injections as the only treatment
+x: The mainstay is explanation, modifying (not abandoning) activity and progressive strengthening exercise; an injection gives short-term relief if pain prevents exercise.
+
+@diagnostico|pro|sintomas/dolor-de-rodilla/|Ottawa
+Q: Tras una torsión de rodilla, ¿cuál de estos hallazgos indica pedir una radiografía según las reglas de Ottawa?
+= Incapacidad para flexionar la rodilla a 90°
+- Edad de 40 años
+- Dolor a la presión de la interlínea interna
+- Derrame articular leve sin otros hallazgos
+X: Las reglas de Ottawa piden radiografía si hay al menos uno de estos criterios: 55 años o más, dolor aislado de la rótula, dolor de la cabeza del peroné, no poder flexionar a 90° o no poder dar cuatro pasos apoyando.
+q: After a knee twisting injury, which of these findings calls for an X-ray according to the Ottawa knee rules?
+= Inability to flex the knee to 90°
+- Age 40
+- Tenderness over the medial joint line
+- A mild joint effusion with no other findings
+x: The Ottawa rules call for an X-ray if at least one criterion is met: age 55 or over, isolated patellar tenderness, tenderness of the fibular head, inability to flex to 90° or inability to take four weight-bearing steps.
+
+@artritis|est|sintomas/dolor-de-manos-y-dedos/|nudillos
+Q: ¿Qué patrón de afectación de las manos orienta más a una artritis reumatoide?
+= Nudillos y muñecas de ambos lados, con hinchazón blanda
+- Nódulos duros en las articulaciones junto a la uña
+- Dolor solo en la base del pulgar al pinzar o girar llaves
+- Un único dedo hinchado por completo, «en salchicha»
+X: La artritis reumatoide afecta de forma simétrica a metacarpofalángicas, interfalángicas proximales y muñecas, con rigidez de más de una hora; los nódulos distales son de artrosis y la dactilitis sugiere artritis psoriásica.
+q: Which pattern of hand involvement points most towards rheumatoid arthritis?
+= Knuckles and wrists on both sides, with soft swelling
+- Hard nodules over the joints next to the nails
+- Pain only at the base of the thumb when pinching or turning keys
+- A single finger swollen along its whole length like a sausage
+x: Rheumatoid arthritis symmetrically affects the metacarpophalangeal and proximal interphalangeal joints and wrists, with stiffness lasting more than an hour; distal nodules point to osteoarthritis and dactylitis suggests psoriatic arthritis.
+
+@diagnostico|est|sintomas/dolor-de-manos-y-dedos/|capilaroscopia
+Q: Una mujer de 45 años empieza con dedos que se ponen blancos con el frío, asimétricos, y dedos hinchados. ¿Qué pruebas están indicadas?
+= ANA y capilaroscopia
+- Solo una radiografía de manos
+- Un estudio de conducción nerviosa
+- Ácido úrico y cultivo de piel
+X: Un Raynaud que empieza después de los 30-40 años, asimétrico o con dedos hinchados es una señal de alarma de conectivopatía; la capilaroscopia muestra capilares dilatados o ausentes en la esclerosis sistémica.
+q: A 45-year-old woman develops asymmetric fingers that turn white in the cold, together with swollen fingers. Which tests are indicated?
+= ANA and nailfold capillaroscopy
+- A hand X-ray only
+- A nerve conduction study
+- Uric acid and a skin culture
+x: Raynaud's starting after the age of 30-40, asymmetric or with swollen fingers is a red flag for connective tissue disease; capillaroscopy shows dilated or missing capillaries in systemic sclerosis.
+
+@diagnostico|pro|sintomas/dolor-generalizado-y-fatiga/|WPI
+Q: Según los criterios de fibromialgia del ACR revisados en 2016, ¿qué combinación cumple el requisito de dolor y gravedad de síntomas?
+= Índice de dolor generalizado (WPI) ≥ 7 y escala de gravedad (SSS) ≥ 5
+- Al menos 11 de 18 puntos gatillo dolorosos a la presión digital
+- WPI ≥ 2 y SSS ≥ 2, con PCR elevada y VSG normal
+- WPI ≥ 4 y SSS ≥ 3, con ANA positivo a título bajo
+X: Se exige WPI ≥ 7 y SSS ≥ 5 (o WPI 4-6 y SSS ≥ 9), dolor en al menos 4 de 5 regiones y síntomas durante 3 meses o más; ya no se cuentan puntos gatillo y el diagnóstico es válido aunque haya otras enfermedades.
+q: According to the 2016 revised ACR fibromyalgia criteria, which combination meets the pain and symptom severity requirement?
+= Widespread pain index (WPI) ≥ 7 and symptom severity scale (SSS) ≥ 5
+- At least 11 of 18 tender points on digital pressure
+- WPI ≥ 2 and SSS ≥ 2, with raised CRP and normal ESR
+- WPI ≥ 4 and SSS ≥ 3, with low-titre positive ANA
+x: WPI ≥ 7 and SSS ≥ 5 (or WPI 4-6 and SSS ≥ 9) are required, with pain in at least 4 of 5 regions and symptoms for 3 months or more; tender points are no longer counted and the diagnosis is valid even if other diseases are present.
+
+@tratamiento|est|sintomas/sequedad-de-ojos-y-boca/|JOQUER
+Q: En la enfermedad de Sjögren, ¿para qué es útil la hidroxicloroquina?
+= Para el dolor articular, aunque no mejora la sequedad
+- Para curar la sequedad de ojos y boca
+- Para estimular la saliva en glándulas muy dañadas
+- Para prevenir las caries
+X: El ensayo JOQUER (2014) mostró que la hidroxicloroquina no mejora la sequedad; se usa para el dolor articular y algunas manifestaciones cutáneas, con controles de retina.
+q: In Sjögren's disease, what is hydroxychloroquine useful for?
+= Joint pain, although it does not improve dryness
+- Curing dryness of the eyes and mouth
+- Stimulating saliva in badly damaged glands
+- Preventing dental caries
+x: The JOQUER trial (2014) showed that hydroxychloroquine does not improve dryness; it is used for joint pain and some skin manifestations, with retinal monitoring.
+
+@autoinmunidad|est|sintomas/debilidad-muscular/|cuerpos de inclusion
+Q: Un hombre de 70 años tiene debilidad lenta y asimétrica de cuádriceps y flexores de los dedos, con caídas. ¿Qué diagnóstico se sospecha y qué tratamiento se recomienda?
+= Miositis por cuerpos de inclusión; ejercicio supervisado, sin fármaco eficaz
+- Dermatomiositis; corticoides a dosis altas con metotrexato
+- Miopatía por corticoides; aumentar la dosis de prednisona
+- Síndrome antisintetasa; micofenolato con corticoides orales
+X: La miositis por cuerpos de inclusión afecta a mayores de 50 años, es lenta y asimétrica con cuádriceps y flexores de los dedos; los corticoides no ayudan y se basa en ejercicio, ayudas para la marcha y valoración de la deglución.
+q: A 70-year-old man has slowly progressive, asymmetric weakness of the quadriceps and finger flexors, with falls. Which diagnosis is suspected and what treatment is recommended?
+= Inclusion body myositis; supervised exercise, as no drug is effective
+- Dermatomyositis; high-dose corticosteroids with methotrexate
+- Steroid myopathy; increase the prednisone dose
+- Antisynthetase syndrome; mycophenolate with oral corticosteroids
+x: Inclusion body myositis affects people over 50, is slow and asymmetric and involves the quadriceps and finger flexors; corticosteroids do not help, and management relies on exercise, walking aids and swallowing assessment.
+
+@diagnostico|pro|sintomas/fiebre-recurrente-e-inflamacion-sin-causa-clara/|glucosilada
+Q: Un adulto tiene fiebre en picos de 39,5 °C, erupción asalmonada fugaz, dolor de garganta y artritis, con ferritina de 9.000 ng/mL. ¿Qué dato de laboratorio apoya más la enfermedad de Still?
+= Una fracción glucosilada de la ferritina baja, inferior al 20 %
+- Unos ANA positivos a título alto con patrón homogéneo
+- Una leucopenia con linfocitosis y plaquetas normales
+- Un factor reumatoide positivo a título alto con anti-CCP
+X: En el Still hay leucocitosis con neutrófilos y ferritina muy alta con fracción glucosilada baja (< 20 %); la ferritina también sube mucho en infecciones graves y en la hemocromatosis.
+q: An adult has spiking fevers of 39.5 °C, a fleeting salmon-pink rash, sore throat and arthritis, with a ferritin of 9,000 ng/mL. Which laboratory finding most supports Still's disease?
+= A low glycosylated ferritin fraction, below 20%
+- High-titre positive ANA with a homogeneous pattern
+- Leucopenia with lymphocytosis and normal platelets
+- High-titre positive rheumatoid factor with anti-CCP
+x: In Still's disease there is neutrophilic leucocytosis and very high ferritin with a low glycosylated fraction (< 20%); ferritin also rises markedly in severe infections and haemochromatosis.
+
+@tratamiento|est|sintomas/manchas-en-la-piel-fotosensibilidad-y-aftas/|por error
+Q: Una mujer con artritis reumatoide en tratamiento con metotrexato tiene llagas en la boca y fiebre, y sospecha que lo ha tomado a diario por error. ¿Qué debe hacer?
+= Acudir a urgencias el mismo día por posible toxicidad del metotrexato
+- Seguir tomándolo y aplicar un gel anestésico en las llagas
+- Doblar la dosis de ácido fólico y esperar una semana en casa
+- Pedir cita con el dentista para revisar las llagas
+X: Las llagas orales con fiebre en una persona que toma metotrexato pueden indicar toxicidad grave, especialmente si se ha tomado a diario en lugar de una vez por semana; es una urgencia.
+q: A woman with rheumatoid arthritis on methotrexate has mouth sores and fever, and suspects she has been taking it daily by mistake. What should she do?
+= Go to the emergency department the same day for possible methotrexate toxicity
+- Carry on taking it and apply an anaesthetic gel to the sores
+- Double the folic acid dose and wait a week at home
+- Book an appointment with the dentist to check the sores
+x: Mouth sores with fever in someone taking methotrexate may indicate severe toxicity, especially if it has been taken daily instead of once a week; it is an emergency.
+
+@tratamiento|pro|diagnostico/pcr-y-vsg/|CDAI
+Q: Un hombre con artritis reumatoide tratado con tocilizumab tiene una rodilla caliente y dolorosa con PCR de 2 mg/L. ¿Qué afirmación es correcta?
+= La PCR normal no descarta infección; para la actividad se prefiere el CDAI
+- La PCR normal descarta una artritis séptica en la rodilla
+- Basta con medir el DAS28-PCR para valorar la rodilla
+- El tocilizumab eleva la PCR aunque no haya inflamación
+X: Los anti-IL-6 bloquean la fabricación de PCR en el hígado y los inhibidores de JAK la reducen mucho; puede faltar la fiebre aunque haya infección grave, y el DAS28 sobreestima la mejoría, por eso se usa el CDAI.
+q: A man with rheumatoid arthritis on tocilizumab has a hot, painful knee and a CRP of 2 mg/L. Which statement is correct?
+= A normal CRP does not rule out infection; the CDAI is preferred for activity
+- A normal CRP rules out septic arthritis in the knee
+- Measuring the DAS28-CRP is enough to assess the knee
+- Tocilizumab raises CRP even without inflammation
+x: IL-6 inhibitors block hepatic CRP production and JAK inhibitors reduce it markedly; fever may be absent even with severe infection, and the DAS28 overestimates improvement, so the CDAI is used.
+
+@diagnostico|est|diagnostico/factor-reumatoide-y-anti-ccp/|DAS28
+Q: Una mujer con artritis reumatoide seropositiva pregunta si debe repetir el factor reumatoide y los anti-CCP en cada revisión. ¿Qué es correcto?
+= No: no guían el tratamiento; la actividad se mide con DAS28, CDAI o SDAI
+- Sí, porque un título alto indica que la artritis está peor ese día
+- Sí, porque el objetivo del tratamiento es que se negativicen
+- Sí, porque sustituyen a la exploración de las articulaciones
+X: FR y anti-CCP sirven para el diagnóstico y el pronóstico, no para medir la actividad; el objetivo es la remisión clínica, aunque los anticuerpos sigan positivos.
+q: A woman with seropositive rheumatoid arthritis asks whether she should repeat rheumatoid factor and anti-CCP at every visit. What is correct?
+= No: they do not guide treatment; activity is measured with DAS28, CDAI or SDAI
+- Yes, because a high titre means the arthritis is worse that day
+- Yes, because the aim of treatment is for them to become negative
+- Yes, because they replace examination of the joints
+x: RF and anti-CCP are used for diagnosis and prognosis, not to measure activity; the goal is clinical remission, even if the antibodies remain positive.
+
+@diagnostico|est|diagnostico/ana-patrones-y-ena/|antihistonas
+Q: Un hombre que toma hidralazina desarrolla artralgias y ANA positivos. ¿Qué anticuerpo apoya un lupus inducido por fármacos?
+= Anticuerpos antihistonas
+- Anticuerpos anti-Sm
+- Anticuerpos anticentrómero
+- Anticuerpos anti-Jo-1
+X: Los anticuerpos antihistonas aparecen en más del 90 % de los lupus inducidos por fármacos como hidralazina, procainamida, isoniazida, minociclina o anti-TNF; el anti-Sm es muy específico del lupus sistémico.
+q: A man taking hydralazine develops joint pains and positive ANA. Which antibody supports drug-induced lupus?
+= Anti-histone antibodies
+- Anti-Sm antibodies
+- Anticentromere antibodies
+- Anti-Jo-1 antibodies
+x: Anti-histone antibodies are found in over 90% of drug-induced lupus cases caused by drugs such as hydralazine, procainamide, isoniazid, minocycline or TNF inhibitors; anti-Sm is highly specific for systemic lupus.
+
+@tratamiento|pro|diagnostico/anti-adn-y-complemento-c3-c4/|clinicamente quiescente
+Q: Una mujer con lupus lleva tres años en remisión clínica, con orina normal, pero con anti-ADN positivo y complemento bajo estables. ¿Qué actitud es la adecuada?
+= Mantener tratamiento y controles, sin intensificar por la serología
+- Aumentar los corticoides hasta normalizar el complemento
+- Añadir ciclofosfamida intravenosa para negativizar el anti-ADN
+- Suspender todo el tratamiento porque no hay ningún síntoma
+X: Es un lupus serológicamente activo y clínicamente quiescente: EULAR 2023 y ACR 2025 recomiendan tratar la enfermedad y no el análisis, con controles periódicos de orina y tensión.
+q: A woman with lupus has been in clinical remission for three years, with normal urine, but with stable positive anti-DNA and low complement. What is the appropriate approach?
+= Continue treatment and monitoring, without escalating on serology
+- Increase corticosteroids until complement normalises
+- Add intravenous cyclophosphamide to make anti-DNA negative
+- Stop all treatment because there are no symptoms at all
+x: This is serologically active, clinically quiescent lupus: EULAR 2023 and ACR 2025 recommend treating the disease and not the test, with regular urine and blood pressure checks.
+
+@vasculitis|est|diagnostico/anca-pr3-y-mpo/|levamisol
+Q: Un hombre joven con lesiones en la nariz y púrpura en las orejas tiene anti-MPO a título alto y también anti-PR3. ¿Qué causa hay que investigar?
+= Consumo de cocaína adulterada con levamisol
+- Una colitis ulcerosa no diagnosticada
+- Un déficit de vitamina B12 por malabsorción
+- Una fibromialgia con dolor generalizado
+X: La cocaína adulterada con levamisol suele dar títulos altos de anti-MPO, a veces con anti-PR3 a la vez, lesiones nasales y púrpura en las orejas; también hidralazina, propiltiouracilo o minociclina pueden inducir ANCA.
+q: A young man with nasal lesions and purpura on his ears has high-titre anti-MPO and also anti-PR3. Which cause should be investigated?
+= Use of cocaine adulterated with levamisole
+- Undiagnosed ulcerative colitis
+- Vitamin B12 deficiency due to malabsorption
+- Fibromyalgia with widespread pain
+x: Levamisole-adulterated cocaine typically produces high-titre anti-MPO, sometimes together with anti-PR3, nasal lesions and ear purpura; hydralazine, propylthiouracil or minocycline can also induce ANCA.

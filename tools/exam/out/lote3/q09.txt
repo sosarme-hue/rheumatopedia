@@ -1,0 +1,279 @@
+@diagnostico|est|escalas-y-valores/valores-de-referencia-en-reumatologia/|serositis
+Q: Una mujer con lupus conocido presenta fiebre y una PCR de 120 mg/L. ¿Qué debe sospecharse primero?
+= Una infección o una serositis
+- Un brote cutáneo leve sin más
+- Un resultado normal en el lupus
+- Un efecto de la hidroxicloroquina
+X: En el lupus la PCR suele ser normal aunque la VSG esté alta; una PCR muy elevada hace pensar primero en una infección o una serositis.
+q: A woman with known lupus has fever and a CRP of 120 mg/L. What should be suspected first?
+= An infection or serositis
+- Simply a mild skin flare
+- A normal finding in lupus
+- An effect of hydroxychloroquine
+x: In lupus the CRP is usually normal even when the ESR is high; a very high CRP points first to infection or serositis.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/moverse-con-un-plan-ejercicio-en-enfermedades-reumaticas/|prueba del habla
+Q: Según la «prueba del habla», ¿cómo se reconoce una intensidad de ejercicio moderada?
+= Permite hablar pero no cantar
+- Permite cantar sin ningún esfuerzo
+- Impide decir más de una palabra seguida
+- Obliga a parar cada dos minutos
+X: La intensidad moderada es la que permite hablar pero no cantar, o un 3-4 sobre 10 en la escala de Borg modificada.
+q: According to the "talk test", how is moderate exercise intensity recognised?
+= You can talk but not sing
+- You can sing with no effort at all
+- You cannot say more than one word at a time
+- You have to stop every two minutes
+x: Moderate intensity lets you talk but not sing, or 3-4 out of 10 on the modified Borg scale.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/embarazo-fertilidad-y-lactancia/|3 y 6 meses
+Q: ¿Con cuánta antelación es ideal hablar con reumatología antes de buscar un embarazo?
+= Entre 3 y 6 meses antes
+- Una semana antes
+- Solo después de la primera ecografía
+- Al menos cinco años antes
+X: La consulta preconcepcional, idealmente 3-6 meses antes, permite controlar la actividad, cambiar fármacos no compatibles y revisar anticuerpos.
+q: How far in advance is it ideal to talk to the rheumatology team before trying to conceive?
+= Between 3 and 6 months beforehand
+- One week beforehand
+- Only after the first ultrasound scan
+- At least five years beforehand
+x: The pre-conception visit, ideally 3-6 months ahead, allows disease activity to be controlled, incompatible drugs to be switched and antibodies to be checked.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/vacunas-e-infecciones-con-tratamiento-inmunosupresor/|anti-HBc
+Q: En el cribado previo a un biológico, un paciente tiene HBsAg negativo y anti-HBc positivo. ¿Qué significa y qué implica?
+= Infección pasada por hepatitis B; puede requerir vigilancia o antiviral preventivo
+- Vacunación correcta frente a la hepatitis B; no requiere nada
+- Hepatitis C activa; contraindica todo biológico
+- Tuberculosis latente; requiere isoniazida
+X: El anti-HBc positivo indica infección pasada por el virus B; puede reactivarse, sobre todo con rituximab o corticoides a dosis altas, por lo que se vigila o se da un antiviral preventivo.
+q: In pre-biologic screening, a patient is HBsAg negative and anti-HBc positive. What does this mean and imply?
+= Past hepatitis B infection; monitoring or preventive antiviral may be needed
+- Successful hepatitis B vaccination; nothing is required
+- Active hepatitis C; all biologics are contraindicated
+- Latent tuberculosis; isoniazid is required
+x: A positive anti-HBc indicates past hepatitis B infection, which can reactivate, especially with rituximab or high-dose steroids, so it is monitored or a preventive antiviral is given.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/trabajo-descanso-y-autonomia/|proteccion articular
+Q: ¿Cuál de estos gestos es un ejemplo de protección articular en una persona con artritis de manos?
+= Empujar una puerta con el antebrazo en vez de con los dedos
+- Abrir los botes girando con fuerza las muñecas
+- Mantener la misma postura de la mano durante horas
+- Llevar las bolsas colgadas de los dedos
+X: La protección articular consiste en usar articulaciones grandes en lugar de pequeñas (antebrazo, codo) y evitar posturas fijas prolongadas.
+q: Which of these actions is an example of joint protection in a person with hand arthritis?
+= Pushing a door open with the forearm instead of the fingers
+- Opening jars by twisting hard with the wrists
+- Holding the same hand position for hours
+- Carrying bags hooked on the fingers
+x: Joint protection means using larger joints instead of smaller ones (forearm, elbow) and avoiding prolonged fixed postures.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/corazon-tabaco-y-metabolismo/|paradoja lipidica
+Q: ¿Por qué conviene calcular el riesgo cardiovascular con la artritis en calma y no durante un brote?
+= Porque la inflamación activa baja el colesterol de forma engañosa
+- Porque la inflamación activa sube mucho la tensión de forma permanente
+- Porque durante el brote no se puede extraer sangre
+- Porque los biológicos alteran la calculadora SCORE2
+X: Es la «paradoja lipídica»: la inflamación activa reduce el colesterol y, al controlarla, puede subir sin que el riesgo real haya aumentado.
+q: Why should cardiovascular risk be calculated when arthritis is quiet rather than during a flare?
+= Because active inflammation lowers cholesterol misleadingly
+- Because active inflammation permanently raises blood pressure
+- Because blood cannot be taken during a flare
+- Because biologics distort the SCORE2 calculator
+x: This is the "lipid paradox": active inflammation lowers cholesterol and, once controlled, it may rise without real risk having increased.
+
+@infancia-organos|est|vivir-con-una-enfermedad-reumatica/infancia-adolescencia-y-transicion/|lampara de hendidura
+Q: ¿Por qué una niña con AIJ oligoarticular y ANA positivos necesita revisiones oftalmológicas aunque vea bien?
+= Porque la uveítis asociada suele ser crónica y sin síntomas
+- Porque el metotrexato siempre daña la retina
+- Porque la AIJ produce miopía en todos los casos
+- Porque la uveítis siempre causa un ojo rojo muy doloroso
+X: La uveítis de la AIJ no enrojece ni duele, pero puede causar cataratas, glaucoma y pérdida de visión; se detecta con lámpara de hendidura.
+q: Why does a girl with oligoarticular JIA and positive ANA need eye checks even though her vision is fine?
+= Because the associated uveitis is usually chronic and symptomless
+- Because methotrexate always damages the retina
+- Because JIA causes short-sightedness in every case
+- Because the uveitis always causes a very painful red eye
+x: JIA uveitis does not cause redness or pain but can lead to cataracts, glaucoma and visual loss; it is detected with a slit lamp.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/alimentacion-peso-y-suplementos/|4 kilos
+Q: En la artrosis de rodilla, ¿cuánto se reduce aproximadamente la carga sobre la rodilla en cada paso por cada kilo de peso perdido?
+= Unos 4 kilos
+- Unos 100 gramos
+- Medio kilo
+- Unos 40 kilos
+X: Cada kilo perdido supone unos 4 kilos menos de carga sobre la rodilla en cada paso; perder un 5-10 % del peso con ejercicio mejora dolor y función.
+q: In knee osteoarthritis, roughly how much is the load on the knee reduced at each step for every kilo of weight lost?
+= About 4 kilos
+- About 100 grams
+- Half a kilo
+- About 40 kilos
+x: Each kilo lost means about 4 kilos less load on the knee at each step; losing 5-10% of body weight with exercise improves pain and function.
+
+@tratamiento|pro|vivir-con-una-enfermedad-reumatica/sueno-animo-y-dolor/|serotoninergico
+Q: ¿Qué combinación de fármacos puede causar un síndrome serotoninérgico?
+= Tramadol con un ISRS o con duloxetina
+- Paracetamol con hidroxicloroquina
+- Metotrexato con ácido fólico
+- Prednisona con calcio y vitamina D
+X: El tramadol con ISRS o duloxetina puede causar síndrome serotoninérgico; los ISRS con AINE aumentan además el riesgo de sangrado digestivo.
+q: Which combination of drugs can cause serotonin syndrome?
+= Tramadol with an SSRI or with duloxetine
+- Paracetamol with hydroxychloroquine
+- Methotrexate with folic acid
+- Prednisone with calcium and vitamin D
+x: Tramadol with SSRIs or duloxetine can cause serotonin syndrome; SSRIs with NSAIDs also increase the risk of gastrointestinal bleeding.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/como-afrontar-un-brote/|artritis septica
+Q: Una persona que toma un biológico tiene fiebre y una sola rodilla caliente, hinchada y muy dolorosa. ¿Qué debe hacer?
+= Acudir a urgencias, por una posible artritis séptica
+- Seguir su plan de brote en casa durante una semana
+- Ponerse frío local y esperar a la próxima revisión
+- Tomar una pauta de rescate de corticoide sin avisar
+X: Fiebre con inmunosupresión y una articulación caliente y muy dolorosa pueden ser una artritis séptica: es una urgencia (112).
+q: A person on a biologic has fever and a single hot, swollen, very painful knee. What should she do?
+= Go to A&E, because septic arthritis is possible
+- Follow her flare plan at home for a week
+- Apply ice and wait for the next review
+- Take a steroid rescue course without telling anyone
+x: Fever while immunosuppressed with a hot, very painful joint may be septic arthritis: it is an emergency (112).
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/viajar-con-una-enfermedad-reumatica/|mismo dia de la semana
+Q: Una persona que toma metotrexato semanal viaja a un país con varias horas de diferencia horaria. ¿Qué debe hacer?
+= Mantener el mismo día de la semana
+- Tomarlo a diario mientras dure el viaje
+- Saltarse todas las dosis hasta volver
+- Tomar dos dosis seguidas al llegar
+X: Con el metotrexato semanal se mantiene el mismo día de la semana local; unas horas de diferencia no importan y nunca debe tomarse a diario.
+q: A person on weekly methotrexate travels to a country several hours ahead. What should he do?
+= Keep to the same day of the week
+- Take it daily for the length of the trip
+- Skip every dose until he returns
+- Take two doses in a row on arrival
+x: With weekly methotrexate the same local weekday is kept; a few hours' difference does not matter and it must never be taken daily.
+
+@vivir|est|novedades/terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes/|ninguna terapia CAR-T
+Q: A noviembre de 2026, ¿cuál es la situación reguladora de la terapia CAR-T para el lupus?
+= No hay ninguna terapia CAR-T aprobada; solo se usa en ensayos clínicos
+- Está aprobada por la EMA como primera línea del lupus
+- Está aprobada por la FDA para todo lupus con ANA positivo
+- Se puede recibir en cualquier hospital como tratamiento habitual
+X: Ni la EMA, ni la FDA ni la AEMPS han aprobado ninguna terapia CAR-T para enfermedades autoinmunes; solo se administra en ensayos o programas académicos controlados.
+q: As of November 2026, what is the regulatory status of CAR-T therapy for lupus?
+= No CAR-T therapy is approved; it is only used in clinical trials
+- It is EMA-approved as first-line lupus treatment
+- It is FDA-approved for all ANA-positive lupus
+- It is available as routine treatment in any hospital
+x: Neither the EMA, the FDA nor the AEMPS has approved any CAR-T therapy for autoimmune diseases; it is only given in trials or tightly controlled academic programmes.
+
+@tratamiento|est|novedades/anifrolumab-y-nuevas-dianas-en-lupus/|IFNAR1
+Q: ¿Cuál es el mecanismo de acción del anifrolumab?
+= Bloquea el receptor del interferón tipo I (IFNAR1)
+- Reduce la supervivencia de los linfocitos B bloqueando BLyS
+- Inhibe la calcineurina de los linfocitos T
+- Bloquea el receptor de la interleucina 6
+X: El anifrolumab se une a la subunidad 1 del receptor de los interferones tipo I y bloquea la acción de todos ellos; el belimumab es el que actúa sobre BLyS.
+q: What is the mechanism of action of anifrolumab?
+= It blocks the type I interferon receptor (IFNAR1)
+- It reduces B-cell survival by blocking BLyS
+- It inhibits calcineurin in T cells
+- It blocks the interleukin 6 receptor
+x: Anifrolumab binds subunit 1 of the type I interferon receptor and blocks the action of all of them; belimumab is the one acting on BLyS.
+
+@autoinmunidad|pro|novedades/obinutuzumab-y-voclosporina-en-nefritis-lupica/|KDIGO 2024
+Q: Según KDIGO 2024, ¿cómo se define la respuesta renal completa en la nefritis lúpica?
+= Proteinuria < 0,5 g/g con filtrado estable
+- Proteinuria < 3 g/g con cualquier filtrado
+- Reducción de la proteinuria del 25 %
+- Desaparición del anti-ADN en sangre
+X: La respuesta completa es un cociente proteína/creatinina < 0,5 g/g con filtrado estable (dentro del 10-15 % del basal); la parcial, una reducción ≥ 50 % por debajo de 3 g/g.
+q: According to KDIGO 2024, how is complete renal response defined in lupus nephritis?
+= Proteinuria < 0.5 g/g with stable filtration rate
+- Proteinuria < 3 g/g with any filtration rate
+- A 25% reduction in proteinuria
+- Disappearance of anti-DNA from the blood
+x: Complete response is a protein/creatinine ratio < 0.5 g/g with stable filtration (within 10-15% of baseline); partial response is a ≥ 50% reduction to below 3 g/g.
+
+@diagnostico|pro|novedades/sindrome-vexas-una-enfermedad-descubierta-en-2020/|estudio genetico
+Q: ¿Cuál es la prueba diagnóstica del síndrome VEXAS?
+= El estudio genético del gen UBA1 en sangre periférica
+- La presencia de vacuolas en la biopsia de médula ósea
+- Una PET-TC con captación en grandes vasos
+- La biopsia del cartílago de la oreja
+X: El estudio genético de UBA1 en sangre es la prueba diagnóstica; las vacuolas de la médula orientan pero no son específicas (alcohol, déficit de cobre, fármacos).
+q: What is the diagnostic test for VEXAS syndrome?
+= Genetic testing of the UBA1 gene in peripheral blood
+- Vacuoles on bone marrow biopsy
+- A PET-CT showing large-vessel uptake
+- A biopsy of the ear cartilage
+x: Genetic testing of UBA1 in blood is the diagnostic test; marrow vacuoles are suggestive but not specific (alcohol, copper deficiency, drugs).
+
+@artritis|est|novedades/prevencion-de-la-artritis-reumatoide-en-personas-en-riesgo/|ningun farmaco
+Q: A noviembre de 2026, ¿qué fármaco está aprobado para prevenir la artritis reumatoide en personas en riesgo?
+= Ningún fármaco está aprobado con esa indicación
+- El abatacept, en la UE y en EE. UU.
+- La hidroxicloroquina, desde 2024
+- El rituximab, en una sola infusión
+X: Ningún fármaco tiene indicación aprobada para prevenir la AR; el abatacept está autorizado solo para tratar la AR establecida.
+q: As of November 2026, which drug is approved to prevent rheumatoid arthritis in at-risk people?
+= No drug is approved for that indication
+- Abatacept, in the EU and the US
+- Hydroxychloroquine, since 2024
+- Rituximab, as a single infusion
+x: No drug has an approved indication to prevent RA; abatacept is licensed only to treat established RA.
+
+@diagnostico|est|novedades/inteligencia-artificial-e-imagen-en-reumatologia/|validacion externa
+Q: Un algoritmo detecta sacroileítis con una AUC de 0,94 en el hospital donde se entrenó. ¿Qué hace falta antes de fiarse de esa cifra?
+= Una validación externa en otros hospitales, equipos y pacientes
+- Nada más: una AUC de 0,94 garantiza el resultado en cualquier centro
+- Que el programa tenga más de un millón de parámetros
+- Que se use solo en pacientes sin síntomas
+X: Sin validación externa las cifras suelen estar infladas; los modelos pierden precisión al aplicarse en otros centros.
+q: An algorithm detects sacroiliitis with an AUC of 0.94 in the hospital where it was trained. What is needed before trusting that figure?
+= External validation in other hospitals, scanners and patients
+- Nothing more: an AUC of 0.94 guarantees the result in any centre
+- The program having over a million parameters
+- Using it only in people without symptoms
+x: Without external validation figures are usually inflated; models lose accuracy when applied in other centres.
+
+@tratamiento|est|novedades/inhibidores-de-jak-lo-que-enseno-el-estudio-oral-surveillance/|adalimumab o etanercept
+Q: ¿Con qué comparó el estudio ORAL Surveillance al tofacitinib?
+= Con un anti-TNF (adalimumab o etanercept)
+- Con placebo
+- Con metotrexato en monoterapia
+- Con rituximab
+X: Fue un ensayo de seguridad exigido por la FDA que comparó tofacitinib con un anti-TNF, el comparador de referencia, en 4.362 personas con AR de 50 años o más y al menos un factor de riesgo cardiovascular.
+q: What was tofacitinib compared with in the ORAL Surveillance study?
+= An anti-TNF (adalimumab or etanercept)
+- Placebo
+- Methotrexate monotherapy
+- Rituximab
+x: It was an FDA-mandated safety trial comparing tofacitinib with an anti-TNF, the reference comparator, in 4,362 people with RA aged 50 or over with at least one cardiovascular risk factor.
+
+@artrosis-dolor|pro|novedades/nuevos-tratamientos-para-la-artrosis/|lorecivivint
+Q: ¿Qué es el lorecivivint y cuál es su situación a noviembre de 2026?
+= Un modulador intraarticular de la vía Wnt, en evaluación y sin aprobar
+- Un anti-NGF oral aprobado en la UE en 2025
+- Un agonista del GLP-1 autorizado para la artrosis
+- Un plasma rico en plaquetas recomendado por el ACR
+X: El lorecivivint se inyecta en la rodilla y modula la vía Wnt; está en evaluación por FDA, MHRA y EMA, sin aprobar en ningún país.
+q: What is lorecivivint and what is its status as of November 2026?
+= An intra-articular Wnt pathway modulator, under review and not approved
+- An oral anti-NGF approved in the EU in 2025
+- A GLP-1 agonist licensed for osteoarthritis
+- A platelet-rich plasma product recommended by ACR
+x: Lorecivivint is injected into the knee and modulates the Wnt pathway; it is under review by the FDA, MHRA and EMA and not approved in any country.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/corazon-tabaco-y-metabolismo/|SCORE2
+Q: ¿Qué escala se usa en Europa para estimar el riesgo cardiovascular a 10 años en personas de 40 a 69 años?
+= SCORE2
+- DAS28
+- FRAX
+- HAQ
+X: En Europa se usan SCORE2 (40-69 años) y SCORE2-OP (70 años o más), a partir de edad, sexo, tabaco, tensión sistólica y colesterol no HDL.
+q: Which score is used in Europe to estimate 10-year cardiovascular risk in people aged 40 to 69?
+= SCORE2
+- DAS28
+- FRAX
+- HAQ
+x: In Europe SCORE2 (40-69 years) and SCORE2-OP (70 or over) are used, based on age, sex, smoking, systolic blood pressure and non-HDL cholesterol.

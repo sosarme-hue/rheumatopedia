@@ -1,0 +1,279 @@
+@diagnostico|est|enfermedades/artritis-reumatoide/|anti-CCP
+Q: ¿Qué anticuerpo tiene mayor especificidad (en torno al 95 %) para la artritis reumatoide?
+= Anti-CCP (ACPA)
+- Factor reumatoide
+- Anticuerpos antinucleares (ANA)
+- HLA-B27
+X: El anti-CCP tiene una especificidad cercana al 95 %, mayor que la del factor reumatoide (~80 %), puede aparecer años antes de los síntomas y se asocia a enfermedad más erosiva.
+q: Which antibody has the highest specificity (around 95%) for rheumatoid arthritis?
+= Anti-CCP (ACPA)
+- Rheumatoid factor
+- Antinuclear antibodies (ANA)
+- HLA-B27
+x: Anti-CCP has a specificity close to 95%, higher than rheumatoid factor (~80%); it can appear years before symptoms and is associated with more erosive disease.
+
+@diagnostico|pro|enfermedades/artritis-reumatoide/|6 o mas sobre 10
+Q: Según los criterios de clasificación ACR/EULAR 2010, ¿qué puntuación clasifica a una persona con sinovitis como artritis reumatoide?
+= 6 o más sobre 10
+- 4 o más sobre 10
+- 3 o más sobre 7
+- 8 o más sobre 10
+X: Los criterios ACR/EULAR 2010 suman articulaciones, serología, reactantes y duración; 6 o más puntos sobre 10 clasifican como AR. Son criterios de clasificación, no de diagnóstico individual.
+q: According to the 2010 ACR/EULAR classification criteria, what score classifies a person with synovitis as having rheumatoid arthritis?
+= 6 or more out of 10
+- 4 or more out of 10
+- 3 or more out of 7
+- 8 or more out of 10
+x: The 2010 ACR/EULAR criteria add up joints, serology, acute-phase reactants and duration; 6 or more points out of 10 classify as RA. They are classification criteria, not a tool for individual diagnosis.
+
+@diagnostico|pro|enfermedades/artritis-psoriasica/|MDA
+Q: ¿Cuántos de sus 7 criterios hay que cumplir para alcanzar la actividad mínima de la enfermedad (MDA) en la artritis psoriásica?
+= 5 de 7
+- 3 de 7
+- 4 de 7
+- 7 de 7
+X: La MDA se alcanza con 5 de 7 criterios: articulaciones dolorosas e hinchadas, piel, dolor, valoración global, HAQ y entesis. Es un objetivo de tratamiento junto con el DAPSA.
+q: How many of its 7 criteria must be met to achieve minimal disease activity (MDA) in psoriatic arthritis?
+= 5 of 7
+- 3 of 7
+- 4 of 7
+- 7 of 7
+x: MDA is achieved with 5 of 7 criteria: tender and swollen joints, skin, pain, global assessment, HAQ and entheses. It is a treatment target alongside DAPSA.
+
+@diagnostico|est|enfermedades/espondiloartritis-axial/|HLA-B27
+Q: Un joven sin dolor de espalda ni otros síntomas descubre que es HLA-B27 positivo. ¿Qué significa?
+= No es una enfermedad: la mayoría de portadores no la desarrolla
+- Confirma que tiene una espondiloartritis axial aún sin síntomas
+- Obliga a empezar ya un tratamiento continuo con AINE
+- Requiere una resonancia de sacroilíacas cada año
+X: El HLA-B27 está en un 5-9 % de la población europea y solo una minoría de portadores desarrolla la enfermedad; un positivo sin síntomas no es EspA.
+q: A young man with no back pain or other symptoms finds out he is HLA-B27 positive. What does this mean?
+= It is not a disease: most carriers never develop it
+- It confirms he has axial spondyloarthritis that is not yet symptomatic
+- He must start continuous NSAID treatment now
+- He needs a sacroiliac MRI every year
+x: HLA-B27 is present in 5-9% of the European population and only a minority of carriers develop the disease; a positive result without symptoms is not axSpA.
+
+@diagnostico|est|enfermedades/espondiloartritis-periferica/|artrocentesis
+Q: Hombre de 32 años con una rodilla hinchada de una semana de evolución. ¿Qué prueba es imprescindible para descartar infección y cristales?
+= Artrocentesis con análisis del líquido sinovial
+- Determinación de HLA-B27 y de la PCR
+- Radiografía simple de ambas sacroilíacas
+- Factor reumatoide, anti-CCP y ANA en sangre
+X: Ante una monoartritis, el análisis del líquido sinovial (células, cristales y cultivo) es imprescindible para descartar infección, gota o pirofosfato.
+q: A 32-year-old man has had a swollen knee for one week. Which test is essential to rule out infection and crystals?
+= Joint aspiration with synovial fluid analysis
+- HLA-B27 and CRP testing
+- Plain X-ray of both sacroiliac joints
+- Blood rheumatoid factor, anti-CCP and ANA
+x: In monoarthritis, synovial fluid analysis (cell count, crystals and culture) is essential to rule out infection, gout or calcium pyrophosphate disease.
+
+@artritis|est|enfermedades/artritis-reactiva/|Campylobacter
+Q: Mujer de 25 años que tuvo diarrea por Campylobacter hace dos semanas y ahora presenta hinchazón asimétrica de una rodilla y un tobillo; el líquido articular es inflamatorio con cultivo negativo. ¿Qué diagnóstico es más probable?
+= Artritis reactiva
+- Artritis séptica
+- Gota
+- Artritis reumatoide
+X: La artritis reactiva es una oligoartritis estéril de las piernas que aparece semanas después de una infección intestinal o genital; el cultivo del líquido es negativo.
+q: A 25-year-old woman had Campylobacter diarrhoea two weeks ago and now has asymmetrical swelling of one knee and one ankle; the joint fluid is inflammatory with a negative culture. What is the most likely diagnosis?
+= Reactive arthritis
+- Septic arthritis
+- Gout
+- Rheumatoid arthritis
+x: Reactive arthritis is a sterile oligoarthritis of the legs that appears weeks after a gut or genital infection; the joint fluid culture is negative.
+
+@diagnostico|est|enfermedades/artritis-asociada-a-enfermedad-intestinal/|calprotectina
+Q: Persona con espondiloartritis axial, diarrea crónica y anemia. ¿Qué prueba en heces orienta a inflamación intestinal activa antes de la colonoscopia?
+= Calprotectina fecal
+- Elastasa fecal
+- Antígeno de Helicobacter pylori en heces
+- Coprocultivo de rutina
+X: La calprotectina fecal alta (orientativamente > 200-250 µg/g) sugiere inflamación intestinal activa; los AINE pueden elevarla. Si es alta, está indicada la colonoscopia con biopsias.
+q: A person with axial spondyloarthritis, chronic diarrhoea and anaemia. Which stool test points to active bowel inflammation before colonoscopy?
+= Faecal calprotectin
+- Faecal elastase
+- Helicobacter pylori stool antigen
+- Routine stool culture
+x: A high faecal calprotectin (roughly > 200-250 µg/g) suggests active bowel inflammation; NSAIDs can raise it. If high, colonoscopy with biopsies is indicated.
+
+@artritis|est|enfermedades/artritis-indiferenciada/|no fumar
+Q: ¿Cuál es la medida más clara para reducir el riesgo de que una artritis indiferenciada acabe en artritis reumatoide?
+= No fumar
+- Seguir una dieta sin gluten
+- Evitar el frío y la humedad
+- Hacer reposo articular prolongado
+X: No hay forma probada de evitar la artritis indiferenciada, pero no fumar es la medida más clara para reducir el riesgo de artritis reumatoide.
+q: What is the clearest measure to reduce the risk of undifferentiated arthritis turning into rheumatoid arthritis?
+= Not smoking
+- Following a gluten-free diet
+- Avoiding cold and damp
+- Prolonged joint rest
+x: There is no proven way to prevent undifferentiated arthritis, but not smoking is the clearest measure to reduce the risk of rheumatoid arthritis.
+
+@artritis|est|enfermedades/reumatismo-palindromico/|anti-CCP
+Q: En el reumatismo palindrómico, ¿qué dato se asocia a mayor riesgo de evolución a artritis reumatoide?
+= Anti-CCP positivos, sobre todo con factor reumatoide
+- HLA-B27 positivo en el análisis genético
+- Ácido úrico elevado en sangre
+- Crisis limitadas siempre a la misma rodilla
+X: El riesgo de progresión a AR aumenta con anti-CCP y factor reumatoide positivos (más con ambos y a títulos altos), afectación de muñecas y manos, sexo femenino y tabaco.
+q: In palindromic rheumatism, which finding is associated with a higher risk of progression to rheumatoid arthritis?
+= Positive anti-CCP, especially together with rheumatoid factor
+- Positive HLA-B27
+- Raised serum uric acid
+- Attacks always limited to the same knee
+x: The risk of progression to RA rises with positive anti-CCP and rheumatoid factor (more so with both and at high titres), wrist and hand involvement, female sex and smoking.
+
+@tratamiento|pro|enfermedades/lupus-eritematoso-sistemico/|5 mg/dia
+Q: En el lupus eritematoso sistémico, ¿qué dosis de mantenimiento de prednisona recomiendan las guías actuales?
+= 5 mg/día o menos, retirándola si es posible
+- 10 mg/día o menos de forma indefinida
+- 15 mg/día hasta normalizar el complemento
+- 20 mg/día mientras el anti-ADN sea positivo
+X: Las recomendaciones EULAR 2023 buscan minimizar los corticoides: mantenimiento de 5 mg/día o menos de prednisona y retirada si es posible, sin suspenderlos de golpe.
+q: In systemic lupus erythematosus, what maintenance dose of prednisone do current guidelines recommend?
+= 5 mg/day or less, withdrawing it if possible
+- 10 mg/day or less indefinitely
+- 15 mg/day until complement normalises
+- 20 mg/day while anti-dsDNA remains positive
+x: The EULAR 2023 recommendations aim to minimise steroids: maintenance of 5 mg/day or less of prednisone and withdrawal if possible, without stopping abruptly.
+
+@diagnostico|est|enfermedades/enfermedad-de-sjogren/|Schirmer
+Q: ¿Qué prueba mide la producción de lágrimas colocando una tira de papel en el párpado inferior durante 5 minutos?
+= Test de Schirmer
+- Tinción con verde de lisamina
+- Flujo salival no estimulado
+- Capilaroscopia periungueal
+X: En el test de Schirmer, un resultado de 5 mm o menos en 5 minutos en al menos un ojo es patológico y suma 1 punto en los criterios ACR/EULAR 2016.
+q: Which test measures tear production by placing a paper strip on the lower eyelid for 5 minutes?
+= Schirmer's test
+- Lissamine green staining
+- Unstimulated salivary flow
+- Nailfold capillaroscopy
+x: In Schirmer's test, a result of 5 mm or less in 5 minutes in at least one eye is abnormal and scores 1 point in the 2016 ACR/EULAR criteria.
+
+@autoinmunidad|est|enfermedades/esclerosis-sistemica/|Raynaud
+Q: ¿Qué síntoma aparece en más del 95 % de las personas con esclerosis sistémica, a menudo años antes que los demás?
+= Fenómeno de Raynaud
+- Dificultad para tragar
+- Tos seca
+- Calcinosis cutánea
+X: El fenómeno de Raynaud (dedos blancos, después azulados y rojos con el frío o el estrés) está presente en más del 95 % de los casos y suele preceder a los demás síntomas.
+q: Which symptom occurs in over 95% of people with systemic sclerosis, often years before the others?
+= Raynaud's phenomenon
+- Difficulty swallowing
+- Dry cough
+- Skin calcinosis
+x: Raynaud's phenomenon (fingers turning white, then blue and red with cold or stress) is present in over 95% of cases and usually precedes the other symptoms.
+
+@tratamiento|est|enfermedades/enfermedad-mixta-del-tejido-conectivo/|meningitis aseptica
+Q: ¿Qué precaución especial hay con el ibuprofeno y otros AINE en la enfermedad mixta del tejido conectivo?
+= Pueden provocar una meningitis aséptica
+- Empeoran de forma grave el fenómeno de Raynaud
+- Producen fotosensibilidad intensa
+- Disparan crisis renales hipertensivas
+X: Algunas personas con EMTC desarrollan meningitis aséptica tras tomar ibuprofeno u otros AINE; fiebre con cefalea intensa y rigidez de nuca tras tomarlos es motivo de urgencia.
+q: What special precaution applies to ibuprofen and other NSAIDs in mixed connective tissue disease?
+= They can cause aseptic meningitis
+- They seriously worsen Raynaud's phenomenon
+- They cause severe photosensitivity
+- They trigger hypertensive renal crises
+x: Some people with MCTD develop aseptic meningitis after taking ibuprofen or other NSAIDs; fever with severe headache and neck stiffness after taking them is an emergency.
+
+@autoinmunidad|est|enfermedades/conectivopatia-indiferenciada/|sin sintomas
+Q: Una persona sana se hace un análisis por curiosidad y tiene ANA positivos a título bajo, sin ningún síntoma. ¿Qué significa?
+= No es una enfermedad: los ANA son frecuentes en personas sanas
+- Tiene una conectivopatía indiferenciada
+- Tiene un lupus en fase inicial
+- Debe empezar hidroxicloroquina para prevenir el lupus
+X: Cerca del 14 % de la población tiene ANA positivos a 1/80, la gran mayoría sin enfermedad; un ANA positivo sin síntomas no es una enfermedad.
+q: A healthy person has a blood test out of curiosity and has low-titre positive ANA, with no symptoms. What does this mean?
+= It is not a disease: ANA is common in healthy people
+- They have undifferentiated connective tissue disease
+- They have early-stage lupus
+- They should start hydroxychloroquine to prevent lupus
+x: Nearly 14% of the population has positive ANA at 1/80, most without any disease; a positive ANA without symptoms is not a disease.
+
+@diagnostico|est|enfermedades/dermatomiositis/|MDA5
+Q: Persona con dermatomiositis con apenas debilidad, úlceras cutáneas, pápulas palmares y tos con falta de aire que empeora en semanas. ¿Qué anticuerpo es más probable?
+= Anti-MDA5
+- Anti-Mi-2
+- Anti-TIF1-γ
+- Anti-NXP2
+X: El anti-MDA5 se asocia a poca o ninguna debilidad, úlceras y pápulas palmares, y a un riesgo muy alto de neumopatía intersticial rápidamente progresiva.
+q: A person with dermatomyositis has hardly any weakness, skin ulcers, palmar papules and a cough with breathlessness that worsens over weeks. Which antibody is most likely?
+= Anti-MDA5
+- Anti-Mi-2
+- Anti-TIF1-γ
+- Anti-NXP2
+x: Anti-MDA5 is associated with little or no weakness, skin ulcers and palmar papules, and a very high risk of rapidly progressive interstitial lung disease.
+
+@autoinmunidad|est|enfermedades/miopatia-necrosante-inmunomediada/|levadura roja de arroz
+Q: Además de las estatinas, ¿qué suplemento se ha relacionado con casos de miopatía anti-HMGCR?
+= Levadura roja de arroz
+- Creatina
+- Colágeno hidrolizado
+- Vitamina D
+X: La levadura roja de arroz contiene monacolina K, idéntica a la lovastatina, y se han descrito casos de miopatía anti-HMGCR tras consumirla; debe suspenderse junto con la estatina.
+q: Apart from statins, which supplement has been linked to cases of anti-HMGCR myopathy?
+= Red yeast rice
+- Creatine
+- Hydrolysed collagen
+- Vitamin D
+x: Red yeast rice contains monacolin K, identical to lovastatin, and cases of anti-HMGCR myopathy have been described after taking it; it should be stopped along with the statin.
+
+@autoinmunidad|est|enfermedades/sindrome-antisintetasa/|Jo-1
+Q: ¿Cuál es el anticuerpo antisintetasa más frecuente, presente en más de la mitad de los casos?
+= Anti-Jo-1
+- Anti-PL-7
+- Anti-OJ
+- Anti-EJ
+X: El anti-Jo-1 (histidil-ARNt sintetasa) es el más frecuente y se asocia a más miositis; las formas no Jo-1 tienden a tener más afectación pulmonar y menos muscular.
+q: Which antisynthetase antibody is the most common, present in more than half of cases?
+= Anti-Jo-1
+- Anti-PL-7
+- Anti-OJ
+- Anti-EJ
+x: Anti-Jo-1 (histidyl-tRNA synthetase) is the most common and is associated with more myositis; non-Jo-1 forms tend to have more lung and less muscle involvement.
+
+@diagnostico|est|enfermedades/miositis-por-cuerpos-de-inclusion/|cN1A
+Q: ¿Qué autoanticuerpo, positivo en un 30-60 % de los casos, apoya el diagnóstico de miositis por cuerpos de inclusión?
+= Anti-cN1A
+- Anti-HMGCR
+- Anti-SRP
+- Anti-Mi-2
+X: Los anti-cN1A (anti-NT5C1A) son útiles si salen positivos, pero no son exclusivos: aparecen también en algunas personas con Sjögren, lupus o dermatomiositis.
+q: Which autoantibody, positive in 30-60% of cases, supports a diagnosis of inclusion body myositis?
+= Anti-cN1A
+- Anti-HMGCR
+- Anti-SRP
+- Anti-Mi-2
+x: Anti-cN1A (anti-NT5C1A) antibodies are useful when positive but are not exclusive: they also occur in some people with Sjögren's, lupus or dermatomyositis.
+
+@diagnostico|est|enfermedades/sindrome-antifosfolipido/|anticoagulante lupico
+Q: ¿Qué prueba de anticuerpos antifosfolípido es el marcador más asociado a trombosis?
+= Anticoagulante lúpico
+- Anticardiolipina IgM a título bajo
+- Anticuerpos antinucleares (ANA)
+- Anti-ADN de doble cadena
+X: El anticoagulante lúpico es el marcador más asociado a trombosis; se altera con los anticoagulantes, sobre todo los orales directos, y en la fase aguda de una trombosis.
+q: Which antiphospholipid antibody test is the marker most strongly associated with thrombosis?
+= Lupus anticoagulant
+- Low-titre IgM anticardiolipin
+- Antinuclear antibodies (ANA)
+- Anti-double-stranded DNA
+x: Lupus anticoagulant is the marker most strongly associated with thrombosis; it is affected by anticoagulants, especially direct oral ones, and during the acute phase of a thrombosis.
+
+@tratamiento|pro|enfermedades/arteritis-de-celulas-gigantes/|GiACTA
+Q: ¿Qué fármaco ahorrador de corticoides demostró en el ensayo GiACTA más remisión mantenida a las 52 semanas en la arteritis de células gigantes?
+= Tocilizumab
+- Adalimumab
+- Rituximab
+- Secukinumab
+X: En GiACTA, el tocilizumab (anti-IL-6) logró remisión mantenida en el 56 % frente al 14-18 % con corticoides solos.
+q: Which steroid-sparing drug achieved more sustained remission at 52 weeks in giant cell arteritis in the GiACTA trial?
+= Tocilizumab
+- Adalimumab
+- Rituximab
+- Secukinumab
+x: In GiACTA, tocilizumab (anti-IL-6) achieved sustained remission in 56% compared with 14-18% with steroids alone.

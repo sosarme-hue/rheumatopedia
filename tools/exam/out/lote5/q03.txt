@@ -1,0 +1,279 @@
+@tratamiento|est|enfermedades/enfermedad-relacionada-con-igg4/|glucocorticoides
+Q: Un hombre de 64 años tiene ictericia indolora y un páncreas «en salchicha» por enfermedad relacionada con IgG4 confirmada. ¿Cuál es el tratamiento de inducción de primera línea?
+= Glucocorticoides, con descenso progresivo en varios meses
+- Antibióticos de amplio espectro durante seis semanas
+- Resección quirúrgica del páncreas lo antes posible
+- Colchicina diaria como único tratamiento durante varios años
+X: Los glucocorticoides (prednisona 0,6 mg/kg/día, 30-40 mg/día, con descenso en 3-6 meses) son la primera línea y la respuesta suele ser rápida; si no la hay, se replantea el diagnóstico.
+q: A 64-year-old man has painless jaundice and a "sausage-shaped" pancreas due to confirmed IgG4-related disease. What is first-line induction treatment?
+= Glucocorticoids, tapered gradually over several months
+- Broad-spectrum antibiotics for six weeks
+- Surgical resection of the pancreas as soon as possible
+- Daily colchicine as the only treatment for several years
+x: Glucocorticoids (prednisone 0.6 mg/kg/day, 30-40 mg/day, tapered over 3-6 months) are first line and the response is usually rapid; if it is not, the diagnosis should be reconsidered.
+
+@tratamiento|pro|enfermedades/osteomielitis-cronica-no-bacteriana/|aplastamiento vertebral
+Q: Un niño con osteomielitis crónica no bacteriana tratado con AINE presenta en la resonancia un aplastamiento vertebral. ¿Qué opción se recomienda en los planes de consenso?
+= Añadir bisfosfonatos intravenosos, como pamidronato o ácido zoledrónico
+- Mantener solo los AINE y repetir la resonancia en dos años
+- Iniciar antibióticos orales prolongados dirigidos contra Cutibacterium acnes
+- Pautar glucocorticoides orales a dosis altas de forma indefinida
+X: Las lesiones vertebrales, sobre todo con aplastamiento, son indicación de segundo escalón: los bisfosfonatos intravenosos (o los anti-TNF) alivian el dolor y favorecen la recuperación de la vértebra.
+q: A child with chronic non-bacterial osteomyelitis on NSAIDs has a vertebral collapse on MRI. Which option do the consensus plans recommend?
+= Add intravenous bisphosphonates, such as pamidronate or zoledronic acid
+- Continue NSAIDs alone and repeat the MRI in two years
+- Start long-term oral antibiotics targeting Cutibacterium acnes
+- Prescribe high-dose oral glucocorticoids indefinitely
+x: Vertebral lesions, especially with collapse, call for a second-step treatment: intravenous bisphosphonates (or anti-TNF agents) relieve pain and help the vertebra recover.
+
+@tratamiento|est|enfermedades/artrosis-de-rodilla/|AINE tópicos
+Q: En la artrosis de rodilla, ¿cuál es la primera elección farmacológica según NICE, ACR y OARSI?
+= Un AINE tópico, como diclofenaco en gel
+- Un opioide como tramadol de forma continuada
+- Glucosamina y condroitina por vía oral
+- Paracetamol a dosis plenas todos los días
+X: Los AINE tópicos alivian con pocos efectos sistémicos y son útiles en mayores; el paracetamol tiene un efecto pequeño y los opioides se reservan para usos breves y excepcionales.
+q: In knee osteoarthritis, what is the first-choice medicine according to NICE, ACR and OARSI?
+= A topical NSAID, such as diclofenac gel
+- An opioid such as tramadol taken continuously
+- Oral glucosamine and chondroitin
+- Full-dose paracetamol every day
+x: Topical NSAIDs relieve pain with few systemic effects and are useful in older people; paracetamol has a small effect and opioids are reserved for brief, exceptional use.
+
+@tratamiento|est|enfermedades/artrosis-de-cadera/|contraria
+Q: Una persona con artrosis de la cadera derecha va a usar bastón. ¿En qué mano debe llevarlo para descargar mejor la articulación?
+= En la mano izquierda, contraria a la cadera dolorosa
+- En la mano derecha, del mismo lado que la cadera dolorosa
+- Alternando de mano cada día para no sobrecargar
+- Da igual la mano, el efecto de descarga es el mismo
+X: El bastón en la mano contraria a la cadera dolorosa descarga mucho la articulación al caminar.
+q: A person with right hip osteoarthritis is going to use a walking stick. In which hand should it be held to offload the joint best?
+= In the left hand, opposite the painful hip
+- In the right hand, on the same side as the painful hip
+- Switching hands every day to avoid overload
+- Either hand, as the offloading effect is the same
+x: A stick held in the hand opposite the painful hip greatly offloads the joint when walking.
+
+@diagnostico|est|enfermedades/artrosis-de-manos/|ala de gaviota
+Q: ¿Qué imagen radiográfica es típica de la artrosis de manos erosiva?
+= Erosiones centrales «en ala de gaviota» en las interfalángicas
+- Erosiones marginales en las metacarpofalángicas con osteopenia
+- Calcificación lineal del cartílago triangular de la muñeca
+- Erosiones «en sacabocados» con borde colgante junto a tofos
+X: La forma erosiva da erosiones centrales en IFD e IFP con aspecto «en ala de gaviota» y, a veces, anquilosis; las erosiones marginales con osteopenia son propias de la artritis reumatoide.
+q: Which radiographic appearance is typical of erosive hand osteoarthritis?
+= Central "gull-wing" erosions in the interphalangeal joints
+- Marginal erosions in the metacarpophalangeal joints with osteopenia
+- Linear calcification of the triangular cartilage of the wrist
+- "Punched-out" erosions with overhanging edges next to tophi
+x: The erosive form causes central erosions in the DIP and PIP joints with a "gull-wing" appearance and sometimes ankylosis; marginal erosions with osteopenia are typical of rheumatoid arthritis.
+
+@tratamiento|pro|enfermedades/artrosis-de-manos/|HOPE
+Q: ¿Qué demostró el ensayo HOPE (Lancet, 2019) en la artrosis de mano dolorosa e inflamada?
+= Que 10 mg/día de prednisolona durante 6 semanas reducía el dolor
+- Que la hidroxicloroquina frenaba la aparición de nuevas erosiones óseas
+- Que los anti-TNF mejoraban la función a los dos años
+- Que la condroitina regeneraba el cartílago de los dedos
+X: En HOPE, la prednisolona a dosis bajas durante 6 semanas alivió el dolor; es un uso breve, no un tratamiento de mantenimiento. La hidroxicloroquina (HERO) y los anti-TNF no mostraron beneficio.
+q: What did the HOPE trial (Lancet, 2019) show in painful, inflamed hand osteoarthritis?
+= That prednisolone 10 mg/day for 6 weeks reduced pain
+- That hydroxychloroquine slowed the development of new bone erosions
+- That anti-TNF agents improved function at two years
+- That chondroitin regenerated finger cartilage
+x: In HOPE, low-dose prednisolone for 6 weeks relieved pain; it is short-term use, not maintenance treatment. Hydroxychloroquine (HERO) and anti-TNF agents showed no benefit.
+
+@tratamiento|est|enfermedades/artrosis-de-la-base-del-pulgar/|ortesis
+Q: Una mujer de 63 años tiene dolor en la base del pulgar al abrir frascos. ¿Qué medida no farmacológica recomienda la EULAR 2018 de uso prolongado?
+= Una férula u ortesis para la base del pulgar
+- Reposo absoluto de la mano durante tres meses
+- Inmovilización con yeso de todo el antebrazo
+- Evitar cualquier ejercicio de la mano
+X: La EULAR 2018 recomienda férulas de uso prolongado para la base del pulgar, combinadas con ejercicios y protección articular; la férula no debilita la mano.
+q: A 63-year-old woman has pain at the base of her thumb when opening jars. Which non-drug measure does EULAR 2018 recommend for long-term use?
+= A splint or orthosis for the base of the thumb
+- Complete rest of the hand for three months
+- Plaster immobilisation of the whole forearm
+- Avoiding any hand exercise
+x: EULAR 2018 recommends long-term splints for the base of the thumb, combined with exercises and joint protection; a splint does not weaken the hand.
+
+@tratamiento|pro|enfermedades/espondilosis-cervical/|mJOA
+Q: Un hombre de 66 años tiene una mielopatía cervical degenerativa con una puntuación mJOA de 13. ¿Qué recomiendan las guías de AO Spine?
+= Cirugía descompresiva
+- Vigilancia sin tratamiento hasta que la mJOA baje de 8
+- Manipulación cervical de alta velocidad
+- Infiltración epidural cervical como primera opción
+X: Una mJOA de 12-14 indica mielopatía moderada, en la que AO Spine recomienda descompresión porque detiene la progresión; en la mielopatía conviene evitar la manipulación cervical de alta velocidad.
+q: A 66-year-old man has degenerative cervical myelopathy with an mJOA score of 13. What do the AO Spine guidelines recommend?
+= Decompressive surgery
+- Observation without treatment until the mJOA falls below 8
+- High-velocity cervical manipulation
+- Cervical epidural injection as first choice
+x: An mJOA of 12-14 indicates moderate myelopathy, for which AO Spine recommends decompression because it halts progression; high-velocity cervical manipulation should be avoided in myelopathy.
+
+@tratamiento|est|enfermedades/dolor-lumbar-inespecifico/|reposo en cama
+Q: ¿Qué consejo es el más adecuado en un episodio agudo de dolor lumbar inespecífico?
+= Seguir activo y mantener, en lo posible, las actividades y el trabajo
+- Guardar reposo en cama durante al menos una semana
+- Llevar una faja lumbar de forma continuada
+- Evitar caminar y trabajar hasta que el dolor haya desaparecido del todo
+X: Mantenerse activo acelera la recuperación; el reposo en cama empeora y alarga el dolor, y las fajas no han demostrado beneficio.
+q: What is the most appropriate advice during an acute episode of non-specific low back pain?
+= Stay active and keep up usual activities and work where possible
+- Stay in bed for at least a week
+- Wear a lumbar support belt continuously
+- Avoid walking and working until the pain has completely gone
+x: Staying active speeds recovery; bed rest worsens and prolongs the pain, and support belts have not shown benefit.
+
+@diagnostico|est|enfermedades/estenosis-del-canal-lumbar/|tobillo-brazo
+Q: Un hombre fumador de 70 años tiene dolor en las pantorrillas al caminar que cede al detenerse de pie, también en bicicleta, con pulsos del pie débiles. ¿Qué prueba conviene hacer?
+= Índice tobillo-brazo
+- Resonancia magnética lumbar
+- Electromiograma de miembros inferiores
+- Radiografía lumbar en flexión-extensión
+X: Alivio rápido al pararse de pie, dolor también en bicicleta y pulsos débiles sugieren claudicación vascular; un índice tobillo-brazo < 0,9 indica enfermedad arterial.
+q: A 70-year-old male smoker has calf pain on walking that eases when he stops and stands still, also when cycling, with weak foot pulses. Which test should be done?
+= Ankle-brachial index
+- Lumbar MRI scan
+- Electromyography of the lower limbs
+- Flexion-extension lumbar radiograph
+x: Rapid relief on standing still, pain also when cycling and weak pulses suggest vascular claudication; an ankle-brachial index < 0.9 indicates arterial disease.
+
+@diagnostico|est|enfermedades/hiperostosis-esqueletica-difusa/|sacroilíacas
+Q: ¿Qué hallazgo ayuda a distinguir la DISH de la espondiloartritis axial?
+= Las articulaciones sacroilíacas son normales y la PCR no está elevada
+- Hay sacroileítis bilateral con HLA-B27 positivo
+- Aparecen sindesmofitos finos y verticales en «caña de bambú»
+- El dolor es inflamatorio y le despierta en la segunda mitad de la noche
+X: En la DISH las sacroilíacas no se inflaman ni se fusionan, la PCR y la VSG son normales y no hay asociación con el HLA-B27; los puentes óseos son gruesos y anteriores.
+q: Which finding helps distinguish DISH from axial spondyloarthritis?
+= The sacroiliac joints are normal and CRP is not raised
+- There is bilateral sacroiliitis with positive HLA-B27
+- Thin, vertical "bamboo spine" syndesmophytes appear
+- The pain is inflammatory and wakes the person in the second half of the night
+x: In DISH the sacroiliac joints are neither inflamed nor fused, CRP and ESR are normal and there is no association with HLA-B27; the bony bridges are thick and anterior.
+
+@diagnostico|est|enfermedades/osteoporosis-posmenopausica/|T-score
+Q: Una mujer de 62 años sin fracturas tiene en la densitometría un T-score de −2,7 en el cuello femoral y de −1,8 en la columna. ¿Cómo se clasifica según la OMS?
+= Osteoporosis, porque se toma el peor valor y es ≤ −2,5
+- Masa ósea baja, porque se usa siempre el valor de la columna
+- Normal, porque se promedian ambos valores
+- Osteoporosis grave o establecida
+X: Se usa el peor T-score de columna lumbar, cadera total o cuello femoral; ≤ −2,5 es osteoporosis y, si además hay una fractura por fragilidad, osteoporosis grave.
+q: A 62-year-old woman with no fractures has a DXA T-score of −2.7 at the femoral neck and −1.8 at the spine. How is she classified by the WHO?
+= Osteoporosis, because the lowest value is used and it is ≤ −2.5
+- Low bone mass, because the spine value is always used
+- Normal, because both values are averaged
+- Severe or established osteoporosis
+x: The lowest T-score of the lumbar spine, total hip or femoral neck is used; ≤ −2.5 is osteoporosis and, if there is also a fragility fracture, severe osteoporosis.
+
+@diagnostico|est|enfermedades/osteoporosis-en-el-varon/|testosterona total
+Q: En un hombre de 64 años con osteoporosis recién diagnosticada, ¿qué análisis recomienda la guía ESCEO 2024 medir siempre antes de tratar?
+= La testosterona total por la mañana, en ayunas
+- El antígeno prostático específico repetido cada mes
+- Los anticuerpos antinucleares
+- La hemoglobina glicosilada en orina
+X: La testosterona total matinal en ayunas (con LH, FSH y SHBG si es baja) detecta el hipogonadismo, una de las causas secundarias más frecuentes en el varón.
+q: In a 64-year-old man with newly diagnosed osteoporosis, which blood test does the ESCEO 2024 guideline recommend always measuring before treatment?
+= Morning fasting total testosterone
+- Prostate-specific antigen repeated every month
+- Antinuclear antibodies
+- Urinary glycated haemoglobin
+x: Morning fasting total testosterone (with LH, FSH and SHBG if low) detects hypogonadism, one of the most common secondary causes in men.
+
+@diagnostico|pro|enfermedades/osteoporosis-por-glucocorticoides/|7,5 mg/día
+Q: ¿Cómo se suele ajustar el FRAX en una persona que toma más de 7,5 mg/día de prednisona?
+= Aumentando el riesgo principal un 15 % y el de cadera un 20 %, aproximadamente
+- Reduciendo ambos riesgos a la mitad, porque FRAX ya sobrestima el efecto de los corticoides
+- Sin ajuste, porque FRAX ya supone dosis altas
+- Multiplicando por diez el riesgo de fractura de cadera
+X: FRAX asume una dosis «media»; por encima de 7,5 mg/día se eleva el resultado (≈15 % principal, ≈20 % cadera) y por debajo de 2,5 mg/día se reduce. FRAXplus incorpora este ajuste.
+q: How is FRAX usually adjusted in a person taking more than 7.5 mg/day of prednisone?
+= Raising major fracture risk by about 15% and hip fracture risk by about 20%
+- Halving both risks, because FRAX already overestimates the effect of glucocorticoids
+- Making no adjustment, since FRAX already assumes high doses
+- Multiplying the hip fracture risk tenfold
+x: FRAX assumes an "average" dose; above 7.5 mg/day the result is increased (≈15% major, ≈20% hip) and below 2.5 mg/day it is reduced. FRAXplus incorporates this adjustment.
+
+@tratamiento|est|enfermedades/fracturas-por-fragilidad/|24-48 horas
+Q: Una mujer de 86 años ingresa con una fractura de cadera tras una caída. ¿Qué plazo de cirugía se recomienda?
+= En las primeras 24-48 horas, con movilización desde el día siguiente
+- A las dos o tres semanas, cuando el hematoma se haya reabsorbido
+- Solo tras comprobar en una densitometría que realmente tiene osteoporosis
+- Ninguno: lo habitual es tratarla con reposo en cama varias semanas
+X: Retrasar la cirugía de cadera aumenta las complicaciones y la mortalidad; se combina con buena analgesia, movilización precoz, prevención del delirium y ortogeriatría.
+q: An 86-year-old woman is admitted with a hip fracture after a fall. What timing of surgery is recommended?
+= Within the first 24-48 hours, with mobilisation from the next day
+- After two or three weeks, once the haematoma has resolved
+- Only once densitometry has confirmed that she really has osteoporosis
+- None: it is usually managed with several weeks of bed rest
+x: Delaying hip surgery increases complications and mortality; it is combined with good analgesia, early mobilisation, delirium prevention and orthogeriatric care.
+
+@diagnostico|pro|enfermedades/osteomalacia/|hipofosfatasia
+Q: Un adulto con fracturas de metatarsianos y condrocalcinosis tiene una fosfatasa alcalina persistentemente baja. ¿Qué hay que sospechar y qué fármacos deben evitarse?
+= Hipofosfatasia; deben evitarse bisfosfonatos y denosumab
+- Osteomalacia por déficit de vitamina D; deben evitarse los suplementos de calcio
+- Enfermedad ósea de Paget; deben evitarse los AINE
+- Hiperparatiroidismo primario; deben evitarse los diuréticos de asa
+X: La hipofosfatasia es la única osteomalacia con fosfatasa alcalina baja; en el adulto lo más importante es no dar antirresortivos, y las formas graves pueden recibir asfotasa alfa.
+q: An adult with metatarsal fractures and chondrocalcinosis has persistently low alkaline phosphatase. What should be suspected, and which medicines should be avoided?
+= Hypophosphatasia; bisphosphonates and denosumab should be avoided
+- Vitamin D deficiency osteomalacia; calcium supplements should be avoided
+- Paget's disease of bone; NSAIDs should be avoided
+- Primary hyperparathyroidism; loop diuretics should be avoided
+x: Hypophosphatasia is the only osteomalacia with low alkaline phosphatase; in adults the key point is to avoid antiresorptives, and severe forms may receive asfotase alfa.
+
+@hueso-cristales|est|enfermedades/enfermedad-osea-de-paget/|osteosarcoma
+Q: Un hombre con enfermedad de Paget del fémur conocida nota que su dolor óseo empeora rápidamente y aparece un bulto en el muslo. ¿Por qué debe consultar en pocos días?
+= Porque, aunque es muy raro (< 1 %), puede aparecer un osteosarcoma
+- Porque la enfermedad se está extendiendo a todo el esqueleto
+- Porque indica que el bisfosfonato le ha causado osteonecrosis de mandíbula
+- Porque es la señal típica de una crisis de gota sobre el hueso
+X: El empeoramiento rápido del dolor o un bulto en el hueso pagético obligan a descartar un osteosarcoma; en general la enfermedad no se extiende a huesos nuevos.
+q: A man with known Paget's disease of the femur notices that his bone pain is worsening rapidly and a lump has appeared in his thigh. Why should he seek advice within a few days?
+= Because, although very rare (< 1%), an osteosarcoma may develop
+- Because the disease is spreading to the whole skeleton
+- Because it shows the bisphosphonate has caused osteonecrosis of the jaw
+- Because it is the typical sign of a gout attack over the bone
+x: Rapidly worsening pain or a lump in pagetic bone calls for exclusion of osteosarcoma; in general the disease does not spread to new bones.
+
+@hueso-cristales|est|enfermedades/osteonecrosis/|cabeza del fémur
+Q: Una mujer de 34 años con lupus, tratada meses antes con dosis altas de prednisona, tiene dolor en la ingle que empeora al apoyar. ¿Qué diagnóstico hay que descartar?
+= Osteonecrosis de la cabeza del fémur
+- Síndrome de dolor trocantérico
+- Hiperostosis esquelética difusa
+- Enfermedad ósea de Paget de la pelvis
+X: Los corticoides a dosis altas son la causa no traumática más frecuente de osteonecrosis, sobre todo en los primeros meses; el lupus añade riesgo y la cabeza femoral es la localización más habitual.
+q: A 34-year-old woman with lupus, treated months earlier with high-dose prednisone, has groin pain that worsens on weight-bearing. Which diagnosis must be excluded?
+= Osteonecrosis of the femoral head
+- Greater trochanteric pain syndrome
+- Diffuse idiopathic skeletal hyperostosis
+- Paget's disease of the pelvis
+x: High-dose glucocorticoids are the most common non-traumatic cause of osteonecrosis, especially in the first months; lupus adds risk and the femoral head is the most common site.
+
+@tratamiento|pro|enfermedades/tendinopatia-del-manguito-rotador/|CSAW
+Q: ¿Qué mostraron los ensayos CSAW (Lancet, 2018) y FIMPACT (BMJ, 2018) sobre la descompresión subacromial?
+= Que no fue mejor que una cirugía placebo en el dolor subacromial
+- Que fue claramente superior al ejercicio supervisado a los cinco años
+- Que evitó la progresión a rotura completa del manguito
+- Que solo fue eficaz en la tendinopatía calcificante
+X: En ambos ensayos la acromioplastia no superó a la artroscopia sin descompresión, y una recomendación rápida del BMJ (2019) aconsejó con fuerza no realizarla sin otra indicación.
+q: What did the CSAW (Lancet, 2018) and FIMPACT (BMJ, 2018) trials show about subacromial decompression?
+= That it was no better than placebo surgery for subacromial pain
+- That it was clearly superior to supervised exercise at five years
+- That it prevented progression to a full-thickness cuff tear
+- That it was effective only in calcific tendinopathy
+x: In both trials acromioplasty did not outperform arthroscopy without decompression, and a BMJ rapid recommendation (2019) strongly advised against performing it without another indication.
+
+@tratamiento|est|enfermedades/capsulitis-adhesiva/|intraarticular
+Q: Un hombre de 50 años está en la fase dolorosa de una capsulitis adhesiva, con mucho dolor nocturno. ¿Qué tratamiento es de elección en esta fase, además de la información y la analgesia?
+= Una infiltración intraarticular de corticoide
+- Estiramientos forzados diarios aunque el dolor dure horas
+- Inmovilización completa del hombro con cabestrillo
+- Liberación capsular artroscópica inmediata
+X: La infiltración intraarticular de corticoide, idealmente guiada por ecografía, alivia el dolor y mejora la función a corto y medio plazo; en la fase dolorosa los estiramientos violentos aumentan la inflamación y la inmovilización empeora la rigidez.
+q: A 50-year-old man is in the painful phase of adhesive capsulitis, with severe night pain. Which treatment is preferred in this phase, besides information and analgesia?
+= An intra-articular corticosteroid injection
+- Daily forced stretching even if the pain lasts for hours
+- Complete immobilisation of the shoulder in a sling
+- Immediate arthroscopic capsular release
+x: An intra-articular corticosteroid injection, ideally ultrasound-guided, relieves pain and improves function in the short to medium term; in the painful phase forceful stretching increases inflammation and immobilisation worsens stiffness.

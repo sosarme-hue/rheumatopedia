@@ -1,0 +1,279 @@
+@diagnostico|est|diagnostico/antifosfolipidos/|12 semanas
+Q: Una mujer de 34 años tiene anticardiolipina IgG positiva tras una trombosis venosa. ¿Qué hay que hacer para confirmar que el anticuerpo es relevante?
+= Repetirla pasadas al menos 12 semanas
+- Repetirla al cabo de 48 horas
+- Medir la anticardiolipina en orina
+- Hacer una prueba genética del HLA
+X: Solo cuentan los antifosfolípidos persistentes: cualquier positivo se repite al cabo de al menos 12 semanas, porque infecciones y fármacos dan positivos pasajeros.
+q: A 34-year-old woman has a positive IgG anticardiolipin test after a venous thrombosis. What must be done to confirm the antibody is relevant?
+= Repeat it after at least 12 weeks
+- Repeat it after 48 hours
+- Measure anticardiolipin in the urine
+- Perform HLA genetic testing
+x: Only persistent antiphospholipid antibodies count: any positive result is repeated after at least 12 weeks, because infections and medicines cause transient positives.
+
+@diagnostico|est|diagnostico/ck-y-autoanticuerpos-de-miositis/|HMGCR
+Q: Un hombre que toma estatinas tiene debilidad proximal y CK de miles de U/L que no mejoran al retirar la estatina. ¿Qué anticuerpo es más probable?
+= Anti-HMGCR
+- Anti-Mi-2
+- Anti-cN1A
+- Anti-PM/Scl
+X: La miopatía necrosante anti-HMGCR suele aparecer tras estatinas, cursa con CK muy alta y persiste al retirarlas, por lo que necesita inmunoterapia.
+q: A man taking statins has proximal weakness and a CK of thousands of U/L that does not improve after stopping the statin. Which antibody is most likely?
+= Anti-HMGCR
+- Anti-Mi-2
+- Anti-cN1A
+- Anti-PM/Scl
+x: Anti-HMGCR necrotising myopathy often follows statin use, has a very high CK and persists after the statin is stopped, so it requires immunotherapy.
+
+@diagnostico|pro|diagnostico/hla-b27/|NG65
+Q: Según la guía NICE NG65, una persona con dolor lumbar de más de 3 meses iniciado antes de los 45 años cumple 3 rasgos de la lista. ¿Qué se recomienda?
+= Pedir el HLA-B27 y derivar a reumatología si es positivo
+- Derivar siempre a reumatología sin más pruebas
+- Repetir la valoración dentro de un año
+- Pedir una gammagrafía ósea antes de decidir
+X: NICE NG65 recomienda derivar si se cumplen 4 o más rasgos y, si se cumplen 3, pedir el HLA-B27 y derivar si es positivo.
+q: According to NICE guideline NG65, a person with low back pain for more than 3 months that started before the age of 45 meets 3 features on the list. What is recommended?
+= Request HLA-B27 and refer to rheumatology if positive
+- Always refer to rheumatology without further tests
+- Repeat the assessment within a year
+- Request a bone scan before deciding
+x: NICE NG65 recommends referral if 4 or more features are present and, if 3 are present, testing HLA-B27 and referring if it is positive.
+
+@hueso-cristales|est|diagnostico/urato-y-liquido-sinovial/|durante una crisis
+Q: Un varón con dolor brusco en el primer dedo del pie tiene un urato normal durante la crisis. ¿Cómo se interpreta?
+= No descarta la gota; se repite 2-4 semanas después
+- Descarta la gota de forma definitiva
+- Indica que se trata de una artrosis
+- Obliga a empezar alopurinol ese mismo día
+X: Durante una crisis el urato puede ser normal porque la inflamación aumenta su eliminación; si la sospecha es alta, se repite pasadas 2-4 semanas.
+q: A man with sudden pain in his big toe has a normal urate level during the attack. How is this interpreted?
+= It does not rule out gout; it is repeated 2-4 weeks later
+- It definitively rules out gout
+- It indicates that this is osteoarthritis
+- It requires starting allopurinol that same day
+x: During an attack urate can be normal because inflammation increases its excretion; if suspicion is high, it is repeated after 2-4 weeks.
+
+@tratamiento|pro|diagnostico/urato-y-liquido-sinovial/|tofos
+Q: Según EULAR 2016, ¿qué objetivo de urato se recomienda en una gota grave con tofos?
+= Menos de 5 mg/dl (300 µmol/l)
+- Menos de 6,8 mg/dl (405 µmol/l)
+- Menos de 3 mg/dl de forma indefinida
+- Menos de 7 mg/dl (420 µmol/l)
+X: El objetivo general es menos de 6 mg/dl, y menos de 5 mg/dl en gota grave (tofos, artropatía crónica o crisis frecuentes); no se aconseja mantenerlo por debajo de 3 mg/dl durante años.
+q: According to EULAR 2016, what urate target is recommended in severe gout with tophi?
+= Below 5 mg/dl (300 µmol/l)
+- Below 6.8 mg/dl (405 µmol/l)
+- Below 3 mg/dl indefinitely
+- Below 7 mg/dl (420 µmol/l)
+x: The general target is below 6 mg/dl, and below 5 mg/dl in severe gout (tophi, chronic arthropathy or frequent attacks); keeping it below 3 mg/dl for years is not advised.
+
+@tratamiento|est|diagnostico/hemograma-rinon-higado-y-orina/|revisiones de retina
+Q: ¿Qué vigilancia necesita una persona que toma hidroxicloroquina?
+= Revisiones periódicas de la retina
+- Hemograma semanal durante el primer año
+- Biopsia hepática cada cinco años
+- Función renal y orina cada mes
+X: La hidroxicloroquina no necesita análisis de sangre periódicos, pero sí revisiones de la retina por su posible toxicidad ocular.
+q: What monitoring does a person taking hydroxychloroquine need?
+= Regular retinal checks
+- A weekly full blood count in the first year
+- A liver biopsy every five years
+- Kidney function and urine every month
+x: Hydroxychloroquine does not need regular blood tests, but it does need retinal checks because of possible eye toxicity.
+
+@diagnostico|est|diagnostico/ecografia-y-doppler/|Doppler de potencia
+Q: En una ecografía de la mano, ¿qué indica la señal de Doppler de potencia dentro de una membrana sinovial engrosada?
+= Inflamación activa con aumento del flujo sanguíneo
+- Una lesión antigua ya cicatrizada
+- Un depósito de calcio dentro del hueso
+- Un artefacto sin significado clínico
+X: La membrana sinovial inflamada forma vasos nuevos y recibe más sangre; el Doppler la «enciende» y distingue una sinovitis activa de un engrosamiento antiguo.
+q: On a hand ultrasound scan, what does a power Doppler signal within a thickened synovial membrane indicate?
+= Active inflammation with increased blood flow
+- An old lesion that has already healed
+- A calcium deposit inside the bone
+- An artefact with no clinical meaning
+x: Inflamed synovium forms new vessels and receives more blood; Doppler "lights it up" and distinguishes active synovitis from old thickening.
+
+@diagnostico|est|diagnostico/radiografia-y-resonancia/|dolor lumbar inespecifico
+Q: Un adulto tiene dolor lumbar inespecífico de dos semanas, sin señales de alarma. ¿Qué recomienda la guía NICE NG59 sobre la imagen?
+= No pedir imagen de rutina
+- Radiografía lumbar en todos los casos
+- Resonancia de columna completa urgente
+- Tomografía computarizada lumbar de entrada
+X: En el dolor lumbar inespecífico sin señales de alarma la imagen rutinaria no cambia el tratamiento, expone a radiación y sus hallazgos son igual de frecuentes en personas sin dolor.
+q: An adult has non-specific low back pain of two weeks' duration, with no red flags. What does NICE guideline NG59 advise about imaging?
+= Do not request routine imaging
+- A lumbar X-ray in every case
+- An urgent whole-spine MRI scan
+- A lumbar CT scan from the outset
+x: In non-specific low back pain without red flags, routine imaging does not change treatment, exposes the person to radiation, and its findings are just as common in people without pain.
+
+@hueso-cristales|est|diagnostico/densitometria-dxa/|T-score
+Q: Una mujer posmenopáusica de 62 años tiene un T-score de −2,7 en el cuello femoral. ¿Cómo se clasifica según la OMS?
+= Osteoporosis
+- Densidad normal para su edad
+- Osteopenia (densidad baja)
+- Osteomalacia
+X: En posmenopausia y en hombres de 50 años o más, un T-score de −2,5 o menos define la osteoporosis; entre −1 y −2,5 es osteopenia.
+q: A 62-year-old postmenopausal woman has a T-score of −2.7 at the femoral neck. How is this classified according to the WHO?
+= Osteoporosis
+- Normal density for her age
+- Osteopenia (low bone density)
+- Osteomalacia
+x: In postmenopausal women and men aged 50 or over, a T-score of −2.5 or lower defines osteoporosis; between −1 and −2.5 is osteopenia.
+
+@autoinmunidad|est|diagnostico/capilaroscopia/|fenomeno de Raynaud
+Q: ¿Cuál es el uso principal de la capilaroscopia del pliegue ungueal?
+= Distinguir un fenómeno de Raynaud primario de uno secundario
+- Medir la densidad mineral del hueso de los dedos
+- Diagnosticar la artrosis de las manos
+- Detectar la gota en las articulaciones de los dedos
+X: La capilaroscopia ve la microcirculación del borde de la uña y separa el Raynaud primario, benigno, del secundario a una enfermedad autoinmune como la esclerosis sistémica.
+q: What is the main use of nailfold capillaroscopy?
+= To distinguish primary from secondary Raynaud's phenomenon
+- To measure the bone mineral density of the fingers
+- To diagnose osteoarthritis of the hands
+- To detect gout in the finger joints
+x: Capillaroscopy views the microcirculation of the nailfold and separates benign primary Raynaud's from Raynaud's secondary to an autoimmune disease such as systemic sclerosis.
+
+@vasculitis|pro|diagnostico/biopsias-y-pruebas-de-organo/|lesiones salteadas
+Q: ¿Por qué la muestra de una biopsia de arteria temporal debe medir al menos 1 cm?
+= Porque las lesiones son parcheadas y pueden no estar en un fragmento corto
+- Porque el laboratorio necesita sangre arterial para el cultivo
+- Porque así se reduce el riesgo de lesionar el nervio facial
+- Porque se necesita tejido para medir los ANCA
+X: La arteritis de células gigantes produce «lesiones salteadas»; con un fragmento corto aumenta el riesgo de un falso negativo, y una biopsia negativa no la descarta.
+q: Why must a temporal artery biopsy sample be at least 1 cm long?
+= Because lesions are patchy and may be missed in a short segment
+- Because the laboratory needs arterial blood for culture
+- Because it reduces the risk of injuring the facial nerve
+- Because tissue is needed to measure ANCA
+x: Giant cell arteritis produces "skip lesions"; a short segment increases the risk of a false negative, and a negative biopsy does not rule it out.
+
+@tratamiento|est|diagnostico/seguridad-antes-de-inmunosupresion/|tuberculosis latente
+Q: Antes de un anti-TNF, un hombre sin síntomas tiene un IGRA positivo y una radiografía de tórax normal. ¿Qué se hace?
+= Tratar la infección latente y empezar el anti-TNF después
+- Descartar para siempre cualquier tratamiento biológico
+- Empezar el anti-TNF sin ninguna otra medida
+- Repetir el IGRA cada semana hasta que sea negativo
+X: Una tuberculosis latente no impide el biológico: se trata (por ejemplo, rifampicina 4 meses) y el anti-TNF suele empezar tras al menos un mes de tratamiento.
+q: Before an anti-TNF, a man without symptoms has a positive IGRA and a normal chest X-ray. What is done?
+= Treat the latent infection and start the anti-TNF afterwards
+- Rule out any biologic treatment permanently
+- Start the anti-TNF without any other measure
+- Repeat the IGRA weekly until it is negative
+x: Latent tuberculosis does not prevent biologic treatment: it is treated (for example, rifampicin for 4 months) and the anti-TNF usually starts after at least a month of treatment.
+
+@tratamiento|est|tratamientos/ejercicio-fisioterapia-y-terapia-ocupacional/|proteccion articular
+Q: Un terapeuta ocupacional enseña protección articular a una persona con artritis de manos. ¿Qué consejo es típico?
+= Cargar la bolsa con el antebrazo en lugar de con los dedos
+- Mantener pinzas con los dedos el mayor tiempo posible
+- Evitar usar las articulaciones grandes de los brazos
+- Hacer las tareas pesadas seguidas y sin pausas
+X: La protección articular busca usar las articulaciones grandes en lugar de las pequeñas, evitar las pinzas mantenidas y repartir el peso, junto con el ahorro de energía.
+q: An occupational therapist teaches joint protection to a person with hand arthritis. Which advice is typical?
+= Carry a bag on the forearm rather than with the fingers
+- Hold pinch grips with the fingers for as long as possible
+- Avoid using the large joints of the arms
+- Do heavy tasks back to back without breaks
+x: Joint protection aims to use large joints rather than small ones, avoid sustained pinch grips and spread the load, together with energy conservation.
+
+@tratamiento|est|tratamientos/analgesicos-y-aine/|semana 20
+Q: Según EULAR 2024, ¿desde cuándo deben evitarse los AINE no selectivos en el embarazo, salvo indicación expresa?
+= A partir de la semana 20
+- Desde el primer día de embarazo
+- Solo durante la última semana
+- No hace falta evitarlos en ningún momento
+X: Pueden usarse en el primer y segundo trimestre si son necesarios, se evitan desde la semana 20 por el riesgo renal fetal y de poco líquido amniótico, y están contraindicados en el tercer trimestre.
+q: According to EULAR 2024, from when should non-selective NSAIDs be avoided in pregnancy, unless specifically indicated?
+= From week 20 onwards
+- From the first day of pregnancy
+- Only during the final week
+- They need not be avoided at any time
+x: They can be used in the first and second trimesters if needed, are avoided from week 20 because of fetal kidney risk and low amniotic fluid, and are contraindicated in the third trimester.
+
+@tratamiento|est|tratamientos/glucocorticoides/|dias de enfermedad
+Q: Una persona que toma prednisona desde hace meses tiene una infección con fiebre alta. ¿Qué indican las «reglas de los días de enfermedad»?
+= Puede hacer falta subir la dosis de forma temporal
+- Hay que suspender la prednisona hasta que pase la fiebre
+- Se debe tomar la mitad de la dosis habitual
+- No hay que cambiar nada aunque haya vómitos
+X: Ante fiebre, infección importante o cirugía puede ser necesario subir la dosis de forma temporal; si hay vómitos, la dosis se da por inyección.
+q: A person who has taken prednisolone for months has an infection with a high fever. What do the "sick day rules" indicate?
+= The dose may need to be raised temporarily
+- Prednisolone should be stopped until the fever passes
+- Half the usual dose should be taken
+- Nothing needs changing even if there is vomiting
+x: With fever, significant infection or surgery, the dose may need to be raised temporarily; if there is vomiting, it is given by injection.
+
+@tratamiento|est|tratamientos/fame-convencionales/|una vez por semana
+Q: ¿Con qué frecuencia se toma el metotrexato en la artritis reumatoide?
+= Una vez por semana
+- Una vez al día
+- Dos veces al día
+- Una vez al mes
+X: El metotrexato se toma una vez por semana, nunca a diario; tomarlo cada día por error puede ser mortal.
+q: How often is methotrexate taken for rheumatoid arthritis?
+= Once a week
+- Once a day
+- Twice a day
+- Once a month
+x: Methotrexate is taken once a week, never daily; taking it every day by mistake can be fatal.
+
+@tratamiento|est|tratamientos/biologicos-y-biosimilares/|no existen en comprimidos
+Q: ¿Por qué los fármacos biológicos se administran en inyección o infusión y no en pastillas?
+= Porque son proteínas que el estómago digeriría
+- Porque en pastillas serían demasiado potentes
+- Porque se absorben mejor a través de la piel
+- Porque así se evita revisar las infecciones previas
+X: Los biológicos son proteínas grandes (anticuerpos o proteínas de fusión); el estómago las digeriría, por eso se usan por vía subcutánea o intravenosa.
+q: Why are biologic drugs given by injection or infusion rather than as tablets?
+= Because they are proteins that the stomach would digest
+- Because as tablets they would be too potent
+- Because they are better absorbed through the skin
+- Because this avoids screening for previous infections
+x: Biologics are large proteins (antibodies or fusion proteins); the stomach would digest them, so they are given subcutaneously or intravenously.
+
+@tratamiento|pro|tratamientos/inhibidores-de-jak/|linfocitos
+Q: En el control analítico de un inhibidor de JAK, ¿qué cifra de linfocitos obliga a interrumpir el tratamiento?
+= Menos de 500/µl
+- Menos de 4.000/µl
+- Más de 10.000/µl
+- Menos de 3.000/µl
+X: En el hemograma se vigilan linfocitos (menos de 500/µl obliga a interrumpir), neutrófilos (menos de 1.000/µl) y hemoglobina (menos de 8 g/dl).
+q: When monitoring blood tests on a JAK inhibitor, which lymphocyte count requires treatment to be interrupted?
+= Below 500/µl
+- Below 4,000/µl
+- Above 10,000/µl
+- Below 3,000/µl
+x: The full blood count monitors lymphocytes (below 500/µl requires interruption), neutrophils (below 1,000/µl) and haemoglobin (below 8 g/dl).
+
+@autoinmunidad|pro|tratamientos/inmunosupresores-y-terapias-de-organo/|crisis renal esclerodermica
+Q: ¿Por qué se evitan las dosis altas de corticoides (más de unos 15 mg/día de prednisona) en la esclerosis sistémica?
+= Por el riesgo de crisis renal esclerodérmica
+- Porque empeoran el fenómeno de Raynaud de forma irreversible
+- Porque causan hipertensión pulmonar en pocos días
+- Porque son ineficaces en cualquier enfermedad pulmonar
+X: En la esclerosis sistémica las dosis altas de corticoide se asocian a crisis renal esclerodérmica, que se manifiesta con tensión muy alta, cefalea y caída de la función renal.
+q: Why are high doses of corticosteroids (more than about 15 mg/day of prednisolone) avoided in systemic sclerosis?
+= Because of the risk of scleroderma renal crisis
+- Because they irreversibly worsen Raynaud's phenomenon
+- Because they cause pulmonary hypertension within days
+- Because they are ineffective in any lung disease
+x: In systemic sclerosis, high corticosteroid doses are associated with scleroderma renal crisis, which presents with very high blood pressure, headache and falling kidney function.
+
+@hueso-cristales|pro|tratamientos/tratamiento-de-la-gota/|2 o mas crisis al ano
+Q: Según la guía ACR 2020, ¿cuál de estas situaciones es una indicación fuerte de tratamiento hipouricemiante?
+= Dos o más crisis de gota al año
+- Una hiperuricemia sin síntomas de 7,5 mg/dl
+- Una primera crisis sin otros factores
+- Un familiar de primer grado con gota
+X: ACR 2020 lo indica con fuerza ante uno o más tofos, erosiones radiográficas o 2 o más crisis al año; no recomienda tratar la hiperuricemia sin síntomas.
+q: According to the ACR 2020 guideline, which of these is a strong indication for urate-lowering treatment?
+= Two or more gout attacks a year
+- Asymptomatic hyperuricaemia of 7.5 mg/dl
+- A first attack without other factors
+- A first-degree relative with gout
+x: ACR 2020 strongly recommends it for one or more tophi, radiographic erosions or 2 or more attacks a year; it does not recommend treating asymptomatic hyperuricaemia.

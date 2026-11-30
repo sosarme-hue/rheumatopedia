@@ -1,0 +1,279 @@
+@diagnostico|pro|escalas-y-valores/valores-de-referencia-en-reumatologia/|50.000
+Q: En un líquido sinovial, ¿qué recuento de leucocitos hace probable una artritis séptica?
+= Más de 50.000/mm³, con más del 90 % de neutrófilos
+- Entre 200 y 2.000/mm³, con menos del 25 % de neutrófilos
+- Menos de 200/mm³, con menos del 25 % de neutrófilos
+- Entre 2.000 y 10.000/mm³, con predominio de linfocitos
+X: Más de 50.000 leucocitos/mm³ (a menudo más de 100.000) con > 90 % de neutrófilos orienta a sepsis, aunque la gota puede dar cifras similares; siempre se piden Gram, cultivo y cristales.
+q: In synovial fluid, what white cell count makes septic arthritis likely?
+= More than 50,000/mm³, with more than 90% neutrophils
+- Between 200 and 2,000/mm³, with less than 25% neutrophils
+- Less than 200/mm³, with less than 25% neutrophils
+- Between 2,000 and 10,000/mm³, predominantly lymphocytes
+x: More than 50,000 white cells/mm³ (often over 100,000) with > 90% neutrophils suggests sepsis, although gout can give similar counts; Gram stain, culture and crystal analysis are always requested.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/moverse-con-un-plan-ejercicio-en-enfermedades-reumaticas/|modelo de control del dolor
+Q: Según el modelo de control del dolor, un paciente puntúa 4/10 durante el ejercicio y a la mañana siguiente está como siempre. ¿Qué se recomienda?
+= Mantener la carga, porque es un dolor aceptable
+- Suspender el ejercicio y pedir una resonancia
+- Subir la carga un 50 % en la siguiente sesión
+- Cambiar a reposo durante una semana
+X: Un dolor de 3-5/10 que vuelve al nivel habitual por la mañana es aceptable y se mantiene la carga; más de 5 o peor al día siguiente obliga a bajarla sin abandonar.
+q: Using the pain-monitoring model, a patient scores 4/10 during exercise and is back to usual the next morning. What is recommended?
+= Keep the load the same, as the pain is acceptable
+- Stop exercising and request an MRI scan
+- Increase the load by 50% next session
+- Switch to rest for one week
+x: Pain of 3-5/10 that returns to the usual level by morning is acceptable and the load is maintained; more than 5 or worse next day means reducing it without stopping.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/embarazo-fertilidad-y-lactancia/|bloqueo cardiaco congenito
+Q: ¿Qué complicación fetal se asocia a los anticuerpos anti-Ro/SSA maternos?
+= El bloqueo cardiaco congénito
+- La espina bífida
+- El labio leporino
+- La displasia de cadera
+X: Alrededor del 1-2 % de los bebés de madres con anti-Ro desarrollan bloqueo cardiaco congénito; la hidroxicloroquina reduce la recurrencia y se vigila el corazón fetal.
+q: Which fetal complication is associated with maternal anti-Ro/SSA antibodies?
+= Congenital heart block
+- Spina bifida
+- Cleft lip
+- Hip dysplasia
+x: Around 1-2% of babies of anti-Ro-positive mothers develop congenital heart block; hydroxychloroquine reduces recurrence and the fetal heart is monitored.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/vacunas-e-infecciones-con-tratamiento-inmunosupresor/|fiebre amarilla
+Q: ¿Cuál de estas vacunas es de microorganismos vivos atenuados y está contraindicada con un biológico?
+= Fiebre amarilla
+- Gripe inyectable
+- Neumococo conjugada
+- Herpes zóster recombinante
+X: Las vacunas vivas (triple vírica, varicela, fiebre amarilla, tifoidea oral, BCG, gripe intranasal) están contraindicadas con biológicos, inhibidores de JAK y otros inmunosupresores potentes.
+q: Which of these vaccines is a live attenuated vaccine and is contraindicated with a biologic?
+= Yellow fever
+- Injectable influenza
+- Pneumococcal conjugate
+- Recombinant herpes zoster
+x: Live vaccines (MMR, varicella, yellow fever, oral typhoid, BCG, intranasal influenza) are contraindicated with biologics, JAK inhibitors and other potent immunosuppressants.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/trabajo-descanso-y-autonomia/|cuatro P
+Q: ¿Qué recoge la regla de las «cuatro P» que enseñan los terapeutas ocupacionales para gestionar la energía?
+= Planificar, priorizar, pausar y posicionar
+- Parar, posponer, pedir ayuda y prevenir
+- Pesar, pasear, proteger y perseverar
+- Pastillas, pausas, paciencia y piscina
+X: La regla consiste en planificar la semana, priorizar lo imprescindible, pausar antes de agotarse y posicionarse para reducir el esfuerzo articular.
+q: What does the "four Ps" rule taught by occupational therapists for managing energy stand for?
+= Plan, prioritise, pace and position
+- Pause, postpone, plead for help and prevent
+- Weigh, walk, protect and persevere
+- Pills, pauses, patience and pool
+x: The rule consists of planning the week, prioritising what is essential, pacing by pausing before exhaustion and positioning to reduce joint effort.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/corazon-tabaco-y-metabolismo/|130/80
+Q: Según la EULAR 2022, ¿qué objetivo de tensión arterial se propone en el lupus eritematoso sistémico?
+= Por debajo de 130/80 mmHg
+- Por debajo de 160/100 mmHg
+- Por debajo de 150/95 mmHg
+- Por debajo de 100/60 mmHg
+X: En el lupus la EULAR 2022 propone una tensión por debajo de 130/80 mmHg, dado su mayor riesgo cardiovascular y renal.
+q: According to EULAR 2022, what blood pressure target is proposed in systemic lupus erythematosus?
+= Below 130/80 mmHg
+- Below 160/100 mmHg
+- Below 150/95 mmHg
+- Below 100/60 mmHg
+x: In lupus EULAR 2022 proposes a blood pressure below 130/80 mmHg, given its higher cardiovascular and renal risk.
+
+@infancia-organos|pro|vivir-con-una-enfermedad-reumatica/infancia-adolescencia-y-transicion/|transicion
+Q: Según las normas EULAR/PReS y la guía NICE NG43, ¿cuándo conviene empezar a preparar la transición a la consulta de adultos?
+= Hacia los 11-13 años, de forma gradual
+- El día que el paciente cumple 18 años
+- Solo cuando la enfermedad está en remisión
+- Después de la primera consulta de adultos
+X: La transición es un proceso planificado que empieza hacia los 11-13 años, con parte de la consulta a solas desde los 14-15 y plan escrito a los 16-17.
+q: According to EULAR/PReS standards and NICE guideline NG43, when should preparation for transfer to adult care begin?
+= Around 11-13 years of age, gradually
+- On the patient's 18th birthday
+- Only once the disease is in remission
+- After the first adult clinic appointment
+x: Transition is a planned process starting around 11-13 years, with part of the consultation alone from 14-15 and a written plan at 16-17.
+
+@tratamiento|est|vivir-con-una-enfermedad-reumatica/alimentacion-peso-y-suplementos/|pomelo
+Q: ¿Qué alimento puede aumentar los niveles de ciclosporina, tacrolimus o tofacitinib?
+= El pomelo y su zumo
+- La leche desnatada
+- El pan integral
+- El aceite de oliva
+X: El pomelo y su zumo pueden aumentar los niveles de ciclosporina, tacrolimus y tofacitinib.
+q: Which food can increase the levels of ciclosporin, tacrolimus or tofacitinib?
+= Grapefruit and its juice
+- Skimmed milk
+- Wholemeal bread
+- Olive oil
+x: Grapefruit and its juice can raise the levels of ciclosporin, tacrolimus and tofacitinib.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/sueno-animo-y-dolor/|TCC-I
+Q: Según la guía europea del insomnio de 2023, ¿cuál es el tratamiento de primera elección del insomnio crónico?
+= La terapia cognitivo-conductual para el insomnio
+- Una benzodiacepina cada noche de forma indefinida
+- Un opioide de liberación prolongada
+- Dormir más horas durante el fin de semana
+X: La TCC-I, presencial o digital, mejora el sueño de forma duradera; los hipnóticos solo deben usarse unas semanas por tolerancia, dependencia y caídas.
+q: According to the 2023 European insomnia guideline, what is the first-line treatment for chronic insomnia?
+= Cognitive behavioural therapy for insomnia
+- A benzodiazepine every night indefinitely
+- A slow-release opioid
+- Sleeping longer at weekends
+x: CBT-I, face-to-face or digital, improves sleep lastingly; hypnotics should only be used for a few weeks because of tolerance, dependence and falls.
+
+@vivir|est|vivir-con-una-enfermedad-reumatica/como-afrontar-un-brote/|OMERACT
+Q: ¿Cómo definió OMERACT un brote de artritis reumatoide?
+= Un empeoramiento que obliga a cambiar el tratamiento
+- Cualquier día con algo más de dolor que el día anterior
+- Una PCR elevada aunque no haya síntomas
+- Un dolor que dura menos de 24 horas tras un esfuerzo
+X: Un brote no es solo «me duele más hoy», sino un cambio que dura, se puede objetivar y a menudo obliga a actuar.
+q: How did OMERACT define a rheumatoid arthritis flare?
+= A worsening that leads to a change in treatment
+- Any day with slightly more pain than the day before
+- A raised CRP even without symptoms
+- Pain lasting under 24 hours after exertion
+x: A flare is not just "it hurts more today" but a lasting, measurable change that often requires action.
+
+@vivir|pro|vivir-con-una-enfermedad-reumatica/viajar-con-una-enfermedad-reumatica/|declara tu enfermedad
+Q: Una persona con artritis reumatoide contrata un seguro de viaje para ir fuera de la Unión Europea. ¿Qué debe tener en cuenta?
+= Declarar su enfermedad, porque muchas pólizas excluyen las enfermedades previas no declaradas
+- La Tarjeta Sanitaria Europea cubre la repatriación desde cualquier país
+- No hace falta seguro si lleva un informe médico en inglés
+- Conviene ocultar la enfermedad para que la póliza sea más barata
+X: Fuera de la UE hace falta un seguro de viaje y declarar la enfermedad; la Tarjeta Sanitaria Europea solo cubre la sanidad pública dentro de la UE y no la repatriación.
+q: A person with rheumatoid arthritis takes out travel insurance for a trip outside the European Union. What should she bear in mind?
+= To declare her condition, as many policies exclude undeclared pre-existing illnesses
+- The European Health Insurance Card covers repatriation from any country
+- No insurance is needed if she carries a medical letter in English
+- Hiding the condition is advisable to make the policy cheaper
+x: Outside the EU travel insurance is needed and the condition must be declared; the European Health Insurance Card only covers public healthcare within the EU, not repatriation.
+
+@vivir|pro|novedades/terapia-car-t-en-lupus-y-otras-enfermedades-autoinmunes/|fludarabina
+Q: ¿En qué consiste la linfodepleción previa a la infusión de células CAR-T?
+= Quimioterapia breve con fludarabina y ciclofosfamida
+- Una dosis alta de rituximab un mes antes
+- Radioterapia corporal total durante dos semanas
+- Plasmaféresis diaria durante un mes
+X: Antes de la infusión se da una quimioterapia breve (3-5 días), habitualmente fludarabina y ciclofosfamida, para «hacer sitio» a las células nuevas; puede afectar a la fertilidad.
+q: What does lymphodepletion before CAR-T cell infusion consist of?
+= Brief chemotherapy with fludarabine and cyclophosphamide
+- A high dose of rituximab one month earlier
+- Total body irradiation for two weeks
+- Daily plasma exchange for one month
+x: Before infusion a brief course of chemotherapy (3-5 days), usually fludarabine and cyclophosphamide, "makes room" for the new cells; it can affect fertility.
+
+@tratamiento|est|novedades/anifrolumab-y-nuevas-dianas-en-lupus/|herpes zoster
+Q: ¿Qué infección fue claramente más frecuente con anifrolumab que con placebo en TULIP-2?
+= El herpes zóster
+- La tuberculosis
+- La infección urinaria por E. coli
+- La hepatitis B
+X: En TULIP-2 hubo herpes zóster en el 7,2 % frente al 1,1 % con placebo; antes de empezar conviene revisar la vacuna recombinante del zóster.
+q: Which infection was clearly more frequent with anifrolumab than with placebo in TULIP-2?
+= Herpes zoster
+- Tuberculosis
+- E. coli urinary tract infection
+- Hepatitis B
+x: In TULIP-2 herpes zoster occurred in 7.2% versus 1.1% with placebo; the recombinant zoster vaccine should be reviewed before starting.
+
+@tratamiento|est|novedades/obinutuzumab-y-voclosporina-en-nefritis-lupica/|calcineurina
+Q: ¿A qué familia de fármacos pertenece la voclosporina?
+= Inhibidores de la calcineurina, como el tacrolimus
+- Anticuerpos anti-CD20, como el rituximab
+- Inhibidores de JAK, como el tofacitinib
+- Antipalúdicos, como la hidroxicloroquina
+X: La voclosporina es un inhibidor de la calcineurina oral que frena los linfocitos T y estabiliza los podocitos, reduciendo rápido la proteinuria.
+q: To which drug family does voclosporin belong?
+= Calcineurin inhibitors, like tacrolimus
+- Anti-CD20 antibodies, like rituximab
+- JAK inhibitors, like tofacitinib
+- Antimalarials, like hydroxychloroquine
+x: Voclosporin is an oral calcineurin inhibitor that restrains T cells and stabilises podocytes, rapidly reducing proteinuria.
+
+@autoinmunidad|est|novedades/sindrome-vexas-una-enfermedad-descubierta-en-2020/|UBA1
+Q: ¿Qué causa el síndrome VEXAS?
+= Una mutación adquirida del gen UBA1
+- Una mutación heredada del gen MEFV
+- Un autoanticuerpo frente a la enzima E1
+- Una infección vírica crónica de la médula ósea
+X: El VEXAS se debe a una mutación somática (no heredada) del gen UBA1, situado en el cromosoma X, en células madre hematopoyéticas.
+q: What causes VEXAS syndrome?
+= An acquired mutation of the UBA1 gene
+- An inherited mutation of the MEFV gene
+- An autoantibody against the E1 enzyme
+- A chronic viral infection of the bone marrow
+x: VEXAS is caused by a somatic (non-inherited) mutation of the UBA1 gene, located on the X chromosome, in haematopoietic stem cells.
+
+@artritis|pro|novedades/prevencion-de-la-artritis-reumatoide-en-personas-en-riesgo/|artralgia clinicamente sospechosa
+Q: ¿Cuál de estos datos forma parte de la definición EULAR 2017 de «artralgia clínicamente sospechosa» de evolucionar a AR?
+= Rigidez matutina de 60 minutos o más
+- Dolor lumbar inflamatorio antes de los 45 años
+- Fiebre diaria en picos con exantema
+- Dolor solo en las articulaciones interfalángicas distales
+X: La definición incluye síntomas de menos de un año, dolor en nudillos, rigidez matutina ≥ 60 minutos, peor al despertar, familiar de primer grado con AR, dificultad para cerrar el puño y dolor al apretar los nudillos.
+q: Which of these features is part of the EULAR 2017 definition of "clinically suspect arthralgia" at risk of progressing to RA?
+= Morning stiffness of 60 minutes or more
+- Inflammatory back pain before age 45
+- Daily spiking fever with a rash
+- Pain only in the distal interphalangeal joints
+x: The definition includes symptoms under a year, knuckle pain, morning stiffness ≥ 60 minutes, worse on waking, a first-degree relative with RA, difficulty making a fist and pain on squeezing the knuckles.
+
+@diagnostico|est|novedades/inteligencia-artificial-e-imagen-en-reumatologia/|sesgo de automatizacion
+Q: ¿Qué es el «sesgo de automatización» en el uso de la IA en imagen?
+= La tendencia de los profesionales a fiarse en exceso de la máquina aunque se equivoque
+- El error que comete un escáner al calibrarse cada mañana
+- La preferencia de los pacientes por los informes escritos a mano
+- La pérdida de datos al pasar las imágenes a otro hospital
+X: Los profesionales tienden a confiar demasiado en el algoritmo, también cuando falla; por eso la decisión diagnóstica sigue siendo humana.
+q: What is "automation bias" when AI is used in imaging?
+= Clinicians' tendency to over-trust the machine even when it is wrong
+- The error a scanner makes when calibrated each morning
+- Patients' preference for handwritten reports
+- Data loss when images are sent to another hospital
+x: Clinicians tend to rely too heavily on the algorithm, even when it fails; that is why the diagnostic decision remains human.
+
+@tratamiento|est|novedades/inhibidores-de-jak-lo-que-enseno-el-estudio-oral-surveillance/|nunca han fumado
+Q: Según los análisis de ORAL Surveillance, ¿en qué grupo el riesgo con tofacitinib fue similar al del anti-TNF?
+= Menores de 65 años que nunca han fumado
+- Mayores de 65 años fumadores
+- Personas con infarto previo
+- Exfumadores de larga duración
+X: El exceso de MACE y cáncer se concentró en mayores de 65, fumadores o exfumadores y personas con enfermedad cardiovascular previa; en menores de 65 que nunca fumaron el riesgo fue similar.
+q: According to ORAL Surveillance analyses, in which group was the risk with tofacitinib similar to anti-TNF?
+= People under 65 who have never smoked
+- Smokers over 65
+- People with a previous heart attack
+- Long-term former smokers
+x: The excess of MACE and cancer was concentrated in over-65s, current or former smokers and people with prior cardiovascular disease; in under-65s who had never smoked the risk was similar.
+
+@artrosis-dolor|est|novedades/nuevos-tratamientos-para-la-artrosis/|semaglutida
+Q: En el ensayo STEP 9, ¿qué efecto tuvo la semaglutida en personas con obesidad y artrosis de rodilla?
+= Redujo el peso un 13,7 % y mejoró claramente el dolor
+- Regeneró el cartílago visible en resonancia
+- No cambió el peso ni el dolor frente a placebo
+- Empeoró la función física por pérdida muscular
+X: Con semaglutida 2,4 mg semanal el peso bajó un 13,7 % (3,2 % con placebo) y el WOMAC de dolor mejoró 41,7 frente a 27,5 puntos; no se ha demostrado que proteja el cartílago.
+q: In the STEP 9 trial, what effect did semaglutide have in people with obesity and knee osteoarthritis?
+= It reduced weight by 13.7% and clearly improved pain
+- It regenerated cartilage visible on MRI
+- It changed neither weight nor pain versus placebo
+- It worsened physical function through muscle loss
+x: With semaglutide 2.4 mg weekly weight fell by 13.7% (3.2% with placebo) and WOMAC pain improved by 41.7 versus 27.5 points; cartilage protection has not been shown.
+
+@tratamiento|est|novedades/inhibidores-de-jak-lo-que-enseno-el-estudio-oral-surveillance/|vacuna recombinante
+Q: Antes de empezar un inhibidor de JAK, ¿qué vacuna se revisa de forma especial?
+= La del herpes zóster recombinante
+- La vacuna de la fiebre amarilla
+- La vacuna BCG
+- La vacuna antigripal intranasal
+X: Los inhibidores de JAK aumentan el herpes zóster; se revisa sobre todo la vacuna recombinante (no viva). Las otras tres son vacunas vivas.
+q: Before starting a JAK inhibitor, which vaccine is specifically reviewed?
+= Recombinant herpes zoster vaccine
+- The yellow fever vaccine
+- The BCG vaccine
+- The intranasal influenza vaccine
+x: JAK inhibitors increase herpes zoster; the recombinant (non-live) vaccine is reviewed in particular. The other three are live vaccines.

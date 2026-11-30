@@ -1,0 +1,279 @@
+@infancia-organos|pro|enfermedades/nefritis-lupica/|proliferativa difusa
+Q: La biopsia renal de un paciente con lupus muestra lesiones proliferativas en el 70 % de los glomérulos. ¿Qué clase ISN/RPS corresponde?
+= Clase IV (proliferativa difusa)
+- Clase III (proliferativa focal)
+- Clase II (mesangial proliferativa)
+- Clase VI (esclerosante avanzada)
+X: La clase III afecta a menos del 50 % de los glomérulos y la IV al 50 % o más; la clase IV es la forma más frecuente y grave y requiere inmunosupresión combinada.
+q: A kidney biopsy from a patient with lupus shows proliferative lesions in 70% of glomeruli. Which ISN/RPS class is this?
+= Class IV (diffuse proliferative)
+- Class III (focal proliferative)
+- Class II (mesangial proliferative)
+- Class VI (advanced sclerosing)
+x: Class III affects fewer than 50% of glomeruli and class IV 50% or more; class IV is the most common and severe form and requires combined immunosuppression.
+
+@infancia-organos|est|enfermedades/sindromes-reumaticos-paraneoplasicos/|polimialgia atipica
+Q: ¿Qué rasgo de un cuadro de polimialgia hace pensar en un posible origen paraneoplásico?
+= Mala respuesta a 15-20 mg diarios de prednisona
+- Mejoría casi completa en pocos días con prednisona
+- Rigidez matutina de ambas cinturas
+- Elevación moderada de la VSG
+X: Una polimialgia atípica (menores de 50 años, asimétrica o con mala respuesta a 15-20 mg de prednisona) debe hacer buscar un cáncer; la respuesta rápida a dosis bajas es lo típico de la polimialgia reumática.
+q: Which feature of a polymyalgia-like illness raises suspicion of a paraneoplastic cause?
+= Poor response to 15-20 mg of prednisone daily
+- Near-complete improvement within a few days on prednisone
+- Morning stiffness of both girdles
+- A moderately raised ESR
+x: Atypical polymyalgia (under 50 years, asymmetric or responding poorly to 15-20 mg of prednisone) should prompt a search for cancer; rapid response to low doses is typical of polymyalgia rheumatica.
+
+@infancia-organos|est|enfermedades/sindromes-reumaticos-paraneoplasicos/|fascitis palmar
+Q: Una mujer de 60 años desarrolla en pocas semanas manos rígidas «de madera» con contracturas en flexión y poliartritis. ¿Qué tumor se asocia con más frecuencia a este cuadro?
+= Cáncer de ovario
+- Cáncer de vejiga
+- Carcinoma de células renales
+- Linfoma de Hodgkin
+X: La fascitis palmar con poliartritis se asocia sobre todo al cáncer de ovario (también páncreas y mama), responde mal a corticoides y mejora al tratar el tumor.
+q: A 60-year-old woman develops, over a few weeks, rigid "woody" hands with flexion contractures and polyarthritis. Which tumour is most often associated with this picture?
+= Ovarian cancer
+- Bladder cancer
+- Renal cell carcinoma
+- Hodgkin lymphoma
+x: Palmar fasciitis with polyarthritis is mainly associated with ovarian cancer (also pancreas and breast), responds poorly to corticosteroids and improves when the tumour is treated.
+
+@diagnostico|pro|sintomas/dolor-articular-como-distinguir-sus-causas/|NG100
+Q: Según la guía NICE NG100, ¿cómo debe derivarse a un adulto con sospecha de sinovitis persistente en pequeñas articulaciones de las manos y factor reumatoide y anti-CCP negativos?
+= Con urgencia a reumatología, aunque los análisis sean normales
+- Solo si la PCR o la VSG están elevadas
+- Tras 6 meses de tratamiento con AINE sin mejoría
+- No debe derivarse si los anticuerpos son negativos
+X: NICE NG100 recomienda derivar con urgencia cualquier sinovitis persistente sin causa clara que afecte a pequeñas articulaciones de manos o pies, a más de una articulación o que dure 3 meses o más, aunque los reactantes y los anticuerpos sean normales.
+q: According to NICE NG100, how should an adult with suspected persistent synovitis of the small joints of the hands and negative rheumatoid factor and anti-CCP be referred?
+= Urgently to rheumatology, even if the blood tests are normal
+- Only if CRP or ESR is raised
+- After 6 months of NSAID treatment without improvement
+- They should not be referred if the antibodies are negative
+x: NICE NG100 advises urgent referral of any unexplained persistent synovitis affecting the small joints of the hands or feet, more than one joint, or lasting 3 months or more, even if acute-phase reactants and antibodies are normal.
+
+@diagnostico|est|sintomas/articulaciones-hinchadas/|acido urico
+Q: Un hombre tiene una crisis típica de gota en el primer dedo del pie, pero el ácido úrico en sangre es normal. ¿Qué se debe pensar?
+= Que el úrico puede bajar en la crisis; conviene repetirlo semanas después
+- Que un ácido úrico normal descarta la gota en cualquier caso
+- Que se trata con seguridad de una artritis séptica bacteriana
+- Que debe iniciar diuréticos para eliminar el líquido articular
+X: Durante la crisis el ácido úrico es normal con frecuencia, por eso se repite semanas después; el diagnóstico de certeza se hace viendo cristales en el líquido articular.
+q: A man has a typical gout flare in his big toe, but his blood uric acid level is normal. What should be concluded?
+= Uric acid can fall during a flare, so it should be repeated weeks later
+- A normal uric acid level rules out gout in every case
+- It is certainly a bacterial septic arthritis
+- He should start diuretics to remove the joint fluid
+x: Uric acid is often normal during a flare, so it is repeated weeks later; the definitive diagnosis is made by seeing crystals in the joint fluid.
+
+@vivir|est|sintomas/rigidez-matutina/|ducha
+Q: ¿Qué consejo ayuda a reducir la rigidez matutina de una artritis inflamatoria?
+= Una ducha caliente y unos minutos de movilidad suave al levantarse
+- Quedarse en la cama hasta que la rigidez se pase sola
+- Empezar por su cuenta un corticoide que le sobró
+- Evitar mover las articulaciones hasta el mediodía
+X: El calor y el movimiento suave alivian la rigidez, mientras que la inmovilidad la prolonga; los corticoides no deben empezarse por cuenta propia porque enmascaran el cuadro.
+q: Which advice helps reduce morning stiffness in inflammatory arthritis?
+= A hot shower and a few minutes of gentle movement on getting up
+- Staying in bed until the stiffness wears off by itself
+- Starting some leftover corticosteroids on one's own
+- Avoiding moving the joints until midday
+x: Heat and gentle movement ease stiffness, whereas immobility prolongs it; corticosteroids should not be started on one's own because they mask the picture.
+
+@tratamiento|pro|sintomas/dolor-de-espalda-inflamatorio-o-mecanico/|ASDAS
+Q: Un hombre con espondiloartritis axial sigue con ASDAS de 2,8 tras dos AINE a dosis plenas durante 4 semanas en total. Según ASAS-EULAR 2022, ¿cuál es el siguiente paso?
+= Iniciar un anti-TNF, un anti-IL-17 o un inhibidor de JAK
+- Añadir metotrexato semanal y mantener los AINE
+- Pautar prednisona oral de forma continuada a dosis bajas
+- Combinar sulfasalazina e hidroxicloroquina durante 6 meses
+X: Si la enfermedad sigue activa (ASDAS ≥ 2,1) tras al menos dos AINE durante 4 semanas, se indica un fármaco biológico o sintético dirigido; los FAME convencionales y los corticoides orales no sirven para la afectación axial.
+q: A man with axial spondyloarthritis still has an ASDAS of 2.8 after two NSAIDs at full dose for a total of 4 weeks. According to ASAS-EULAR 2022, what is the next step?
+= Start a TNF inhibitor, an IL-17 inhibitor or a JAK inhibitor
+- Add weekly methotrexate and continue the NSAIDs
+- Prescribe long-term low-dose oral prednisone
+- Combine sulfasalazine and hydroxychloroquine for 6 months
+x: If the disease remains active (ASDAS ≥ 2.1) after at least two NSAIDs over 4 weeks, a biologic or targeted synthetic drug is indicated; conventional DMARDs and oral corticosteroids do not work for axial disease.
+
+@artrosis-dolor|est|sintomas/dolor-de-hombro/|sudor frio
+Q: Un hombre de 63 años nota dolor en el hombro izquierdo con opresión en el pecho y sudor frío al subir una cuesta. ¿Qué debe hacer?
+= Llamar al 112 por posible origen cardiaco
+- Aplicar frío local y tomar un AINE
+- Pedir una ecografía del hombro esa semana
+- Hacer ejercicios pendulares y esperar unos días
+X: El dolor de hombro, sobre todo el izquierdo, con dolor torácico, falta de aire, sudor frío o relacionado con el esfuerzo puede ser un problema del corazón y es una emergencia.
+q: A 63-year-old man has left shoulder pain with chest tightness and a cold sweat when walking uphill. What should he do?
+= Call 112, as the cause may be cardiac
+- Apply a cold pack and take an NSAID
+- Request a shoulder ultrasound scan that week
+- Do pendulum exercises and wait a few days
+x: Shoulder pain, especially on the left, with chest pain, breathlessness, a cold sweat or exertional onset may be a heart problem and is an emergency.
+
+@diagnostico|est|sintomas/dolor-de-rodilla/|NG226
+Q: Una mujer de 60 años tiene dolor de rodilla al caminar y rigidez matinal de 10 minutos. Según NICE NG226, ¿cómo se diagnostica la artrosis en este caso?
+= Clínicamente, sin necesidad de pruebas de imagen
+- Solo con una resonancia magnética
+- Con una radiografía en carga obligatoria antes de tratar
+- Con un análisis de factor reumatoide
+X: NICE recomienda diagnosticar la artrosis sin imagen en personas de 45 años o más con dolor relacionado con la actividad y rigidez matinal ausente o de 30 minutos o menos, salvo síntomas atípicos.
+q: A 60-year-old woman has knee pain when walking and 10 minutes of morning stiffness. According to NICE NG226, how is osteoarthritis diagnosed in this case?
+= Clinically, without the need for imaging
+- Only with an MRI scan
+- With a mandatory weight-bearing X-ray before treatment
+- With a rheumatoid factor test
+x: NICE recommends diagnosing osteoarthritis without imaging in people aged 45 or over with activity-related pain and no morning stiffness or stiffness lasting 30 minutes or less, unless symptoms are atypical.
+
+@diagnostico|pro|sintomas/dolor-de-manos-y-dedos/|CTS-6
+Q: Según la guía de la AAOS de 2024 sobre el síndrome del túnel carpiano, ¿qué puede bastar para el diagnóstico?
+= Un cuestionario clínico estructurado, el CTS-6
+- Una resonancia magnética de muñeca
+- Un estudio de conducción nerviosa en todos los casos
+- Un análisis de PCR y VSG
+X: La AAOS 2024 indica que el CTS-6 puede bastar y desaconseja la resonancia para el diagnóstico; el estudio de conducción nerviosa se reserva para casos dudosos, graves o antes de operar.
+q: According to the 2024 AAOS guideline on carpal tunnel syndrome, what may be sufficient for diagnosis?
+= A structured clinical questionnaire, the CTS-6
+- An MRI scan of the wrist
+- A nerve conduction study in every case
+- A CRP and ESR blood test
+x: The AAOS 2024 guideline states that the CTS-6 may suffice and advises against MRI for diagnosis; nerve conduction studies are kept for doubtful or severe cases or before surgery.
+
+@diagnostico|est|sintomas/dolor-generalizado-y-fatiga/|falsos positivos
+Q: Una mujer de 40 años con dolor generalizado y cansancio tiene una exploración normal y ningún dato de enfermedad autoinmune. ¿Por qué no conviene pedirle ANA?
+= Porque hasta un 10-15 % de los sanos tienen ANA bajos: genera falsos positivos
+- Porque los ANA son siempre negativos en las mujeres de su edad
+- Porque los ANA solo se piden en niños con artritis idiopática juvenil
+- Porque un ANA positivo confirmaría por sí solo una fibromialgia
+X: Pedir anticuerpos sin sospecha clínica produce falsos positivos que generan ansiedad, más pruebas y diagnósticos erróneos; la analítica inicial debe ser poca y bien elegida.
+q: A 40-year-old woman with widespread pain and tiredness has a normal examination and no features of autoimmune disease. Why is it better not to request ANA?
+= Because up to 10-15% of healthy people have low-titre ANA: false positives result
+- Because ANA are always negative in women of her age
+- Because ANA are only requested in children with juvenile idiopathic arthritis
+- Because a positive ANA would by itself confirm fibromyalgia
+x: Requesting antibodies without clinical suspicion produces false positives that cause anxiety, more tests and wrong diagnoses; initial blood tests should be few and well chosen.
+
+@autoinmunidad|pro|sintomas/sequedad-de-ojos-y-boca/|focus score
+Q: Una mujer con sequedad de ojos y boca tiene anti-Ro positivo. Según los criterios ACR/EULAR 2016, ¿qué hallazgo añadido le permite alcanzar el umbral de clasificación de Sjögren?
+= Un test de Schirmer de 5 mm o menos en 5 minutos
+- Un factor reumatoide positivo a título alto
+- Un ANA positivo a título 1/160 con patrón moteado
+- Una VSG elevada con hipergammaglobulinemia
+X: El anti-Ro suma 3 puntos y la biopsia con focus score ≥ 1 otros 3; el Schirmer, la tinción ocular y el flujo salival bajo suman 1 punto cada uno. Con 4 puntos o más se clasifica como Sjögren; el FR, los ANA y la VSG no puntúan.
+q: A woman with dry eyes and mouth has positive anti-Ro. According to the 2016 ACR/EULAR criteria, which additional finding takes her to the classification threshold for Sjögren's?
+= A Schirmer test of 5 mm or less in 5 minutes
+- A high-titre positive rheumatoid factor
+- A positive ANA at 1/160 with a speckled pattern
+- A raised ESR with hypergammaglobulinaemia
+x: Anti-Ro scores 3 points and a biopsy with focus score ≥ 1 another 3; Schirmer, ocular staining and low salivary flow score 1 point each. Four or more points classify the case as Sjögren's; RF, ANA and ESR do not score.
+
+@diagnostico|est|sintomas/debilidad-muscular/|transaminasas
+Q: Un paciente con debilidad muscular tiene AST y ALT elevadas. ¿Qué hay que tener en cuenta?
+= Que también salen del músculo y suben en una miopatía
+- Que indican siempre una enfermedad del hígado
+- Que descartan una miositis como causa
+- Que solo suben por consumo excesivo de alcohol
+X: AST y ALT también proceden del músculo, por eso en una miopatía se elevan junto con la CK y a veces se confunden con una hepatopatía.
+q: A patient with muscle weakness has raised AST and ALT. What must be borne in mind?
+= They also come from muscle and rise in a myopathy
+- They always indicate liver disease
+- They rule out myositis as the cause
+- They only rise with excessive alcohol intake
+x: AST and ALT also come from muscle, so in a myopathy they rise together with CK and are sometimes mistaken for liver disease.
+
+@tratamiento|est|sintomas/fiebre-recurrente-e-inflamacion-sin-causa-clara/|amiloidosis
+Q: Una persona con fiebre mediterránea familiar lleva un año sin ataques con colchicina diaria. ¿Qué debe hacer con el tratamiento?
+= Mantenerlo todos los días, porque además previene la amiloidosis
+- Suspenderlo, ya que la enfermedad está curada
+- Tomarlo solo al comienzo de cada ataque
+- Sustituirlo por antibióticos en cada episodio de fiebre
+X: La colchicina diaria y de por vida previene los ataques y la amiloidosis AA, que daña el riñón de forma silenciosa; si no responde o no la tolera, se usa un bloqueante de la IL-1.
+q: A person with familial Mediterranean fever has had no attacks for a year on daily colchicine. What should they do with the treatment?
+= Continue it every day, because it also prevents amyloidosis
+- Stop it, as the disease is cured
+- Take it only at the start of each attack
+- Replace it with antibiotics for each fever episode
+x: Lifelong daily colchicine prevents attacks and AA amyloidosis, which silently damages the kidneys; if it fails or is not tolerated, an IL-1 blocker is used.
+
+@autoinmunidad|pro|sintomas/manchas-en-la-piel-fotosensibilidad-y-aftas/|ICBD
+Q: Según los criterios internacionales del Behçet (ICBD 2014), ¿qué combinación alcanza por sí sola el umbral de clasificación?
+= Aftas orales y úlceras genitales
+- Aftas orales y una prueba de patergia positiva
+- Lesiones cutáneas y afectación vascular
+- Aftas orales y HLA-B51 positivo
+X: En el ICBD las aftas orales, las úlceras genitales y las lesiones oculares suman 2 puntos cada una, y las cutáneas, neurológicas, vasculares y la patergia 1; con 4 o más se clasifica Behçet. El HLA-B51 no puntúa.
+q: According to the International Criteria for Behçet's Disease (ICBD 2014), which combination reaches the classification threshold on its own?
+= Oral ulcers and genital ulcers
+- Oral ulcers and a positive pathergy test
+- Skin lesions and vascular involvement
+- Oral ulcers and positive HLA-B51
+x: In the ICBD, oral ulcers, genital ulcers and eye lesions score 2 points each, and skin, neurological, vascular lesions and pathergy 1; 4 or more points classify Behçet's. HLA-B51 does not score.
+
+@diagnostico|est|diagnostico/pcr-y-vsg/|serositis
+Q: Una mujer de 32 años con lupus tiene fiebre de 38,6 °C, tos y una PCR de 145 mg/L. ¿Cuál es la interpretación más prudente?
+= Descartar primero una infección: el brote lúpico eleva poco la PCR
+- Es un brote lúpico típico y basta con subir los corticoides
+- La PCR no sirve en el lupus y debe ignorarse en este caso
+- Indica con seguridad una nefritis lúpica proliferativa activa
+X: En el lupus una PCR claramente alta (más de 50-60 mg/L) orienta a infección, salvo que haya serositis o artritis intensa; es motivo de valoración urgente.
+q: A 32-year-old woman with lupus has a fever of 38.6 °C, a cough and a CRP of 145 mg/L. What is the most prudent interpretation?
+= Rule out infection first: a lupus flare raises CRP only slightly
+- It is a typical lupus flare and increasing corticosteroids is enough
+- CRP is useless in lupus and should be ignored here
+- It definitely indicates active proliferative lupus nephritis
+x: In lupus a clearly high CRP (above 50-60 mg/L) points towards infection, unless there is serositis or severe arthritis; it warrants urgent assessment.
+
+@tratamiento|pro|diagnostico/factor-reumatoide-y-anti-ccp/|APIPPRA
+Q: ¿Qué mostró el ensayo APIPPRA (Lancet, 2024) con abatacept durante un año en personas con ACPA positivos y dolor articular sin artritis?
+= Retrasó la aparición de artritis, pero la diferencia se estrechó al final del seguimiento
+- Previno de forma definitiva la artritis reumatoide en todos los tratados
+- No tuvo ningún efecto sobre la aparición de artritis
+- Aumentó la aparición de artritis frente a placebo
+X: La artritis apareció en el 6 % frente al 29 % al terminar el tratamiento, y en el 25 % frente al 37 % al final del seguimiento: retrasa más que previene, y no es práctica habitual fuera de ensayos.
+q: What did the APIPPRA trial (Lancet, 2024) show with one year of abatacept in people with positive ACPA and joint pain without arthritis?
+= It delayed the onset of arthritis, but the difference narrowed by the end of follow-up
+- It permanently prevented rheumatoid arthritis in everyone treated
+- It had no effect on the onset of arthritis
+- It increased the onset of arthritis compared with placebo
+x: Arthritis developed in 6% versus 29% at the end of treatment, and in 25% versus 37% at the end of follow-up: it delays rather than prevents, and is not routine practice outside trials.
+
+@autoinmunidad|est|diagnostico/ana-patrones-y-ena/|centromerico
+Q: Una mujer de 55 años con Raynaud desde hace 10 años tiene ANA 1:640 con patrón centromérico (AC-3). ¿A qué enfermedad orienta y qué hay que vigilar a largo plazo?
+= Esclerosis sistémica limitada; riesgo de hipertensión arterial pulmonar
+- Lupus eritematoso sistémico; riesgo de nefritis
+- Síndrome antisintetasa; riesgo de miositis grave
+- Enfermedad mixta del tejido conectivo; riesgo de crisis renal
+X: El anticentrómero se asocia a esclerosis sistémica limitada (también a colangitis biliar primaria) y a hipertensión pulmonar a largo plazo; el anti-Scl-70 se asocia a la forma difusa con enfermedad pulmonar intersticial.
+q: A 55-year-old woman with Raynaud's for 10 years has ANA 1:640 with a centromere pattern (AC-3). Which disease does this point to and what should be monitored long term?
+= Limited systemic sclerosis; risk of pulmonary arterial hypertension
+- Systemic lupus erythematosus; risk of nephritis
+- Antisynthetase syndrome; risk of severe myositis
+- Mixed connective tissue disease; risk of renal crisis
+x: Anticentromere antibodies are associated with limited systemic sclerosis (and primary biliary cholangitis) and with long-term pulmonary hypertension; anti-Scl-70 is associated with the diffuse form and interstitial lung disease.
+
+@tratamiento|est|diagnostico/anti-adn-y-complemento-c3-c4/|anti-TNF
+Q: Un hombre con artritis reumatoide tratado con un anti-TNF desde hace dos años, sin síntomas nuevos, tiene ANA positivos y un anti-ADN positivo bajo con CLIFT negativa. ¿Qué hacer?
+= Mantener el tratamiento y reevaluar si aparecen síntomas de lupus
+- Suspender de inmediato el anti-TNF porque tiene lupus
+- Iniciar corticoides a dosis altas durante un mes
+- Pedir una biopsia renal para descartar nefritis
+X: Los anti-TNF inducen con frecuencia ANA y anti-ADN sin enfermedad; sin síntomas de lupus, el hallazgo no obliga a suspender el tratamiento.
+q: A man with rheumatoid arthritis on a TNF inhibitor for two years, with no new symptoms, has positive ANA and a low-positive anti-DNA with a negative CLIFT. What should be done?
+= Continue treatment and reassess if lupus symptoms appear
+- Stop the TNF inhibitor immediately because he has lupus
+- Start high-dose corticosteroids for a month
+- Request a kidney biopsy to rule out nephritis
+x: TNF inhibitors often induce ANA and anti-DNA without disease; without lupus symptoms, the finding does not require treatment to be stopped.
+
+@tratamiento|pro|diagnostico/anca-pr3-y-mpo/|subida aislada
+Q: Una persona con vasculitis asociada a ANCA en remisión presenta una subida de anti-PR3 sin síntomas ni cambios en la orina. Según EULAR 2022 y KDIGO 2024, ¿qué hacer?
+= Vigilar más de cerca, sin intensificar el tratamiento solo por ello
+- Reiniciar de inmediato la ciclofosfamida intravenosa
+- Subir los corticoides a dosis altas durante tres meses
+- Hacer un recambio plasmático preventivo esa misma semana
+X: La subida de ANCA se asocia a más riesgo de recaída, pero por sí sola no justifica iniciar o intensificar el tratamiento; la actividad se mide con la clínica, la orina, la creatinina y escalas como el BVAS.
+q: A person with ANCA-associated vasculitis in remission has a rise in anti-PR3 without symptoms or urinary changes. According to EULAR 2022 and KDIGO 2024, what should be done?
+= Monitor more closely, without escalating treatment on this alone
+- Restart intravenous cyclophosphamide immediately
+- Increase corticosteroids to high doses for three months
+- Perform preventive plasma exchange that same week
+x: A rise in ANCA is associated with a higher risk of relapse, but on its own does not justify starting or escalating treatment; activity is assessed with symptoms, urine, creatinine and scores such as the BVAS.

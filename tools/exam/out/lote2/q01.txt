@@ -1,0 +1,279 @@
+@artritis|est|enfermedades/artritis-reumatoide/|simetrica
+Q: Mujer de 45 años con dos meses de hinchazón en muñecas, nudillos e interfalángicas proximales de ambas manos y rigidez matutina de más de una hora. ¿Qué diagnóstico es más probable?
+= Artritis reumatoide
+- Artrosis de manos
+- Gota poliarticular
+- Fibromialgia
+X: La sinovitis simétrica de muñecas, metacarpofalángicas e interfalángicas proximales con rigidez matutina prolongada es el patrón típico de la artritis reumatoide. Debe valorarla reumatología en pocas semanas.
+q: A 45-year-old woman has had two months of swelling in the wrists, knuckles and proximal interphalangeal joints of both hands, with morning stiffness lasting over an hour. What is the most likely diagnosis?
+= Rheumatoid arthritis
+- Hand osteoarthritis
+- Polyarticular gout
+- Fibromyalgia
+x: Symmetrical synovitis of the wrists, metacarpophalangeal and proximal interphalangeal joints with prolonged morning stiffness is the typical pattern of rheumatoid arthritis. It should be assessed by rheumatology within a few weeks.
+
+@diagnostico|pro|enfermedades/artritis-psoriasica/|CASPAR
+Q: Persona con artritis inflamatoria, psoriasis actual en los codos vista por su médico y factor reumatoide negativo, sin otros hallazgos. ¿Qué resultado da en los criterios CASPAR?
+= 3 puntos: cumple los criterios
+- 2 puntos: no cumple los criterios
+- 1 punto: no cumple los criterios
+- 4 puntos: cumple los criterios
+X: En CASPAR la psoriasis actual suma 2 puntos y el factor reumatoide negativo 1; se exigen 3 o más puntos en una persona con enfermedad articular inflamatoria.
+q: A person with inflammatory arthritis, current psoriasis on the elbows seen by their doctor and negative rheumatoid factor, with no other findings. What result do they get on the CASPAR criteria?
+= 3 points: meets the criteria
+- 2 points: does not meet the criteria
+- 1 point: does not meet the criteria
+- 4 points: meets the criteria
+x: In CASPAR, current psoriasis scores 2 points and negative rheumatoid factor 1; 3 or more points are required in a person with inflammatory articular disease.
+
+@artritis|est|enfermedades/espondiloartritis-axial/|dolor lumbar inflamatorio
+Q: Hombre de 26 años con dolor lumbar de seis meses. ¿Qué rasgo orienta a un dolor lumbar inflamatorio?
+= Mejora con el ejercicio y no con el reposo
+- Empezó de golpe al levantar un peso
+- Empeora al final de la jornada de pie
+- Apareció por primera vez a los 55 años
+X: El dolor lumbar inflamatorio empieza antes de los 40 años, de forma insidiosa, mejora con el ejercicio, no con el reposo, y despierta en la segunda mitad de la noche.
+q: A 26-year-old man has had low back pain for six months. Which feature points to inflammatory back pain?
+= It improves with exercise and not with rest
+- It started suddenly when lifting a weight
+- It worsens at the end of a day standing
+- It first appeared at the age of 55
+x: Inflammatory back pain starts before age 40, comes on insidiously, improves with exercise but not with rest, and wakes the person in the second half of the night.
+
+@tratamiento|pro|enfermedades/espondiloartritis-axial/|dos AINE
+Q: En la espondiloartritis axial, ¿cuándo se consideran fracasados los AINE antes de pasar a un biológico?
+= Tras probar al menos dos AINE distintos en unas 4 semanas en total
+- Tras una semana con un único AINE a dosis baja, sin cambiarlo
+- Tras seis meses con el mismo AINE sin cambios
+- Tras fallar un AINE y un ciclo de corticoide oral de dos semanas
+X: Se usan a la dosis máxima tolerada y, si no hay respuesta suficiente, se prueban al menos dos AINE distintos en un total de unas 4 semanas antes de darlos por fracasados.
+q: In axial spondyloarthritis, when are NSAIDs considered to have failed before moving to a biologic?
+= After trying at least two different NSAIDs over about 4 weeks in total
+- After one week on a single low-dose NSAID, without switching
+- After six months on the same NSAID without changes
+- After failing one NSAID and a two-week course of oral steroids
+x: They are used at the maximum tolerated dose and, if the response is insufficient, at least two different NSAIDs are tried over about 4 weeks in total before they are deemed to have failed.
+
+@tratamiento|est|enfermedades/espondiloartritis-periferica/|sulfasalazina
+Q: En una espondiloartritis periférica no psoriásica con artritis de rodilla que persiste meses pese a AINE, ¿qué FAME convencional es el mejor estudiado?
+= Sulfasalazina
+- Hidroxicloroquina
+- Azatioprina
+- Micofenolato
+X: La sulfasalazina es el FAME convencional mejor estudiado en las espondiloartritis periféricas; el metotrexato se prefiere si hay psoriasis. Ninguno sirve para la entesitis aislada ni la afectación axial.
+q: In non-psoriatic peripheral spondyloarthritis with knee arthritis persisting for months despite NSAIDs, which conventional DMARD is the best studied?
+= Sulfasalazine
+- Hydroxychloroquine
+- Azathioprine
+- Mycophenolate
+x: Sulfasalazine is the best-studied conventional DMARD in peripheral spondyloarthritis; methotrexate is preferred when there is psoriasis. Neither works for isolated enthesitis or axial disease.
+
+@artritis|est|enfermedades/artritis-reactiva/|entre 1 y 4 semanas
+Q: ¿Cuándo suelen aparecer los síntomas de la artritis reactiva respecto a la infección desencadenante?
+= Entre 1 y 4 semanas después
+- En las primeras 24 horas
+- Entre 6 y 12 meses después
+- Varios años después
+X: La artritis reactiva aparece de forma bastante brusca entre 1 y 4 semanas tras la infección, cuando esta suele haberse curado o estar terminando.
+q: When do reactive arthritis symptoms usually appear in relation to the triggering infection?
+= Between 1 and 4 weeks afterwards
+- Within the first 24 hours
+- Between 6 and 12 months afterwards
+- Several years afterwards
+x: Reactive arthritis appears fairly suddenly between 1 and 4 weeks after the infection, when the infection has usually cleared or is clearing.
+
+@tratamiento|est|enfermedades/artritis-asociada-a-enfermedad-intestinal/|etanercept
+Q: Persona con espondiloartritis axial activa y enfermedad de Crohn. ¿Qué fármaco no sirve para el intestino y por tanto no cubriría las dos enfermedades?
+= Etanercept
+- Infliximab
+- Adalimumab
+- Upadacitinib
+X: El etanercept, proteína de fusión anti-TNF, no es eficaz en la EII; los anti-TNF monoclonales y el upadacitinib tratan a la vez la afectación axial y la intestinal.
+q: A person has active axial spondyloarthritis and Crohn's disease. Which drug does not work for the bowel and so would not cover both conditions?
+= Etanercept
+- Infliximab
+- Adalimumab
+- Upadacitinib
+x: Etanercept, an anti-TNF fusion protein, is not effective in IBD; monoclonal anti-TNF agents and upadacitinib treat both the axial and the bowel disease.
+
+@tratamiento|est|enfermedades/artritis-indiferenciada/|3 primeros meses
+Q: Según las recomendaciones EULAR de artritis de reciente comienzo, ¿qué se aconseja en una persona con riesgo de artritis persistente que aún no cumple criterios de clasificación?
+= Iniciar un FAME lo antes posible, idealmente en los 3 primeros meses
+- Esperar a que cumpla los criterios ACR/EULAR 2010 para tratar
+- Mantener corticoide oral prolongado sin añadir un FAME
+- Esperar a que aparezcan erosiones en la radiografía
+X: EULAR recomienda iniciar un FAME lo antes posible, idealmente en los 3 primeros meses, en quien tiene riesgo de artritis persistente aunque no cumpla criterios; los criterios sirven para clasificar.
+q: According to the EULAR recommendations for early arthritis, what is advised for a person at risk of persistent arthritis who does not yet meet classification criteria?
+= Start a DMARD as soon as possible, ideally within the first 3 months
+- Wait until they meet the 2010 ACR/EULAR criteria before treating
+- Keep them on long-term oral steroids without adding a DMARD
+- Wait until erosions appear on the X-ray
+x: EULAR recommends starting a DMARD as soon as possible, ideally within the first 3 months, in anyone at risk of persistent arthritis even if they do not meet criteria; criteria are for classification.
+
+@diagnostico|est|enfermedades/reumatismo-palindromico/|fotos
+Q: En el reumatismo palindrómico, ¿qué consejo práctico ayuda más a que el médico llegue al diagnóstico?
+= Hacer fotos de la articulación en la crisis y llevar un diario
+- Pedir una radiografía urgente en cada crisis
+- Hacer reposo absoluto hasta la siguiente consulta
+- Tomar un corticoide oral en cuanto empiece la crisis
+X: Como las crisis suelen haber pasado al llegar a la consulta, las fotos y un diario con fecha, duración y articulación son la mejor prueba que puede aportar la persona.
+q: In palindromic rheumatism, which practical tip helps the doctor most in reaching the diagnosis?
+= Taking photos of the joint during the attack and keeping a diary
+- Requesting an urgent X-ray during every attack
+- Strict rest until the next appointment
+- Taking an oral steroid as soon as the attack starts
+x: As attacks have usually settled by the time of the appointment, photos and a diary with date, duration and joint are the best evidence the person can bring.
+
+@autoinmunidad|est|enfermedades/lupus-eritematoso-sistemico/|bloqueo cardiaco congenito
+Q: Mujer con lupus y anti-Ro positivo que planifica un embarazo. ¿Qué vigilancia específica requiere ese anticuerpo?
+= Control del corazón fetal por riesgo de bloqueo cardiaco congénito
+- Ecografía renal fetal mensual por riesgo de nefritis
+- Amniocentesis sistemática en el segundo trimestre para detectar lupus fetal
+- Densitometría materna en cada trimestre del embarazo
+X: El anti-Ro conlleva un riesgo de bloqueo cardiaco congénito en torno al 1-2 %, por lo que se vigila el corazón fetal; además se recomienda ácido acetilsalicílico a dosis bajas para prevenir la preeclampsia.
+q: A woman with lupus and positive anti-Ro is planning a pregnancy. What specific monitoring does this antibody require?
+= Fetal heart monitoring because of the risk of congenital heart block
+- Monthly fetal kidney ultrasound because of the risk of nephritis
+- Routine second-trimester amniocentesis to detect fetal lupus
+- Maternal bone densitometry every trimester
+x: Anti-Ro carries a risk of congenital heart block of around 1-2%, so the fetal heart is monitored; low-dose aspirin is also recommended to prevent pre-eclampsia.
+
+@autoinmunidad|est|enfermedades/enfermedad-de-sjogren/|parotida
+Q: Una mujer con enfermedad de Sjögren nota desde hace tres meses que una parótida sigue aumentada de tamaño. ¿Qué debe hacer?
+= Consultar pronto, porque puede indicar un linfoma
+- Nada: es una consecuencia normal de la sequedad
+- Aumentar las lágrimas artificiales y esperar
+- Esperar a su revisión anual
+X: El aumento persistente de una parótida (más de 2-3 meses), los ganglios que crecen o la púrpura son señales de alarma de linfoma, casi siempre tipo MALT, o de vasculitis.
+q: A woman with Sjögren's disease has noticed for three months that one parotid gland remains enlarged. What should she do?
+= Seek prompt review, as it may indicate lymphoma
+- Nothing: it is a normal result of dryness
+- Use more artificial tears and wait
+- Wait for her annual review
+x: Persistent enlargement of a parotid gland (more than 2-3 months), growing lymph nodes or purpura are warning signs of lymphoma, usually MALT type, or vasculitis.
+
+@tratamiento|pro|enfermedades/esclerosis-sistemica/|captopril
+Q: Mujer con esclerosis sistémica difusa de inicio reciente que presenta tensión arterial de 190/110 mmHg, cefalea y creatinina en ascenso. ¿Cuál es el tratamiento de elección?
+= Un inhibidor de la ECA (captopril) en dosis crecientes, de inmediato
+- Pulsos intravenosos de metilprednisolona
+- Un antagonista de la endotelina por vía oral, a dosis plena
+- Iloprost intravenoso durante cinco días seguidos en planta
+X: Es una crisis renal esclerodérmica: se trata de inmediato con inhibidores de la ECA en dosis crecientes. Los corticoides a dosis altas pueden desencadenarla.
+q: A woman with recent-onset diffuse systemic sclerosis has a blood pressure of 190/110 mmHg, headache and rising creatinine. What is the treatment of choice?
+= An ACE inhibitor (captopril) in increasing doses, immediately
+- Intravenous methylprednisolone pulses
+- An oral endothelin receptor antagonist at full dose
+- Intravenous iloprost for five consecutive days on the ward
+x: This is a scleroderma renal crisis: it is treated immediately with ACE inhibitors in increasing doses. High-dose steroids can trigger it.
+
+@diagnostico|pro|enfermedades/enfermedad-mixta-del-tejido-conectivo/|Alarcon-Segovia
+Q: ¿Cuál de estos hallazgos forma parte de los cinco criterios clínicos de Alarcón-Segovia para la EMTC?
+= Manos hinchadas
+- Neuralgia del trigémino
+- Meningitis aséptica
+- Hipertensión arterial pulmonar
+X: Alarcón-Segovia exige anti-U1 RNP a título alto y al menos 3 de 5: manos hinchadas, sinovitis, miositis, Raynaud y acroesclerosis. La neuralgia del trigémino o la meningitis aséptica pesan en los criterios japoneses.
+q: Which of these findings is one of the five Alarcón-Segovia clinical criteria for MCTD?
+= Swollen hands
+- Trigeminal neuralgia
+- Aseptic meningitis
+- Pulmonary arterial hypertension
+x: Alarcón-Segovia requires high-titre anti-U1 RNP and at least 3 of 5: swollen hands, synovitis, myositis, Raynaud's and acrosclerosis. Trigeminal neuralgia or aseptic meningitis carry weight in the Japanese criteria.
+
+@diagnostico|pro|enfermedades/conectivopatia-indiferenciada/|Mosca
+Q: Según la definición práctica de Mosca (1999), ¿qué exige el diagnóstico de conectivopatía indiferenciada?
+= Rasgos autoinmunes sin criterios de otra enfermedad, ANA positivos dos veces y 3 años de evolución
+- ANA positivos a título alto en una sola determinación, aunque no haya síntomas
+- Anti-ADN o anti-Sm positivos con menos de 6 meses de evolución de los síntomas
+- Afectación renal o pulmonar grave sin ningún anticuerpo detectable
+X: La definición de Mosca combina síntomas de enfermedad autoinmune sistémica que no cumplen criterios de ninguna enfermedad, ANA positivos en al menos dos determinaciones y una duración de al menos tres años.
+q: According to Mosca's practical definition (1999), what does a diagnosis of undifferentiated connective tissue disease require?
+= Autoimmune features not meeting criteria for another disease, ANA positive twice and 3 years' duration
+- High-titre positive ANA on a single test, even without symptoms
+- Positive anti-dsDNA or anti-Sm with symptoms lasting under 6 months
+- Severe kidney or lung involvement without any detectable antibody
+x: Mosca's definition combines symptoms of systemic autoimmune disease that do not meet criteria for any disease, ANA positive on at least two occasions and a duration of at least three years.
+
+@tratamiento|est|enfermedades/dermatomiositis/|ejercicio supervisado
+Q: ¿Qué se recomienda hoy sobre el ejercicio en la dermatomiositis?
+= Ejercicio supervisado desde el principio, adaptado a la fase
+- Reposo absoluto hasta que se normalice la CK
+- Evitar el ejercicio de fuerza durante toda la vida
+- Solo estiramientos pasivos durante los primeros años
+X: El ejercicio supervisado es seguro, mejora la fuerza y la función y forma parte del tratamiento desde el principio.
+q: What is currently recommended about exercise in dermatomyositis?
+= Supervised exercise from the start, adapted to the disease phase
+- Complete rest until CK returns to normal
+- Avoiding strength training for life
+- Only passive stretching for the first few years
+x: Supervised exercise is safe, improves strength and function, and is part of treatment from the start.
+
+@tratamiento|est|enfermedades/miopatia-necrosante-inmunomediada/|PCSK9
+Q: Una persona con miopatía anti-HMGCR controlada necesita bajar el colesterol. ¿Qué opción es adecuada?
+= Ezetimiba o un inhibidor de PCSK9
+- Otra estatina distinta a dosis baja
+- Volver a la misma estatina al normalizarse la CK
+- Una estatina hidrofílica en días alternos
+X: Estas personas no deben volver a tomar estatinas; la ezetimiba o los inhibidores de PCSK9 (evolocumab, alirocumab) no han reactivado la miopatía en series de casos.
+q: A person with controlled anti-HMGCR myopathy needs to lower their cholesterol. Which option is appropriate?
+= Ezetimibe or a PCSK9 inhibitor
+- A different statin at a low dose
+- Restarting the same statin once CK is normal
+- A hydrophilic statin on alternate days
+x: These people must not take statins again; ezetimibe or PCSK9 inhibitors (evolocumab, alirocumab) have not reactivated the myopathy in case series.
+
+@diagnostico|est|enfermedades/sindrome-antisintetasa/|citoplasmatico
+Q: Una persona con neumopatía intersticial, Raynaud y manos de mecánico tiene ANA negativos. ¿Qué implica para el síndrome antisintetasa?
+= No lo descarta: los ANA pueden ser negativos o citoplasmáticos
+- Lo descarta, porque siempre hay ANA positivos
+- Lo descarta si además la CK es normal
+- Obliga a diagnosticar una fibrosis pulmonar idiopática
+X: Las sintetasas están en el citoplasma, por lo que los ANA pueden ser negativos o mostrar un patrón citoplasmático; hay que pedir los anticuerpos específicos.
+q: A person with interstitial lung disease, Raynaud's and mechanic's hands has negative ANA. What does this imply for antisynthetase syndrome?
+= It does not rule it out: ANA may be negative or cytoplasmic
+- It rules it out, as ANA is always positive
+- It rules it out if CK is also normal
+- It means idiopathic pulmonary fibrosis must be diagnosed
+x: The synthetases are in the cytoplasm, so ANA may be negative or show a cytoplasmic pattern; the specific antibodies must be requested.
+
+@diagnostico|pro|enfermedades/miositis-por-cuerpos-de-inclusion/|15 veces
+Q: En una persona con sospecha de miositis por cuerpos de inclusión, la CK es 25 veces el límite superior. ¿Qué sugiere este dato?
+= Orienta más a una miopatía necrosante inmunomediada
+- Es lo típico de la miositis por cuerpos de inclusión avanzada
+- Indica que la disfagia es inminente
+- Confirma el diagnóstico sin necesidad de biopsia
+X: En la miositis por cuerpos de inclusión la CK es normal o está elevada hasta unas 10-15 veces; una CK de más de 15 veces orienta más a una miopatía necrosante.
+q: In a person with suspected inclusion body myositis, CK is 25 times the upper limit. What does this suggest?
+= It points more towards immune-mediated necrotising myopathy
+- It is typical of advanced inclusion body myositis
+- It indicates that dysphagia is imminent
+- It confirms the diagnosis without a biopsy
+x: In inclusion body myositis CK is normal or raised up to about 10-15 times; a CK more than 15 times the limit points more towards a necrotising myopathy.
+
+@tratamiento|est|enfermedades/sindrome-antifosfolipido/|TRAPS
+Q: Mujer con síndrome antifosfolípido triple positivo y una primera trombosis venosa profunda. ¿Qué anticoagulante es de elección?
+= Un antivitamina K con INR 2-3
+- Rivaroxabán a dosis estándar de forma indefinida
+- Apixabán a dosis estándar
+- Aspirina a dosis bajas en monoterapia
+X: Los anticoagulantes orales directos no se recomiendan en la triple positividad: en el ensayo TRAPS el rivaroxabán se asoció a más trombosis arteriales que la warfarina.
+q: A woman with triple-positive antiphospholipid syndrome has a first deep vein thrombosis. Which anticoagulant is the treatment of choice?
+= A vitamin K antagonist with an INR of 2-3
+- Standard-dose rivaroxaban indefinitely
+- Standard-dose apixaban
+- Low-dose aspirin alone
+x: Direct oral anticoagulants are not recommended in triple positivity: in the TRAPS trial rivaroxaban was associated with more arterial thrombosis than warfarin.
+
+@diagnostico|est|enfermedades/arteritis-de-celulas-gigantes/|signo del halo
+Q: Según EULAR, ¿cuál es la primera prueba de imagen recomendada ante la sospecha de arteritis de células gigantes craneal?
+= Ecografía Doppler de temporales y axilares
+- PET-TC con FDG
+- Angio-TC de aorta y troncos supraaórticos
+- Resonancia magnética cerebral con contraste
+X: La ecografía Doppler busca el signo del halo y el signo de compresión; debe hacerse en los primeros días porque el halo puede desaparecer con los corticoides.
+q: According to EULAR, what is the first imaging test recommended when cranial giant cell arteritis is suspected?
+= Doppler ultrasound of temporal and axillary arteries
+- FDG PET-CT
+- CT angiography of the aorta and supra-aortic trunks
+- Contrast-enhanced brain MRI
+x: Doppler ultrasound looks for the halo sign and the compression sign; it should be done within the first few days because the halo can disappear with steroids.

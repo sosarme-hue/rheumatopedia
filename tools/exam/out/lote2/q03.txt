@@ -1,0 +1,279 @@
+@autoinmunidad|est|enfermedades/enfermedad-relacionada-con-igg4/|pancreatitis autoinmune
+Q: ¿Qué observación, hecha en Japón en 2001, fue el punto de partida para reconocer la enfermedad relacionada con IgG4?
+= Personas con pancreatitis autoinmune tenían IgG4 alta en sangre
+- Personas con tiroiditis de Hashimoto tenían anti-TPO muy altos
+- Personas con nefritis lúpica tenían IgG4 en la orina
+- Personas con fibrosis pulmonar idiopática tenían ANCA positivos
+X: En 2001 se describió IgG4 sérica alta en la pancreatitis autoinmune; después se vio que entidades como el síndrome de Mikulicz o la tiroiditis de Riedel eran manifestaciones de la misma enfermedad.
+q: Which observation, made in Japan in 2001, was the starting point for recognising IgG4-related disease?
+= People with autoimmune pancreatitis had high serum IgG4
+- People with Hashimoto's thyroiditis had very high anti-TPO
+- People with lupus nephritis had IgG4 in their urine
+- People with idiopathic pulmonary fibrosis had positive ANCA
+x: In 2001 high serum IgG4 was described in autoimmune pancreatitis; it was later realised that entities such as Mikulicz syndrome or Riedel's thyroiditis were manifestations of the same disease.
+
+@diagnostico|pro|enfermedades/enfermedad-relacionada-con-igg4/|20 puntos
+Q: En los criterios de clasificación ACR/EULAR 2019 de la enfermedad relacionada con IgG4, una vez cumplido el criterio de entrada y sin criterios de exclusión, ¿qué puntuación permite clasificar la enfermedad?
+= 20 puntos o más
+- 10 puntos o más
+- 55 puntos o más
+- 6 puntos o más
+X: Los criterios funcionan en tres pasos (entrada, exclusiones e inclusión ponderada) y clasifican con 20 puntos o más, con sensibilidad del 82-86 % y especificidad del 97-99 %.
+q: In the 2019 ACR/EULAR classification criteria for IgG4-related disease, once the entry criterion is met and there are no exclusion criteria, which score allows the disease to be classified?
+= 20 points or more
+- 10 points or more
+- 55 points or more
+- 6 points or more
+x: The criteria work in three steps (entry, exclusions and weighted inclusion) and classify with 20 points or more, with a sensitivity of 82-86% and a specificity of 97-99%.
+
+@diagnostico|est|enfermedades/osteomielitis-cronica-no-bacteriana/|cuerpo entero
+Q: Una niña de 10 años tiene dolor nocturno en ambas tibias distales desde hace meses, con análisis casi normales. ¿Qué prueba de imagen es clave para el diagnóstico y para encontrar lesiones silenciosas?
+= Resonancia magnética de cuerpo entero con secuencias STIR
+- Densitometría ósea de columna lumbar y cadera
+- Ecografía de ambas rodillas y tobillos
+- Radiografía simple de ambas tibias repetida cada semana durante un mes
+X: La RM muestra edema de la médula ósea, a menudo multifocal y simétrico, y la de cuerpo entero detecta lesiones sin síntomas, sobre todo vertebrales; la radiografía puede ser normal al principio.
+q: A 10-year-old girl has had night pain in both distal tibiae for months, with near-normal blood tests. Which imaging test is key for diagnosis and for finding silent lesions?
+= Whole-body magnetic resonance imaging with STIR sequences
+- Bone densitometry of the lumbar spine and hip
+- Ultrasound of both knees and ankles
+- Plain radiographs of both tibiae repeated weekly for a month
+x: MRI shows bone marrow oedema, often multifocal and symmetrical, and whole-body MRI detects asymptomatic lesions, especially vertebral ones; radiographs may be normal at first.
+
+@artrosis-dolor|est|enfermedades/artrosis-de-rodilla/|artritis séptica
+Q: Un hombre de 70 años con artrosis de rodilla conocida nota de repente la rodilla caliente, roja, muy hinchada y no puede apoyarla; tiene 38,5 °C. ¿Qué debe hacer?
+= Acudir a urgencias, porque puede ser una artritis séptica
+- Aumentar el ejercicio para movilizar el derrame
+- Pedir cita en unas semanas para una infiltración de ácido hialurónico
+- Aplicar calor local y esperar dos semanas
+X: Una rodilla bruscamente caliente, roja y muy dolorosa con fiebre puede ser una artritis séptica, que requiere punción y antibióticos sin demora.
+q: A 70-year-old man with known knee osteoarthritis suddenly finds his knee hot, red, very swollen and unable to bear weight; his temperature is 38.5 °C. What should he do?
+= Go to the emergency department, as it may be septic arthritis
+- Increase his exercise to mobilise the effusion
+- Book an appointment in a few weeks for a hyaluronic acid injection
+- Apply local heat and wait two weeks
+x: A suddenly hot, red and very painful knee with fever may be septic arthritis, which needs aspiration and antibiotics without delay.
+
+@artrosis-dolor|est|enfermedades/artrosis-de-cadera/|ingle
+Q: ¿Dónde se localiza con más frecuencia el dolor de la artrosis de cadera?
+= En la ingle, a veces irradiado al muslo y la rodilla
+- En la cara externa de la cadera, justo sobre el trocánter
+- En la nalga, bajando por detrás hasta el pie
+- En la zona lumbar baja, sin irradiación
+X: El dolor típico está en la ingle y puede llegar a la cara anterior del muslo y a la rodilla; el dolor lateral suele ser trocantérico y el que baja por detrás orienta a la columna.
+q: Where is hip osteoarthritis pain most often felt?
+= In the groin, sometimes radiating to the thigh and knee
+- On the outer side of the hip, directly over the trochanter
+- In the buttock, running down the back of the leg to the foot
+- In the lower back, without radiation
+x: Typical pain is in the groin and may reach the front of the thigh and the knee; lateral pain is usually trochanteric and pain running down the back points to the spine.
+
+@tratamiento|pro|enfermedades/artrosis-de-manos/|erosiva
+Q: ¿Qué fármaco recomienda de forma condicional la guía ACR 2026 en la artrosis de mano erosiva?
+= Metotrexato, tomado una vez por semana
+- Hidroxicloroquina a diario durante dos años
+- Un anti-TNF subcutáneo cada dos semanas
+- Glucosamina oral
+X: Tras el ensayo METHODS, la ACR 2026 recomienda de forma condicional el metotrexato semanal en la forma erosiva; desaconseja de forma fuerte los anti-TNF y la glucosamina, y la hidroxicloroquina no se recomienda.
+q: Which medicine does the ACR 2026 guideline conditionally recommend in erosive hand osteoarthritis?
+= Methotrexate, taken once a week
+- Hydroxychloroquine daily for two years
+- A subcutaneous anti-TNF agent every two weeks
+- Oral glucosamine
+x: Following the METHODS trial, ACR 2026 conditionally recommends weekly methotrexate in the erosive form; it strongly recommends against anti-TNF agents and glucosamine, and hydroxychloroquine is not recommended.
+
+@artrosis-dolor|est|enfermedades/artrosis-de-la-base-del-pulgar/|trapecio
+Q: ¿Qué articulación se afecta en la rizartrosis?
+= La que une el trapecio y el primer metacarpiano
+- La que une el radio con el escafoides y el semilunar
+- La interfalángica del pulgar
+- La metacarpofalángica del índice
+X: La rizartrosis es la artrosis trapeciometacarpiana, una articulación «en silla de montar» que permite la oposición del pulgar.
+q: Which joint is affected in base-of-thumb osteoarthritis (rhizarthrosis)?
+= The joint between the trapezium and the first metacarpal
+- The joint between the radius, the scaphoid and the lunate
+- The interphalangeal joint of the thumb
+- The metacarpophalangeal joint of the index finger
+x: Rhizarthrosis is trapeziometacarpal osteoarthritis, a "saddle" joint that allows the thumb to oppose.
+
+@artrosis-dolor|est|enfermedades/espondilosis-cervical/|mielopatía
+Q: Un hombre de 68 años nota desde hace meses torpeza para abrocharse los botones, se le caen las monedas y camina inestable, sin apenas dolor de cuello. ¿Qué sospecha debe plantearse?
+= Una mielopatía cervical degenerativa
+- Un síndrome del túnel carpiano bilateral aislado
+- Una espondilosis cervical sin compresión nerviosa
+- Una polimialgia reumática con rigidez de cinturas
+X: La mielopatía puede no doler y se manifiesta por torpeza de manos e inestabilidad de la marcha; es la más importante de detectar porque operar a tiempo protege la función.
+q: A 68-year-old man has noticed for months that he struggles to do up buttons, drops coins and walks unsteadily, with hardly any neck pain. What should be suspected?
+= Degenerative cervical myelopathy
+- Isolated bilateral carpal tunnel syndrome
+- Cervical spondylosis without nerve compression
+- Polymyalgia rheumatica with girdle stiffness
+x: Myelopathy may be painless and presents with clumsy hands and unsteady gait; it is the most important form to detect because timely surgery protects function.
+
+@artrosis-dolor|est|enfermedades/dolor-lumbar-inespecifico/|silla de montar
+Q: Una mujer con dolor lumbar nota adormecimiento en el periné y en la cara interna de los muslos y no consigue orinar. ¿Qué debe hacer?
+= Acudir a urgencias o llamar al 112 por posible cola de caballo
+- Pedir cita con su médico de familia para dentro de una o dos semanas
+- Aplicar calor local y tomar un antiinflamatorio dos días
+- Empezar ejercicios de pilates para fortalecer el tronco
+X: La anestesia «en silla de montar» con alteraciones urinarias puede indicar un síndrome de cola de caballo, que requiere cirugía urgente.
+q: A woman with low back pain notices numbness in the perineum and inner thighs and cannot pass urine. What should she do?
+= Call 112 or go to A&E: possible cauda equina syndrome
+- Book an appointment with her GP for one or two weeks' time
+- Apply local heat and take an anti-inflammatory for two days
+- Start Pilates exercises to strengthen her core
+x: "Saddle" anaesthesia with urinary problems may indicate cauda equina syndrome, which requires urgent surgery.
+
+@tratamiento|est|enfermedades/estenosis-del-canal-lumbar/|bicicleta estática
+Q: ¿Qué tipo de ejercicio aeróbico suele tolerar mejor una persona con estenosis del canal lumbar?
+= La bicicleta estática, porque la columna va flexionada
+- Bajar cuestas a paso rápido
+- Caminar erguido y deprisa con la espalda en extensión mantenida
+- Correr sobre asfalto a ritmo constante
+X: Las posiciones en flexión ensanchan el canal; la bicicleta estática, la cinta con inclinación y el ejercicio en agua permiten entrenar sin síntomas, mientras que bajar cuestas los empeora.
+q: Which type of aerobic exercise is usually best tolerated by a person with lumbar spinal stenosis?
+= Exercise bike, because the spine stays flexed
+- Walking quickly downhill
+- Walking briskly upright with the back held in extension
+- Running on tarmac at a steady pace
+x: Flexed positions widen the canal; an exercise bike, an inclined treadmill and water-based exercise allow training without symptoms, whereas walking downhill makes them worse.
+
+@diagnostico|pro|enfermedades/hiperostosis-esqueletica-difusa/|Resnick
+Q: ¿Qué exigen los criterios de Resnick y Niwayama (1976) para la DISH?
+= Osificación anterolateral de al menos 4 vértebras contiguas con discos conservados
+- Osificación de al menos 2 vértebras contiguas, HLA-B27 positivo y sacroileítis bilateral
+- Sacroileítis en la resonancia y entesitis en el talón
+- Osteofitos horizontales con pinzamiento discal en al menos 3 niveles lumbares
+X: Exigen además sacroilíacas sin erosión, esclerosis ni fusión; son los más usados e identifican formas avanzadas; los de Utsinger exigen 3 vértebras más entesopatías periféricas y son más sensibles pero menos específicos.
+q: What do the Resnick and Niwayama (1976) criteria require for DISH?
+= Flowing anterolateral ossification of at least 4 contiguous vertebrae with preserved discs
+- Ossification of at least 2 contiguous vertebrae, positive HLA-B27 and bilateral sacroiliitis
+- Sacroiliitis on MRI and enthesitis at the heel
+- Horizontal osteophytes with disc space narrowing at 3 or more lumbar levels
+x: They also require sacroiliac joints without erosion, sclerosis or fusion; they are the most widely used and identify advanced forms; Utsinger's criteria require 3 vertebrae plus peripheral enthesopathy and are more sensitive but less specific.
+
+@diagnostico|est|enfermedades/osteoporosis-posmenopausica/|fractura vertebral
+Q: Una mujer de 68 años tiene una fractura vertebral por fragilidad y un T-score de −2,1. ¿Puede diagnosticarse osteoporosis?
+= Sí: la fractura vertebral o de cadera por fragilidad basta para diagnosticarla
+- No: el diagnóstico exige siempre un T-score de −2,5 o inferior en la cadera o la columna
+- Solo si el FRAX de cadera es inferior al 1 %
+- Solo si el Z-score también es inferior a −2,0
+X: La fractura por fragilidad de vértebra o cadera define la osteoporosis por sí misma; además, esa fractura sitúa a la persona en riesgo alto o muy alto.
+q: A 68-year-old woman has a vertebral fragility fracture and a T-score of −2.1. Can osteoporosis be diagnosed?
+= Yes: a vertebral or hip fragility fracture is enough to diagnose it
+- No: the diagnosis always requires a T-score of −2.5 or lower at the hip or spine
+- Only if the hip FRAX is below 1%
+- Only if the Z-score is also below −2.0
+x: A vertebral or hip fragility fracture defines osteoporosis by itself; such a fracture also places the person at high or very high risk.
+
+@diagnostico|est|enfermedades/osteoporosis-en-el-varon/|Z-score
+Q: Un hombre de 42 años tiene un Z-score de −2,3 en la columna lumbar. ¿Cómo se interpreta?
+= Por debajo de lo esperado para la edad: hay que buscar una causa secundaria
+- Osteoporosis según la OMS, que se trata igual que en las personas mayores de 65 años
+- Un resultado normal para un varón de su edad
+- Masa ósea baja que no requiere más estudio
+X: En menores de 50 años se usa el Z-score: ≤ −2,0 se informa como por debajo de lo esperado para la edad y exige descartar hipogonadismo, celiaquía, hipercalciuria, mieloma u otras causas.
+q: A 42-year-old man has a Z-score of −2.3 at the lumbar spine. How is this interpreted?
+= Below the expected range for age: a secondary cause must be sought
+- WHO-defined osteoporosis, treated exactly as in people over 65
+- A normal result for a man of his age
+- Low bone mass requiring no further investigation
+x: Under 50 the Z-score is used: ≤ −2.0 is reported as below the expected range for age and calls for exclusion of hypogonadism, coeliac disease, hypercalciuria, myeloma or other causes.
+
+@hueso-cristales|est|enfermedades/osteoporosis-por-glucocorticoides/|osteoblastos
+Q: ¿Por qué en la osteoporosis por glucocorticoides las fracturas aparecen con densidades más altas que en la posmenopáusica?
+= Porque los corticoides frenan sobre todo la formación de hueso y empeoran su calidad
+- Porque los corticoides aumentan de forma falsa la lectura de la densitometría lumbar
+- Porque los corticoides solo afectan al hueso cortical de la cadera
+- Porque los corticoides producen un exceso de mineralización del hueso
+X: El mecanismo principal es la reducción del número y la vida de los osteoblastos y la muerte de los osteocitos; la calidad ósea empeora más de lo que refleja la DXA, y puede haber fractura con un T-score de −1,5.
+q: Why do fractures in glucocorticoid-induced osteoporosis occur at higher bone densities than in postmenopausal osteoporosis?
+= Because glucocorticoids mainly suppress bone formation and impair bone quality
+- Because glucocorticoids falsely raise the lumbar densitometry reading
+- Because glucocorticoids affect only the cortical bone of the hip
+- Because glucocorticoids cause excessive bone mineralisation
+x: The main mechanism is a fall in the number and lifespan of osteoblasts and the death of osteocytes; bone quality worsens more than DXA shows, and fractures can occur with a T-score of −1.5.
+
+@diagnostico|pro|enfermedades/fracturas-por-fragilidad/|Genant
+Q: En la VFA de una mujer de 74 años, una vértebra dorsal ha perdido un 35 % de su altura. ¿Qué grado tiene según el método semicuantitativo de Genant?
+= Grado 2 (moderada)
+- Grado 0 (normal)
+- Grado 1 (leve)
+- Grado 3 (grave)
+X: Genant: < 20 % normal, 20-25 % leve, 25-40 % moderada y > 40 % grave; una fractura vertebral moderada o grave sitúa a la persona en riesgo muy alto.
+q: On a 74-year-old woman's VFA, one thoracic vertebra has lost 35% of its height. Which grade is this on Genant's semiquantitative method?
+= Grade 2 (moderate)
+- Grade 0 (normal)
+- Grade 1 (mild)
+- Grade 3 (severe)
+x: Genant: < 20% normal, 20-25% mild, 25-40% moderate and > 40% severe; a moderate or severe vertebral fracture places the person at very high risk.
+
+@diagnostico|est|enfermedades/osteomalacia/|marcador más útil
+Q: Una mujer de 78 años que apenas sale de casa tiene dolor óseo difuso y le cuesta levantarse de la silla. ¿Qué perfil analítico apoya una osteomalacia por déficit de vitamina D?
+= 25-OH-vitamina D muy baja, fosfatasa alcalina alta y PTH alta
+- 25-OH-vitamina D normal, fosfatasa alcalina baja y PTH baja o suprimida
+- Calcio alto, fosfato alto y PTH suprimida
+- Fosfatasa alcalina normal con calcio en orina muy alto
+X: La fosfatasa alcalina alta es el marcador más útil; con vitamina D muy baja y PTH alta (hiperparatiroidismo secundario), y calcio y fosfato normales o bajos, se apoya el diagnóstico.
+q: A 78-year-old housebound woman has diffuse bone pain and difficulty getting up from a chair. Which blood profile supports osteomalacia due to vitamin D deficiency?
+= Very low 25-OH vitamin D, high alkaline phosphatase and high PTH
+- Normal 25-OH vitamin D, low alkaline phosphatase and low or suppressed PTH
+- High calcium, high phosphate and suppressed PTH
+- Normal alkaline phosphatase with very high urinary calcium
+x: High alkaline phosphatase is the most useful marker; together with very low vitamin D and high PTH (secondary hyperparathyroidism), with normal or low calcium and phosphate, it supports the diagnosis.
+
+@diagnostico|est|enfermedades/enfermedad-osea-de-paget/|GGT normal
+Q: En el análisis de un hombre de 72 años sin síntomas aparece una fosfatasa alcalina elevada con GGT, calcio y fosfato normales. ¿Qué enfermedad ósea debe considerarse?
+= Enfermedad ósea de Paget
+- Osteoporosis posmenopáusica
+- Hipofosfatasia del adulto
+- Hiperostosis esquelética difusa
+X: La de Paget se descubre a menudo por casualidad por una fosfatasa alcalina alta de origen óseo (GGT normal) con calcio y fosfato normales; se confirma con radiografías.
+q: Blood tests in an asymptomatic 72-year-old man show raised alkaline phosphatase with normal GGT, calcium and phosphate. Which bone disease should be considered?
+= Paget's disease of bone
+- Postmenopausal osteoporosis
+- Adult hypophosphatasia
+- Diffuse idiopathic skeletal hyperostosis
+x: Paget's disease is often found incidentally through raised alkaline phosphatase of bone origin (normal GGT) with normal calcium and phosphate; it is confirmed on radiographs.
+
+@diagnostico|pro|enfermedades/osteonecrosis/|ARCO
+Q: Según la clasificación ARCO 2019, ¿qué estadio corresponde a una fractura subcondral de la cabeza femoral con hundimiento de 2 mm o menos?
+= IIIA
+- II
+- IIIB
+- IV
+X: El estadio II tiene esclerosis o lisis sin fractura subcondral, el IIIA hundimiento ≤ 2 mm, el IIIB > 2 mm y el IV artrosis; la ventana para conservar la cabeza es antes del hundimiento.
+q: According to the ARCO 2019 classification, which stage corresponds to a subchondral fracture of the femoral head with collapse of 2 mm or less?
+= IIIA
+- II
+- IIIB
+- IV
+x: Stage II shows sclerosis or lysis without subchondral fracture, IIIA collapse ≤ 2 mm, IIIB > 2 mm and IV osteoarthritis; the window to preserve the head is before collapse.
+
+@tratamiento|est|enfermedades/tendinopatia-del-manguito-rotador/|12 semanas
+Q: ¿Cuál es la base del tratamiento de la tendinopatía del manguito rotador?
+= Ejercicio de fuerza progresiva durante al menos 12 semanas
+- Reposo con cabestrillo hasta que desaparezca el dolor
+- Infiltraciones subacromiales de corticoide cada mes durante un año
+- Ultrasonido terapéutico diario durante tres semanas
+X: El ejercicio terapéutico progresivo (grado A en la guía JOSPT 2025), con educación y ajuste de la carga, es la base; el reposo y el cabestrillo prolongado empeoran la rigidez y el ultrasonido no tiene beneficio.
+q: What is the cornerstone of treatment for rotator cuff tendinopathy?
+= Progressive strengthening exercise for at least 12 weeks
+- Rest in a sling until the pain disappears
+- Monthly subacromial corticosteroid injections for a year
+- Daily therapeutic ultrasound for three weeks
+x: Progressive therapeutic exercise (grade A in the 2025 JOSPT guideline), with education and load adjustment, is the cornerstone; prolonged rest and slings worsen stiffness, and ultrasound therapy has no benefit.
+
+@tratamiento|pro|enfermedades/capsulitis-adhesiva/|UK FROST
+Q: ¿Qué concluyó el ensayo UK FROST (Lancet, 2020) en la capsulitis adhesiva?
+= Que las tres opciones comparadas mejoraron de forma parecida al año
+- Que la liberación artroscópica fue muy superior y sin complicaciones
+- Que la manipulación bajo anestesia empeoró la movilidad al año
+- Que ningún tratamiento superó a la evolución natural sin intervención
+X: Liberación artroscópica, manipulación bajo anestesia y fisioterapia precoz con infiltración mejoraron mucho al año con diferencias pequeñas; la cirugía artroscópica tuvo más complicaciones y la fisioterapia con infiltración fue la opción más eficiente.
+q: What did the UK FROST trial (Lancet, 2020) conclude in adhesive capsulitis?
+= That the three options compared improved similarly at one year
+- That arthroscopic release was far superior and free of complications
+- That manipulation under anaesthesia worsened movement at one year
+- That no treatment outperformed natural history without intervention
+x: Arthroscopic release, manipulation under anaesthesia and early physiotherapy with injection all improved markedly at one year with small differences; arthroscopic surgery had more complications and physiotherapy with injection was the most cost-effective option.

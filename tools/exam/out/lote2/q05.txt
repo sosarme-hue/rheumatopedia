@@ -1,0 +1,279 @@
+@tratamiento|pro|enfermedades/nefritis-lupica/|Euro-Lupus
+Q: ¿En qué consiste la pauta Euro-Lupus de ciclofosfamida intravenosa a dosis bajas para la nefritis lúpica proliferativa?
+= 500 mg cada 2 semanas, hasta 6 dosis
+- 500 mg cada semana, hasta 12 dosis
+- 1 g/m² al mes durante 6 meses y luego trimestral
+- 50 mg al día por vía oral durante 3 meses
+X: La pauta Euro-Lupus administra 500 mg de ciclofosfamida intravenosa cada dos semanas, seis dosis; se usa como base inmunosupresora alternativa al micofenolato, sobre todo en formas graves o con adherencia oral dudosa.
+q: What does the Euro-Lupus low-dose intravenous cyclophosphamide regimen for proliferative lupus nephritis consist of?
+= 500 mg every 2 weeks, up to 6 doses
+- 500 mg every week, up to 12 doses
+- 1 g/m² monthly for 6 months, then quarterly
+- 50 mg daily by mouth for 3 months
+x: The Euro-Lupus regimen gives 500 mg of intravenous cyclophosphamide every two weeks for six doses; it is an alternative immunosuppressive backbone to mycophenolate, especially in severe disease or when oral adherence is doubtful.
+
+@vivir|est|enfermedades/nefritis-lupica/|azatioprina
+Q: Una mujer con nefritis lúpica en mantenimiento con micofenolato desea quedarse embarazada. ¿Qué recomendación es correcta?
+= Esperar 6 meses de nefritis inactiva y cambiar antes el micofenolato por azatioprina
+- Mantener el micofenolato y suspender la hidroxicloroquina en cuanto se confirme la gestación
+- Retirar toda la medicación al menos 3 meses antes de intentar el embarazo
+- Buscar el embarazo cuanto antes, aunque persista un brote renal leve
+X: El embarazo tiene buenos resultados si la nefritis está inactiva al menos 6 meses; el micofenolato es teratógeno y se sustituye con antelación, mientras que la hidroxicloroquina se mantiene.
+q: A woman with lupus nephritis on mycophenolate maintenance wishes to become pregnant. Which recommendation is correct?
+= Wait for 6 months of inactive nephritis and switch mycophenolate to azathioprine beforehand
+- Continue mycophenolate and stop hydroxychloroquine as soon as pregnancy is confirmed
+- Withdraw all medication at least 3 months before trying to conceive
+- Try to conceive as soon as possible, even if a mild renal flare persists
+x: Pregnancy outcomes are good if the nephritis has been inactive for at least 6 months; mycophenolate is teratogenic and is replaced in advance, whereas hydroxychloroquine is continued.
+
+@hueso-cristales|pro|enfermedades/sindromes-reumaticos-paraneoplasicos/|osteomalacia oncogenica
+Q: Un hombre de 50 años tiene dolor óseo, debilidad y fracturas por fragilidad, con fósforo sérico bajo y FGF23 elevado. ¿Qué diagnóstico se sospecha?
+= Osteomalacia oncogénica por un tumor mesenquimal
+- Hiperparatiroidismo primario por adenoma
+- Metástasis óseas de cáncer de próstata
+- Enfermedad de Paget del hueso
+X: La osteomalacia oncogénica se debe casi siempre a tumores mesenquimales pequeños y benignos que fabrican FGF23, que hace perder fósforo por la orina; se cura al extirparlos y, si no es posible, se usa burosumab.
+q: A 50-year-old man has bone pain, weakness and fragility fractures, with low serum phosphate and raised FGF23. Which diagnosis is suspected?
+= Tumour-induced osteomalacia from a mesenchymal tumour
+- Primary hyperparathyroidism from an adenoma
+- Bone metastases from prostate cancer
+- Paget's disease of bone
+x: Tumour-induced osteomalacia is almost always caused by small, benign mesenchymal tumours that produce FGF23, which makes the kidneys waste phosphate; it is cured by removing them and, if that is not possible, burosumab is used.
+
+@diagnostico|est|sintomas/dolor-articular-como-distinguir-sus-causas/|oligoartritis
+Q: ¿Cómo se denomina la artritis que afecta a entre dos y cuatro articulaciones?
+= Oligoartritis
+- Monoartritis
+- Poliartritis
+- Entesitis
+X: Se habla de monoartritis con una articulación, oligoartritis con dos a cuatro y poliartritis con cinco o más; el número de articulaciones, junto con la duración, orienta la causa.
+q: What is arthritis affecting two to four joints called?
+= Oligoarthritis
+- Monoarthritis
+- Polyarthritis
+- Enthesitis
+x: Monoarthritis involves one joint, oligoarthritis two to four and polyarthritis five or more; the number of joints, together with duration, points towards the cause.
+
+@diagnostico|est|sintomas/articulaciones-hinchadas/|quiste de Baker
+Q: Un hombre con derrame crónico de rodilla nota de repente dolor e hinchazón en la pantorrilla. ¿Qué dos diagnósticos hay que distinguir y con qué prueba?
+= Quiste de Baker roto y trombosis venosa, con una ecografía
+- Gota y pirofosfato cálcico, con una radiografía
+- Rotura de menisco y de ligamento cruzado, con análisis de sangre
+- Bursitis y celulitis, con un cultivo de piel
+X: La rotura de un quiste de Baker produce dolor e hinchazón súbitos de la pantorrilla e imita una trombosis; la ecografía permite distinguirlos y la pantorrilla hinchada y dolorosa debe valorarse el mismo día.
+q: A man with a chronic knee effusion suddenly develops calf pain and swelling. Which two diagnoses must be distinguished, and with which test?
+= Ruptured Baker's cyst and venous thrombosis, with an ultrasound scan
+- Gout and calcium pyrophosphate disease, with an X-ray
+- Meniscal and cruciate ligament tear, with blood tests
+- Bursitis and cellulitis, with a skin culture
+x: A ruptured Baker's cyst causes sudden calf pain and swelling and mimics thrombosis; ultrasound distinguishes them, and a swollen, painful calf should be assessed the same day.
+
+@diagnostico|est|sintomas/rigidez-matutina/|arteritis de celulas gigantes
+Q: Una mujer de 72 años con rigidez de hombros y caderas desde hace un mes empieza con dolor de cabeza nuevo y visión borrosa pasajera. ¿Qué debe hacer?
+= Acudir a urgencias el mismo día por posible arteritis de células gigantes
+- Pedir cita con reumatología en los próximos tres meses y esperar
+- Aumentar la actividad física y tomar paracetamol cada 8 horas
+- Hacerse una revisión de la graduación de las gafas en la óptica
+X: La rigidez de cinturas con cefalea nueva, alteraciones visuales o dolor al masticar en mayores de 50 años puede ser una arteritis de células gigantes, que puede causar ceguera si no se trata en horas.
+q: A 72-year-old woman with shoulder and hip stiffness for a month develops a new headache and transient blurred vision. What should she do?
+= Go to the emergency department the same day for possible giant cell arteritis
+- Book a rheumatology appointment within the next three months and wait
+- Increase her physical activity and take paracetamol every 8 hours
+- Have her glasses prescription checked at the optician's
+x: Girdle stiffness with a new headache, visual disturbance or jaw pain on chewing in people over 50 may be giant cell arteritis, which can cause blindness if not treated within hours.
+
+@diagnostico|pro|sintomas/dolor-de-espalda-inflamatorio-o-mecanico/|ASAS
+Q: ¿Cuál de estos rasgos forma parte de los criterios ASAS 2009 de dolor lumbar inflamatorio?
+= Inicio antes de los 40 años
+- HLA-B27 positivo
+- PCR elevada
+- Antecedente de uveítis anterior
+X: Los criterios ASAS consideran dolor inflamatorio si hay al menos 4 de 5 rasgos (inicio antes de los 40, comienzo insidioso, mejoría con el ejercicio, sin mejoría con el reposo y dolor nocturno que mejora al levantarse); el HLA-B27, la PCR y la uveítis son otros rasgos de espondiloartritis.
+q: Which of these features is part of the ASAS 2009 criteria for inflammatory back pain?
+= Onset before the age of 40
+- Positive HLA-B27
+- Raised CRP
+- History of anterior uveitis
+x: The ASAS criteria define inflammatory pain when at least 4 of 5 features are present (onset before 40, insidious onset, improvement with exercise, no improvement with rest and night pain that improves on getting up); HLA-B27, CRP and uveitis are other features of spondyloarthritis.
+
+@artrosis-dolor|est|sintomas/dolor-de-hombro/|rotacion externa
+Q: Un hombre de 55 años con diabetes tiene un hombro muy doloroso que se ha vuelto rígido; ha perdido la rotación externa incluso cuando el médico le mueve el brazo, y la radiografía es normal. ¿Qué sospechar?
+= Capsulitis adhesiva
+- Tendinitis calcificante
+- Rotura aguda del manguito rotador
+- Artrosis acromioclavicular
+X: La pérdida de rotación externa pasiva (menos de la mitad que el otro lado) con radiografía normal es típica de la capsulitis adhesiva, que se asocia a diabetes y a enfermedad tiroidea.
+q: A 55-year-old man with diabetes has a very painful shoulder that has become stiff; he has lost external rotation even when the doctor moves his arm, and the X-ray is normal. What should be suspected?
+= Adhesive capsulitis
+- Calcific tendinitis
+- Acute rotator cuff tear
+- Acromioclavicular osteoarthritis
+x: Loss of passive external rotation (less than half of the other side) with a normal X-ray is typical of adhesive capsulitis, which is associated with diabetes and thyroid disease.
+
+@tratamiento|pro|sintomas/dolor-de-rodilla/|GLP-1
+Q: En la actualización de 2026 de la guía de artrosis del ACR, ¿qué tratamiento se recomienda de forma condicional en la artrosis de rodilla con obesidad?
+= Los agonistas del GLP-1
+- La glucosamina con condroitina
+- El plasma rico en plaquetas
+- Los opioides débiles de forma continuada
+X: La ACR recomienda de forma condicional los agonistas del GLP-1 en la artrosis de rodilla con obesidad y desaconseja con fuerza la glucosamina y la condroitina; el núcleo sigue siendo ejercicio, educación y pérdida de peso.
+q: In the 2026 update of the ACR osteoarthritis guideline, which treatment is conditionally recommended for knee osteoarthritis with obesity?
+= GLP-1 receptor agonists
+- Glucosamine with chondroitin
+- Platelet-rich plasma
+- Long-term weak opioids
+x: The ACR conditionally recommends GLP-1 receptor agonists in knee osteoarthritis with obesity and strongly advises against glucosamine and chondroitin; the core remains exercise, education and weight loss.
+
+@artrosis-dolor|est|sintomas/dolor-de-manos-y-dedos/|mordedura
+Q: Dos días después de una mordedura de gato, un dedo está hinchado, rojo, caliente y en flexión, y duele mucho al intentar estirarlo. ¿Qué hay que hacer?
+= Acudir a urgencias: puede ser una infección de la vaina de los tendones
+- Aplicar calor local y esperar una semana a ver si mejora
+- Pedir cita programada con reumatología por posible artritis
+- Infiltrar un corticoide en la vaina del tendón para desinflamar
+X: Una tenosinovitis infecciosa de los flexores puede destruir los tendones en horas y necesita antibiótico y valoración quirúrgica urgente.
+q: Two days after a cat bite, a finger is swollen, red, hot and held in flexion, and it is very painful to straighten. What should be done?
+= Go to the emergency department: it may be an infection of the tendon sheath
+- Apply local heat and wait a week to see if it improves
+- Book a routine rheumatology appointment for possible arthritis
+- Inject a corticosteroid into the tendon sheath to reduce swelling
+x: Infectious flexor tenosynovitis can destroy tendons within hours and needs antibiotics and urgent surgical assessment.
+
+@tratamiento|pro|sintomas/dolor-generalizado-y-fatiga/|NG206
+Q: Según la guía NICE NG206 (2021), ¿qué se desaconseja en la encefalomielitis miálgica o síndrome de fatiga crónica?
+= La terapia de ejercicio gradual con aumento fijo de intensidad
+- La gestión de la energía dosificando la actividad diaria
+- El apoyo y la información a la persona y a su familia
+- Los horarios regulares de sueño y de descanso
+X: En esta enfermedad, caracterizada por el malestar postesfuerzo, NICE recomienda dosificar la actividad y desaconseja el ejercicio gradual de intensidad creciente fija, a diferencia de la fibromialgia.
+q: According to NICE NG206 (2021), what is advised against in myalgic encephalomyelitis or chronic fatigue syndrome?
+= Graded exercise therapy with fixed increments in intensity
+- Energy management by pacing daily activity
+- Support and information for the person and their family
+- Regular sleep and rest times
+x: In this condition, characterised by post-exertional malaise, NICE recommends pacing activity and advises against graded exercise with fixed increasing intensity, unlike in fibromyalgia.
+
+@diagnostico|est|sintomas/sequedad-de-ojos-y-boca/|Schirmer
+Q: ¿Qué resultado del test de Schirmer (sin anestesia) orienta a una producción de lágrima patológica?
+= 5 mm o menos en 5 minutos en al menos un ojo
+- 15 mm o menos en 1 minuto en ambos ojos
+- Más de 10 mm en 5 minutos
+- 0,1 mL o menos en 5 minutos
+X: El Schirmer mide la producción de lágrima con una tira de papel durante 5 minutos; ≤ 5 mm en al menos un ojo suma 1 punto en los criterios ACR/EULAR 2016 de Sjögren. El umbral de 0,1 mL/min corresponde a la sialometría.
+q: Which Schirmer test result (without anaesthesia) indicates abnormal tear production?
+= 5 mm or less in 5 minutes in at least one eye
+- 15 mm or less in 1 minute in both eyes
+- More than 10 mm in 5 minutes
+- 0.1 mL or less in 5 minutes
+x: The Schirmer test measures tear production with a paper strip over 5 minutes; ≤ 5 mm in at least one eye scores 1 point in the 2016 ACR/EULAR Sjögren's criteria. The 0.1 mL/min threshold refers to sialometry.
+
+@diagnostico|est|sintomas/debilidad-muscular/|rabdomiolisis
+Q: Un joven de 24 años tiene dolor muscular intenso y debilidad tras una carrera con mucho calor, y su orina es oscura como el refresco de cola. ¿Qué hacer?
+= Ir a urgencias por posible rabdomiólisis
+- Beber una bebida isotónica y entrenar al día siguiente
+- Pedir cita con el médico de familia en unas semanas
+- Tomar suplementos de creatina para recuperar el músculo
+X: La orina oscura tras ejercicio extremo, calor, alcohol, drogas o fármacos sugiere rabdomiólisis, que es una urgencia; tampoco debe hacerse ejercicio extenuante en esa situación.
+q: A 24-year-old man has severe muscle pain and weakness after a run in hot weather, and his urine is dark like cola. What should be done?
+= Go to the emergency department for possible rhabdomyolysis
+- Have an isotonic drink and train again the next day
+- Book a GP appointment in a few weeks
+- Take creatine supplements to rebuild the muscle
+x: Dark urine after extreme exercise, heat, alcohol, drugs or medicines suggests rhabdomyolysis, which is an emergency; strenuous exercise should also be avoided in that situation.
+
+@autoinmunidad|pro|sintomas/fiebre-recurrente-e-inflamacion-sin-causa-clara/|UBA1
+Q: Un hombre de 68 años tiene anemia macrocítica, inflamación de las orejas, lesiones cutáneas, trombosis y PCR persistentemente alta. ¿Qué estudio confirma la sospecha principal?
+= El análisis del gen UBA1 (síndrome VEXAS)
+- El estudio del gen MEFV (fiebre mediterránea familiar)
+- La determinación de ANCA anti-PR3
+- La biopsia de arteria temporal
+X: El síndrome VEXAS afecta a varones mayores de 50 años con anemia macrocítica, condritis y PCR alta; la médula ósea muestra vacuolas en los precursores y se confirma con el estudio de UBA1.
+q: A 68-year-old man has macrocytic anaemia, inflamed ears, skin lesions, thrombosis and persistently high CRP. Which test confirms the main suspicion?
+= Analysis of the UBA1 gene (VEXAS syndrome)
+- Testing of the MEFV gene (familial Mediterranean fever)
+- Measurement of anti-PR3 ANCA
+- A temporal artery biopsy
+x: VEXAS syndrome affects men over 50 with macrocytic anaemia, chondritis and high CRP; bone marrow shows vacuoles in precursor cells and the diagnosis is confirmed by UBA1 testing.
+
+@diagnostico|est|sintomas/manchas-en-la-piel-fotosensibilidad-y-aftas/|no cura en 3 semanas
+Q: Un fumador de 62 años tiene una única úlcera en la boca, dura al tacto, que no cura desde hace un mes. ¿Qué actitud es correcta?
+= Consultar en pocos días para derivación urgente por posible cáncer oral
+- Esperar, porque las aftas comunes pueden durar varios meses
+- Aplicar un corticoide tópico en pasta durante tres meses más
+- Pedir solo un análisis de hierro, ácido fólico y vitamina B12
+X: Una úlcera única que no cura en 3 semanas, dura, en un fumador o bebedor, debe derivarse con urgencia a cirugía maxilofacial; las aftas comunes curan en 1-2 semanas sin cicatriz.
+q: A 62-year-old smoker has a single hard mouth ulcer that has not healed for a month. What is the correct course of action?
+= See a doctor within a few days for urgent referral for possible oral cancer
+- Wait, because common mouth ulcers can last for several months
+- Apply a topical corticosteroid paste for three more months
+- Request only an iron, folate and vitamin B12 blood test
+x: A single, hard ulcer that has not healed within 3 weeks in a smoker or drinker should be referred urgently to maxillofacial surgery; common aphthous ulcers heal in 1-2 weeks without scarring.
+
+@diagnostico|est|diagnostico/pcr-y-vsg/|Miller
+Q: Según la fórmula de Miller, ¿cuál es aproximadamente el límite superior normal de la VSG en una mujer de 70 años?
+= Unos 40 mm/h
+- Unos 10 mm/h
+- Unos 80 mm/h
+- Unos 100 mm/h
+X: El límite aproximado es la edad dividida entre 2 en hombres y (edad + 10) dividido entre 2 en mujeres: (70 + 10) ÷ 2 = 40 mm/h. La VSG sube con la edad, la anemia y el embarazo.
+q: According to Miller's formula, what is the approximate upper limit of normal ESR in a 70-year-old woman?
+= About 40 mm/h
+- About 10 mm/h
+- About 80 mm/h
+- About 100 mm/h
+x: The approximate limit is age divided by 2 in men and (age + 10) divided by 2 in women: (70 + 10) ÷ 2 = 40 mm/h. ESR rises with age, anaemia and pregnancy.
+
+@diagnostico|pro|diagnostico/factor-reumatoide-y-anti-ccp/|positivo alto
+Q: En los criterios de clasificación ACR/EULAR 2010 de artritis reumatoide, ¿cuántos puntos aporta un anti-CCP de 4 veces el límite superior de la normalidad?
+= 3 puntos
+- 1 punto
+- 2 puntos
+- 6 puntos
+X: La serología puntúa 0 si es negativa, 2 si es positiva baja (hasta 3 veces el límite) y 3 si es positiva alta (más de 3 veces); se clasifica como artritis reumatoide con 6 o más puntos de 10.
+q: In the 2010 ACR/EULAR classification criteria for rheumatoid arthritis, how many points does an anti-CCP of 4 times the upper limit of normal score?
+= 3 points
+- 1 point
+- 2 points
+- 6 points
+x: Serology scores 0 if negative, 2 if low positive (up to 3 times the limit) and 3 if high positive (more than 3 times); rheumatoid arthritis is classified with 6 or more points out of 10.
+
+@vivir|est|diagnostico/ana-patrones-y-ena/|bloqueo cardiaco congenito
+Q: Una mujer con anti-Ro/SSA positivo planea su primer embarazo. ¿Qué riesgo fetal específico debe conocer?
+= Bloqueo cardiaco congénito, en torno al 1-2 % en un primer embarazo
+- Malformaciones del tubo neural en la mitad de los casos
+- Diabetes gestacional en casi todos los embarazos
+- Síndrome de Down con mayor frecuencia
+X: El anti-Ro puede causar lupus neonatal y bloqueo cardiaco congénito; el riesgo sube al 15-18 % si un hijo anterior lo tuvo, se vigila la frecuencia cardiaca fetal entre las semanas 16 y 26, y la hidroxicloroquina reduce la recurrencia.
+q: A woman with positive anti-Ro/SSA is planning her first pregnancy. Which specific fetal risk should she know about?
+= Congenital heart block, around 1-2% in a first pregnancy
+- Neural tube defects in half of cases
+- Gestational diabetes in almost every pregnancy
+- A higher rate of Down syndrome
+x: Anti-Ro can cause neonatal lupus and congenital heart block; the risk rises to 15-18% if a previous child was affected, the fetal heart rate is monitored between weeks 16 and 26, and hydroxychloroquine reduces recurrence.
+
+@diagnostico|pro|diagnostico/anti-adn-y-complemento-c3-c4/|anti-Sm
+Q: En los criterios de clasificación EULAR/ACR 2019 del lupus, ¿cuántos puntos aporta un anti-ADN de doble cadena positivo?
+= 6 puntos
+- 2 puntos
+- 3 puntos
+- 10 puntos
+X: El anti-ADNdc o el anti-Sm suman 6 puntos; C3 y C4 bajos, 4; C3 o C4 bajos, 3; y los antifosfolípidos, 2. Se necesita ANA ≥ 1:80 como entrada y 10 puntos o más.
+q: In the 2019 EULAR/ACR classification criteria for lupus, how many points does a positive anti-double-stranded DNA antibody score?
+= 6 points
+- 2 points
+- 3 points
+- 10 points
+x: Anti-dsDNA or anti-Sm score 6 points; low C3 and C4, 4; low C3 or C4, 3; and antiphospholipid antibodies, 2. ANA ≥ 1:80 is required for entry, plus 10 or more points.
+
+@diagnostico|est|diagnostico/anca-pr3-y-mpo/|colitis ulcerosa
+Q: Un hombre de 35 años con colitis ulcerosa y dolor de rodillas tiene un p-ANCA atípico 1:80 con anti-PR3 y anti-MPO negativos. ¿Qué indica?
+= Un hallazgo frecuente en la colitis ulcerosa que no indica vasculitis
+- Una poliangeítis microscópica que requiere rituximab urgente
+- Una granulomatosis con poliangeítis limitada a la nariz
+- Una enfermedad anti-MBG con riesgo de hemorragia pulmonar
+X: Los patrones atípicos son frecuentes en la colitis ulcerosa, la colangitis esclerosante primaria y la hepatitis autoinmune; sin anti-PR3 ni anti-MPO no apoyan una vasculitis.
+q: A 35-year-old man with ulcerative colitis and knee pain has an atypical p-ANCA at 1:80 with negative anti-PR3 and anti-MPO. What does this indicate?
+= A common finding in ulcerative colitis that does not indicate vasculitis
+- Microscopic polyangiitis requiring urgent rituximab
+- Granulomatosis with polyangiitis limited to the nose
+- Anti-GBM disease with a risk of lung haemorrhage
+x: Atypical patterns are common in ulcerative colitis, primary sclerosing cholangitis and autoimmune hepatitis; without anti-PR3 or anti-MPO they do not support vasculitis.

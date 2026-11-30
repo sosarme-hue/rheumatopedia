@@ -1,0 +1,19 @@
+enfermedades/enfermedad-relacionada-con-igg4/ | Enfermedad relacionada con IgG4 | Autoinflamación y enfermedades raras
+enfermedades/osteomielitis-cronica-no-bacteriana/ | Osteomielitis crónica no bacteriana | Autoinflamación y enfermedades raras
+enfermedades/artrosis-de-rodilla/ | Artrosis de rodilla | Artrosis y columna
+enfermedades/artrosis-de-cadera/ | Artrosis de cadera | Artrosis y columna
+enfermedades/artrosis-de-manos/ | Artrosis de manos | Artrosis y columna
+enfermedades/artrosis-de-la-base-del-pulgar/ | Artrosis de la base del pulgar | Artrosis y columna
+enfermedades/espondilosis-cervical/ | Espondilosis cervical | Artrosis y columna
+enfermedades/dolor-lumbar-inespecifico/ | Dolor lumbar inespecífico | Artrosis y columna
+enfermedades/estenosis-del-canal-lumbar/ | Estenosis del canal lumbar | Artrosis y columna
+enfermedades/hiperostosis-esqueletica-difusa/ | Hiperostosis esquelética difusa (DISH) | Artrosis y columna
+enfermedades/osteoporosis-posmenopausica/ | Osteoporosis posmenopáusica | Hueso y fragilidad
+enfermedades/osteoporosis-en-el-varon/ | Osteoporosis en el varón | Hueso y fragilidad
+enfermedades/osteoporosis-por-glucocorticoides/ | Osteoporosis por glucocorticoides | Hueso y fragilidad
+enfermedades/fracturas-por-fragilidad/ | Fracturas por fragilidad | Hueso y fragilidad
+enfermedades/osteomalacia/ | Osteomalacia | Hueso y fragilidad
+enfermedades/enfermedad-osea-de-paget/ | Enfermedad ósea de Paget | Hueso y fragilidad
+enfermedades/osteonecrosis/ | Osteonecrosis | Hueso y fragilidad
+enfermedades/tendinopatia-del-manguito-rotador/ | Tendinopatía del manguito rotador | Tendones y partes blandas
+enfermedades/capsulitis-adhesiva/ | Capsulitis adhesiva | Tendones y partes blandas
