@@ -61,8 +61,8 @@ MEGA = {
            ("Treat", ["treatments", "medicines", "treatment-guides", "advances"]),
            ("Live and learn", ["living-well", "faq", "people", "blog", "exams", "congresses"])],
 }
-TOPNAV = {"es": ["enfermedades", "sintomas", "diagnostico", "tratamientos", "guias-de-actuacion", "vivir-con-una-enfermedad-reumatica"],
-          "en": ["conditions", "symptoms", "diagnosis", "treatments", "treatment-guides", "living-well"]}
+TOPNAV = {"es": ["enfermedades", "sintomas", "diagnostico", "tratamientos", "guias-de-actuacion", "vivir-con-una-enfermedad-reumatica", "blog"],
+          "en": ["conditions", "symptoms", "diagnosis", "treatments", "treatment-guides", "living-well", "blog"]}
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/", "blog/": "blog/", "buscar/": "search/"}
 for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):

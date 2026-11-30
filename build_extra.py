@@ -132,6 +132,8 @@ def home(lang, g, allsec):
     l = L[lang]
     s = hero_historico(s, lang)
     s = hero_carrusel(s, lang, g)
+    # Blog en el menú de arriba de la portada
+    s = s.replace('data-en="Learn">Aprender</a></nav>', 'data-en="Learn">Aprender</a><a href="blog/" data-es="Blog" data-en="Blog">Blog</a></nav>', 1)
     s = bloque_examenes(s, lang)
     rows = catalogo()
     SITE = g["SITE"]
