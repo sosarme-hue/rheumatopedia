@@ -29,7 +29,6 @@ https://commons.wikimedia.org/wiki/File:Adrenal_Gland_detail_-_English.png
 https://commons.wikimedia.org/wiki/File:Adult_deer_tick.jpg
 https://commons.wikimedia.org/wiki/File:Alfred_Baring_Garrod.jpg
 https://commons.wikimedia.org/wiki/File:Allopurinol_V.1.svg
-https://commons.wikimedia.org/wiki/File:Anakinra.png
 https://commons.wikimedia.org/wiki/File:Aphtha2.jpg
 https://commons.wikimedia.org/wiki/File:Arteria_temporalis_superficialis%2C_ramus_frontalis.jpg
 https://commons.wikimedia.org/wiki/File:Autoinjector_with_Cosentyx_by_Novartis_%28Secukinumab%29-0522.jpg
@@ -85,7 +84,6 @@ https://commons.wikimedia.org/wiki/File:Gray243.png
 https://commons.wikimedia.org/wiki/File:Gray327.png
 https://commons.wikimedia.org/wiki/File:Gray335.png
 https://commons.wikimedia.org/wiki/File:Gray420.png
-https://commons.wikimedia.org/wiki/File:HLA-B%2A2705-peptide_in_complex_with_influenza_nucleoprotein_NP383-391.png
 https://commons.wikimedia.org/wiki/File:HSP_Vasculitis.jpg
 https://commons.wikimedia.org/wiki/File:Hand%2C_fingers_-_back.jpg
 https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg
@@ -98,7 +96,6 @@ https://commons.wikimedia.org/wiki/File:Hip.jpg
 https://commons.wikimedia.org/wiki/File:Hip_joint_injection_by_anterior_longitudinal_approach.jpg
 https://commons.wikimedia.org/wiki/File:Hist.Technik_%282%29.jpg
 https://commons.wikimedia.org/wiki/File:Histopathology_of_a_rheumatoid_nodule.png
-https://commons.wikimedia.org/wiki/File:Hulusibehcet_%28cropped%29.jpg
 https://commons.wikimedia.org/wiki/File:Human_tumor_necrosis_factor_alpha_PDB_1TNF.png
 https://commons.wikimedia.org/wiki/File:Hydroxychloroquine.svg
 https://commons.wikimedia.org/wiki/File:Hypertrophic_Zone_of_Epiphyseal_Plate.jpg
@@ -110,7 +107,6 @@ https://commons.wikimedia.org/wiki/File:Kawasaki_Disease.png
 https://commons.wikimedia.org/wiki/File:Keratic_precipitate2.jpg
 https://commons.wikimedia.org/wiki/File:Knee_Replacement.png
 https://commons.wikimedia.org/wiki/File:Kneeffusion.JPG
-https://commons.wikimedia.org/wiki/File:Kussmaul_Maier_Makro.jpg
 https://commons.wikimedia.org/wiki/File:L-Citrullin2.svg
 https://commons.wikimedia.org/wiki/File:LECell.jpg
 https://commons.wikimedia.org/wiki/File:LG3-LRG.jpg
@@ -150,7 +146,6 @@ https://commons.wikimedia.org/wiki/File:Red_Blood_Cells_according_to_sizes.png
 https://commons.wikimedia.org/wiki/File:Rheumatic_heart_disease%2C_gross_pathology_20G0013_lores.jpg
 https://commons.wikimedia.org/wiki/File:Rheumatoid_Arthritis.JPG
 https://commons.wikimedia.org/wiki/File:Riehl_Zumbusch_Tafel_LXIX_%281%29.jpg
-https://commons.wikimedia.org/wiki/File:S7_Airlines_B767-33AER_%28VP-BVH%29_landing_at_Domodedovo_International_Airport.jpg
 https://commons.wikimedia.org/wiki/File:SOA-arthritis.jpg
 https://commons.wikimedia.org/wiki/File:Sacroiliac_Joint.png
 https://commons.wikimedia.org/wiki/File:Salpetriere_Mazarin_Entrance.jpg
@@ -177,6 +172,7 @@ https://commons.wikimedia.org/wiki/File:Untreated_Carpal_Tunnel_Syndrome.JPG
 https://commons.wikimedia.org/wiki/File:Wegener%27s_granulomatosis_-b-_intermed_mag.jpg
 https://commons.wikimedia.org/wiki/File:Widespread_Pain_Index_Areas.svg
 https://commons.wikimedia.org/wiki/File:Women_walking_in_Hyderabad_street.jpg
+https://commons.wikimedia.org/wiki/File:X-ray_by_Wilhelm_R%C3%B6ntgen_of_Albert_von_K%C3%B6lliker%27s_hand_-_18960123-02.jpg
 https://commons.wikimedia.org/wiki/File:X-ray_of_pelvis_with_total_arthroplasty.jpg
 https://commons.wikimedia.org/wiki/File:Xraymachine.JPG
 https://commons.wikimedia.org/wiki/File:Yang-single_%28restoration%29.jpg
@@ -1420,6 +1416,12 @@ https://rheumatology.org/press-releases/new-guidelines-advance-treatment-of-axia
 https://rheumatology.org/press-releases/new-guidelines-advance-treatment-of-axial-spondyloarthritis-in-adults-and-youth/
 https://rheumatopedia.com/
 https://rheumatopedia.com/aviso-legal/
+https://rheumatopedia.com/blog/
+https://rheumatopedia.com/blog/asi-nace-rheumatopedia/
+https://rheumatopedia.com/blog/dia-de-las-personas-con-discapacidad-y-reuma/
+https://rheumatopedia.com/blog/gota-y-comidas-de-navidad/
+https://rheumatopedia.com/blog/vacunas-de-invierno-con-inmunosupresores/
+https://rheumatopedia.com/buscar/
 https://rheumatopedia.com/congresos/
 https://rheumatopedia.com/cookies/
 https://rheumatopedia.com/diagnostico/
@@ -1450,6 +1452,11 @@ https://rheumatopedia.com/en/advances/new-treatments-for-osteoarthritis/
 https://rheumatopedia.com/en/advances/obinutuzumab-and-voclosporin-in-lupus-nephritis/
 https://rheumatopedia.com/en/advances/preventing-rheumatoid-arthritis-in-people-at-risk/
 https://rheumatopedia.com/en/advances/vexas-syndrome-a-disease-discovered-in-2020/
+https://rheumatopedia.com/en/blog/
+https://rheumatopedia.com/en/blog/disability-day-and-rheumatic-diseases/
+https://rheumatopedia.com/en/blog/gout-and-christmas-meals/
+https://rheumatopedia.com/en/blog/rheumatopedia-is-born/
+https://rheumatopedia.com/en/blog/winter-vaccines-on-immunosuppressants/
 https://rheumatopedia.com/en/conditions/
 https://rheumatopedia.com/en/conditions/achilles-tendinopathy/
 https://rheumatopedia.com/en/conditions/acute-rheumatic-fever/
@@ -1613,6 +1620,7 @@ https://rheumatopedia.com/en/scores-and-values/frax-and-t-score/
 https://rheumatopedia.com/en/scores-and-values/haq-and-measures-of-function/
 https://rheumatopedia.com/en/scores-and-values/reference-values-in-rheumatology/
 https://rheumatopedia.com/en/scores-and-values/sledai-bilag-and-slicc-in-lupus/
+https://rheumatopedia.com/en/search/
 https://rheumatopedia.com/en/sources/
 https://rheumatopedia.com/en/symptoms/
 https://rheumatopedia.com/en/symptoms/dry-eyes-and-dry-mouth/
@@ -1920,7 +1928,6 @@ https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-chroni
 https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults
 https://www.fraxplus.org/
 https://www.g-can.org/
-https://www.gnu.org/licenses/old-licenses/fdl-1.2.html
 https://www.gov.uk/drug-safety-update/febuxostat-updated-advice-for-the-treatment-of-patients-with-a-history-of-major-cardiovascular-disease
 https://www.grappanetwork.org/
 https://www.has-sante.fr/jcms/p_3634512/
