@@ -1,0 +1,72 @@
+{
+ "file": "rodilla",
+ "w": 1100,
+ "h": 717,
+ "svgdir": "@@HERE@@/svg",
+ "es": {
+  "eyebrow": "Anatomía de la rodilla",
+  "title": "Huesos, cartílago, meniscos y ligamentos.",
+  "alt": "Ilustración anatómica de la rodilla vista de lado, con rótulos en español: músculo y tendón del cuádriceps, fémur, rótula, cartílago articular, cóndilo lateral, ligamentos cruzados anterior y posterior, ligamentos colaterales lateral y medial, menisco, tendón rotuliano, peroné y tibia. La animación ilumina cada estructura por turnos y muestra el líquido sinovial que lubrica la articulación.",
+  "text": "La rodilla une el fémur con la tibia, con la rótula por delante. El <b style=\"color:#ffd23f\">cartílago</b> y los meniscos amortiguan el roce, y los ligamentos la mantienen estable. El <b style=\"color:#9fd3ff\">líquido sinovial</b> la lubrica. En la artrosis se desgasta el cartílago; en la artritis y la gota se inflama la membrana sinovial. En la animación cada estructura se <b style=\"color:#ffd23f\">ilumina por turnos</b>.",
+  "links": [
+   [
+    "Artrosis de rodilla",
+    "enfermedades/artrosis-de-rodilla/"
+   ],
+   [
+    "Dolor de rodilla",
+    "sintomas/dolor-de-rodilla/"
+   ],
+   [
+    "Articulaciones hinchadas",
+    "sintomas/articulaciones-hinchadas/"
+   ],
+   [
+    "Gota",
+    "enfermedades/gota/"
+   ],
+   [
+    "Artritis reumatoide",
+    "enfermedades/artritis-reumatoide/"
+   ],
+   [
+    "Artritis séptica",
+    "enfermedades/artritis-septica/"
+   ]
+  ],
+  "cred": "Ilustración: <a href=\"https://commons.wikimedia.org/wiki/File:Knee_diagram.svg\" target=\"_blank\" rel=\"noopener\">Mysid, Wikimedia Commons</a> · dominio público · rótulos y animación de Rheumatopedia"
+ },
+ "en": {
+  "eyebrow": "Anatomy of the knee",
+  "title": "Bones, cartilage, menisci and ligaments.",
+  "alt": "Anatomical illustration of the knee seen from the side, labelled in English: quadriceps muscle and tendon, femur, patella, articular cartilage, lateral condyle, anterior and posterior cruciate ligaments, lateral and medial collateral ligaments, meniscus, patellar tendon, fibula and tibia. The animation lights up each structure in turn and shows the synovial fluid that lubricates the joint.",
+  "text": "The knee joins the femur to the tibia, with the patella in front. <b style=\"color:#ffd23f\">Cartilage</b> and the menisci cushion the joint and the ligaments keep it stable. <b style=\"color:#9fd3ff\">Synovial fluid</b> lubricates it. In osteoarthritis the cartilage wears away; in arthritis and gout the synovial membrane becomes inflamed. In the animation each structure <b style=\"color:#ffd23f\">lights up in turn</b>.",
+  "links": [
+   [
+    "Knee osteoarthritis",
+    "conditions/knee-osteoarthritis/"
+   ],
+   [
+    "Knee pain",
+    "symptoms/knee-pain/"
+   ],
+   [
+    "Swollen joints",
+    "symptoms/swollen-joints/"
+   ],
+   [
+    "Gout",
+    "conditions/gout/"
+   ],
+   [
+    "Rheumatoid arthritis",
+    "conditions/rheumatoid-arthritis/"
+   ],
+   [
+    "Septic arthritis",
+    "conditions/septic-arthritis/"
+   ]
+  ],
+  "cred": "Illustration: <a href=\"https://commons.wikimedia.org/wiki/File:Knee_diagram.svg\" target=\"_blank\" rel=\"noopener\">Mysid, Wikimedia Commons</a> · public domain · labels and animation by Rheumatopedia"
+ }
+}

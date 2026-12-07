@@ -1,0 +1,4 @@
+/* rheuma-cabecera v1: cabecera de móvil con Lectura accesible */
+@media (max-width:420px){header.top .brand{font-size:15.5px;gap:6px;letter-spacing:-.04em}header.top .brand .sym{width:30px;height:30px;flex-basis:30px}header.top .brand .sym img{width:30px!important;height:30px!important}header.top .brand .logo{width:30px;height:30px;flex:0 0 30px}header.top .wrap{gap:6px}}
+@media (max-width:374px){header.top .brand{font-size:14px}}
+header.top .brand .logo{flex:0 0 auto}

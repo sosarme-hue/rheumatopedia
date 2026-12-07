@@ -778,6 +778,9 @@ def main():
             tf.write(c)
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "examenes", "build_examen.py"), tf.name], check=True)
         os.unlink(tf.name)
+    # Portada: rodilla animada, Lectura accesible y cabecera sin buscador (tools/organo/rheuma.py)
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "organo", "rheuma.py"), OUT, os.path.join(ROOT, "tools", "organo", "rheumatopedia.json")], check=True)
     urls = []
     for dp, dn, fn in os.walk(OUT):
         for f in fn:
