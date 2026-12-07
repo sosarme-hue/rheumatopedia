@@ -19,6 +19,7 @@ https://cks.nice.org.uk/topics/tennis-elbow/
 https://cks.nice.org.uk/topics/trigger-finger/
 https://clinicaltrials.gov/study/NCT04161898
 https://clinicaltrials.gov/study/NCT04789070
+https://clinicaltrials.gov/study/NCT05767034
 https://commons.wikimedia.org/wiki/File:0510_Spondylitis_ankylosans_%28morbus_bechterew%29_anagoria.JPG
 https://commons.wikimedia.org/wiki/File:1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes_b.png
 https://commons.wikimedia.org/wiki/File:1AU1_Human_Interferon-Beta01.png
@@ -1422,6 +1423,7 @@ https://rheumatopedia.com/blog/asi-nace-rheumatopedia/
 https://rheumatopedia.com/blog/dia-de-las-personas-con-discapacidad-y-reuma/
 https://rheumatopedia.com/blog/gota-y-comidas-de-navidad/
 https://rheumatopedia.com/blog/maurice-raynaud-y-los-dedos-blancos/
+https://rheumatopedia.com/blog/secukinumab-para-la-polimialgia-reumatica/
 https://rheumatopedia.com/blog/vacunas-de-invierno-con-inmunosupresores/
 https://rheumatopedia.com/buscar/
 https://rheumatopedia.com/congresos/
@@ -1459,6 +1461,7 @@ https://rheumatopedia.com/en/blog/disability-day-and-rheumatic-diseases/
 https://rheumatopedia.com/en/blog/gout-and-christmas-meals/
 https://rheumatopedia.com/en/blog/maurice-raynaud-and-white-fingers/
 https://rheumatopedia.com/en/blog/rheumatopedia-is-born/
+https://rheumatopedia.com/en/blog/secukinumab-for-polymyalgia-rheumatica/
 https://rheumatopedia.com/en/blog/winter-vaccines-on-immunosuppressants/
 https://rheumatopedia.com/en/conditions/
 https://rheumatopedia.com/en/conditions/achilles-tendinopathy/
