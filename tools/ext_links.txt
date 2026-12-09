@@ -107,6 +107,7 @@ https://commons.wikimedia.org/wiki/File:Joint.svg
 https://commons.wikimedia.org/wiki/File:Kawasaki_Disease.png
 https://commons.wikimedia.org/wiki/File:Keratic_precipitate2.jpg
 https://commons.wikimedia.org/wiki/File:Knee_Replacement.png
+https://commons.wikimedia.org/wiki/File:Knee_diagram.svg
 https://commons.wikimedia.org/wiki/File:Kneeffusion.JPG
 https://commons.wikimedia.org/wiki/File:L-Citrullin2.svg
 https://commons.wikimedia.org/wiki/File:LECell.jpg
@@ -774,6 +775,8 @@ https://oncolopedia.com
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11049805/
 https://psycholopedia.com
 https://pubmed.ncbi.nlm.nih.gov/
+https://pubmed.ncbi.nlm.nih.gov/21383216/
+https://pubmed.ncbi.nlm.nih.gov/2344210/
 https://pubmed.ncbi.nlm.nih.gov/32391934/
 https://pubmed.ncbi.nlm.nih.gov/37599204/
 https://pubmed.ncbi.nlm.nih.gov/38530791/
@@ -1420,6 +1423,7 @@ https://rheumatopedia.com/
 https://rheumatopedia.com/aviso-legal/
 https://rheumatopedia.com/blog/
 https://rheumatopedia.com/blog/asi-nace-rheumatopedia/
+https://rheumatopedia.com/blog/crujir-los-nudillos-provoca-artrosis/
 https://rheumatopedia.com/blog/dia-de-las-personas-con-discapacidad-y-reuma/
 https://rheumatopedia.com/blog/gota-y-comidas-de-navidad/
 https://rheumatopedia.com/blog/maurice-raynaud-y-los-dedos-blancos/
@@ -1458,6 +1462,7 @@ https://rheumatopedia.com/en/advances/preventing-rheumatoid-arthritis-in-people-
 https://rheumatopedia.com/en/advances/vexas-syndrome-a-disease-discovered-in-2020/
 https://rheumatopedia.com/en/blog/
 https://rheumatopedia.com/en/blog/disability-day-and-rheumatic-diseases/
+https://rheumatopedia.com/en/blog/does-cracking-your-knuckles-cause-arthritis/
 https://rheumatopedia.com/en/blog/gout-and-christmas-meals/
 https://rheumatopedia.com/en/blog/maurice-raynaud-and-white-fingers/
 https://rheumatopedia.com/en/blog/rheumatopedia-is-born/
