@@ -1,6 +1,7 @@
 https://academic.oup.com/rheumap/article/9/4/rkaf104/8284928
 https://acrabstracts.org/
 https://acrabstracts.org/abstract/ianalumab-demonstrates-significant-reduction-in-disease-activity-in-patients-with-sjogrens-disease-efficacy-and-safety-results-from-two-global-phase-3-randomized-placebo-controlled-double-blind-s/
+https://acrabstracts.org/abstract/obinutuzumab-achieves-sustained-glucocorticoid-control-an-exploratory-analysis-from-a-phase-iii-trial-in-active-systemic-lupus-erythematosus/
 https://acrabstracts.org/abstract/the-assessments-in-spondyloarthritis-international-society-asas-and-spondyloarthritis-research-and-treatment-network-spartan-revised-classification-criteria-for-axial-spondyloarthritis-developmen/
 https://aplarcongress.com/
 https://asm.rheum.ca/
@@ -180,7 +181,6 @@ https://commons.wikimedia.org/wiki/File:Xraymachine.JPG
 https://commons.wikimedia.org/wiki/File:Yang-single_%28restoration%29.jpg
 https://commons.wikimedia.org/wiki/File:Young_girl_about_to_receive_a_vaccine_in_her_upper_arm_%2848545990252%29.jpg
 https://commons.wikimedia.org/wiki/File:Zoledronic_acid.svg
-https://congres.larhumatologie.fr/
 https://congreso-panlar.com/
 https://congress.eular.org/
 https://congress.oarsi.org/
@@ -773,10 +773,12 @@ https://news.abbvie.com/2025-04-29-RINVOQ-R-upadacitinib-Receives-U-S-FDA-Approv
 https://numerabilis.u-paris.fr/partenaires/sfhd/ecrits/1902-2002-a-hundred-years-later-a-historical-reappraisal-on-moriz-kaposis-death-centennial/
 https://oncolopedia.com
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11049805/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5531722/
 https://psycholopedia.com
 https://pubmed.ncbi.nlm.nih.gov/
 https://pubmed.ncbi.nlm.nih.gov/21383216/
 https://pubmed.ncbi.nlm.nih.gov/2344210/
+https://pubmed.ncbi.nlm.nih.gov/24294153/
 https://pubmed.ncbi.nlm.nih.gov/32391934/
 https://pubmed.ncbi.nlm.nih.gov/37599204/
 https://pubmed.ncbi.nlm.nih.gov/38530791/
@@ -1423,10 +1425,13 @@ https://rheumatopedia.com/
 https://rheumatopedia.com/aviso-legal/
 https://rheumatopedia.com/blog/
 https://rheumatopedia.com/blog/asi-nace-rheumatopedia/
+https://rheumatopedia.com/blog/biologicos-fuera-de-la-nevera/
 https://rheumatopedia.com/blog/crujir-los-nudillos-provoca-artrosis/
 https://rheumatopedia.com/blog/dia-de-las-personas-con-discapacidad-y-reuma/
 https://rheumatopedia.com/blog/gota-y-comidas-de-navidad/
 https://rheumatopedia.com/blog/maurice-raynaud-y-los-dedos-blancos/
+https://rheumatopedia.com/blog/obinutuzumab-aprobado-para-el-lupus/
+https://rheumatopedia.com/blog/renoir-pintar-con-artritis-reumatoide/
 https://rheumatopedia.com/blog/secukinumab-para-la-polimialgia-reumatica/
 https://rheumatopedia.com/blog/vacunas-de-invierno-con-inmunosupresores/
 https://rheumatopedia.com/buscar/
@@ -1461,10 +1466,13 @@ https://rheumatopedia.com/en/advances/obinutuzumab-and-voclosporin-in-lupus-neph
 https://rheumatopedia.com/en/advances/preventing-rheumatoid-arthritis-in-people-at-risk/
 https://rheumatopedia.com/en/advances/vexas-syndrome-a-disease-discovered-in-2020/
 https://rheumatopedia.com/en/blog/
+https://rheumatopedia.com/en/blog/biologics-left-out-of-the-fridge/
 https://rheumatopedia.com/en/blog/disability-day-and-rheumatic-diseases/
 https://rheumatopedia.com/en/blog/does-cracking-your-knuckles-cause-arthritis/
 https://rheumatopedia.com/en/blog/gout-and-christmas-meals/
 https://rheumatopedia.com/en/blog/maurice-raynaud-and-white-fingers/
+https://rheumatopedia.com/en/blog/obinutuzumab-approved-for-lupus/
+https://rheumatopedia.com/en/blog/renoir-painting-with-rheumatoid-arthritis/
 https://rheumatopedia.com/en/blog/rheumatopedia-is-born/
 https://rheumatopedia.com/en/blog/secukinumab-for-polymyalgia-rheumatica/
 https://rheumatopedia.com/en/blog/winter-vaccines-on-immunosuppressants/
@@ -1884,6 +1892,7 @@ https://www.aemps.gob.es/
 https://www.aemps.gob.es/informa/metotrexato-nuevas-medidas-para-evitar-reacciones-adversas-por-errores-en-su-administracion/
 https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2010/ni_2010-11_colchicina/
 https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/metotrexato-nuevas-medidas-para-evitar-reacciones-adversas-por-errores-en-su-administracion/
+https://www.ajmc.com/view/fda-approves-obinutuzumab-for-systemic-lupus-erythematosus
 https://www.anapatterns.org/
 https://www.arameeting.com.au/
 https://www.asas-group.org/
@@ -1946,6 +1955,7 @@ https://www.ine.es/
 https://www.ine.es/dyngs/Prensa/es/ESdE2023.htm
 https://www.issaid.org/issaid2027/
 https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/mixed-connective-tissue-disease-mctd
+https://www.nature.com/articles/s41584-026-01371-9
 https://www.niams.nih.gov/
 https://www.niams.nih.gov/health-topics/osteonecrosis
 https://www.nice.org.uk
@@ -1978,6 +1988,7 @@ https://www.rheumasocietygh.org/scientific
 https://www.rheumatology.org.uk/
 https://www.rheumatology.org.uk/eventslearning/conferences/annualconference
 https://www.rheumatology.org/juvenile-idiopathic-arthritis-guideline
+https://www.roche.com/investors/updates/inv-update-2025-11-03
 https://www.roche.com/media/releases/med-cor-2025-12-09
 https://www.ryumachi-jp.com/
 https://www.sanidad.gob.es/
