@@ -23,4 +23,4 @@ Gastroenteropedia es una enciclopedia divulgativa. **No ofrece diagnóstico, tra
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

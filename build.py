@@ -15,7 +15,7 @@ SITE = "https://rheumatopedia.com/"
 import datetime as _dt
 TODAY = os.environ.get("GX_HOY") or _dt.date.today().isoformat()
 FECHA_FICHAS = "2026-11-30"  # fecha de revisión de las fichas que no tienen «updated»
-MAIL = "partenopides@gmail.com"
+MAIL = "info@medpedia.net"
 V = "1"
 NAME = "Rheumatopedia"
 

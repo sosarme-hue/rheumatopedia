@@ -52,7 +52,7 @@ Microbiolopedia **no sustituye a tu equipo sanitario**, no hace diagnósticos ni
 
 ## Escríbenos
 
-Esto es solo el principio. Si encuentras un error, echas en falta un tema o quieres colaborar, escríbenos a [partenopides@gmail.com](mailto:partenopides@gmail.com).
+Esto es solo el principio. Si encuentras un error, echas en falta un tema o quieres colaborar, escríbenos a [info@medpedia.net](mailto:info@medpedia.net).
 
 ## Fuentes
 

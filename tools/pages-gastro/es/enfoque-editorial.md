@@ -62,7 +62,7 @@ Los **exámenes de 5 preguntas son gratuitos**. Los **exámenes completos** est�
 
 ## Correcciones
 
-Si encuentras un error, escríbenos a [partenopides@gmail.com](mailto:partenopides@gmail.com). Lo revisaremos y, si afecta a información clínica, lo anotaremos en el registro de cambios.
+Si encuentras un error, escríbenos a [info@medpedia.net](mailto:info@medpedia.net). Lo revisaremos y, si afecta a información clínica, lo anotaremos en el registro de cambios.
 
 ## Red de webs
 

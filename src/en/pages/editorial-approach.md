@@ -70,7 +70,7 @@ The author declares **no conflicts of interest**: he receives no payments, grant
 
 ## Corrections
 
-If you find an error, write to [partenopides@gmail.com](mailto:partenopides@gmail.com). We will review it and, if it affects clinical information, record it in the change log.
+If you find an error, write to [info@medpedia.net](mailto:info@medpedia.net). We will review it and, if it affects clinical information, record it in the change log.
 
 ## Relationship with other websites
 

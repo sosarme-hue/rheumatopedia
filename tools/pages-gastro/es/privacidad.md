@@ -15,4 +15,4 @@ Si escribes al correo de contacto, tu dirección y tu mensaje se usan solo para 
 
 **Estadísticas de visitas**: hoy no se usan. Si en el futuro activamos **Google Analytics** (Google Ireland Ltd.), solo se cargará si lo aceptas en el aviso de cookies, y servirá para saber, de forma agregada, qué páginas se visitan y desde dónde llegan las visitas. Google trataría para ello datos técnicos como un identificador de la cookie, el navegador y una ubicación aproximada; la dirección IP no se guardaría. La base legal sería tu consentimiento, que podrías retirar cuando quisieras en «Configurar cookies», al pie de la página. No usamos publicidad. Más detalles en la [política de cookies](../cookies/).
 
-**Responsable**: Alejandro Rosàs Navarro · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+**Responsable**: Alejandro Rosàs Navarro · [info@medpedia.net](mailto:info@medpedia.net)
