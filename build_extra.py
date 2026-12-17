@@ -303,6 +303,64 @@ def _fechas(lang, a, b):
     return f"{A.day} {m[A.month-1]} {A.year} - {B.day} {m[B.month-1]} {B.year}"
 
 
+# Campos que Google pide en Event (Search Console, 17-12-2026): description, image, performer y offers.
+MESES_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+MESES_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def _f(iso, es):
+    y, m, d = int(iso[:4]), int(iso[5:7]), int(iso[8:10])
+    return f"{d} de {MESES_ES[m-1]} de {y}" if es else f"{d} {MESES_EN[m-1]} {y}"
+
+
+def completar_evento(it, lang, img, tema=""):
+    """Añade a un Event los campos que pide Google sin inventar datos (no hay precio: solo el enlace de inscripción)."""
+    es = lang == "es"
+    url = it.get("url") or ""
+    if not url:
+        it.pop("url", None)
+    org = dict(it.get("organizer") or {})
+    if not org.get("url"):
+        org.pop("url", None)
+    if org.get("name"):
+        it["organizer"] = org
+    else:
+        it.pop("organizer", None)
+    loc = it.get("location") or {}
+    lugar = loc.get("address") if isinstance(loc.get("address"), str) else loc.get("name", "")
+    a, b = it.get("startDate", ""), it.get("endDate") or it.get("startDate", "")
+    if a:
+        if a == b:
+            fe = f"el {_f(a, es)}" if es else f"on {_f(a, es)}"
+        elif a[:7] == b[:7]:
+            fe = f"del {int(a[8:10])} al {_f(b, es)}" if es else f"{int(a[8:10])}-{_f(b, es)}"
+        elif a[:4] == b[:4]:
+            fe = f"del {_f(a, es)[:-8]} al {_f(b, es)}" if es else f"{_f(a, es)[:-5]} - {_f(b, es)}"
+        else:
+            fe = f"del {_f(a, es)} al {_f(b, es)}" if es else f"{_f(a, es)} - {_f(b, es)}"
+    else:
+        fe = ""
+    if not it.get("description"):
+        if es:
+            t = "Congreso" + (f" organizado por {org['name']}" if org.get("name") else "") + (f" en {lugar}" if lugar else "") + (f", {fe}" if fe else "") + "."
+            if tema:
+                t += f" Tema: {tema}."
+            t += " Fechas, programa e inscripción en la web oficial."
+        else:
+            t = "Congress" + (f" organised by {org['name']}" if org.get("name") else "") + (f" in {lugar}" if lugar else "") + (f", {fe}" if fe else "") + "."
+            if tema:
+                t += f" Topic: {tema}."
+            t += " Dates, programme and registration on the official website."
+        it["description"] = t
+    if img and not it.get("image"):
+        it["image"] = [img]
+    if org.get("name") and not it.get("performer"):
+        it["performer"] = {"@type": "Organization", "name": org["name"]}
+    if url and not it.get("offers"):
+        it["offers"] = {"@type": "Offer", "url": url}
+    return it
+
+
 def congresos(lang, g, search):
     import datetime as dt
     f = os.path.join(g["SRC"], "eventos.json")
@@ -349,6 +407,7 @@ def congresos(lang, g, search):
                        "eventStatus": "https://schema.org/EventScheduled", "url": e.get("url") or "",
                        "location": {"@type": "Place", "name": lugar or e["nombre"], "address": lugar or ""},
                        "organizer": {"@type": "Organization", "name": e.get("org", ""), "url": e.get("url") or ""}})
+            completar_evento(ld[-1], lang, "https://rheumatopedia.com/assets/og-rheumatopedia.jpg", e.get("tema_" + lang, ""))
     orden = ["internacional", "europeo", "americano", "asia-pacifico", "nacional", "especializado"]
     tipos.sort(key=lambda t: orden.index(t) if t in orden else 99)
     chips = '<button class="chip ev-f on" data-t="">' + ("Todos" if es else "All") + "</button>" + "".join(
